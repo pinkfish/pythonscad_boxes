@@ -485,7 +485,7 @@ def _make_root_project(*, boards_external: bool = False) -> Project:
         generate_spacers=True,
         box_defaults={"expandable": False},
         export_backend="sdf",
-        sdf_res=3,
+        sdf_res=4,
     )
 
 from pybosl2.shapes3d.base import CsgSolid

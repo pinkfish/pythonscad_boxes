@@ -303,7 +303,7 @@ def test_all_examples_configure_sdf_export_with_csg_packing() -> None:
         proj = load_project(script)
         assert proj.backend is None, f"{script} should keep packing/preview on CSG"
         assert proj.export_backend == "sdf", f"{script} should export using SDF"
-        assert proj.sdf_res == 3, f"{script} should set sdf_res=3"
+        assert proj.sdf_res == 4, f"{script} should set sdf_res=4"
 
 
 def test_export_releases_sdf_mesh_caches(
