@@ -607,6 +607,14 @@
         <span class="s2">"--fn"</span><span class="p">,</span> <span class="nb">type</span><span class="o">=</span><span class="nb">int</span><span class="p">,</span> <span class="n">default</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">metavar</span><span class="o">=</span><span class="s2">"FACETS"</span><span class="p">,</span>
         <span class="n">help</span><span class="o">=</span><span class="s2">"facets per circle; export defaults to print quality (256)"</span><span class="p">,</span>
     <span class="p">)</span>
+    <span class="n">parser</span><span class="o">.</span><span class="n">add_argument</span><span class="p">(</span>
+        <span class="s2">"--backend"</span><span class="p">,</span> <span class="n">choices</span><span class="o">=</span><span class="p">(</span><span class="s2">"csg"</span><span class="p">,</span> <span class="s2">"sdf"</span><span class="p">),</span> <span class="n">default</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+        <span class="n">help</span><span class="o">=</span><span class="s2">"geometry backend ('csg' or 'sdf'); overrides project default"</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="n">parser</span><span class="o">.</span><span class="n">add_argument</span><span class="p">(</span>
+        <span class="s2">"--sdf-res"</span><span class="p">,</span> <span class="nb">type</span><span class="o">=</span><span class="nb">int</span><span class="p">,</span> <span class="n">default</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">metavar</span><span class="o">=</span><span class="s2">"RES"</span><span class="p">,</span>
+        <span class="n">help</span><span class="o">=</span><span class="s2">"libfive SDF meshing resolution (e.g. 4-6 for print quality)"</span><span class="p">,</span>
+    <span class="p">)</span>
     <span class="k">return</span> <span class="n">parser</span>
 
 
@@ -654,7 +662,14 @@
         <span class="n">selected_only</span> <span class="o">=</span> <span class="n">args</span><span class="o">.</span><span class="n">box</span>
 
     <span class="k">if</span> <span class="n">args</span><span class="o">.</span><span class="n">export</span> <span class="ow">or</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">FROM_MAKE_ENV</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"1"</span><span class="p">:</span>
-        <span class="n">result</span> <span class="o">=</span> <span class="n">project</span><span class="o">.</span><span class="n">export</span><span class="p">(</span><span class="n">args</span><span class="o">.</span><span class="n">out</span><span class="p">,</span> <span class="n">fn</span><span class="o">=</span><span class="n">args</span><span class="o">.</span><span class="n">fn</span><span class="p">,</span> <span class="n">only</span><span class="o">=</span><span class="n">selected_only</span><span class="p">,</span> <span class="n">force</span><span class="o">=</span><span class="n">args</span><span class="o">.</span><span class="n">force</span><span class="p">)</span>
+        <span class="n">result</span> <span class="o">=</span> <span class="n">project</span><span class="o">.</span><span class="n">export</span><span class="p">(</span>
+            <span class="n">args</span><span class="o">.</span><span class="n">out</span><span class="p">,</span>
+            <span class="n">fn</span><span class="o">=</span><span class="n">args</span><span class="o">.</span><span class="n">fn</span><span class="p">,</span>
+            <span class="n">only</span><span class="o">=</span><span class="n">selected_only</span><span class="p">,</span>
+            <span class="n">force</span><span class="o">=</span><span class="n">args</span><span class="o">.</span><span class="n">force</span><span class="p">,</span>
+            <span class="n">backend</span><span class="o">=</span><span class="n">args</span><span class="o">.</span><span class="n">backend</span><span class="p">,</span>
+            <span class="n">sdf_res</span><span class="o">=</span><span class="n">args</span><span class="o">.</span><span class="n">sdf_res</span><span class="p">,</span>
+        <span class="p">)</span>
         <span class="n">_report</span><span class="p">(</span><span class="n">project</span><span class="p">,</span> <span class="n">result</span><span class="p">)</span>
         <span class="k">return</span>
 
@@ -664,6 +679,8 @@
         <span class="n">remove_layers</span><span class="o">=</span><span class="n">remove_layers</span> <span class="ow">or</span> <span class="n">args</span><span class="o">.</span><span class="n">remove_layers</span><span class="p">,</span>
         <span class="n">only</span><span class="o">=</span><span class="n">selected_only</span><span class="p">,</span>
         <span class="n">fn</span><span class="o">=</span><span class="n">args</span><span class="o">.</span><span class="n">fn</span><span class="p">,</span>
+        <span class="n">backend</span><span class="o">=</span><span class="n">args</span><span class="o">.</span><span class="n">backend</span><span class="p">,</span>
+        <span class="n">sdf_res</span><span class="o">=</span><span class="n">args</span><span class="o">.</span><span class="n">sdf_res</span><span class="p">,</span>
     <span class="p">)</span></div>
 
 

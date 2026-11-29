@@ -538,7 +538,8 @@
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
 
-<span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Iterable</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Iterable</span><span class="p">,</span> <span class="n">Iterator</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">contextlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">contextmanager</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">functools</span><span class="w"> </span><span class="kn">import</span> <span class="n">cache</span><span class="p">,</span> <span class="n">partial</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">TYPE_CHECKING</span><span class="p">,</span> <span class="n">Any</span>
@@ -560,6 +561,51 @@
 
 <span class="n">STANDALONE_GAP_MM</span> <span class="o">=</span> <span class="mf">10.0</span>
 <span class="sd">"""Gap left between standalone boxes when they are lined up for a preview."""</span>
+
+<span class="n">_VALID_BACKENDS</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">"csg"</span><span class="p">,</span> <span class="s2">"sdf"</span><span class="p">})</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_normalize_backend</span><span class="p">(</span><span class="n">backend</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Validate and normalize a geometry backend name (``"csg"`` or ``"sdf"``)."""</span>
+    <span class="k">if</span> <span class="n">backend</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">None</span>
+    <span class="n">norm</span> <span class="o">=</span> <span class="n">backend</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">norm</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">_VALID_BACKENDS</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">"Unsupported geometry backend </span><span class="si">{</span><span class="n">backend</span><span class="si">!r}</span><span class="s2">; expected 'csg' or 'sdf'."</span>
+        <span class="p">)</span>
+    <span class="k">return</span> <span class="n">norm</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_validate_sdf_res</span><span class="p">(</span><span class="n">sdf_res</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Validate optional SDF marching-cubes resolution."""</span>
+    <span class="k">if</span> <span class="n">sdf_res</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">None</span>
+    <span class="n">res</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">sdf_res</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">res</span> <span class="o">&lt;</span> <span class="mi">1</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"sdf_res must be &gt;= 1; got </span><span class="si">{</span><span class="n">sdf_res</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">res</span>
+
+
+<span class="nd">@contextmanager</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_use_geometry_backend</span><span class="p">(</span><span class="n">backend</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Iterator</span><span class="p">[</span><span class="kc">None</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Activate ``pybosl2`` backend *backend* (``"csg"`` or ``"sdf"``) when set."""</span>
+    <span class="n">norm</span> <span class="o">=</span> <span class="n">_normalize_backend</span><span class="p">(</span><span class="n">backend</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">norm</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">yield</span>
+        <span class="k">return</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">pybosl2</span>
+
+    <span class="k">with</span> <span class="n">pybosl2</span><span class="o">.</span><span class="n">use_backend</span><span class="p">(</span><span class="n">norm</span><span class="p">):</span>
+        <span class="k">yield</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_apply_sdf_res</span><span class="p">(</span><span class="n">solid</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">sdf_res</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Set SDF meshing resolution ``solid.res`` when the solid supports it."""</span>
+    <span class="k">if</span> <span class="n">sdf_res</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">solid</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span>
+    <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">solid</span><span class="p">,</span> <span class="s2">"res"</span><span class="p">):</span>
+        <span class="n">solid</span><span class="o">.</span><span class="n">res</span> <span class="o">=</span> <span class="n">sdf_res</span>
 
 
 <div class="viewcode-block" id="GeometryPipeline">
@@ -1146,11 +1192,20 @@
         <span class="n">fn</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
         <span class="n">fa</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
         <span class="n">fs</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">backend</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">sdf_res</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">        </span><span class="sd">"""Preview the packed box layout interactively."""</span>
         <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.precision</span><span class="w"> </span><span class="kn">import</span> <span class="n">use</span>
 
-        <span class="k">with</span> <span class="n">use</span><span class="p">(</span><span class="n">fn</span><span class="o">=</span><span class="n">fn</span><span class="p">,</span> <span class="n">fa</span><span class="o">=</span><span class="n">fa</span><span class="p">,</span> <span class="n">fs</span><span class="o">=</span><span class="n">fs</span><span class="p">):</span>
+        <span class="n">eff_backend</span> <span class="o">=</span> <span class="n">_normalize_backend</span><span class="p">(</span>
+            <span class="n">backend</span> <span class="k">if</span> <span class="n">backend</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">manifest</span><span class="o">.</span><span class="n">backend</span>
+        <span class="p">)</span>
+        <span class="n">eff_res</span> <span class="o">=</span> <span class="n">_validate_sdf_res</span><span class="p">(</span>
+            <span class="n">sdf_res</span> <span class="k">if</span> <span class="n">sdf_res</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">manifest</span><span class="o">.</span><span class="n">sdf_res</span>
+        <span class="p">)</span>
+
+        <span class="k">with</span> <span class="n">use</span><span class="p">(</span><span class="n">fn</span><span class="o">=</span><span class="n">fn</span><span class="p">,</span> <span class="n">fa</span><span class="o">=</span><span class="n">fa</span><span class="p">,</span> <span class="n">fs</span><span class="o">=</span><span class="n">fs</span><span class="p">),</span> <span class="n">_use_geometry_backend</span><span class="p">(</span><span class="n">eff_backend</span><span class="p">):</span>
             <span class="n">pieces</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">preview_pieces</span><span class="p">(</span>
                 <span class="n">manifest</span><span class="p">,</span>
                 <span class="n">compiler</span><span class="o">=</span><span class="n">compiler</span><span class="p">,</span>
@@ -1164,6 +1219,7 @@
             <span class="n">solid</span> <span class="o">=</span> <span class="n">piece</span><span class="o">.</span><span class="n">solid</span>
             <span class="k">if</span> <span class="n">piece</span><span class="o">.</span><span class="n">color</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
                 <span class="n">solid</span> <span class="o">=</span> <span class="n">solid</span><span class="o">.</span><span class="n">color</span><span class="p">(</span><span class="n">piece</span><span class="o">.</span><span class="n">color</span><span class="p">)</span>
+            <span class="n">_apply_sdf_res</span><span class="p">(</span><span class="n">solid</span><span class="p">,</span> <span class="n">eff_res</span><span class="p">)</span>
             <span class="n">solid</span><span class="o">.</span><span class="n">show</span><span class="p">()</span></div>
 
 
@@ -1182,13 +1238,31 @@
         <span class="n">build_box_solids_fn</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
         <span class="n">decorated_lid_fn</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
         <span class="n">fingerprint_fn</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">backend</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">sdf_res</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ExportResult</span><span class="p">:</span>
 <span class="w">        </span><span class="sd">"""Write every piece of this project, and the layout PDF."""</span>
         <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.export.exporter</span><span class="w"> </span><span class="kn">import</span> <span class="n">BoxExporter</span>
         <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.export.result</span><span class="w"> </span><span class="kn">import</span> <span class="n">ExportResult</span>
         <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.precision</span><span class="w"> </span><span class="kn">import</span> <span class="n">export_facets</span><span class="p">,</span> <span class="n">use</span>
 
+        <span class="n">eff_backend</span> <span class="o">=</span> <span class="n">_normalize_backend</span><span class="p">(</span>
+            <span class="n">backend</span>
+            <span class="k">if</span> <span class="n">backend</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
+            <span class="k">else</span> <span class="p">(</span>
+                <span class="n">manifest</span><span class="o">.</span><span class="n">export_backend</span>
+                <span class="k">if</span> <span class="n">manifest</span><span class="o">.</span><span class="n">export_backend</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
+                <span class="k">else</span> <span class="n">manifest</span><span class="o">.</span><span class="n">backend</span>
+            <span class="p">)</span>
+        <span class="p">)</span>
+        <span class="n">eff_res</span> <span class="o">=</span> <span class="n">_validate_sdf_res</span><span class="p">(</span>
+            <span class="n">sdf_res</span> <span class="k">if</span> <span class="n">sdf_res</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">manifest</span><span class="o">.</span><span class="n">sdf_res</span>
+        <span class="p">)</span>
+
         <span class="k">with</span> <span class="n">use</span><span class="p">(</span><span class="n">fn</span><span class="o">=</span><span class="n">export_facets</span><span class="p">()</span> <span class="k">if</span> <span class="n">fn</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">fn</span><span class="p">,</span> <span class="n">fa</span><span class="o">=</span><span class="n">fa</span><span class="p">,</span> <span class="n">fs</span><span class="o">=</span><span class="n">fs</span><span class="p">):</span>
+            <span class="c1"># Packing and layout resolution run on pure Python / CSG regardless</span>
+            <span class="c1"># of export_backend; individual piece solids are built lazily below</span>
+            <span class="c1"># under eff_backend (so packing stays fast while export uses SDF).</span>
             <span class="n">build</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">build</span><span class="p">(</span>
                 <span class="n">manifest</span><span class="p">,</span> <span class="n">compiler</span><span class="p">,</span> <span class="n">build_box_solids_fn</span><span class="o">=</span><span class="n">build_box_solids_fn</span>
             <span class="p">)</span>
@@ -1206,6 +1280,9 @@
                 <span class="k">for</span> <span class="n">mode</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"mmu"</span><span class="p">,</span> <span class="s2">"single"</span><span class="p">):</span>
                     <span class="n">fp_fn</span> <span class="o">=</span> <span class="n">fingerprint_fn</span> <span class="ow">or</span> <span class="n">partial</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_fingerprint</span><span class="p">,</span> <span class="n">manifest</span><span class="p">)</span>
                     <span class="n">fingerprint</span> <span class="o">=</span> <span class="n">fp_fn</span><span class="p">(</span><span class="n">piece</span><span class="p">,</span> <span class="n">mode</span><span class="p">)</span>
+                    <span class="k">if</span> <span class="n">eff_backend</span> <span class="o">==</span> <span class="s2">"sdf"</span><span class="p">:</span>
+                        <span class="n">suffix</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">":sdf:</span><span class="si">{</span><span class="n">eff_res</span><span class="si">}</span><span class="s2">"</span> <span class="k">if</span> <span class="n">eff_res</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="s2">":sdf"</span>
+                        <span class="n">fingerprint</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">fingerprint</span><span class="si">}{</span><span class="n">suffix</span><span class="si">}</span><span class="s2">"</span>
                     <span class="n">part</span> <span class="o">=</span> <span class="s2">"body"</span> <span class="k">if</span> <span class="n">piece</span><span class="o">.</span><span class="n">is_spacer</span> <span class="k">else</span> <span class="n">piece</span><span class="o">.</span><span class="n">kind</span>
 
                     <span class="k">if</span> <span class="ow">not</span> <span class="n">force</span> <span class="ow">and</span> <span class="n">exporter</span><span class="o">.</span><span class="n">is_current</span><span class="p">(</span>
@@ -1216,20 +1293,28 @@
                         <span class="p">)</span>
                         <span class="k">continue</span>
 
-                    <span class="n">dec_fn</span> <span class="o">=</span> <span class="n">decorated_lid_fn</span> <span class="ow">or</span> <span class="n">partial</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_decorated_lid</span><span class="p">,</span> <span class="n">manifest</span><span class="p">)</span>
-                    <span class="n">solid</span><span class="p">,</span> <span class="n">inserts</span> <span class="o">=</span> <span class="p">(</span>
-                        <span class="n">dec_fn</span><span class="p">(</span><span class="n">piece</span><span class="p">,</span> <span class="n">mode</span><span class="p">)</span>
-                        <span class="k">if</span> <span class="n">piece</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">"lid"</span>
-                        <span class="k">else</span> <span class="p">(</span><span class="n">piece</span><span class="o">.</span><span class="n">solid</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
-                    <span class="p">)</span>
-                    <span class="n">parts</span> <span class="o">=</span> <span class="p">[</span><span class="n">x</span><span class="o">.</span><span class="n">solid</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">inserts</span><span class="p">]</span> <span class="k">if</span> <span class="n">inserts</span> <span class="k">else</span> <span class="kc">None</span>
-                    <span class="k">if</span> <span class="n">piece</span><span class="o">.</span><span class="n">kind</span> <span class="o">!=</span> <span class="s2">"lid"</span><span class="p">:</span>
-                        <span class="n">body_inserts</span> <span class="o">=</span> <span class="n">piece</span><span class="o">.</span><span class="n">inserts</span>
-                        <span class="n">parts</span> <span class="o">=</span> <span class="p">(</span>
-                            <span class="p">[</span><span class="n">s</span><span class="o">.</span><span class="n">color</span><span class="p">(</span><span class="n">c</span><span class="p">)</span> <span class="k">for</span> <span class="n">s</span><span class="p">,</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">body_inserts</span><span class="p">]</span>
-                            <span class="k">if</span> <span class="n">body_inserts</span>
-                            <span class="k">else</span> <span class="kc">None</span>
+                    <span class="k">with</span> <span class="n">_use_geometry_backend</span><span class="p">(</span><span class="n">eff_backend</span><span class="p">):</span>
+                        <span class="n">dec_fn</span> <span class="o">=</span> <span class="n">decorated_lid_fn</span> <span class="ow">or</span> <span class="n">partial</span><span class="p">(</span>
+                            <span class="bp">self</span><span class="o">.</span><span class="n">_decorated_lid</span><span class="p">,</span> <span class="n">manifest</span>
                         <span class="p">)</span>
+                        <span class="n">solid</span><span class="p">,</span> <span class="n">inserts</span> <span class="o">=</span> <span class="p">(</span>
+                            <span class="n">dec_fn</span><span class="p">(</span><span class="n">piece</span><span class="p">,</span> <span class="n">mode</span><span class="p">)</span>
+                            <span class="k">if</span> <span class="n">piece</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">"lid"</span>
+                            <span class="k">else</span> <span class="p">(</span><span class="n">piece</span><span class="o">.</span><span class="n">solid</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+                        <span class="p">)</span>
+                        <span class="n">parts</span> <span class="o">=</span> <span class="p">[</span><span class="n">x</span><span class="o">.</span><span class="n">solid</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">inserts</span><span class="p">]</span> <span class="k">if</span> <span class="n">inserts</span> <span class="k">else</span> <span class="kc">None</span>
+                        <span class="k">if</span> <span class="n">piece</span><span class="o">.</span><span class="n">kind</span> <span class="o">!=</span> <span class="s2">"lid"</span><span class="p">:</span>
+                            <span class="n">body_inserts</span> <span class="o">=</span> <span class="n">piece</span><span class="o">.</span><span class="n">inserts</span>
+                            <span class="n">parts</span> <span class="o">=</span> <span class="p">(</span>
+                                <span class="p">[</span><span class="n">s</span><span class="o">.</span><span class="n">color</span><span class="p">(</span><span class="n">c</span><span class="p">)</span> <span class="k">for</span> <span class="n">s</span><span class="p">,</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">body_inserts</span><span class="p">]</span>
+                                <span class="k">if</span> <span class="n">body_inserts</span>
+                                <span class="k">else</span> <span class="kc">None</span>
+                            <span class="p">)</span>
+                        <span class="n">_apply_sdf_res</span><span class="p">(</span><span class="n">solid</span><span class="p">,</span> <span class="n">eff_res</span><span class="p">)</span>
+                        <span class="k">if</span> <span class="n">parts</span><span class="p">:</span>
+                            <span class="k">for</span> <span class="n">p_solid</span> <span class="ow">in</span> <span class="n">parts</span><span class="p">:</span>
+                                <span class="n">_apply_sdf_res</span><span class="p">(</span><span class="n">p_solid</span><span class="p">,</span> <span class="n">eff_res</span><span class="p">)</span>
+
                     <span class="n">geometry_check</span> <span class="o">=</span> <span class="ow">not</span> <span class="n">force</span>
                     <span class="n">exporter</span><span class="o">.</span><span class="n">write_piece</span><span class="p">(</span>
                         <span class="n">piece</span><span class="o">.</span><span class="n">label</span><span class="p">,</span>

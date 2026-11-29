@@ -682,6 +682,12 @@
 <span class="w">    </span><span class="sd">"""When ``True``, card decks declared via :meth:`define_cards` automatically size for sleeved cards."""</span>
     <span class="n">sleeve</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
 <span class="w">    </span><span class="sd">"""Optional default :class:`~pyboxbuilder.sleeves.Sleeve`, SKU, brand, or grade used when ``sleeved=True``."""</span>
+    <span class="n">backend</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<span class="w">    </span><span class="sd">"""Optional ``pybosl2`` geometry backend (``"csg"`` or ``"sdf"``) for preview/build; ``None`` inherits active."""</span>
+    <span class="n">export_backend</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<span class="w">    </span><span class="sd">"""Optional ``pybosl2`` backend used on :meth:`export` (e.g. pack/preview in CSG, export in SDF)."""</span>
+    <span class="n">sdf_res</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<span class="w">    </span><span class="sd">"""Optional ``libfive`` SDF meshing resolution (e.g. ``4``–``6`` for print quality); ``None`` uses default."""</span>
 
     <span class="n">_manifest</span><span class="p">:</span> <span class="n">ProjectManifest</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">init</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="nb">repr</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
     <span class="n">_compiler</span><span class="p">:</span> <span class="n">LayoutCompiler</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">init</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="nb">repr</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
@@ -708,6 +714,9 @@
             <span class="n">bed_size</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">bed_size</span><span class="p">,</span>
             <span class="n">sleeved</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">sleeved</span><span class="p">,</span>
             <span class="n">sleeve</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">sleeve</span><span class="p">,</span>
+            <span class="n">backend</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">backend</span><span class="p">,</span>
+            <span class="n">export_backend</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">export_backend</span><span class="p">,</span>
+            <span class="n">sdf_res</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">sdf_res</span><span class="p">,</span>
             <span class="n">gap_threshold</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">gap_threshold</span><span class="p">,</span>
             <span class="n">min_spacer_dim</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">min_spacer_dim</span><span class="p">,</span>
             <span class="n">min_spacer_height</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">min_spacer_height</span><span class="p">,</span>
@@ -1281,6 +1290,8 @@
         <span class="n">fn</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
         <span class="n">fa</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
         <span class="n">fs</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">backend</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">sdf_res</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">        </span><span class="sd">"""Preview the packed box layout interactively.</span>
 
@@ -1315,6 +1326,10 @@
 <span class="sd">                export precision.</span>
 <span class="sd">            fa: Minimum angle per fragment, in degrees (default 12).</span>
 <span class="sd">            fs: Minimum fragment size, in mm (default 2).</span>
+<span class="sd">            backend: Override the ``pybosl2`` geometry backend (``"csg"`` or</span>
+<span class="sd">                ``"sdf"``) for this preview.</span>
+<span class="sd">            sdf_res: Override the ``libfive`` SDF meshing resolution when</span>
+<span class="sd">                rendering with ``backend="sdf"``.</span>
 
 <span class="sd">        Raises:</span>
 <span class="sd">            ValueError: If ``remove_layers`` is negative, ``only`` names a box</span>
@@ -1332,6 +1347,8 @@
             <span class="n">fn</span><span class="o">=</span><span class="n">fn</span><span class="p">,</span>
             <span class="n">fa</span><span class="o">=</span><span class="n">fa</span><span class="p">,</span>
             <span class="n">fs</span><span class="o">=</span><span class="n">fs</span><span class="p">,</span>
+            <span class="n">backend</span><span class="o">=</span><span class="n">backend</span><span class="p">,</span>
+            <span class="n">sdf_res</span><span class="o">=</span><span class="n">sdf_res</span><span class="p">,</span>
         <span class="p">)</span></div>
 
 
@@ -1389,6 +1406,8 @@
         <span class="n">fs</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
         <span class="n">only</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Iterable</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
         <span class="n">force</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
+        <span class="n">backend</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">sdf_res</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ExportResult</span><span class="p">:</span>
 <span class="w">        </span><span class="sd">"""Write every piece of this project, and the layout PDF.</span>
 
@@ -1417,6 +1436,11 @@
 <span class="sd">                on disk — not deleted, not rewritten.</span>
 <span class="sd">            force: Rebuild and rewrite every piece, whether its description</span>
 <span class="sd">                changed or not.</span>
+<span class="sd">            backend: Override the ``pybosl2`` geometry backend (``"csg"`` or</span>
+<span class="sd">                ``"sdf"``) for exported piece solids (packing always runs in</span>
+<span class="sd">                fast pure Python / CSG).</span>
+<span class="sd">            sdf_res: Override the ``libfive`` SDF meshing resolution when</span>
+<span class="sd">                exporting with ``backend="sdf"``.</span>
 
 <span class="sd">        Returns:</span>
 <span class="sd">            An :class:`ExportResult` listing the files written and skipped.</span>
@@ -1436,6 +1460,8 @@
             <span class="n">fs</span><span class="o">=</span><span class="n">fs</span><span class="p">,</span>
             <span class="n">only</span><span class="o">=</span><span class="n">only</span><span class="p">,</span>
             <span class="n">force</span><span class="o">=</span><span class="n">force</span><span class="p">,</span>
+            <span class="n">backend</span><span class="o">=</span><span class="n">backend</span><span class="p">,</span>
+            <span class="n">sdf_res</span><span class="o">=</span><span class="n">sdf_res</span><span class="p">,</span>
             <span class="n">build_box_solids_fn</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_build_box_solids</span><span class="p">,</span>
             <span class="n">decorated_lid_fn</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_decorated_lid</span><span class="p">,</span>
             <span class="n">fingerprint_fn</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_fingerprint</span><span class="p">,</span>
