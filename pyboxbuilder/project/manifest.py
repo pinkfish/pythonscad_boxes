@@ -160,6 +160,12 @@ class ProjectManifest:
     """When True, card decks declared via define_cards() automatically size for sleeved cards."""
     sleeve: Any = None
     """Optional default Sleeve instance, SKU, brand, or grade used when sleeved=True."""
+    backend: str | None = None
+    """Optional pybosl2 geometry backend ('csg' or 'sdf') for preview and build; None inherits active backend."""
+    export_backend: str | None = None
+    """Optional pybosl2 backend ('csg' or 'sdf') used on export (e.g. pack in CSG, export in SDF)."""
+    sdf_res: int | None = None
+    """Optional libfive SDF meshing resolution (e.g. 4-6 for print quality); None uses pybosl2 default."""
     gap_threshold: float = 10.0
     """Gaps <= this are absorbed by adjacent boxes."""
     min_spacer_dim: float = 15.0
