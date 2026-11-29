@@ -1,0 +1,227 @@
+# SPDX-License-Identifier: Apache-2.0
+"""Tests verifying pyboxbuilder box types build cleanly under pybosl2's SDF backend."""
+
+from __future__ import annotations
+
+from pathlib import Path
+from typing import Any
+
+import pybosl2
+import pytest
+
+from pyboxbuilder import (
+    Box,
+    BoxType,
+    CardBox,
+    LidBuilder,
+    MagnetType,
+    PatternBuilder,
+    PatternType,
+    Project,
+)
+
+_L_PATH = (
+    (0.0, 0.0),
+    (55.0, 0.0),
+    (55.0, 25.0),
+    (25.0, 25.0),
+    (25.0, 55.0),
+    (0.0, 55.0),
+)
+
+
+@pytest.mark.parametrize("box_type", list(BoxType), ids=lambda bt: bt.value)
+def test_every_box_type_builds_on_sdf_backend(box_type: BoxType) -> None:
+    """Every BoxType produces SdfSolid geometry when pybosl2's 'sdf' backend is active."""
+    kw: dict[str, object] = {"size": (65.0, 55.0, 26.0)}
+    if box_type in (BoxType.PATH, BoxType.CAP_PATH, BoxType.SLIPOVER_PATH):
+        kw["path"] = _L_PATH
+    if box_type is BoxType.MAGNETIC:
+        kw["magnet_type"] = MagnetType.ROUND
+    if box_type not in (
+        BoxType.NO_LID,
+        BoxType.PATH,
+        BoxType.CARD_TRAY,
+        BoxType.PRINT_IN_PLACE_HINGE,
+        BoxType.INSET_HINGE,
+        BoxType.SLEEVE_DRAWER,
+    ):
+        # 2D text() is CSG-only in pybosl2; omit lid text so SDF builds cleanly
+        kw["lid"] = LidBuilder(text="", pattern=PatternBuilder(PatternType.SOLID))
+
+    with pybosl2.use_backend("sdf"):
+        p = Project("SdfAllTypes")
+        p.box(box_type, "B", **kw)
+        build = p.build()
+        assert build.pieces
+        for piece in build.pieces:
+            solid = piece.solid
+            if piece.kind == "lid":
+                dec, _ = p._decorated_lid(piece, "single")
+                solid = dec if dec is not None else solid
+            assert solid is not None
+            assert type(solid).__name__ == "SdfSolid"
+
+
+def test_sdf_compartments_cards_and_hex_lid() -> None:
+    """Compartments, holds_pieces scoops, card push-through holes, and hex lids work on SDF."""
+    with pybosl2.use_backend("sdf"):
+        p = Project("SdfFeatures")
+        tray = p.box(BoxType.NO_LID, "Tokens", size=(80.0, 60.0, 25.0))
+        tray.compartment("A", width_ratio=0.5, holds_pieces=True)
+        tray.compartment("B", width_ratio=0.5, holds_pieces=True)
+
+        deck = p.box(
+            BoxType.SLIDING,
+            "Cards",
+            size=(70.0, 96.0, 35.0),
+            lid=LidBuilder(pattern=PatternBuilder(PatternType.HEX)),
+        )
+        deck.cards("Deck", count=50, size=(63.5, 88.0))
+
+        p.box(
+            BoxType.CARD_TRAY,
+            "AngledTray",
+            size=(72.0, 100.0, 60.0),
+            card_tilt_angle=20.0,
+            divider_slots=2,
+        )
+
+        build = p.build()
+        assert len(build.pieces) == 4
+        for piece in build.pieces:
+            solid = piece.solid
+            if piece.kind == "lid":
+                dec, _ = p._decorated_lid(piece, "single")
+                solid = dec if dec is not None else solid
+            assert solid is not None
+            assert type(solid).__name__ == "SdfSolid"
+
+
+def test_pack_csg_export_sdf_workflow(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Project(export_backend='sdf', sdf_res=5) previews in CSG and exports SdfSolid with res=5."""
+    from pyboxbuilder.export.exporter import BoxExporter
+
+    recorded: list[tuple[str, str, str, Any, str]] = []
+
+    def fake_write_piece(
+        self: BoxExporter,
+        label: str,
+        part: str,
+        mode: str,
+        solid: Any = None,
+        inserts: Any = None,
+        size: Any = None,
+        fingerprint: str = "",
+        force: bool = False,
+        geometry_check: bool = True,
+    ) -> None:
+        recorded.append((label, part, mode, solid, fingerprint))
+        self.state.written.append(f"{self.game}/{mode}/{label}_{part}.3mf")
+
+    monkeypatch.setattr(BoxExporter, "write_piece", fake_write_piece)
+
+    p = Project("PackCsgExportSdf", export_backend="sdf", sdf_res=5)
+    p.box(
+        BoxType.SLIDING,
+        "Tokens",
+        size=(60.0, 50.0, 24.0),
+        lid=LidBuilder(pattern=PatternBuilder(PatternType.HEX)),
+    )
+
+    # Preview uses CSG by default
+    preview = p.preview_pieces(show_lids=True)
+    assert preview
+    assert all(type(pp.solid).__name__ == "CsgSolid" for pp in preview)
+
+    # Export uses SDF with sdf_res=5
+    res = p.export(out_dir=tmp_path, force=True)
+    assert res.total_files == 4  # body + lid x (mmu, single)
+    assert len(recorded) == 4
+    sdf_fps: dict[tuple[str, str, str], str] = {}
+    for label, part, mode, solid, fp in recorded:
+        assert type(solid).__name__ == "SdfSolid"
+        assert solid.res == 5
+        sdf_fps[(label, part, mode)] = fp
+
+    # Switching back to CSG export produces CSG solids and a distinct fingerprint
+    recorded.clear()
+    p.export(out_dir=tmp_path, force=True, backend="csg")
+    assert len(recorded) == 4
+    for label, part, mode, solid, fp in recorded:
+        assert type(solid).__name__ == "CsgSolid"
+        assert fp != sdf_fps[(label, part, mode)]
+
+
+def test_show_uses_backend_and_sdf_res(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Project.show(backend='sdf', sdf_res=4) builds SdfSolid and applies res before show()."""
+    from pybosl2.sdf.shapes3d import SdfSolid
+
+    shown: list[SdfSolid] = []
+    monkeypatch.setattr(SdfSolid, "show", lambda self: shown.append(self))
+
+    p = Project("ShowSdf", backend="sdf", sdf_res=4)
+    p.box(BoxType.NO_LID, "Tray", size=(50.0, 40.0, 20.0))
+    p.show()
+    assert len(shown) == 1
+    assert shown[0].res == 4
+
+    shown.clear()
+    p.show(sdf_res=7)
+    assert len(shown) == 1
+    assert shown[0].res == 7
+
+
+def test_backend_validation_errors(tmp_path: Path) -> None:
+    """Invalid backend names and non-positive sdf_res raise ValueError."""
+    p = Project("BadBackend")
+    p.box(BoxType.NO_LID, "Tray", size=(40.0, 40.0, 20.0))
+
+    with pytest.raises(ValueError, match="Unsupported geometry backend"):
+        p.export(out_dir=tmp_path, backend="bogus")
+
+    with pytest.raises(ValueError, match="sdf_res must be >= 1"):
+        p.export(out_dir=tmp_path, backend="sdf", sdf_res=0)
+
+
+def test_cli_backend_and_sdf_res_forwarding(monkeypatch: pytest.MonkeyPatch) -> None:
+    """pyboxbuilder.run parses --backend and --sdf-res and forwards them to export()/show()."""
+    from pyboxbuilder.run import _parser, run
+
+    args = _parser("Demo").parse_args(["--export", "--backend", "sdf", "--sdf-res", "6"])
+    assert args.backend == "sdf"
+    assert args.sdf_res == 6
+
+    calls: list[tuple[str, dict[str, Any]]] = []
+
+    class DummyProject:
+        name = "Demo"
+        piece_bounds: tuple[Any, ...] = ()
+
+        def export(self, out_dir: Any = None, **kwargs: Any) -> Any:
+            calls.append(("export", {"out_dir": out_dir, **kwargs}))
+            return type("R", (), {"written": (), "skipped": (), "total_files": 0})()
+
+        def show(self, **kwargs: Any) -> None:
+            calls.append(("show", kwargs))
+
+    run(DummyProject(), argv=["--export", "--backend", "sdf", "--sdf-res", "6"])  # type: ignore[arg-type]
+    assert calls[-1][0] == "export"
+    assert calls[-1][1]["backend"] == "sdf"
+    assert calls[-1][1]["sdf_res"] == 6
+
+    run(DummyProject(), argv=["--backend", "sdf", "--sdf-res", "4"])  # type: ignore[arg-type]
+    assert calls[-1][0] == "show"
+    assert calls[-1][1]["backend"] == "sdf"
+    assert calls[-1][1]["sdf_res"] == 4
+
+
+def test_interactive_box_and_card_box_sdf_backend() -> None:
+    """Interactive Box() and CardBox() support backend='sdf' and sdf_res."""
+    solid = Box(box_type="sliding", width=60, length=50, height=24, backend="sdf", sdf_res=4)
+    assert type(solid).__name__ == "SdfSolid"
+    assert solid.res == 4
+
+    card_solid = CardBox(count=40, show_lid=False, backend="sdf", sdf_res=6)
+    assert type(card_solid).__name__ == "SdfSolid"
+    assert card_solid.res == 6

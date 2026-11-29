@@ -3,7 +3,8 @@
 
 from __future__ import annotations
 
-from collections.abc import Iterable
+from collections.abc import Iterable, Iterator
+from contextlib import contextmanager
 from functools import cache, partial
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
@@ -25,6 +26,51 @@ if TYPE_CHECKING:
 
 STANDALONE_GAP_MM = 10.0
 """Gap left between standalone boxes when they are lined up for a preview."""
+
+_VALID_BACKENDS = frozenset({"csg", "sdf"})
+
+
+def _normalize_backend(backend: str | None) -> str | None:
+    """Validate and normalize a geometry backend name (``"csg"`` or ``"sdf"``)."""
+    if backend is None:
+        return None
+    norm = backend.strip().lower()
+    if norm not in _VALID_BACKENDS:
+        raise ValueError(
+            f"Unsupported geometry backend {backend!r}; expected 'csg' or 'sdf'."
+        )
+    return norm
+
+
+def _validate_sdf_res(sdf_res: int | None) -> int | None:
+    """Validate optional SDF marching-cubes resolution."""
+    if sdf_res is None:
+        return None
+    res = int(sdf_res)
+    if res < 1:
+        raise ValueError(f"sdf_res must be >= 1; got {sdf_res}")
+    return res
+
+
+@contextmanager
+def _use_geometry_backend(backend: str | None) -> Iterator[None]:
+    """Activate ``pybosl2`` backend *backend* (``"csg"`` or ``"sdf"``) when set."""
+    norm = _normalize_backend(backend)
+    if norm is None:
+        yield
+        return
+    import pybosl2
+
+    with pybosl2.use_backend(norm):
+        yield
+
+
+def _apply_sdf_res(solid: Any, sdf_res: int | None) -> None:
+    """Set SDF meshing resolution ``solid.res`` when the solid supports it."""
+    if sdf_res is None or solid is None:
+        return
+    if hasattr(solid, "res"):
+        solid.res = sdf_res
 
 
 class GeometryPipeline:
@@ -601,11 +647,20 @@ class GeometryPipeline:
         fn: int | None = None,
         fa: float | None = None,
         fs: float | None = None,
+        backend: str | None = None,
+        sdf_res: int | None = None,
     ) -> None:
         """Preview the packed box layout interactively."""
         from pyboxbuilder.precision import use
 
-        with use(fn=fn, fa=fa, fs=fs):
+        eff_backend = _normalize_backend(
+            backend if backend is not None else manifest.backend
+        )
+        eff_res = _validate_sdf_res(
+            sdf_res if sdf_res is not None else manifest.sdf_res
+        )
+
+        with use(fn=fn, fa=fa, fs=fs), _use_geometry_backend(eff_backend):
             pieces = self.preview_pieces(
                 manifest,
                 compiler=compiler,
@@ -619,6 +674,7 @@ class GeometryPipeline:
             solid = piece.solid
             if piece.color is not None:
                 solid = solid.color(piece.color)
+            _apply_sdf_res(solid, eff_res)
             solid.show()
 
     def export(
@@ -634,13 +690,31 @@ class GeometryPipeline:
         build_box_solids_fn: Any = None,
         decorated_lid_fn: Any = None,
         fingerprint_fn: Any = None,
+        backend: str | None = None,
+        sdf_res: int | None = None,
     ) -> ExportResult:
         """Write every piece of this project, and the layout PDF."""
         from pyboxbuilder.export.exporter import BoxExporter
         from pyboxbuilder.export.result import ExportResult
         from pyboxbuilder.precision import export_facets, use
 
+        eff_backend = _normalize_backend(
+            backend
+            if backend is not None
+            else (
+                manifest.export_backend
+                if manifest.export_backend is not None
+                else manifest.backend
+            )
+        )
+        eff_res = _validate_sdf_res(
+            sdf_res if sdf_res is not None else manifest.sdf_res
+        )
+
         with use(fn=export_facets() if fn is None else fn, fa=fa, fs=fs):
+            # Packing and layout resolution run on pure Python / CSG regardless
+            # of export_backend; individual piece solids are built lazily below
+            # under eff_backend (so packing stays fast while export uses SDF).
             build = self.build(
                 manifest, compiler, build_box_solids_fn=build_box_solids_fn
             )
@@ -658,6 +732,9 @@ class GeometryPipeline:
                 for mode in ("mmu", "single"):
                     fp_fn = fingerprint_fn or partial(self._fingerprint, manifest)
                     fingerprint = fp_fn(piece, mode)
+                    if eff_backend == "sdf":
+                        suffix = f":sdf:{eff_res}" if eff_res is not None else ":sdf"
+                        fingerprint = f"{fingerprint}{suffix}"
                     part = "body" if piece.is_spacer else piece.kind
 
                     if not force and exporter.is_current(
@@ -668,20 +745,28 @@ class GeometryPipeline:
                         )
                         continue
 
-                    dec_fn = decorated_lid_fn or partial(self._decorated_lid, manifest)
-                    solid, inserts = (
-                        dec_fn(piece, mode)
-                        if piece.kind == "lid"
-                        else (piece.solid, None)
-                    )
-                    parts = [x.solid for x in inserts] if inserts else None
-                    if piece.kind != "lid":
-                        body_inserts = piece.inserts
-                        parts = (
-                            [s.color(c) for s, c in body_inserts]
-                            if body_inserts
-                            else None
+                    with _use_geometry_backend(eff_backend):
+                        dec_fn = decorated_lid_fn or partial(
+                            self._decorated_lid, manifest
                         )
+                        solid, inserts = (
+                            dec_fn(piece, mode)
+                            if piece.kind == "lid"
+                            else (piece.solid, None)
+                        )
+                        parts = [x.solid for x in inserts] if inserts else None
+                        if piece.kind != "lid":
+                            body_inserts = piece.inserts
+                            parts = (
+                                [s.color(c) for s, c in body_inserts]
+                                if body_inserts
+                                else None
+                            )
+                        _apply_sdf_res(solid, eff_res)
+                        if parts:
+                            for p_solid in parts:
+                                _apply_sdf_res(p_solid, eff_res)
+
                     geometry_check = not force
                     exporter.write_piece(
                         piece.label,

@@ -145,6 +145,12 @@ class Project:
     """When ``True``, card decks declared via :meth:`define_cards` automatically size for sleeved cards."""
     sleeve: Any = None
     """Optional default :class:`~pyboxbuilder.sleeves.Sleeve`, SKU, brand, or grade used when ``sleeved=True``."""
+    backend: str | None = None
+    """Optional ``pybosl2`` geometry backend (``"csg"`` or ``"sdf"``) for preview/build; ``None`` inherits active."""
+    export_backend: str | None = None
+    """Optional ``pybosl2`` backend used on :meth:`export` (e.g. pack/preview in CSG, export in SDF)."""
+    sdf_res: int | None = None
+    """Optional ``libfive`` SDF meshing resolution (e.g. ``4``–``6`` for print quality); ``None`` uses default."""
 
     _manifest: ProjectManifest = field(init=False, repr=False)
     _compiler: LayoutCompiler = field(init=False, repr=False)
@@ -171,6 +177,9 @@ class Project:
             bed_size=self.bed_size,
             sleeved=self.sleeved,
             sleeve=self.sleeve,
+            backend=self.backend,
+            export_backend=self.export_backend,
+            sdf_res=self.sdf_res,
             gap_threshold=self.gap_threshold,
             min_spacer_dim=self.min_spacer_dim,
             min_spacer_height=self.min_spacer_height,
@@ -700,6 +709,8 @@ class Project:
         fn: int | None = None,
         fa: float | None = None,
         fs: float | None = None,
+        backend: str | None = None,
+        sdf_res: int | None = None,
     ) -> None:
         """Preview the packed box layout interactively.
 
@@ -734,6 +745,10 @@ class Project:
                 export precision.
             fa: Minimum angle per fragment, in degrees (default 12).
             fs: Minimum fragment size, in mm (default 2).
+            backend: Override the ``pybosl2`` geometry backend (``"csg"`` or
+                ``"sdf"``) for this preview.
+            sdf_res: Override the ``libfive`` SDF meshing resolution when
+                rendering with ``backend="sdf"``.
 
         Raises:
             ValueError: If ``remove_layers`` is negative, ``only`` names a box
@@ -751,6 +766,8 @@ class Project:
             fn=fn,
             fa=fa,
             fs=fs,
+            backend=backend,
+            sdf_res=sdf_res,
         )
 
     def preview_pieces(
@@ -802,6 +819,8 @@ class Project:
         fs: float | None = None,
         only: str | Iterable[str] | None = None,
         force: bool = False,
+        backend: str | None = None,
+        sdf_res: int | None = None,
     ) -> ExportResult:
         """Write every piece of this project, and the layout PDF.
 
@@ -830,6 +849,11 @@ class Project:
                 on disk — not deleted, not rewritten.
             force: Rebuild and rewrite every piece, whether its description
                 changed or not.
+            backend: Override the ``pybosl2`` geometry backend (``"csg"`` or
+                ``"sdf"``) for exported piece solids (packing always runs in
+                fast pure Python / CSG).
+            sdf_res: Override the ``libfive`` SDF meshing resolution when
+                exporting with ``backend="sdf"``.
 
         Returns:
             An :class:`ExportResult` listing the files written and skipped.
@@ -849,6 +873,8 @@ class Project:
             fs=fs,
             only=only,
             force=force,
+            backend=backend,
+            sdf_res=sdf_res,
             build_box_solids_fn=self._build_box_solids,
             decorated_lid_fn=self._decorated_lid,
             fingerprint_fn=self._fingerprint,

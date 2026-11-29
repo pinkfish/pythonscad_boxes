@@ -212,25 +212,47 @@ def _coerce_enum_str(value: Any, enum_cls: type[Any]) -> Any:
     return enum_cls(str(value).lower())
 
 
-def _combine_pieces(project: Project, *, show_lid: bool, lid_offset: float) -> Bosl2Solid:
+def _combine_pieces(
+    project: Project,
+    *,
+    show_lid: bool,
+    lid_offset: float,
+    backend: str = "csg",
+    sdf_res: int | None = None,
+) -> Bosl2Solid:
     """Build the single box in ``project`` and return body (plus optional decorated lid beside it)."""
+    from pyboxbuilder.project.pipeline import (
+        _apply_sdf_res,
+        _normalize_backend,
+        _use_geometry_backend,
+        _validate_sdf_res,
+    )
+
+    eff_backend = _normalize_backend(backend)
+    eff_res = _validate_sdf_res(sdf_res) if eff_backend == "sdf" else None
+
     build = project.build()
     body_solid: Bosl2Solid | None = None
     lid_solid: Bosl2Solid | None = None
     body_w = 0.0
-    for piece in build.pieces:
-        if piece.kind == "lid":
-            decorated, _ = project._decorated_lid(piece, "single")
-            lid_solid = decorated if decorated is not None else piece.solid
-        elif body_solid is None:
-            body_solid = piece.solid
-            if piece.size is not None:
-                body_w = float(piece.size[0])
-    if body_solid is None:
-        raise RuntimeError("Box build produced no body geometry")
-    if show_lid and lid_solid is not None:
-        return body_solid | lid_solid.translate([body_w + lid_offset, 0.0, 0.0])
-    return body_solid
+    with _use_geometry_backend(eff_backend):
+        for piece in build.pieces:
+            if piece.kind == "lid":
+                decorated, _ = project._decorated_lid(piece, "single")
+                lid_solid = decorated if decorated is not None else piece.solid
+            elif body_solid is None:
+                body_solid = piece.solid
+                if piece.size is not None:
+                    body_w = float(piece.size[0])
+        if body_solid is None:
+            raise RuntimeError("Box build produced no body geometry")
+        result = (
+            body_solid | lid_solid.translate([body_w + lid_offset, 0.0, 0.0])
+            if (show_lid and lid_solid is not None)
+            else body_solid
+        )
+        _apply_sdf_res(result, eff_res)
+        return result
 
 
 _BOX_TYPE_CHOICES: tuple[str, ...] = tuple(m.value for m in BoxType)
@@ -238,6 +260,7 @@ _PATTERN_CHOICES: tuple[str, ...] = tuple(m.value for m in PatternType)
 _CATCH_CHOICES: tuple[str, ...] = ("", *(m.value for m in CatchType))
 _STACKABLE_CHOICES: tuple[str, ...] = ("", *(m.value for m in StackableMode))
 _SLEEVE_CHOICES: tuple[str, ...] = ("", "Gamegenic", "Sleeve Kings", "Mayday Games", "Standard", "Premium")
+_BACKEND_CHOICES: tuple[str, ...] = ("csg", "sdf")
 
 _BOX_FIELDS: tuple[FormField, ...] = (
     FormField("box_type", "Box Type", "choice", "sliding", _BOX_TYPE_CHOICES),
@@ -253,6 +276,8 @@ _BOX_FIELDS: tuple[FormField, ...] = (
     FormField("base_chamfer", "Base Chamfer (mm)", "float", 0.0, minimum=0.0, maximum=5.0, step=0.2),
     FormField("stackable", "Stackable Mode", "choice", "", _STACKABLE_CHOICES),
     FormField("show_lid", "Show Lid", "bool", True),
+    FormField("backend", "Backend", "choice", "csg", _BACKEND_CHOICES),
+    FormField("sdf_res", "SDF Resolution", "int", 5, minimum=1, maximum=30, step=1),
 )
 
 _CARD_BOX_FIELDS: tuple[FormField, ...] = (
@@ -270,6 +295,8 @@ _CARD_BOX_FIELDS: tuple[FormField, ...] = (
     FormField("label", "Lid Label", "str", ""),
     FormField("base_chamfer", "Base Chamfer (mm)", "float", 0.0, minimum=0.0, maximum=5.0, step=0.2),
     FormField("show_lid", "Show Lid", "bool", True),
+    FormField("backend", "Backend", "choice", "csg", _BACKEND_CHOICES),
+    FormField("sdf_res", "SDF Resolution", "int", 5, minimum=1, maximum=30, step=1),
 )
 
 
@@ -306,6 +333,8 @@ class Box:
         base_chamfer: float = 0.0,
         stackable: StackableMode | str = "",
         show_lid: bool = True,
+        backend: str = "csg",
+        sdf_res: int = 5,
         lid_offset: float = 10.0,
         **kwargs: Any,
     ) -> Bosl2Solid:
@@ -335,7 +364,13 @@ class Box:
             box_kwargs.setdefault("lid", lid_obj)
 
         project.box(bt, label or "Box", size=(float(width), float(length), float(height)), **box_kwargs)
-        return _combine_pieces(project, show_lid=show_lid, lid_offset=float(lid_offset))
+        return _combine_pieces(
+            project,
+            show_lid=show_lid,
+            lid_offset=float(lid_offset),
+            backend=backend,
+            sdf_res=sdf_res,
+        )
 
     @staticmethod
     def get_calltip() -> str:
@@ -392,6 +427,8 @@ class CardBox:
         lid_thickness: float = 2.0,
         base_chamfer: float = 0.0,
         show_lid: bool = True,
+        backend: str = "csg",
+        sdf_res: int = 5,
         lid_offset: float = 10.0,
         **kwargs: Any,
     ) -> Bosl2Solid:
@@ -434,7 +471,13 @@ class CardBox:
             box_type=bt,
             **card_kwargs,
         )
-        return _combine_pieces(project, show_lid=show_lid, lid_offset=float(lid_offset))
+        return _combine_pieces(
+            project,
+            show_lid=show_lid,
+            lid_offset=float(lid_offset),
+            backend=backend,
+            sdf_res=sdf_res,
+        )
 
     @staticmethod
     def get_calltip() -> str:

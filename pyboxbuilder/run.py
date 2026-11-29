@@ -72,6 +72,14 @@ def _parser(default_out: str) -> argparse.ArgumentParser:
         "--fn", type=int, default=None, metavar="FACETS",
         help="facets per circle; export defaults to print quality (256)",
     )
+    parser.add_argument(
+        "--backend", choices=("csg", "sdf"), default=None,
+        help="geometry backend ('csg' or 'sdf'); overrides project default",
+    )
+    parser.add_argument(
+        "--sdf-res", type=int, default=None, metavar="RES",
+        help="libfive SDF meshing resolution (e.g. 4-6 for print quality)",
+    )
     return parser
 
 
@@ -117,7 +125,14 @@ def run(
         selected_only = args.box
 
     if args.export or os.environ.get(FROM_MAKE_ENV) == "1":
-        result = project.export(args.out, fn=args.fn, only=selected_only, force=args.force)
+        result = project.export(
+            args.out,
+            fn=args.fn,
+            only=selected_only,
+            force=args.force,
+            backend=args.backend,
+            sdf_res=args.sdf_res,
+        )
         _report(project, result)
         return
 
@@ -127,6 +142,8 @@ def run(
         remove_layers=remove_layers or args.remove_layers,
         only=selected_only,
         fn=args.fn,
+        backend=args.backend,
+        sdf_res=args.sdf_res,
     )
 
 
