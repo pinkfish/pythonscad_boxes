@@ -71,6 +71,8 @@ project = Project(
     clearance_slack=0.0,
     generate_spacers=False,  # Center channel is occupied by PlaymatSpacer cradle
     box_defaults={"expandable": False},
+    export_backend="sdf",
+    sdf_res=5,
 )
 
 # ── Game Component Inventory (with physical specs) ────────────────

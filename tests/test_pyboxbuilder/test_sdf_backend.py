@@ -225,3 +225,82 @@ def test_interactive_box_and_card_box_sdf_backend() -> None:
     card_solid = CardBox(count=40, show_lid=False, backend="sdf", sdf_res=6)
     assert type(card_solid).__name__ == "SdfSolid"
     assert card_solid.res == 6
+
+
+def test_extrude_region_with_hole_on_sdf() -> None:
+    """extrude_region handles a Region containing holes cleanly on the SDF backend."""
+    from pybosl2 import Path2D, Region
+
+    from pyboxbuilder.compartments.element import extrude_region
+
+    outer = Path2D([[0, 0], [20, 0], [20, 20], [0, 20]], closed=True)
+    hole = Path2D([[5, 5], [5, 15], [15, 15], [15, 5]], closed=True)
+    reg = Region([outer, hole])
+
+    with pybosl2.use_backend("sdf"):
+        solid = extrude_region(reg, 4.0)
+        assert type(solid).__name__ == "SdfSolid"
+
+
+def test_export_3mf_meshes_sdf_solids_via_to_csg(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """_export_3mf converts each SdfSolid via .to_csg() before passing .shape to openscad.export."""
+    from pybosl2.shapes3d.base import CsgSolid
+
+    from pyboxbuilder.export import exporter as exp_mod
+
+    exported_shapes: list[Any] = []
+
+    class FakeOpenSCAD:
+        @staticmethod
+        def export(shape: Any, out_path: str) -> None:
+            exported_shapes.append(shape)
+            Path(out_path).write_bytes(b"fake-3mf")
+
+    monkeypatch.setattr(exp_mod, "require", lambda _name, _why: FakeOpenSCAD)
+
+    csg_cube = pybosl2.cube([10, 10, 10])
+    assert isinstance(csg_cube, CsgSolid)
+
+    class FakeSdfSolid:
+        def __init__(self, csg: CsgSolid) -> None:
+            self._csg = csg
+            self.to_csg_calls = 0
+
+        def to_csg(self) -> CsgSolid:
+            self.to_csg_calls += 1
+            return self._csg
+
+    s1 = FakeSdfSolid(csg_cube)
+    s2 = FakeSdfSolid(csg_cube.translate([15, 0, 0]))
+    out = tmp_path / "out.3mf"
+    assert exp_mod._export_3mf([s1, s2], out) is True  # type: ignore[list-item]
+    assert s1.to_csg_calls == 1
+    assert s2.to_csg_calls == 1
+    assert len(exported_shapes) == 1
+    assert out.exists()
+
+
+def test_pybox_cli_backend_and_sdf_res_args() -> None:
+    """pybox export CLI accepts --backend and --sdf-res."""
+    from pyboxbuilder.cli import build_parser
+
+    args = build_parser().parse_args(
+        ["export", "--all", "--backend", "sdf", "--sdf-res", "6"]
+    )
+    assert args.backend == "sdf"
+    assert args.sdf_res == 6
+
+
+def test_all_examples_configure_sdf_export_with_csg_packing() -> None:
+    """Every example in boxes/ packs in CSG (backend=None) and exports in SDF."""
+    from pyboxbuilder.cli import find_examples, load_project
+
+    examples = list(find_examples(Path("boxes")))
+    assert len(examples) >= 39
+    for script in examples:
+        proj = load_project(script)
+        assert proj.backend is None, f"{script} should keep packing/preview on CSG"
+        assert proj.export_backend == "sdf", f"{script} should export using SDF"
+        assert proj.sdf_res == 5, f"{script} should set sdf_res=5"

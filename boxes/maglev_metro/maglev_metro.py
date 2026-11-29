@@ -136,6 +136,8 @@ project = Project(
     board_thickness=total_board_reserve,
     generate_spacers=True,
     box_defaults={"expandable": False},
+    export_backend="sdf",
+    sdf_res=5,
 )
 
 # ── Game Component Inventory ──────────────────────────────────────

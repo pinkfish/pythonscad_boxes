@@ -1065,7 +1065,7 @@ def build_element(
         assert element.shape_file is not None
         solid = svg_solid(element.shape_file, w, l, depth)
     elif element.shape is ElementShape.TEXT:
-        from pybosl2.shapes2d.ops import text
+        from pybosl2 import text
         assert element.shape_file is not None
         font_size = min(w / len(element.shape_file) * 1.5, l * 0.7)
         solid = text(
@@ -1127,13 +1127,46 @@ def build_element(
     ])
 
 
+def extrude_region(region: Any, height: float) -> Bosl2Solid:
+    """Extrude a ``pybosl2`` Region (including holes) on both CSG and SDF backends.
+
+    ``pybosl2``'s SDF ``linear_extrude`` rejects regions containing holes because
+    an SDF prism unions its contours; on SDF we extrude each piece's outer
+    contour and subtract its extruded holes instead.
+    """
+    from functools import reduce
+    from operator import or_
+
+    import pybosl2
+    from pybosl2._backend import current_backend
+
+    if current_backend() != "sdf" or not hasattr(region, "_split_polygons"):
+        return region.linear_extrude(height=height)
+
+    pieces = region._split_polygons()
+    solids: list[Any] = []
+    for piece in pieces:
+        outer = pybosl2.polygon(piece.outline).linear_extrude(height=height)
+        for hole in piece.holes:
+            hole_cut = (
+                pybosl2.polygon(hole)
+                .linear_extrude(height=height + 0.4)
+                .translate([0.0, 0.0, -0.2])
+            )
+            outer = outer - hole_cut
+        solids.append(outer)
+    if not solids:
+        return region.linear_extrude(height=height)
+    return reduce(or_, solids)
+
+
 def svg_solid(shape_file: str, width: float, length: float, depth: float) -> Bosl2Solid:
     """Extrude an SVG outline and scale it to fill `width` x `length` x `depth`.
 
     Returned centred on the origin, matching every pybosl2 primitive, so callers
     can place it the same way they place a cuboid.
     """
-    solid = _svg_region(shape_file).linear_extrude(height=depth)
+    solid = extrude_region(_svg_region(shape_file), depth)
     b = solid.bounds()
     if hasattr(b, "center") and hasattr(b, "size"):
         cx, cy, cz = float(b.center[0]), float(b.center[1]), float(b.center[2])
@@ -1357,7 +1390,8 @@ def _shoulder_fillets(
     merged_pos: bool = False,
 ) -> list[Bosl2Solid]:
     """Build smooth C1-tangent corner fillets where a narrower finger bay exits a pocket wall."""
-    from pybosl2 import Path2D, shapes2d
+    import pybosl2 as shapes2d
+    from pybosl2 import Path2D
 
     width, length = element.footprint
     cx = element.offset[0] + width / 2.0
@@ -1525,7 +1559,8 @@ def _area_merge_fillets(
     """Build smooth C1-tangent fillets where a finger bay punches into an adjacent thick-area rim."""
     if not area_zones:
         return []
-    from pybosl2 import Path2D, shapes2d
+    import pybosl2 as shapes2d
+    from pybosl2 import Path2D
 
     width, length = element.footprint
     cx = element.offset[0] + width / 2.0
@@ -2287,16 +2322,26 @@ def build_element_pack_pull_outs(
                 new_group.extend(groups.pop(idx))
             groups.append(new_group)
 
-    # Hull overlapping groups, union with thick-area cutouts
+    # Hull overlapping groups (union on SDF), union with thick-area cutouts
     final_solids: list[Bosl2Solid] = [*area_solids]
     if groups:
-        from pybosl2._native import native
-        from pybosl2.shapes3d.base import CsgSolid
-        hull_fn = native("hull")
+        from functools import reduce
+        from operator import or_
+
+        from pybosl2._backend import current_backend
+
+        is_sdf = current_backend() == "sdf"
+        if not is_sdf:
+            from pybosl2._native import native
+            from pybosl2.shapes3d.base import CsgSolid
+
+            hull_fn = native("hull")
 
         for g in groups:
             if len(g) == 1:
                 final_solids.append(g[0]["solid"])
+            elif is_sdf:
+                final_solids.append(reduce(or_, [p["solid"] for p in g]))
             else:
                 raw_shapes = [p["solid"].shape for p in g]
                 final_solids.append(CsgSolid(hull_fn(raw_shapes)))

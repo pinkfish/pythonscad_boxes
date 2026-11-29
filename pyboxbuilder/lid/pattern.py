@@ -936,7 +936,7 @@ def _voronoi_cell(
         The cell, or ``None`` when no neighbour was close enough to bound it.
 
     """
-    from pybosl2 import shapes2d as s2
+    import pybosl2 as s2
 
     # Wide enough to stand in for a half-plane across the whole cell.
     span = reach * 2.0
@@ -1192,7 +1192,7 @@ def _leaf_veins(section: float, thickness: float) -> Bosl2Shape2D:
         The veins, in the leaf's own frame.
 
     """
-    from pybosl2 import shapes2d as s2
+    import pybosl2 as s2
 
     half_width = section * ROOT_THREE
 
@@ -1236,8 +1236,8 @@ def _leaf_tessellation_fill(
         return None
     gap = DEFAULT_WEB_MM if web is None else max(web, MIN_WEB_MM)
 
+    import pybosl2 as s2
     from pybosl2 import Path2D
-    from pybosl2 import shapes2d as s2
 
     # `spacing` is the lattice pitch along a row, which for this tile is twice
     # the leaf's half-width, so the leaf is built from the section that gives it.
@@ -1334,8 +1334,8 @@ def _rhombic_tessellation_fill(
     if hole_size(spacing, web) <= 0:
         return None
 
+    import pybosl2 as s2
     from pybosl2 import Path2D
-    from pybosl2 import shapes2d as s2
 
     from pyboxbuilder.lid.tilings import (
         chevron_tiling,

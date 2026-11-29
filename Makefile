@@ -27,6 +27,16 @@ ifdef FORCE
 FORCE_FLAG := --force
 endif
 
+# Override export geometry backend or SDF resolution:
+#   BACKEND=csg make export-earth
+#   SDF_RES=6 make export-earth
+ifdef BACKEND
+BACKEND_FLAG := --backend $(BACKEND)
+endif
+ifdef SDF_RES
+SDF_RES_FLAG := --sdf-res $(SDF_RES)
+endif
+
 # Every boxes/<name>/<name>.py, and a stamp per insert recording its last build.
 SCRIPTS := $(wildcard $(BOXES)/*/*.py)
 INSERTS := $(sort $(foreach s,$(SCRIPTS),$(if $(filter $(notdir $(basename $(s))),$(notdir $(patsubst %/,%,$(dir $(s))))),$(notdir $(basename $(s))))))
@@ -65,7 +75,7 @@ export: $(STAMPS)
 define insert_rule
 $(OUT)/.stamp-$(1): $$(wildcard $(BOXES)/$(1)/*.py)
 	@mkdir -p $$(OUT)
-	$$(PYBOX) export $(BOXES)/$(1)/$(1).py --out $$(OUT) $$(FORCE_FLAG)
+	$$(PYBOX) export $(BOXES)/$(1)/$(1).py --out $$(OUT) $$(FORCE_FLAG) $$(BACKEND_FLAG) $$(SDF_RES_FLAG)
 	@touch $$@
 endef
 
@@ -74,7 +84,7 @@ $(foreach insert,$(INSERTS),$(eval $(call insert_rule,$(insert))))
 # `make export-emberleaf`, and the same without the timestamp check.
 export-%:
 	@mkdir -p $(OUT)
-	$(PYBOX) export $(BOXES)/$*/$*.py --out $(OUT) $(FORCE_FLAG)
+	$(PYBOX) export $(BOXES)/$*/$*.py --out $(OUT) $(FORCE_FLAG) $(BACKEND_FLAG) $(SDF_RES_FLAG)
 	@touch $(OUT)/.stamp-$*
 
 show-%:

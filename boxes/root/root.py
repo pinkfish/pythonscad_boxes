@@ -484,6 +484,8 @@ def _make_root_project(*, boards_external: bool = False) -> Project:
         board_on_bottom=not boards_external,
         generate_spacers=True,
         box_defaults={"expandable": False},
+        export_backend="sdf",
+        sdf_res=5,
     )
 
 from pybosl2.shapes3d.base import CsgSolid
@@ -492,6 +494,19 @@ from pybosl2.shapes3d.base import CsgSolid
 class MultiColorSolid(CsgSolid):
     def color(self, color_val):
         return self
+
+
+def _wrap_multicolor(solid):
+    if isinstance(solid, CsgSolid):
+        return MultiColorSolid(solid.shape)
+    return solid
+
+
+def _extrude_svg(filename, depth):
+    from pyboxbuilder.compartments.element import _svg_region, extrude_region
+
+    return extrude_region(_svg_region(str(SVG_DIR / filename)), depth)
+
 
 def _measure_logo(solid):
     b = solid.bounds()
@@ -502,11 +517,11 @@ def _measure_logo(solid):
     span_x, span_y = (float(b.size[0]), float(b.size[1])) if hasattr(b, "size") else (float(b[1][0]), float(b[1][1]))
     return (cx, cy, cz), (span_x, span_y)
 
+
 def make_marquis_mmu_logo(w, l, depth):
-    from pyboxbuilder.compartments.element import _svg_region
-    black_raw = _svg_region(str(SVG_DIR / "marquis_multicolor_black.svg")).linear_extrude(height=depth)
-    orange_raw = _svg_region(str(SVG_DIR / "marquis_multicolor_orange.svg")).linear_extrude(height=depth)
-    white_raw = _svg_region(str(SVG_DIR / "marquis_multicolor_white.svg")).linear_extrude(height=depth)
+    black_raw = _extrude_svg("marquis_multicolor_black.svg", depth)
+    orange_raw = _extrude_svg("marquis_multicolor_orange.svg", depth)
+    white_raw = _extrude_svg("marquis_multicolor_white.svg", depth)
     (cx, cy, cz), (span_x, span_y) = _measure_logo(black_raw | orange_raw | white_raw)
     black_centered = black_raw.translate([-cx, -cy, -cz])
     orange_centered = orange_raw.translate([-cx, -cy, -cz])
@@ -518,12 +533,12 @@ def make_marquis_mmu_logo(w, l, depth):
     logo_solid = logo_solid.translate([0.0, 0.0, depth / 2])
     scale_val = min(w / max(float(span_x), 1e-9), l / max(float(span_y), 1e-9))
     logo_scaled = logo_solid.scale([scale_val, scale_val, 1.0])
-    return MultiColorSolid(logo_scaled.shape)
+    return _wrap_multicolor(logo_scaled)
+
 
 def make_lizard_mmu_logo(w, l, depth):
-    from pyboxbuilder.compartments.element import _svg_region
-    black_raw = _svg_region(str(SVG_DIR / "lizard_multicolor_black.svg")).linear_extrude(height=depth)
-    yellow_raw = _svg_region(str(SVG_DIR / "lizard_multicolor_yellow.svg")).linear_extrude(height=depth)
+    black_raw = _extrude_svg("lizard_multicolor_black.svg", depth)
+    yellow_raw = _extrude_svg("lizard_multicolor_yellow.svg", depth)
     (cx, cy, cz), (span_x, span_y) = _measure_logo(black_raw | yellow_raw)
     black_centered = black_raw.translate([-cx, -cy, -cz])
     yellow_centered = yellow_raw.translate([-cx, -cy, -cz])
@@ -533,13 +548,13 @@ def make_lizard_mmu_logo(w, l, depth):
     logo_solid = logo_solid.translate([0.0, 0.0, depth / 2])
     scale_val = min(w / max(float(span_x), 1e-9), l / max(float(span_y), 1e-9))
     logo_scaled = logo_solid.scale([scale_val, scale_val, 1.0])
-    return MultiColorSolid(logo_scaled.shape)
+    return _wrap_multicolor(logo_scaled)
+
 
 def make_riverfolk_mmu_logo(w, l, depth):
-    from pyboxbuilder.compartments.element import _svg_region
-    black_raw = _svg_region(str(SVG_DIR / "riverfolk_multicolor_black.svg")).linear_extrude(height=depth)
-    green_raw = _svg_region(str(SVG_DIR / "riverfolk_multicolor_green.svg")).linear_extrude(height=depth)
-    white_raw = _svg_region(str(SVG_DIR / "riverfolk_multicolor_white.svg")).linear_extrude(height=depth)
+    black_raw = _extrude_svg("riverfolk_multicolor_black.svg", depth)
+    green_raw = _extrude_svg("riverfolk_multicolor_green.svg", depth)
+    white_raw = _extrude_svg("riverfolk_multicolor_white.svg", depth)
     (cx, cy, cz), (span_x, span_y) = _measure_logo(black_raw | green_raw | white_raw)
     black_centered = black_raw.translate([-cx, -cy, -cz])
     green_centered = green_raw.translate([-cx, -cy, -cz])
@@ -551,14 +566,14 @@ def make_riverfolk_mmu_logo(w, l, depth):
     logo_solid = logo_solid.translate([0.0, 0.0, depth / 2])
     scale_val = min(w / max(float(span_x), 1e-9), l / max(float(span_y), 1e-9))
     logo_scaled = logo_solid.scale([scale_val, scale_val, 1.0])
-    return MultiColorSolid(logo_scaled.shape)
+    return _wrap_multicolor(logo_scaled)
+
 
 def make_erie_mmu_logo(w, l, depth):
-    from pyboxbuilder.compartments.element import _svg_region
-    black_raw = _svg_region(str(SVG_DIR / "erie_multicolor_black.svg")).linear_extrude(height=depth)
-    blue_raw = _svg_region(str(SVG_DIR / "erie_multicolor_blue.svg")).linear_extrude(height=depth)
-    lightblue_raw = _svg_region(str(SVG_DIR / "erie_multicolor_lightblue.svg")).linear_extrude(height=depth)
-    white_raw = _svg_region(str(SVG_DIR / "erie_multicolor_white.svg")).linear_extrude(height=depth)
+    black_raw = _extrude_svg("erie_multicolor_black.svg", depth)
+    blue_raw = _extrude_svg("erie_multicolor_blue.svg", depth)
+    lightblue_raw = _extrude_svg("erie_multicolor_lightblue.svg", depth)
+    white_raw = _extrude_svg("erie_multicolor_white.svg", depth)
     (cx, cy, cz), (span_x, span_y) = _measure_logo(black_raw | blue_raw | lightblue_raw | white_raw)
     black_centered = black_raw.translate([-cx, -cy, -cz])
     blue_centered = blue_raw.translate([-cx, -cy, -cz])
@@ -572,13 +587,13 @@ def make_erie_mmu_logo(w, l, depth):
     logo_solid = logo_solid.translate([0.0, 0.0, depth / 2])
     scale_val = min(w / max(float(span_x), 1e-9), l / max(float(span_y), 1e-9))
     logo_scaled = logo_solid.scale([scale_val, scale_val, 1.0])
-    return MultiColorSolid(logo_scaled.shape)
+    return _wrap_multicolor(logo_scaled)
+
 
 def make_vagabond_mmu_logo(w, l, depth):
-    from pyboxbuilder.compartments.element import _svg_region
-    black_raw = _svg_region(str(SVG_DIR / "vagabond_multicolor_black.svg")).linear_extrude(height=depth)
-    grey_raw = _svg_region(str(SVG_DIR / "vagabond_multicolor_grey.svg")).linear_extrude(height=depth)
-    white_raw = _svg_region(str(SVG_DIR / "vagabond_multicolor_white.svg")).linear_extrude(height=depth)
+    black_raw = _extrude_svg("vagabond_multicolor_black.svg", depth)
+    grey_raw = _extrude_svg("vagabond_multicolor_grey.svg", depth)
+    white_raw = _extrude_svg("vagabond_multicolor_white.svg", depth)
     (cx, cy, cz), (span_x, span_y) = _measure_logo(black_raw | grey_raw | white_raw)
     black_centered = black_raw.translate([-cx, -cy, -cz])
     grey_centered = grey_raw.translate([-cx, -cy, -cz])
@@ -590,13 +605,13 @@ def make_vagabond_mmu_logo(w, l, depth):
     logo_solid = logo_solid.translate([0.0, 0.0, depth / 2])
     scale_val = min(w / max(float(span_x), 1e-9), l / max(float(span_y), 1e-9))
     logo_scaled = logo_solid.scale([scale_val, scale_val, 1.0])
-    return MultiColorSolid(logo_scaled.shape)
+    return _wrap_multicolor(logo_scaled)
+
 
 def make_alliance_mmu_logo(w, l, depth):
-    from pyboxbuilder.compartments.element import _svg_region
-    black_raw = _svg_region(str(SVG_DIR / "alliance_multicolor_black.svg")).linear_extrude(height=depth)
-    green_raw = _svg_region(str(SVG_DIR / "alliance_multicolor_green.svg")).linear_extrude(height=depth)
-    white_raw = _svg_region(str(SVG_DIR / "alliance_multicolor_white.svg")).linear_extrude(height=depth)
+    black_raw = _extrude_svg("alliance_multicolor_black.svg", depth)
+    green_raw = _extrude_svg("alliance_multicolor_green.svg", depth)
+    white_raw = _extrude_svg("alliance_multicolor_white.svg", depth)
     (cx, cy, cz), (span_x, span_y) = _measure_logo(black_raw | green_raw | white_raw)
     black_centered = black_raw.translate([-cx, -cy, -cz])
     green_centered = green_raw.translate([-cx, -cy, -cz])
@@ -608,7 +623,7 @@ def make_alliance_mmu_logo(w, l, depth):
     logo_solid = logo_solid.translate([0.0, 0.0, depth / 2])
     scale_val = min(w / max(float(span_x), 1e-9), l / max(float(span_y), 1e-9))
     logo_scaled = logo_solid.scale([scale_val, scale_val, 1.0])
-    return MultiColorSolid(logo_scaled.shape)
+    return _wrap_multicolor(logo_scaled)
 
 # Woodland-themed lid configurations preserving all faction MMU logos
 LID_BASE = LidBuilder(

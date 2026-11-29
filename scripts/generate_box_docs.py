@@ -112,7 +112,11 @@ def write_colored_stl(
 
     for solid, color in colored_solids:
         attr = color_to_magics_attr(color)
-        raw_shape = getattr(solid, "shape", solid)
+        raw_shape = (
+            solid.to_csg().shape
+            if hasattr(solid, "to_csg")
+            else getattr(solid, "shape", solid)
+        )
         vertices, faces = openscad.mesh(raw_shape)
         for face in faces:
             if len(face) < 3:

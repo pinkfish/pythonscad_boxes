@@ -470,9 +470,9 @@ def _extract_colored_solids(
     from pybosl2 import Color
     from pybosl2.shapes3d.base import CsgSolid
 
-    shape = getattr(solid, "shape", None)
-    if shape is None:
+    if not isinstance(solid, CsgSolid):
         return [(solid, fallback_color)]
+    shape = solid.shape
 
     color_re = re.compile(r"^color\(\s*\[([^\]]+)\]\s*\)")
     matrix_re = re.compile(r"^multmatrix\(\s*(\[\[.*?\].*?\])\s*\)")
@@ -532,14 +532,14 @@ def _to_solid_part(
             for r in regions
             if getattr(r, "_color", None) is not None
         }
+        from pyboxbuilder.compartments.element import _svg_region, extrude_region
+
         if len(non_none_keys) >= 2:
             return [
-                (reg.linear_extrude(height=depth), getattr(reg, "_color", None) or fallback_color)
+                (extrude_region(reg, depth), getattr(reg, "_color", None) or fallback_color)
                 for reg in regions
             ]
-        from pyboxbuilder.compartments.element import _svg_region
-
-        return [(_svg_region(str(path_obj)).linear_extrude(height=depth), fallback_color)]
+        return [(extrude_region(_svg_region(str(path_obj)), depth), fallback_color)]
 
     if hasattr(item, "inlays"):
         out: list[tuple[Bosl2Solid, Color | None]] = []
@@ -548,9 +548,14 @@ def _to_solid_part(
             out.extend(_to_solid_part(sub_solid, depth, resolved_col))
         return out
 
-    if hasattr(item, "linear_extrude") and not hasattr(item, "shape"):
-        col = getattr(item, "_color", None) or fallback_color
-        return [(item.linear_extrude(height=depth), col)]
+    if hasattr(item, "linear_extrude") and not hasattr(item, "res"):
+        from pybosl2.shapes3d.base import CsgSolid
+
+        if not isinstance(item, CsgSolid):
+            from pyboxbuilder.compartments.element import extrude_region
+
+            col = getattr(item, "_color", None) or fallback_color
+            return [(extrude_region(item, depth), col)]
 
     if hasattr(item, "bounds"):
         return _extract_colored_solids(item, fallback_color)

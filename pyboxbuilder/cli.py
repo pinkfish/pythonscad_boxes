@@ -106,8 +106,12 @@ def _export(args: argparse.Namespace) -> int:
         try:
             project = load_project(path)
             result = project.export(
-                args.out, fn=args.fn,
-                only=args.box or None, force=args.force,
+                args.out,
+                fn=args.fn,
+                only=args.box or None,
+                force=args.force,
+                backend=args.backend,
+                sdf_res=args.sdf_res,
             )
         except Exception as exc:
             print(f"{path}: {type(exc).__name__}: {exc}", file=sys.stderr)
@@ -189,6 +193,14 @@ def build_parser() -> argparse.ArgumentParser:
     export.add_argument(
         "--fn", type=int, default=None, metavar="FACETS",
         help="facets per circle (default: 256, print quality)",
+    )
+    export.add_argument(
+        "--backend", choices=("csg", "sdf"), default=None,
+        help="geometry backend ('csg' or 'sdf'); overrides project default",
+    )
+    export.add_argument(
+        "--sdf-res", type=int, default=None, metavar="RES",
+        help="libfive SDF meshing resolution (e.g. 4-6 for print quality)",
     )
     export.add_argument("-v", "--verbose", action="store_true", help="list every file written")
     export.set_defaults(func=_export)

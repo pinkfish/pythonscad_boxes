@@ -265,7 +265,7 @@ class ExportTests(unittest.TestCase):
         mod = load_example()
         project = mod["project"]
         with tempfile.TemporaryDirectory() as tmp:
-            result = project.export(tmp)
+            result = project.export(tmp, backend="csg")
 
             root = Path(tmp) / "TheCrewDeepSea"
             self.assertTrue((root / "layout.pdf").exists())
@@ -288,9 +288,9 @@ class ExportTests(unittest.TestCase):
         mod = load_example()
         project = mod["project"]
         with tempfile.TemporaryDirectory() as tmp:
-            project.export(tmp)
-            project.export(tmp)  # settles the PDF hash written on the first run
-            again = project.export(tmp)
+            project.export(tmp, backend="csg")
+            project.export(tmp, backend="csg")  # settles the PDF hash written on the first run
+            again = project.export(tmp, backend="csg")
             self.assertEqual(list(again.written), [])
             self.assertGreater(len(again.skipped), 0)
 

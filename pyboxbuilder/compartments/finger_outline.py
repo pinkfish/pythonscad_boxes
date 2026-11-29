@@ -223,7 +223,7 @@ def scoop_profile(
             radius is negative.
 
     """
-    from pybosl2 import shapes2d
+    import pybosl2 as shapes2d
 
     if radius <= 0:
         raise ValueError(f"scoop radius must be > 0; got {radius}")
@@ -718,7 +718,7 @@ def floor_bore_profile(
             ``top_rounding`` is negative.
 
     """
-    from pybosl2 import shapes2d
+    import pybosl2 as shapes2d
 
     if radius <= 0:
         raise ValueError(f"bore radius must be > 0; got {radius}")

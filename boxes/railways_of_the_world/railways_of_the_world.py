@@ -159,6 +159,8 @@ project = Project(
     board_on_bottom=True,
     generate_spacers=True,
     box_defaults={"expandable": False},
+    export_backend="sdf",
+    sdf_res=5,
 )
 project.component("Game Map Boards", 5, kind="board")
 project.define_cards(
