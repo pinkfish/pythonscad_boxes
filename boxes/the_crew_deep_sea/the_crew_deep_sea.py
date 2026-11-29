@@ -162,7 +162,7 @@ project = Project(
     lid_thickness=LID,
     generate_spacers=True,
     export_backend="sdf",
-    sdf_res=5,
+    sdf_res=3,
 )
 project.define_cards("Playing & Reminder Cards", LARGE_COUNT, size=LARGE_CARD, thickness=CARD_THICKNESS)
 project.define_cards("Task Cards", SMALL_COUNT, size=SMALL_CARD, thickness=CARD_THICKNESS)

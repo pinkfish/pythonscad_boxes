@@ -937,28 +937,61 @@ def _voronoi_cell(
 
     """
     import pybosl2 as s2
+    from pybosl2 import Path2D
 
-    # Wide enough to stand in for a half-plane across the whole cell.
-    span = reach * 2.0
-    half_plane = s2.rect([span * 2, span]).translate([0.0, -span / 2.0])
-
-    cell = None
+    px, py = point
+    poly: list[tuple[float, float]] = [
+        (px - reach, py - reach),
+        (px + reach, py - reach),
+        (px + reach, py + reach),
+        (px - reach, py + reach),
+    ]
+    bounded = False
     for other in points:
-        dx, dy = other[0] - point[0], other[1] - point[1]
+        dx, dy = other[0] - px, other[1] - py
         distance = math.hypot(dx, dy)
         if distance <= 1e-9 or distance > reach:
             continue
-        # The bisector sits halfway between the two; step back towards `point`
-        # by the inset, and face the plane so `point` is on the kept side.
-        angle = 90.0 + math.degrees(math.atan2(-dy, -dx))
-        cut = half_plane.rotate(angle).translate(
-            [
-                (point[0] + other[0]) / 2.0 - dx / distance * inset,
-                (point[1] + other[1]) / 2.0 - dy / distance * inset,
-            ]
-        )
-        cell = cut if cell is None else cell & cut
-    return cell
+        bounded = True
+        # Outward unit normal toward `other`; kept half-plane is nx*x + ny*y <= c.
+        nx, ny = dx / distance, dy / distance
+        mx = (px + other[0]) / 2.0 - nx * inset
+        my = (py + other[1]) / 2.0 - ny * inset
+        c = nx * mx + ny * my
+
+        clipped: list[tuple[float, float]] = []
+        n = len(poly)
+        for i in range(n):
+            a = poly[i]
+            b = poly[(i + 1) % n]
+            da = nx * a[0] + ny * a[1] - c
+            db = nx * b[0] + ny * b[1] - c
+            if da <= 0.0:
+                clipped.append(a)
+                if db > 0.0:
+                    t = da / (da - db)
+                    clipped.append((a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])))
+            elif db <= 0.0:
+                t = da / (da - db)
+                clipped.append((a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])))
+        poly = clipped
+        if len(poly) < 3:
+            return None
+
+    if not bounded or len(poly) < 3:
+        return None
+
+    # Drop near-duplicate consecutive vertices so libfive/OpenSCAD never sees zero-length edges.
+    clean: list[tuple[float, float]] = []
+    for pt in poly:
+        if not clean or math.hypot(pt[0] - clean[-1][0], pt[1] - clean[-1][1]) > 1e-6:
+            clean.append(pt)
+    if len(clean) >= 2 and math.hypot(clean[0][0] - clean[-1][0], clean[0][1] - clean[-1][1]) <= 1e-6:
+        clean.pop()
+    if len(clean) < 3:
+        return None
+
+    return s2.polygon(Path2D([[x, y] for x, y in clean]))
 
 
 def _voronoi_fill(

@@ -73,6 +73,17 @@ def _apply_sdf_res(solid: Any, sdf_res: int | None) -> None:
         solid.res = sdf_res
 
 
+def _release_sdf_caches(solids: Iterable[Any]) -> None:
+    """Drop cached libfive frep/polyhedron meshes so multi-piece exports stay low-memory."""
+    for obj in solids:
+        if obj is None:
+            continue
+        if hasattr(obj, "_mesh_cache"):
+            obj._mesh_cache = None
+        if hasattr(obj, "_baked_cache"):
+            obj._baked_cache = None
+
+
 class GeometryPipeline:
     """Executes CSG construction, lid decoration, previewing, and 3MF exporting (FR-093)."""
 
@@ -729,6 +740,7 @@ class GeometryPipeline:
             for piece in build.pieces:
                 if wanted is not None and piece.label not in wanted:
                     continue
+                built_for_piece: list[Any] = []
                 for mode in ("mmu", "single"):
                     fp_fn = fingerprint_fn or partial(self._fingerprint, manifest)
                     fingerprint = fp_fn(piece, mode)
@@ -766,6 +778,9 @@ class GeometryPipeline:
                         if parts:
                             for p_solid in parts:
                                 _apply_sdf_res(p_solid, eff_res)
+                        built_for_piece.append(solid)
+                        if parts:
+                            built_for_piece.extend(parts)
 
                     geometry_check = not force
                     exporter.write_piece(
@@ -779,6 +794,8 @@ class GeometryPipeline:
                         force=force,
                         geometry_check=geometry_check,
                     )
+                if eff_backend == "sdf" and built_for_piece:
+                    _release_sdf_caches(built_for_piece)
 
             if build.packing is not None and wanted is None:
                 self._write_layout_pdf(manifest, build, out_dir, exporter)

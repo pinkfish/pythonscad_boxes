@@ -159,7 +159,7 @@ project = Project(
     board_thickness=total_board_reserve,
     generate_spacers=True,
     export_backend="sdf",
-    sdf_res=5,
+    sdf_res=3,
 )
 
 # ── Game Component Inventory (with physical specs & SVG shapes) ───

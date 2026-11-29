@@ -80,7 +80,7 @@ project = Project(
     floor_thickness=wall_thickness,
     box_defaults={"no_rotate": True},
     export_backend="sdf",
-    sdf_res=5,
+    sdf_res=3,
 )
 project.define_tile("Hex Tiles", 96, bulk=True)
 

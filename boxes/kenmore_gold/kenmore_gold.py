@@ -68,7 +68,7 @@ project = Project(
     clearance_slack=0.0,
     generate_spacers=True,
     export_backend="sdf",
-    sdf_res=5,
+    sdf_res=3,
 )
 
 # ── Game Component Inventory ──────────────────────────────────────

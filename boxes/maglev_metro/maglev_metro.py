@@ -137,7 +137,7 @@ project = Project(
     generate_spacers=True,
     box_defaults={"expandable": False},
     export_backend="sdf",
-    sdf_res=5,
+    sdf_res=3,
 )
 
 # ── Game Component Inventory ──────────────────────────────────────

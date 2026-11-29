@@ -303,4 +303,57 @@ def test_all_examples_configure_sdf_export_with_csg_packing() -> None:
         proj = load_project(script)
         assert proj.backend is None, f"{script} should keep packing/preview on CSG"
         assert proj.export_backend == "sdf", f"{script} should export using SDF"
-        assert proj.sdf_res == 5, f"{script} should set sdf_res=5"
+        assert proj.sdf_res == 3, f"{script} should set sdf_res=3"
+
+
+def test_export_releases_sdf_mesh_caches(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """GeometryPipeline.export() clears _mesh_cache/_baked_cache after writing each piece."""
+    from pyboxbuilder.export.exporter import BoxExporter
+
+    seen_solids: list[Any] = []
+
+    def fake_write_piece(
+        self: BoxExporter,
+        label: str,
+        part: str,
+        mode: str,
+        solid: Any = None,
+        inserts: Any = None,
+        size: Any = None,
+        fingerprint: str = "",
+        force: bool = False,
+        geometry_check: bool = True,
+    ) -> None:
+        if solid is not None:
+            solid._mesh_cache = object()
+            solid._baked_cache = object()
+            seen_solids.append(solid)
+        self.state.written.append(f"{self.game}/{mode}/{label}_{part}.3mf")
+
+    monkeypatch.setattr(BoxExporter, "write_piece", fake_write_piece)
+
+    p = Project("ReleaseCaches", export_backend="sdf", sdf_res=3)
+    p.box(BoxType.NO_LID, "Tray", size=(50.0, 40.0, 20.0))
+    p.export(out_dir=tmp_path, force=True)
+    assert seen_solids
+    for s in seen_solids:
+        assert s._mesh_cache is None
+        assert s._baked_cache is None
+
+
+def test_voronoi_lid_builds_cleanly_on_sdf() -> None:
+    """Pure-Python clipped Voronoi lid builds SdfSolid cleanly."""
+    with pybosl2.use_backend("sdf"):
+        p = Project("VoronoiSdf")
+        p.box(
+            BoxType.SLIDING,
+            "B",
+            size=(60.0, 80.0, 25.0),
+            lid=LidBuilder(pattern=PatternBuilder(PatternType.VORONOI)),
+        )
+        lid_piece = next(pc for pc in p.build().pieces if pc.kind == "lid")
+        dec, _ = p._decorated_lid(lid_piece, "single")
+        assert dec is not None
+        assert type(dec).__name__ == "SdfSolid"
