@@ -23,8 +23,8 @@ This document details the layout, component inventory, sub-box specifications, a
 |---|---|---|---|---|
 | Bank Money Bills | 8 Denominations (`1, 5, 10, 20` & `50, 100, 200, 500`) | `MoneyBox_1`, `MoneyBox_2` | Cap Lid | Framed "Money 1-5-10-20" / "Money 50-100-200-500" (Dark Green) |
 | Station Tokens, Trains & Private Cards | 33 train cards, 6 private cards, 14 token groups | `MiddleBox` | Cap Lid | Framed "Tokens/Trains" (Dark Slate Blue) |
-| Hex Track Tiles | Yellow, green, brown, gray track tiles (`40mm`) | `HexBox_1` .. `HexBox_4` (4 tiers) | Inset Lid | Color-coded Framed "Tiles 1..4" |
-| Company Shares | 8 railroad company share decks (2 per box) | `SharesBox_1` .. `SharesBox_4` (4 tiers) | Slipover Lid | Framed "Shares 1..4" (Dark Red) |
+| Hex Track Tiles | Yellow, green, brown, gray track tiles (`40mm`) | `HexBox_1` .. `HexBox_4` (4 tiers) | Inset Lid | High-contrast color-coded Framed "Yellow/Green/Brown/Grey Track" with hex track icon |
+| Company Shares | 8 railroad company share decks (2 per box) | `SharesBox_1` .. `SharesBox_4` (4 tiers) | Slipover Lid | Framed "BY · SX", "BA · WT", "HE · PR", "MS · OL" with gold company emblems on burgundy plaque |
 | First Player Marker | Large wooden priority cylinder (`20 x 41mm`) | `FirstPlayerBox` | Slipover Lid | Framed "First" (Navy) |
 | Board & Charters | Mounted map and national charters | Sits atop insert (`Z = 35.0 .. 50.0mm`) | Board Layer | Flat storage beneath box lid |
 | Automatic Spacer | Void above `FirstPlayerBox` (`11.0mm` tall) | Derived automatically | No-Lid Tray | Auto spacer matching `SpacerBox` |

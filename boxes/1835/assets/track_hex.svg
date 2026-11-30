@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Hex track tile icon: outer hex frame + central track rails (filled shapes only) -->
+  <!-- Outer hexagon ring built from 6 thick sides -->
+  <polygon fill="#000000" points="50,4 92,27 83,33 50,15 17,33 8,27" />
+  <polygon fill="#000000" points="92,27 92,73 83,67 83,33" />
+  <polygon fill="#000000" points="92,73 50,96 50,85 83,67" />
+  <polygon fill="#000000" points="50,96 8,73 17,67 50,85" />
+  <polygon fill="#000000" points="8,73 8,27 17,33 17,67" />
+  <!-- Twin track rails & crossties -->
+  <polygon fill="#000000" points="38,20 45,20 45,80 38,80" />
+  <polygon fill="#000000" points="55,20 62,20 62,80 55,80" />
+  <polygon fill="#000000" points="30,30 70,30 70,36 30,36" />
+  <polygon fill="#000000" points="30,47 70,47 70,53 30,53" />
+  <polygon fill="#000000" points="30,64 70,64 70,70 30,70" />
+</svg>

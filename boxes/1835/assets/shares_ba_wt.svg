@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Baden & Wuerttemberg (BA / WT): Heraldic shield with diagonal bend & chevron (filled shapes only) -->
+  <polygon fill="#000000" points="16,12 84,12 84,54 50,92 16,54" />
+  <!-- Side heraldic wings -->
+  <polygon fill="#000000" points="6,18 13,18 13,46 6,38" />
+  <polygon fill="#000000" points="87,18 94,18 94,38 87,46" />
+</svg>
