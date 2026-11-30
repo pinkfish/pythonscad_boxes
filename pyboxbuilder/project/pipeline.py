@@ -32,6 +32,12 @@ _VALID_BACKENDS = frozenset({"csg", "sdf"})
 SDF_MAX_OCTREE_EXTENT = 1024
 """Maximum ``max_dim * res`` before capping SDF resolution to avoid libfive's 2048 octree cliff."""
 
+SDF_MAX_AUTO_RES = 12
+"""Upper bound when automatically boosting SDF resolution on small boxes (<= ~170 mm)."""
+
+SDF_AUTO_BOOST_THRESHOLD = 6
+"""Requested ``sdf_res`` at or above which small boxes automatically boost up to ``SDF_MAX_AUTO_RES``."""
+
 SDF_MIN_WALL_VOXELS = 4.0
 """Minimum voxels across the thinnest wall or floor for safe SDF meshing without dropouts."""
 
@@ -104,9 +110,17 @@ def _resolve_piece_sdf_res(
     """
     eff_res = requested_res
     max_dim = max(piece.size) if piece.size else 0.0
-    if eff_res is not None and max_dim > 0.0:
+    if max_dim > 0.0:
         octree_cap = max(1, int(SDF_MAX_OCTREE_EXTENT // max_dim))
-        eff_res = min(eff_res, octree_cap)
+        if eff_res is None:
+            eff_res = min(SDF_MAX_AUTO_RES, octree_cap)
+        elif eff_res >= SDF_AUTO_BOOST_THRESHOLD:
+            # Small boxes have ample octree headroom below 1024: boost up to
+            # SDF_MAX_AUTO_RES so small token/card boxes get ultra-crisp fillets,
+            # while large trays still cap at octree_cap.
+            eff_res = min(max(eff_res, SDF_MAX_AUTO_RES), octree_cap)
+        else:
+            eff_res = min(eff_res, octree_cap)
 
     check_res = eff_res if eff_res is not None else 10
     builder = piece.builder

@@ -397,6 +397,20 @@ def test_sdf_octree_cap_and_thin_wall_guard(
     big.export(out_dir=tmp_path, force=True)
     assert seen_res == [4, 4]
 
+    # Small 50 mm token box with sdf_res=6 automatically boosts to SDF_MAX_AUTO_RES (12)
+    seen_res.clear()
+    small = Project("SmallBoost", export_backend="sdf", sdf_res=6)
+    small.box(BoxType.NO_LID, "Tokens", size=(50.0, 40.0, 20.0))
+    small.export(out_dir=tmp_path, force=True)
+    assert seen_res == [12, 12]
+
+    # Medium 100 mm box with sdf_res=6 boosts to 1024 // 100 == 10
+    seen_res.clear()
+    med = Project("MedBoost", export_backend="sdf", sdf_res=6)
+    med.box(BoxType.NO_LID, "Deck", size=(100.0, 70.0, 30.0))
+    med.export(out_dir=tmp_path, force=True)
+    assert seen_res == [10, 10]
+
     # Too-coarse res for a 1.6 mm floor (1.6 * 2 = 3.2 < 4.0 voxels) raises ValueError
     coarse = Project("CoarseErr", wall_thickness=2.0, floor_thickness=1.6, export_backend="sdf", sdf_res=2)
     coarse.box(BoxType.NO_LID, "Tray", size=(60.0, 50.0, 20.0))
