@@ -187,7 +187,15 @@ class GeometryPipeline:
         # and the ResolvedBox is cached so _build_box_solids never repeats the work.
         self._resolve_box(manifest, builder)
         build_fn = build_box_solids_fn or partial(self._build_box_solids, manifest)
-        build_once = cache(partial(build_fn, builder))
+
+        @cache
+        def _build_for_backend(_backend: str) -> Any:
+            return build_fn(builder)
+
+        def build_once() -> Any:
+            from pybosl2._backend import current_backend
+
+            return _build_for_backend(current_backend())
 
         pieces = [
             Piece(
@@ -740,11 +748,18 @@ class GeometryPipeline:
             for piece in build.pieces:
                 if wanted is not None and piece.label not in wanted:
                     continue
+                # Thin lids with fine 2-D patterns/text/SVGs export razor-sharp in CSG
+                # while box bodies and spacers get smooth SDF geometry.
+                piece_backend = (
+                    "csg"
+                    if (eff_backend == "sdf" and piece.kind == "lid")
+                    else eff_backend
+                )
                 built_for_piece: list[Any] = []
                 for mode in ("mmu", "single"):
                     fp_fn = fingerprint_fn or partial(self._fingerprint, manifest)
                     fingerprint = fp_fn(piece, mode)
-                    if eff_backend == "sdf":
+                    if piece_backend == "sdf":
                         suffix = f":sdf:{eff_res}" if eff_res is not None else ":sdf"
                         fingerprint = f"{fingerprint}{suffix}"
                     part = "body" if piece.is_spacer else piece.kind
@@ -757,7 +772,7 @@ class GeometryPipeline:
                         )
                         continue
 
-                    with _use_geometry_backend(eff_backend):
+                    with _use_geometry_backend(piece_backend):
                         dec_fn = decorated_lid_fn or partial(
                             self._decorated_lid, manifest
                         )
@@ -774,13 +789,14 @@ class GeometryPipeline:
                                 if body_inserts
                                 else None
                             )
-                        _apply_sdf_res(solid, eff_res)
-                        if parts:
-                            for p_solid in parts:
-                                _apply_sdf_res(p_solid, eff_res)
-                        built_for_piece.append(solid)
-                        if parts:
-                            built_for_piece.extend(parts)
+                        if piece_backend == "sdf":
+                            _apply_sdf_res(solid, eff_res)
+                            if parts:
+                                for p_solid in parts:
+                                    _apply_sdf_res(p_solid, eff_res)
+                            built_for_piece.append(solid)
+                            if parts:
+                                built_for_piece.extend(parts)
 
                     geometry_check = not force
                     exporter.write_piece(
@@ -794,7 +810,7 @@ class GeometryPipeline:
                         force=force,
                         geometry_check=geometry_check,
                     )
-                if eff_backend == "sdf" and built_for_piece:
+                if piece_backend == "sdf" and built_for_piece:
                     _release_sdf_caches(built_for_piece)
 
             if build.packing is not None and wanted is None:

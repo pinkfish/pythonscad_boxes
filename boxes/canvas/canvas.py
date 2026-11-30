@@ -72,7 +72,7 @@ project = Project(
     generate_spacers=False,  # Center channel is occupied by PlaymatSpacer cradle
     box_defaults={"expandable": False},
     export_backend="sdf",
-    sdf_res=4,
+    sdf_res=6,
 )
 
 # ── Game Component Inventory (with physical specs) ────────────────

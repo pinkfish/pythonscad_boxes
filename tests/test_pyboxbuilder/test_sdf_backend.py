@@ -134,23 +134,29 @@ def test_pack_csg_export_sdf_workflow(tmp_path: Path, monkeypatch: pytest.Monkey
     assert preview
     assert all(type(pp.solid).__name__ == "CsgSolid" for pp in preview)
 
-    # Export uses SDF with sdf_res=5
+    # Export uses SDF (res=5) for bodies and CSG for lids
     res = p.export(out_dir=tmp_path, force=True)
     assert res.total_files == 4  # body + lid x (mmu, single)
     assert len(recorded) == 4
     sdf_fps: dict[tuple[str, str, str], str] = {}
     for label, part, mode, solid, fp in recorded:
-        assert type(solid).__name__ == "SdfSolid"
-        assert solid.res == 5
+        if part == "lid":
+            assert type(solid).__name__ == "CsgSolid"
+        else:
+            assert type(solid).__name__ == "SdfSolid"
+            assert solid.res == 5
         sdf_fps[(label, part, mode)] = fp
 
-    # Switching back to CSG export produces CSG solids and a distinct fingerprint
+    # Switching back to CSG export produces CSG solids and a distinct fingerprint for bodies
     recorded.clear()
     p.export(out_dir=tmp_path, force=True, backend="csg")
     assert len(recorded) == 4
     for label, part, mode, solid, fp in recorded:
         assert type(solid).__name__ == "CsgSolid"
-        assert fp != sdf_fps[(label, part, mode)]
+        if part == "lid":
+            assert fp == sdf_fps[(label, part, mode)]
+        else:
+            assert fp != sdf_fps[(label, part, mode)]
 
 
 def test_show_uses_backend_and_sdf_res(monkeypatch: pytest.MonkeyPatch) -> None:
@@ -303,7 +309,7 @@ def test_all_examples_configure_sdf_export_with_csg_packing() -> None:
         proj = load_project(script)
         assert proj.backend is None, f"{script} should keep packing/preview on CSG"
         assert proj.export_backend == "sdf", f"{script} should export using SDF"
-        assert proj.sdf_res == 4, f"{script} should set sdf_res=4"
+        assert proj.sdf_res == 6, f"{script} should set sdf_res=6"
 
 
 def test_export_releases_sdf_mesh_caches(

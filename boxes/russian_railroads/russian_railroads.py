@@ -76,7 +76,7 @@ project = Project(
     generate_spacers=True,
     box_defaults={"expandable": False},
     export_backend="sdf",
-    sdf_res=4,
+    sdf_res=6,
 )
 project.board(
     "Game & Player Boards",
