@@ -1014,9 +1014,9 @@
     <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="kn">import</span> <span class="n">Color</span>
     <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2.shapes3d.base</span><span class="w"> </span><span class="kn">import</span> <span class="n">CsgSolid</span>
 
-    <span class="n">shape</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">solid</span><span class="p">,</span> <span class="s2">"shape"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
-    <span class="k">if</span> <span class="n">shape</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">solid</span><span class="p">,</span> <span class="n">CsgSolid</span><span class="p">):</span>
         <span class="k">return</span> <span class="p">[(</span><span class="n">solid</span><span class="p">,</span> <span class="n">fallback_color</span><span class="p">)]</span>
+    <span class="n">shape</span> <span class="o">=</span> <span class="n">solid</span><span class="o">.</span><span class="n">shape</span>
 
     <span class="n">color_re</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="sa">r</span><span class="s2">"^color\(\s*\[([^\]]+)\]\s*\)"</span><span class="p">)</span>
     <span class="n">matrix_re</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="sa">r</span><span class="s2">"^multmatrix\(\s*(\[\[.*?\].*?\])\s*\)"</span><span class="p">)</span>
@@ -1076,14 +1076,14 @@
             <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">regions</span>
             <span class="k">if</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">r</span><span class="p">,</span> <span class="s2">"_color"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
         <span class="p">}</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.compartments.element</span><span class="w"> </span><span class="kn">import</span> <span class="n">_svg_region</span><span class="p">,</span> <span class="n">extrude_region</span>
+
         <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">non_none_keys</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">2</span><span class="p">:</span>
             <span class="k">return</span> <span class="p">[</span>
-                <span class="p">(</span><span class="n">reg</span><span class="o">.</span><span class="n">linear_extrude</span><span class="p">(</span><span class="n">height</span><span class="o">=</span><span class="n">depth</span><span class="p">),</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">reg</span><span class="p">,</span> <span class="s2">"_color"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span> <span class="ow">or</span> <span class="n">fallback_color</span><span class="p">)</span>
+                <span class="p">(</span><span class="n">extrude_region</span><span class="p">(</span><span class="n">reg</span><span class="p">,</span> <span class="n">depth</span><span class="p">),</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">reg</span><span class="p">,</span> <span class="s2">"_color"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span> <span class="ow">or</span> <span class="n">fallback_color</span><span class="p">)</span>
                 <span class="k">for</span> <span class="n">reg</span> <span class="ow">in</span> <span class="n">regions</span>
             <span class="p">]</span>
-        <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.compartments.element</span><span class="w"> </span><span class="kn">import</span> <span class="n">_svg_region</span>
-
-        <span class="k">return</span> <span class="p">[(</span><span class="n">_svg_region</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">path_obj</span><span class="p">))</span><span class="o">.</span><span class="n">linear_extrude</span><span class="p">(</span><span class="n">height</span><span class="o">=</span><span class="n">depth</span><span class="p">),</span> <span class="n">fallback_color</span><span class="p">)]</span>
+        <span class="k">return</span> <span class="p">[(</span><span class="n">extrude_region</span><span class="p">(</span><span class="n">_svg_region</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">path_obj</span><span class="p">)),</span> <span class="n">depth</span><span class="p">),</span> <span class="n">fallback_color</span><span class="p">)]</span>
 
     <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="s2">"inlays"</span><span class="p">):</span>
         <span class="n">out</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Bosl2Solid</span><span class="p">,</span> <span class="n">Color</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[]</span>
@@ -1092,9 +1092,14 @@
             <span class="n">out</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">_to_solid_part</span><span class="p">(</span><span class="n">sub_solid</span><span class="p">,</span> <span class="n">depth</span><span class="p">,</span> <span class="n">resolved_col</span><span class="p">))</span>
         <span class="k">return</span> <span class="n">out</span>
 
-    <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="s2">"linear_extrude"</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="s2">"shape"</span><span class="p">):</span>
-        <span class="n">col</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="s2">"_color"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span> <span class="ow">or</span> <span class="n">fallback_color</span>
-        <span class="k">return</span> <span class="p">[(</span><span class="n">item</span><span class="o">.</span><span class="n">linear_extrude</span><span class="p">(</span><span class="n">height</span><span class="o">=</span><span class="n">depth</span><span class="p">),</span> <span class="n">col</span><span class="p">)]</span>
+    <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="s2">"linear_extrude"</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="s2">"res"</span><span class="p">):</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2.shapes3d.base</span><span class="w"> </span><span class="kn">import</span> <span class="n">CsgSolid</span>
+
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="n">CsgSolid</span><span class="p">):</span>
+            <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.compartments.element</span><span class="w"> </span><span class="kn">import</span> <span class="n">extrude_region</span>
+
+            <span class="n">col</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="s2">"_color"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span> <span class="ow">or</span> <span class="n">fallback_color</span>
+            <span class="k">return</span> <span class="p">[(</span><span class="n">extrude_region</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="n">depth</span><span class="p">),</span> <span class="n">col</span><span class="p">)]</span>
 
     <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="s2">"bounds"</span><span class="p">):</span>
         <span class="k">return</span> <span class="n">_extract_colored_solids</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="n">fallback_color</span><span class="p">)</span>

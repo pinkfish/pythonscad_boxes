@@ -39,6 +39,7 @@ pyboxbuilder.compartments.element
       elements_bounding_box
       elements_footprint
       elements_overlap
+      extrude_region
       grid_pack
       normalize_elements
       pack_elements

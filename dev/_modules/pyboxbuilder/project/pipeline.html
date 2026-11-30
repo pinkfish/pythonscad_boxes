@@ -564,6 +564,18 @@
 
 <span class="n">_VALID_BACKENDS</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">({</span><span class="s2">"csg"</span><span class="p">,</span> <span class="s2">"sdf"</span><span class="p">})</span>
 
+<span class="n">SDF_MAX_OCTREE_EXTENT</span> <span class="o">=</span> <span class="mi">1024</span>
+<span class="sd">"""Maximum ``max_dim * res`` before capping SDF resolution to avoid libfive's 2048 octree cliff."""</span>
+
+<span class="n">SDF_MAX_AUTO_RES</span> <span class="o">=</span> <span class="mi">12</span>
+<span class="sd">"""Upper bound when automatically boosting SDF resolution on small boxes (&lt;= ~170 mm)."""</span>
+
+<span class="n">SDF_AUTO_BOOST_THRESHOLD</span> <span class="o">=</span> <span class="mi">6</span>
+<span class="sd">"""Requested ``sdf_res`` at or above which small boxes automatically boost up to ``SDF_MAX_AUTO_RES``."""</span>
+
+<span class="n">SDF_MIN_WALL_VOXELS</span> <span class="o">=</span> <span class="mf">4.0</span>
+<span class="sd">"""Minimum voxels across the thinnest wall or floor for safe SDF meshing without dropouts."""</span>
+
 
 <span class="k">def</span><span class="w"> </span><span class="nf">_normalize_backend</span><span class="p">(</span><span class="n">backend</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""Validate and normalize a geometry backend name (``"csg"`` or ``"sdf"``)."""</span>
@@ -606,6 +618,64 @@
         <span class="k">return</span>
     <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">solid</span><span class="p">,</span> <span class="s2">"res"</span><span class="p">):</span>
         <span class="n">solid</span><span class="o">.</span><span class="n">res</span> <span class="o">=</span> <span class="n">sdf_res</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_release_sdf_caches</span><span class="p">(</span><span class="n">solids</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Drop cached libfive frep/polyhedron meshes so multi-piece exports stay low-memory."""</span>
+    <span class="k">for</span> <span class="n">obj</span> <span class="ow">in</span> <span class="n">solids</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">obj</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">continue</span>
+        <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">obj</span><span class="p">,</span> <span class="s2">"_mesh_cache"</span><span class="p">):</span>
+            <span class="n">obj</span><span class="o">.</span><span class="n">_mesh_cache</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">obj</span><span class="p">,</span> <span class="s2">"_baked_cache"</span><span class="p">):</span>
+            <span class="n">obj</span><span class="o">.</span><span class="n">_baked_cache</span> <span class="o">=</span> <span class="kc">None</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_resolve_piece_sdf_res</span><span class="p">(</span>
+    <span class="n">manifest</span><span class="p">:</span> <span class="n">ProjectManifest</span><span class="p">,</span>
+    <span class="n">piece</span><span class="p">:</span> <span class="n">Piece</span><span class="p">,</span>
+    <span class="n">requested_res</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Compute effective SDF resolution for *piece* and error if walls are too thin.</span>
+
+<span class="sd">    Caps *requested_res* so ``max(piece.size) * res &lt;= SDF_MAX_OCTREE_EXTENT``</span>
+<span class="sd">    (avoiding libfive's 1024 -&gt; 2048 octree memory cliff on large trays), then</span>
+<span class="sd">    verifies that the thinnest wall or floor spans at least ``SDF_MIN_WALL_VOXELS``</span>
+<span class="sd">    voxels. Raises ``ValueError`` when a piece is too thin to mesh cleanly.</span>
+<span class="sd">    """</span>
+    <span class="n">eff_res</span> <span class="o">=</span> <span class="n">requested_res</span>
+    <span class="n">max_dim</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">piece</span><span class="o">.</span><span class="n">size</span><span class="p">)</span> <span class="k">if</span> <span class="n">piece</span><span class="o">.</span><span class="n">size</span> <span class="k">else</span> <span class="mf">0.0</span>
+    <span class="k">if</span> <span class="n">max_dim</span> <span class="o">&gt;</span> <span class="mf">0.0</span><span class="p">:</span>
+        <span class="n">octree_cap</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">SDF_MAX_OCTREE_EXTENT</span> <span class="o">//</span> <span class="n">max_dim</span><span class="p">))</span>
+        <span class="k">if</span> <span class="n">eff_res</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">eff_res</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">SDF_MAX_AUTO_RES</span><span class="p">,</span> <span class="n">octree_cap</span><span class="p">)</span>
+        <span class="k">elif</span> <span class="n">eff_res</span> <span class="o">&gt;=</span> <span class="n">SDF_AUTO_BOOST_THRESHOLD</span><span class="p">:</span>
+            <span class="c1"># Small boxes have ample octree headroom below 1024: boost up to</span>
+            <span class="c1"># SDF_MAX_AUTO_RES so small token/card boxes get ultra-crisp fillets,</span>
+            <span class="c1"># while large trays still cap at octree_cap.</span>
+            <span class="n">eff_res</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="n">eff_res</span><span class="p">,</span> <span class="n">SDF_MAX_AUTO_RES</span><span class="p">),</span> <span class="n">octree_cap</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">eff_res</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">eff_res</span><span class="p">,</span> <span class="n">octree_cap</span><span class="p">)</span>
+
+    <span class="n">check_res</span> <span class="o">=</span> <span class="n">eff_res</span> <span class="k">if</span> <span class="n">eff_res</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="mi">10</span>
+    <span class="n">builder</span> <span class="o">=</span> <span class="n">piece</span><span class="o">.</span><span class="n">builder</span>
+    <span class="n">wall_t</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="nb">getattr</span><span class="p">(</span><span class="n">builder</span><span class="p">,</span> <span class="s2">"wall_thickness"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span> <span class="k">if</span> <span class="n">builder</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="kc">None</span>
+    <span class="p">)</span> <span class="ow">or</span> <span class="n">manifest</span><span class="o">.</span><span class="n">wall_thickness</span>
+    <span class="n">floor_t</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="nb">getattr</span><span class="p">(</span><span class="n">builder</span><span class="p">,</span> <span class="s2">"floor_thickness"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span> <span class="k">if</span> <span class="n">builder</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="kc">None</span>
+    <span class="p">)</span> <span class="ow">or</span> <span class="n">manifest</span><span class="o">.</span><span class="n">floor_thickness</span>
+    <span class="n">min_t</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">wall_t</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="n">floor_t</span><span class="p">))</span>
+    <span class="n">voxels</span> <span class="o">=</span> <span class="n">min_t</span> <span class="o">*</span> <span class="n">check_res</span>
+    <span class="k">if</span> <span class="n">voxels</span> <span class="o">&lt;</span> <span class="n">SDF_MIN_WALL_VOXELS</span> <span class="o">-</span> <span class="mf">1e-9</span><span class="p">:</span>
+        <span class="n">voxel_mm</span> <span class="o">=</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="n">check_res</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">"Piece '</span><span class="si">{</span><span class="n">piece</span><span class="o">.</span><span class="n">label</span><span class="si">}</span><span class="s2">' has a </span><span class="si">{</span><span class="n">min_t</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2"> mm wall/floor, which is too thin "</span>
+            <span class="sa">f</span><span class="s2">"for SDF export at effective res=</span><span class="si">{</span><span class="n">check_res</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="n">voxel_mm</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> mm/voxel; "</span>
+            <span class="sa">f</span><span class="s2">"needs &gt;= </span><span class="si">{</span><span class="n">SDF_MIN_WALL_VOXELS</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2"> voxels, got </span><span class="si">{</span><span class="n">voxels</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">). "</span>
+            <span class="s2">"Increase wall/floor thickness, raise --sdf-res, or export with --backend csg."</span>
+        <span class="p">)</span>
+    <span class="k">return</span> <span class="n">eff_res</span>
 
 
 <div class="viewcode-block" id="GeometryPipeline">
@@ -716,7 +786,15 @@
         <span class="c1"># and the ResolvedBox is cached so _build_box_solids never repeats the work.</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_resolve_box</span><span class="p">(</span><span class="n">manifest</span><span class="p">,</span> <span class="n">builder</span><span class="p">)</span>
         <span class="n">build_fn</span> <span class="o">=</span> <span class="n">build_box_solids_fn</span> <span class="ow">or</span> <span class="n">partial</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_build_box_solids</span><span class="p">,</span> <span class="n">manifest</span><span class="p">)</span>
-        <span class="n">build_once</span> <span class="o">=</span> <span class="n">cache</span><span class="p">(</span><span class="n">partial</span><span class="p">(</span><span class="n">build_fn</span><span class="p">,</span> <span class="n">builder</span><span class="p">))</span>
+
+        <span class="nd">@cache</span>
+        <span class="k">def</span><span class="w"> </span><span class="nf">_build_for_backend</span><span class="p">(</span><span class="n">_backend</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">build_fn</span><span class="p">(</span><span class="n">builder</span><span class="p">)</span>
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">build_once</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+            <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2._backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">current_backend</span>
+
+            <span class="k">return</span> <span class="n">_build_for_backend</span><span class="p">(</span><span class="n">current_backend</span><span class="p">())</span>
 
         <span class="n">pieces</span> <span class="o">=</span> <span class="p">[</span>
             <span class="n">Piece</span><span class="p">(</span>
@@ -1277,11 +1355,24 @@
             <span class="k">for</span> <span class="n">piece</span> <span class="ow">in</span> <span class="n">build</span><span class="o">.</span><span class="n">pieces</span><span class="p">:</span>
                 <span class="k">if</span> <span class="n">wanted</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">piece</span><span class="o">.</span><span class="n">label</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">wanted</span><span class="p">:</span>
                     <span class="k">continue</span>
+                <span class="c1"># Thin lids with fine 2-D patterns/text/SVGs export razor-sharp in CSG</span>
+                <span class="c1"># while box bodies and spacers get smooth SDF geometry.</span>
+                <span class="n">piece_backend</span> <span class="o">=</span> <span class="p">(</span>
+                    <span class="s2">"csg"</span>
+                    <span class="k">if</span> <span class="p">(</span><span class="n">eff_backend</span> <span class="o">==</span> <span class="s2">"sdf"</span> <span class="ow">and</span> <span class="n">piece</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">"lid"</span><span class="p">)</span>
+                    <span class="k">else</span> <span class="n">eff_backend</span>
+                <span class="p">)</span>
+                <span class="n">piece_res</span> <span class="o">=</span> <span class="p">(</span>
+                    <span class="n">_resolve_piece_sdf_res</span><span class="p">(</span><span class="n">manifest</span><span class="p">,</span> <span class="n">piece</span><span class="p">,</span> <span class="n">eff_res</span><span class="p">)</span>
+                    <span class="k">if</span> <span class="n">piece_backend</span> <span class="o">==</span> <span class="s2">"sdf"</span>
+                    <span class="k">else</span> <span class="kc">None</span>
+                <span class="p">)</span>
+                <span class="n">built_for_piece</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
                 <span class="k">for</span> <span class="n">mode</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"mmu"</span><span class="p">,</span> <span class="s2">"single"</span><span class="p">):</span>
                     <span class="n">fp_fn</span> <span class="o">=</span> <span class="n">fingerprint_fn</span> <span class="ow">or</span> <span class="n">partial</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_fingerprint</span><span class="p">,</span> <span class="n">manifest</span><span class="p">)</span>
                     <span class="n">fingerprint</span> <span class="o">=</span> <span class="n">fp_fn</span><span class="p">(</span><span class="n">piece</span><span class="p">,</span> <span class="n">mode</span><span class="p">)</span>
-                    <span class="k">if</span> <span class="n">eff_backend</span> <span class="o">==</span> <span class="s2">"sdf"</span><span class="p">:</span>
-                        <span class="n">suffix</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">":sdf:</span><span class="si">{</span><span class="n">eff_res</span><span class="si">}</span><span class="s2">"</span> <span class="k">if</span> <span class="n">eff_res</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="s2">":sdf"</span>
+                    <span class="k">if</span> <span class="n">piece_backend</span> <span class="o">==</span> <span class="s2">"sdf"</span><span class="p">:</span>
+                        <span class="n">suffix</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">":sdf:</span><span class="si">{</span><span class="n">piece_res</span><span class="si">}</span><span class="s2">"</span> <span class="k">if</span> <span class="n">piece_res</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="s2">":sdf"</span>
                         <span class="n">fingerprint</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">fingerprint</span><span class="si">}{</span><span class="n">suffix</span><span class="si">}</span><span class="s2">"</span>
                     <span class="n">part</span> <span class="o">=</span> <span class="s2">"body"</span> <span class="k">if</span> <span class="n">piece</span><span class="o">.</span><span class="n">is_spacer</span> <span class="k">else</span> <span class="n">piece</span><span class="o">.</span><span class="n">kind</span>
 
@@ -1293,7 +1384,7 @@
                         <span class="p">)</span>
                         <span class="k">continue</span>
 
-                    <span class="k">with</span> <span class="n">_use_geometry_backend</span><span class="p">(</span><span class="n">eff_backend</span><span class="p">):</span>
+                    <span class="k">with</span> <span class="n">_use_geometry_backend</span><span class="p">(</span><span class="n">piece_backend</span><span class="p">):</span>
                         <span class="n">dec_fn</span> <span class="o">=</span> <span class="n">decorated_lid_fn</span> <span class="ow">or</span> <span class="n">partial</span><span class="p">(</span>
                             <span class="bp">self</span><span class="o">.</span><span class="n">_decorated_lid</span><span class="p">,</span> <span class="n">manifest</span>
                         <span class="p">)</span>
@@ -1310,10 +1401,14 @@
                                 <span class="k">if</span> <span class="n">body_inserts</span>
                                 <span class="k">else</span> <span class="kc">None</span>
                             <span class="p">)</span>
-                        <span class="n">_apply_sdf_res</span><span class="p">(</span><span class="n">solid</span><span class="p">,</span> <span class="n">eff_res</span><span class="p">)</span>
-                        <span class="k">if</span> <span class="n">parts</span><span class="p">:</span>
-                            <span class="k">for</span> <span class="n">p_solid</span> <span class="ow">in</span> <span class="n">parts</span><span class="p">:</span>
-                                <span class="n">_apply_sdf_res</span><span class="p">(</span><span class="n">p_solid</span><span class="p">,</span> <span class="n">eff_res</span><span class="p">)</span>
+                        <span class="k">if</span> <span class="n">piece_backend</span> <span class="o">==</span> <span class="s2">"sdf"</span><span class="p">:</span>
+                            <span class="n">_apply_sdf_res</span><span class="p">(</span><span class="n">solid</span><span class="p">,</span> <span class="n">piece_res</span><span class="p">)</span>
+                            <span class="k">if</span> <span class="n">parts</span><span class="p">:</span>
+                                <span class="k">for</span> <span class="n">p_solid</span> <span class="ow">in</span> <span class="n">parts</span><span class="p">:</span>
+                                    <span class="n">_apply_sdf_res</span><span class="p">(</span><span class="n">p_solid</span><span class="p">,</span> <span class="n">piece_res</span><span class="p">)</span>
+                            <span class="n">built_for_piece</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">solid</span><span class="p">)</span>
+                            <span class="k">if</span> <span class="n">parts</span><span class="p">:</span>
+                                <span class="n">built_for_piece</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">parts</span><span class="p">)</span>
 
                     <span class="n">geometry_check</span> <span class="o">=</span> <span class="ow">not</span> <span class="n">force</span>
                     <span class="n">exporter</span><span class="o">.</span><span class="n">write_piece</span><span class="p">(</span>
@@ -1327,6 +1422,8 @@
                         <span class="n">force</span><span class="o">=</span><span class="n">force</span><span class="p">,</span>
                         <span class="n">geometry_check</span><span class="o">=</span><span class="n">geometry_check</span><span class="p">,</span>
                     <span class="p">)</span>
+                <span class="k">if</span> <span class="n">piece_backend</span> <span class="o">==</span> <span class="s2">"sdf"</span> <span class="ow">and</span> <span class="n">built_for_piece</span><span class="p">:</span>
+                    <span class="n">_release_sdf_caches</span><span class="p">(</span><span class="n">built_for_piece</span><span class="p">)</span>
 
             <span class="k">if</span> <span class="n">build</span><span class="o">.</span><span class="n">packing</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">wanted</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
                 <span class="bp">self</span><span class="o">.</span><span class="n">_write_layout_pdf</span><span class="p">(</span><span class="n">manifest</span><span class="p">,</span> <span class="n">build</span><span class="p">,</span> <span class="n">out_dir</span><span class="p">,</span> <span class="n">exporter</span><span class="p">)</span>

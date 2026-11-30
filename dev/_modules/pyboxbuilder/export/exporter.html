@@ -967,12 +967,25 @@
     <span class="c1"># for a file, and the alternative was reporting success having written none.</span>
     <span class="n">export</span> <span class="o">=</span> <span class="n">require</span><span class="p">(</span><span class="s2">"openscad"</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"write </span><span class="si">{</span><span class="n">path</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span><span class="o">.</span><span class="n">export</span>
 
-    <span class="n">combined</span> <span class="o">=</span> <span class="n">solids</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
-    <span class="k">for</span> <span class="n">solid</span> <span class="ow">in</span> <span class="n">solids</span><span class="p">[</span><span class="mi">1</span><span class="p">:]:</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2.shapes3d.base</span><span class="w"> </span><span class="kn">import</span> <span class="n">CsgSolid</span>
+
+    <span class="c1"># Mesh each SdfSolid individually via `.to_csg()` so multi-color MMU parts</span>
+    <span class="c1"># keep their separate colors in the exported 3MF.</span>
+    <span class="n">csg_solids</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Bosl2Solid</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">solid</span> <span class="ow">in</span> <span class="n">solids</span><span class="p">:</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">solid</span><span class="p">,</span> <span class="n">CsgSolid</span><span class="p">):</span>
+            <span class="n">csg_solids</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">solid</span><span class="p">)</span>
+        <span class="k">elif</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">solid</span><span class="p">,</span> <span class="s2">"to_csg"</span><span class="p">):</span>
+            <span class="n">csg_solids</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">solid</span><span class="o">.</span><span class="n">to_csg</span><span class="p">())</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">csg_solids</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">solid</span><span class="p">)</span>
+
+    <span class="n">combined</span> <span class="o">=</span> <span class="n">csg_solids</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+    <span class="k">for</span> <span class="n">solid</span> <span class="ow">in</span> <span class="n">csg_solids</span><span class="p">[</span><span class="mi">1</span><span class="p">:]:</span>
         <span class="n">combined</span> <span class="o">=</span> <span class="n">combined</span> <span class="o">|</span> <span class="n">solid</span>
     <span class="c1"># `export` only takes native PyOpenSCAD objects; `.shape` is how a</span>
     <span class="c1"># pybosl2 wrapper crosses that boundary.</span>
-    <span class="n">export</span><span class="p">(</span><span class="nb">getattr</span><span class="p">(</span><span class="n">combined</span><span class="p">,</span> <span class="s2">"shape"</span><span class="p">,</span> <span class="n">combined</span><span class="p">),</span> <span class="nb">str</span><span class="p">(</span><span class="n">path</span><span class="p">))</span>
+    <span class="n">export</span><span class="p">(</span><span class="n">combined</span><span class="o">.</span><span class="n">shape</span> <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">combined</span><span class="p">,</span> <span class="n">CsgSolid</span><span class="p">)</span> <span class="k">else</span> <span class="n">combined</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">path</span><span class="p">))</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
         <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span>
             <span class="sa">f</span><span class="s2">"exporting </span><span class="si">{</span><span class="n">path</span><span class="si">}</span><span class="s2"> reported success but wrote no file. "</span>

@@ -1486,29 +1486,62 @@
 <span class="sd">        The cell, or ``None`` when no neighbour was close enough to bound it.</span>
 
 <span class="sd">    """</span>
-    <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="kn">import</span> <span class="n">shapes2d</span> <span class="k">as</span> <span class="n">s2</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">s2</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path2D</span>
 
-    <span class="c1"># Wide enough to stand in for a half-plane across the whole cell.</span>
-    <span class="n">span</span> <span class="o">=</span> <span class="n">reach</span> <span class="o">*</span> <span class="mf">2.0</span>
-    <span class="n">half_plane</span> <span class="o">=</span> <span class="n">s2</span><span class="o">.</span><span class="n">rect</span><span class="p">([</span><span class="n">span</span> <span class="o">*</span> <span class="mi">2</span><span class="p">,</span> <span class="n">span</span><span class="p">])</span><span class="o">.</span><span class="n">translate</span><span class="p">([</span><span class="mf">0.0</span><span class="p">,</span> <span class="o">-</span><span class="n">span</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">])</span>
-
-    <span class="n">cell</span> <span class="o">=</span> <span class="kc">None</span>
+    <span class="n">px</span><span class="p">,</span> <span class="n">py</span> <span class="o">=</span> <span class="n">point</span>
+    <span class="n">poly</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[</span>
+        <span class="p">(</span><span class="n">px</span> <span class="o">-</span> <span class="n">reach</span><span class="p">,</span> <span class="n">py</span> <span class="o">-</span> <span class="n">reach</span><span class="p">),</span>
+        <span class="p">(</span><span class="n">px</span> <span class="o">+</span> <span class="n">reach</span><span class="p">,</span> <span class="n">py</span> <span class="o">-</span> <span class="n">reach</span><span class="p">),</span>
+        <span class="p">(</span><span class="n">px</span> <span class="o">+</span> <span class="n">reach</span><span class="p">,</span> <span class="n">py</span> <span class="o">+</span> <span class="n">reach</span><span class="p">),</span>
+        <span class="p">(</span><span class="n">px</span> <span class="o">-</span> <span class="n">reach</span><span class="p">,</span> <span class="n">py</span> <span class="o">+</span> <span class="n">reach</span><span class="p">),</span>
+    <span class="p">]</span>
+    <span class="n">bounded</span> <span class="o">=</span> <span class="kc">False</span>
     <span class="k">for</span> <span class="n">other</span> <span class="ow">in</span> <span class="n">points</span><span class="p">:</span>
-        <span class="n">dx</span><span class="p">,</span> <span class="n">dy</span> <span class="o">=</span> <span class="n">other</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="n">point</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">other</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">point</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
+        <span class="n">dx</span><span class="p">,</span> <span class="n">dy</span> <span class="o">=</span> <span class="n">other</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="n">px</span><span class="p">,</span> <span class="n">other</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">py</span>
         <span class="n">distance</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">hypot</span><span class="p">(</span><span class="n">dx</span><span class="p">,</span> <span class="n">dy</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">distance</span> <span class="o">&lt;=</span> <span class="mf">1e-9</span> <span class="ow">or</span> <span class="n">distance</span> <span class="o">&gt;</span> <span class="n">reach</span><span class="p">:</span>
             <span class="k">continue</span>
-        <span class="c1"># The bisector sits halfway between the two; step back towards `point`</span>
-        <span class="c1"># by the inset, and face the plane so `point` is on the kept side.</span>
-        <span class="n">angle</span> <span class="o">=</span> <span class="mf">90.0</span> <span class="o">+</span> <span class="n">math</span><span class="o">.</span><span class="n">degrees</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">atan2</span><span class="p">(</span><span class="o">-</span><span class="n">dy</span><span class="p">,</span> <span class="o">-</span><span class="n">dx</span><span class="p">))</span>
-        <span class="n">cut</span> <span class="o">=</span> <span class="n">half_plane</span><span class="o">.</span><span class="n">rotate</span><span class="p">(</span><span class="n">angle</span><span class="p">)</span><span class="o">.</span><span class="n">translate</span><span class="p">(</span>
-            <span class="p">[</span>
-                <span class="p">(</span><span class="n">point</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">other</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="o">/</span> <span class="mf">2.0</span> <span class="o">-</span> <span class="n">dx</span> <span class="o">/</span> <span class="n">distance</span> <span class="o">*</span> <span class="n">inset</span><span class="p">,</span>
-                <span class="p">(</span><span class="n">point</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="n">other</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span> <span class="o">/</span> <span class="mf">2.0</span> <span class="o">-</span> <span class="n">dy</span> <span class="o">/</span> <span class="n">distance</span> <span class="o">*</span> <span class="n">inset</span><span class="p">,</span>
-            <span class="p">]</span>
-        <span class="p">)</span>
-        <span class="n">cell</span> <span class="o">=</span> <span class="n">cut</span> <span class="k">if</span> <span class="n">cell</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">cell</span> <span class="o">&amp;</span> <span class="n">cut</span>
-    <span class="k">return</span> <span class="n">cell</span>
+        <span class="n">bounded</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="c1"># Outward unit normal toward `other`; kept half-plane is nx*x + ny*y &lt;= c.</span>
+        <span class="n">nx</span><span class="p">,</span> <span class="n">ny</span> <span class="o">=</span> <span class="n">dx</span> <span class="o">/</span> <span class="n">distance</span><span class="p">,</span> <span class="n">dy</span> <span class="o">/</span> <span class="n">distance</span>
+        <span class="n">mx</span> <span class="o">=</span> <span class="p">(</span><span class="n">px</span> <span class="o">+</span> <span class="n">other</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="o">/</span> <span class="mf">2.0</span> <span class="o">-</span> <span class="n">nx</span> <span class="o">*</span> <span class="n">inset</span>
+        <span class="n">my</span> <span class="o">=</span> <span class="p">(</span><span class="n">py</span> <span class="o">+</span> <span class="n">other</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span> <span class="o">/</span> <span class="mf">2.0</span> <span class="o">-</span> <span class="n">ny</span> <span class="o">*</span> <span class="n">inset</span>
+        <span class="n">c</span> <span class="o">=</span> <span class="n">nx</span> <span class="o">*</span> <span class="n">mx</span> <span class="o">+</span> <span class="n">ny</span> <span class="o">*</span> <span class="n">my</span>
+
+        <span class="n">clipped</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">poly</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+            <span class="n">a</span> <span class="o">=</span> <span class="n">poly</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
+            <span class="n">b</span> <span class="o">=</span> <span class="n">poly</span><span class="p">[(</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">%</span> <span class="n">n</span><span class="p">]</span>
+            <span class="n">da</span> <span class="o">=</span> <span class="n">nx</span> <span class="o">*</span> <span class="n">a</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">ny</span> <span class="o">*</span> <span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">c</span>
+            <span class="n">db</span> <span class="o">=</span> <span class="n">nx</span> <span class="o">*</span> <span class="n">b</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">ny</span> <span class="o">*</span> <span class="n">b</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">c</span>
+            <span class="k">if</span> <span class="n">da</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
+                <span class="n">clipped</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
+                <span class="k">if</span> <span class="n">db</span> <span class="o">&gt;</span> <span class="mf">0.0</span><span class="p">:</span>
+                    <span class="n">t</span> <span class="o">=</span> <span class="n">da</span> <span class="o">/</span> <span class="p">(</span><span class="n">da</span> <span class="o">-</span> <span class="n">db</span><span class="p">)</span>
+                    <span class="n">clipped</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">a</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">t</span> <span class="o">*</span> <span class="p">(</span><span class="n">b</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="n">a</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span> <span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="n">t</span> <span class="o">*</span> <span class="p">(</span><span class="n">b</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">])))</span>
+            <span class="k">elif</span> <span class="n">db</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
+                <span class="n">t</span> <span class="o">=</span> <span class="n">da</span> <span class="o">/</span> <span class="p">(</span><span class="n">da</span> <span class="o">-</span> <span class="n">db</span><span class="p">)</span>
+                <span class="n">clipped</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">a</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">t</span> <span class="o">*</span> <span class="p">(</span><span class="n">b</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="n">a</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span> <span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="n">t</span> <span class="o">*</span> <span class="p">(</span><span class="n">b</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">])))</span>
+        <span class="n">poly</span> <span class="o">=</span> <span class="n">clipped</span>
+        <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">poly</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">3</span><span class="p">:</span>
+            <span class="k">return</span> <span class="kc">None</span>
+
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">bounded</span> <span class="ow">or</span> <span class="nb">len</span><span class="p">(</span><span class="n">poly</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">3</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">None</span>
+
+    <span class="c1"># Drop near-duplicate consecutive vertices so libfive/OpenSCAD never sees zero-length edges.</span>
+    <span class="n">clean</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">pt</span> <span class="ow">in</span> <span class="n">poly</span><span class="p">:</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">clean</span> <span class="ow">or</span> <span class="n">math</span><span class="o">.</span><span class="n">hypot</span><span class="p">(</span><span class="n">pt</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="n">clean</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">0</span><span class="p">],</span> <span class="n">pt</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">clean</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">1</span><span class="p">])</span> <span class="o">&gt;</span> <span class="mf">1e-6</span><span class="p">:</span>
+            <span class="n">clean</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">pt</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">clean</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">2</span> <span class="ow">and</span> <span class="n">math</span><span class="o">.</span><span class="n">hypot</span><span class="p">(</span><span class="n">clean</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="n">clean</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">0</span><span class="p">],</span> <span class="n">clean</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">clean</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">1</span><span class="p">])</span> <span class="o">&lt;=</span> <span class="mf">1e-6</span><span class="p">:</span>
+        <span class="n">clean</span><span class="o">.</span><span class="n">pop</span><span class="p">()</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">clean</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">3</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">None</span>
+
+    <span class="k">return</span> <span class="n">s2</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">Path2D</span><span class="p">([[</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">]</span> <span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="ow">in</span> <span class="n">clean</span><span class="p">]))</span>
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">_voronoi_fill</span><span class="p">(</span>
@@ -1745,7 +1778,7 @@
 <span class="sd">        The veins, in the leaf's own frame.</span>
 
 <span class="sd">    """</span>
-    <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="kn">import</span> <span class="n">shapes2d</span> <span class="k">as</span> <span class="n">s2</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">s2</span>
 
     <span class="n">half_width</span> <span class="o">=</span> <span class="n">section</span> <span class="o">*</span> <span class="n">ROOT_THREE</span>
 
@@ -1789,8 +1822,8 @@
         <span class="k">return</span> <span class="kc">None</span>
     <span class="n">gap</span> <span class="o">=</span> <span class="n">DEFAULT_WEB_MM</span> <span class="k">if</span> <span class="n">web</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="nb">max</span><span class="p">(</span><span class="n">web</span><span class="p">,</span> <span class="n">MIN_WEB_MM</span><span class="p">)</span>
 
+    <span class="kn">import</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">s2</span>
     <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path2D</span>
-    <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="kn">import</span> <span class="n">shapes2d</span> <span class="k">as</span> <span class="n">s2</span>
 
     <span class="c1"># `spacing` is the lattice pitch along a row, which for this tile is twice</span>
     <span class="c1"># the leaf's half-width, so the leaf is built from the section that gives it.</span>
@@ -1887,8 +1920,8 @@
     <span class="k">if</span> <span class="n">hole_size</span><span class="p">(</span><span class="n">spacing</span><span class="p">,</span> <span class="n">web</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
         <span class="k">return</span> <span class="kc">None</span>
 
+    <span class="kn">import</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">s2</span>
     <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path2D</span>
-    <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="kn">import</span> <span class="n">shapes2d</span> <span class="k">as</span> <span class="n">s2</span>
 
     <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.lid.tilings</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
         <span class="n">chevron_tiling</span><span class="p">,</span>

@@ -1,0 +1,6 @@
+pyboxbuilder.compartments.element.extrude\_region
+=================================================
+
+.. currentmodule:: pyboxbuilder.compartments.element
+
+.. autofunction:: extrude_region
