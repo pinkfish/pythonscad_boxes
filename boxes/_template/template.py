@@ -42,6 +42,8 @@ project = Project(
     game_box_size=(300, 200, 80),  # Outer game box dimensions [W, L, H] in mm
     board_thickness=8.0,            # Reserved clearance at top of box for folded boards
     generate_spacers=True,          # Automatically fill leftover voids with snug trays
+    export_backend="sdf",
+    sdf_res=6,
 )
 
 # ── A card box, described by the cards ────────────────────────────

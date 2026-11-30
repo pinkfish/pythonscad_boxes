@@ -75,6 +75,8 @@ project = Project(
     board_thickness=board_thickness,
     generate_spacers=True,
     box_defaults={"expandable": False},
+    export_backend="sdf",
+    sdf_res=6,
 )
 project.board(
     "Game & Player Boards",

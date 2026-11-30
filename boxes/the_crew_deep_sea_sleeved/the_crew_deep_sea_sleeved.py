@@ -148,6 +148,8 @@ project = Project(
     floor_thickness=FLOOR,
     lid_thickness=LID,
     generate_spacers=True,
+    export_backend="sdf",
+    sdf_res=6,
 )
 project.define_cards(
     "Playing & Reminder Cards",

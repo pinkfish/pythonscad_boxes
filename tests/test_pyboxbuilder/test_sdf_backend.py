@@ -134,23 +134,29 @@ def test_pack_csg_export_sdf_workflow(tmp_path: Path, monkeypatch: pytest.Monkey
     assert preview
     assert all(type(pp.solid).__name__ == "CsgSolid" for pp in preview)
 
-    # Export uses SDF with sdf_res=5
+    # Export uses SDF (res=5) for bodies and CSG for lids
     res = p.export(out_dir=tmp_path, force=True)
     assert res.total_files == 4  # body + lid x (mmu, single)
     assert len(recorded) == 4
     sdf_fps: dict[tuple[str, str, str], str] = {}
     for label, part, mode, solid, fp in recorded:
-        assert type(solid).__name__ == "SdfSolid"
-        assert solid.res == 5
+        if part == "lid":
+            assert type(solid).__name__ == "CsgSolid"
+        else:
+            assert type(solid).__name__ == "SdfSolid"
+            assert solid.res == 5
         sdf_fps[(label, part, mode)] = fp
 
-    # Switching back to CSG export produces CSG solids and a distinct fingerprint
+    # Switching back to CSG export produces CSG solids and a distinct fingerprint for bodies
     recorded.clear()
     p.export(out_dir=tmp_path, force=True, backend="csg")
     assert len(recorded) == 4
     for label, part, mode, solid, fp in recorded:
         assert type(solid).__name__ == "CsgSolid"
-        assert fp != sdf_fps[(label, part, mode)]
+        if part == "lid":
+            assert fp == sdf_fps[(label, part, mode)]
+        else:
+            assert fp != sdf_fps[(label, part, mode)]
 
 
 def test_show_uses_backend_and_sdf_res(monkeypatch: pytest.MonkeyPatch) -> None:
@@ -225,3 +231,194 @@ def test_interactive_box_and_card_box_sdf_backend() -> None:
     card_solid = CardBox(count=40, show_lid=False, backend="sdf", sdf_res=6)
     assert type(card_solid).__name__ == "SdfSolid"
     assert card_solid.res == 6
+
+
+def test_extrude_region_with_hole_on_sdf() -> None:
+    """extrude_region handles a Region containing holes cleanly on the SDF backend."""
+    from pybosl2 import Path2D, Region
+
+    from pyboxbuilder.compartments.element import extrude_region
+
+    outer = Path2D([[0, 0], [20, 0], [20, 20], [0, 20]], closed=True)
+    hole = Path2D([[5, 5], [5, 15], [15, 15], [15, 5]], closed=True)
+    reg = Region([outer, hole])
+
+    with pybosl2.use_backend("sdf"):
+        solid = extrude_region(reg, 4.0)
+        assert type(solid).__name__ == "SdfSolid"
+
+
+def test_export_3mf_meshes_sdf_solids_via_to_csg(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """_export_3mf converts each SdfSolid via .to_csg() before passing .shape to openscad.export."""
+    from pybosl2.shapes3d.base import CsgSolid
+
+    from pyboxbuilder.export import exporter as exp_mod
+
+    exported_shapes: list[Any] = []
+
+    class FakeOpenSCAD:
+        @staticmethod
+        def export(shape: Any, out_path: str) -> None:
+            exported_shapes.append(shape)
+            Path(out_path).write_bytes(b"fake-3mf")
+
+    monkeypatch.setattr(exp_mod, "require", lambda _name, _why: FakeOpenSCAD)
+
+    csg_cube = pybosl2.cube([10, 10, 10])
+    assert isinstance(csg_cube, CsgSolid)
+
+    class FakeSdfSolid:
+        def __init__(self, csg: CsgSolid) -> None:
+            self._csg = csg
+            self.to_csg_calls = 0
+
+        def to_csg(self) -> CsgSolid:
+            self.to_csg_calls += 1
+            return self._csg
+
+    s1 = FakeSdfSolid(csg_cube)
+    s2 = FakeSdfSolid(csg_cube.translate([15, 0, 0]))
+    out = tmp_path / "out.3mf"
+    assert exp_mod._export_3mf([s1, s2], out) is True  # type: ignore[list-item]
+    assert s1.to_csg_calls == 1
+    assert s2.to_csg_calls == 1
+    assert len(exported_shapes) == 1
+    assert out.exists()
+
+
+def test_pybox_cli_backend_and_sdf_res_args() -> None:
+    """pybox export CLI accepts --backend and --sdf-res."""
+    from pyboxbuilder.cli import build_parser
+
+    args = build_parser().parse_args(
+        ["export", "--all", "--backend", "sdf", "--sdf-res", "6"]
+    )
+    assert args.backend == "sdf"
+    assert args.sdf_res == 6
+
+
+def test_all_examples_configure_sdf_export_with_csg_packing() -> None:
+    """Every example in boxes/ packs in CSG (backend=None) and exports in SDF."""
+    from pyboxbuilder.cli import find_examples, load_project
+
+    examples = list(find_examples(Path("boxes")))
+    assert len(examples) >= 39
+    for script in examples:
+        proj = load_project(script)
+        assert proj.backend is None, f"{script} should keep packing/preview on CSG"
+        assert proj.export_backend == "sdf", f"{script} should export using SDF"
+        assert proj.sdf_res == 6, f"{script} should set sdf_res=6"
+
+
+def test_export_releases_sdf_mesh_caches(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """GeometryPipeline.export() clears _mesh_cache/_baked_cache after writing each piece."""
+    from pyboxbuilder.export.exporter import BoxExporter
+
+    seen_solids: list[Any] = []
+
+    def fake_write_piece(
+        self: BoxExporter,
+        label: str,
+        part: str,
+        mode: str,
+        solid: Any = None,
+        inserts: Any = None,
+        size: Any = None,
+        fingerprint: str = "",
+        force: bool = False,
+        geometry_check: bool = True,
+    ) -> None:
+        if solid is not None:
+            solid._mesh_cache = object()
+            solid._baked_cache = object()
+            seen_solids.append(solid)
+        self.state.written.append(f"{self.game}/{mode}/{label}_{part}.3mf")
+
+    monkeypatch.setattr(BoxExporter, "write_piece", fake_write_piece)
+
+    p = Project("ReleaseCaches", export_backend="sdf", sdf_res=3)
+    p.box(BoxType.NO_LID, "Tray", size=(50.0, 40.0, 20.0))
+    p.export(out_dir=tmp_path, force=True)
+    assert seen_solids
+    for s in seen_solids:
+        assert s._mesh_cache is None
+        assert s._baked_cache is None
+
+
+def test_voronoi_lid_builds_cleanly_on_sdf() -> None:
+    """Pure-Python clipped Voronoi lid builds SdfSolid cleanly."""
+    with pybosl2.use_backend("sdf"):
+        p = Project("VoronoiSdf")
+        p.box(
+            BoxType.SLIDING,
+            "B",
+            size=(60.0, 80.0, 25.0),
+            lid=LidBuilder(pattern=PatternBuilder(PatternType.VORONOI)),
+        )
+        lid_piece = next(pc for pc in p.build().pieces if pc.kind == "lid")
+        dec, _ = p._decorated_lid(lid_piece, "single")
+        assert dec is not None
+        assert type(dec).__name__ == "SdfSolid"
+
+
+def test_sdf_octree_cap_and_thin_wall_guard(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Large trays cap SDF res to <= 1024 octree extent; too-thin walls raise ValueError."""
+    from pyboxbuilder.export.exporter import BoxExporter
+
+    seen_res: list[int] = []
+
+    def fake_write_piece(
+        self: BoxExporter,
+        label: str,
+        part: str,
+        mode: str,
+        solid: Any = None,
+        inserts: Any = None,
+        size: Any = None,
+        fingerprint: str = "",
+        force: bool = False,
+        geometry_check: bool = True,
+    ) -> None:
+        if hasattr(solid, "res"):
+            seen_res.append(solid.res)
+        self.state.written.append(f"{self.game}/{mode}/{label}_{part}.3mf")
+
+    monkeypatch.setattr(BoxExporter, "write_piece", fake_write_piece)
+
+    # 250 mm box with sdf_res=6 caps to 1024 // 250 == 4 (1.6mm floor * 4 = 6.4 >= 4.0 -> OK)
+    big = Project("BigTrayCap", export_backend="sdf", sdf_res=6)
+    big.box(BoxType.NO_LID, "Big", size=(250.0, 100.0, 40.0))
+    big.export(out_dir=tmp_path, force=True)
+    assert seen_res == [4, 4]
+
+    # Small 50 mm token box with sdf_res=6 automatically boosts to SDF_MAX_AUTO_RES (12)
+    seen_res.clear()
+    small = Project("SmallBoost", export_backend="sdf", sdf_res=6)
+    small.box(BoxType.NO_LID, "Tokens", size=(50.0, 40.0, 20.0))
+    small.export(out_dir=tmp_path, force=True)
+    assert seen_res == [12, 12]
+
+    # Medium 100 mm box with sdf_res=6 boosts to 1024 // 100 == 10
+    seen_res.clear()
+    med = Project("MedBoost", export_backend="sdf", sdf_res=6)
+    med.box(BoxType.NO_LID, "Deck", size=(100.0, 70.0, 30.0))
+    med.export(out_dir=tmp_path, force=True)
+    assert seen_res == [10, 10]
+
+    # Too-coarse res for a 1.6 mm floor (1.6 * 2 = 3.2 < 4.0 voxels) raises ValueError
+    coarse = Project("CoarseErr", wall_thickness=2.0, floor_thickness=1.6, export_backend="sdf", sdf_res=2)
+    coarse.box(BoxType.NO_LID, "Tray", size=(60.0, 50.0, 20.0))
+    with pytest.raises(ValueError, match="too thin for SDF export"):
+        coarse.export(out_dir=tmp_path, force=True)
+
+    # Huge box + thin 1.0 mm floor (capped to res=2 -> 2.0 < 4.0 voxels) raises ValueError
+    thin_big = Project("ThinBigErr", wall_thickness=1.0, floor_thickness=1.0, export_backend="sdf", sdf_res=6)
+    thin_big.box(BoxType.NO_LID, "HugeThin", size=(350.0, 100.0, 40.0))
+    with pytest.raises(ValueError, match="too thin for SDF export"):
+        thin_big.export(out_dir=tmp_path, force=True)

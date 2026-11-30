@@ -99,6 +99,8 @@ project = Project(
     lid_thickness=lid_thickness,
     clearance_slack=0.0,
     generate_spacers=True,
+    export_backend="sdf",
+    sdf_res=6,
 )
 
 # ── Game Component Inventory ──────────────────────────────────────

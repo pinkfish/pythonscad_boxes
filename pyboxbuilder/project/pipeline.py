@@ -29,6 +29,18 @@ STANDALONE_GAP_MM = 10.0
 
 _VALID_BACKENDS = frozenset({"csg", "sdf"})
 
+SDF_MAX_OCTREE_EXTENT = 1024
+"""Maximum ``max_dim * res`` before capping SDF resolution to avoid libfive's 2048 octree cliff."""
+
+SDF_MAX_AUTO_RES = 12
+"""Upper bound when automatically boosting SDF resolution on small boxes (<= ~170 mm)."""
+
+SDF_AUTO_BOOST_THRESHOLD = 6
+"""Requested ``sdf_res`` at or above which small boxes automatically boost up to ``SDF_MAX_AUTO_RES``."""
+
+SDF_MIN_WALL_VOXELS = 4.0
+"""Minimum voxels across the thinnest wall or floor for safe SDF meshing without dropouts."""
+
 
 def _normalize_backend(backend: str | None) -> str | None:
     """Validate and normalize a geometry backend name (``"csg"`` or ``"sdf"``)."""
@@ -71,6 +83,64 @@ def _apply_sdf_res(solid: Any, sdf_res: int | None) -> None:
         return
     if hasattr(solid, "res"):
         solid.res = sdf_res
+
+
+def _release_sdf_caches(solids: Iterable[Any]) -> None:
+    """Drop cached libfive frep/polyhedron meshes so multi-piece exports stay low-memory."""
+    for obj in solids:
+        if obj is None:
+            continue
+        if hasattr(obj, "_mesh_cache"):
+            obj._mesh_cache = None
+        if hasattr(obj, "_baked_cache"):
+            obj._baked_cache = None
+
+
+def _resolve_piece_sdf_res(
+    manifest: ProjectManifest,
+    piece: Piece,
+    requested_res: int | None,
+) -> int | None:
+    """Compute effective SDF resolution for *piece* and error if walls are too thin.
+
+    Caps *requested_res* so ``max(piece.size) * res <= SDF_MAX_OCTREE_EXTENT``
+    (avoiding libfive's 1024 -> 2048 octree memory cliff on large trays), then
+    verifies that the thinnest wall or floor spans at least ``SDF_MIN_WALL_VOXELS``
+    voxels. Raises ``ValueError`` when a piece is too thin to mesh cleanly.
+    """
+    eff_res = requested_res
+    max_dim = max(piece.size) if piece.size else 0.0
+    if max_dim > 0.0:
+        octree_cap = max(1, int(SDF_MAX_OCTREE_EXTENT // max_dim))
+        if eff_res is None:
+            eff_res = min(SDF_MAX_AUTO_RES, octree_cap)
+        elif eff_res >= SDF_AUTO_BOOST_THRESHOLD:
+            # Small boxes have ample octree headroom below 1024: boost up to
+            # SDF_MAX_AUTO_RES so small token/card boxes get ultra-crisp fillets,
+            # while large trays still cap at octree_cap.
+            eff_res = min(max(eff_res, SDF_MAX_AUTO_RES), octree_cap)
+        else:
+            eff_res = min(eff_res, octree_cap)
+
+    check_res = eff_res if eff_res is not None else 10
+    builder = piece.builder
+    wall_t = (
+        getattr(builder, "wall_thickness", None) if builder is not None else None
+    ) or manifest.wall_thickness
+    floor_t = (
+        getattr(builder, "floor_thickness", None) if builder is not None else None
+    ) or manifest.floor_thickness
+    min_t = min(float(wall_t), float(floor_t))
+    voxels = min_t * check_res
+    if voxels < SDF_MIN_WALL_VOXELS - 1e-9:
+        voxel_mm = 1.0 / check_res
+        raise ValueError(
+            f"Piece '{piece.label}' has a {min_t:g} mm wall/floor, which is too thin "
+            f"for SDF export at effective res={check_res} ({voxel_mm:.2f} mm/voxel; "
+            f"needs >= {SDF_MIN_WALL_VOXELS:g} voxels, got {voxels:.1f}). "
+            "Increase wall/floor thickness, raise --sdf-res, or export with --backend csg."
+        )
+    return eff_res
 
 
 class GeometryPipeline:
@@ -176,7 +246,15 @@ class GeometryPipeline:
         # and the ResolvedBox is cached so _build_box_solids never repeats the work.
         self._resolve_box(manifest, builder)
         build_fn = build_box_solids_fn or partial(self._build_box_solids, manifest)
-        build_once = cache(partial(build_fn, builder))
+
+        @cache
+        def _build_for_backend(_backend: str) -> Any:
+            return build_fn(builder)
+
+        def build_once() -> Any:
+            from pybosl2._backend import current_backend
+
+            return _build_for_backend(current_backend())
 
         pieces = [
             Piece(
@@ -729,11 +807,24 @@ class GeometryPipeline:
             for piece in build.pieces:
                 if wanted is not None and piece.label not in wanted:
                     continue
+                # Thin lids with fine 2-D patterns/text/SVGs export razor-sharp in CSG
+                # while box bodies and spacers get smooth SDF geometry.
+                piece_backend = (
+                    "csg"
+                    if (eff_backend == "sdf" and piece.kind == "lid")
+                    else eff_backend
+                )
+                piece_res = (
+                    _resolve_piece_sdf_res(manifest, piece, eff_res)
+                    if piece_backend == "sdf"
+                    else None
+                )
+                built_for_piece: list[Any] = []
                 for mode in ("mmu", "single"):
                     fp_fn = fingerprint_fn or partial(self._fingerprint, manifest)
                     fingerprint = fp_fn(piece, mode)
-                    if eff_backend == "sdf":
-                        suffix = f":sdf:{eff_res}" if eff_res is not None else ":sdf"
+                    if piece_backend == "sdf":
+                        suffix = f":sdf:{piece_res}" if piece_res is not None else ":sdf"
                         fingerprint = f"{fingerprint}{suffix}"
                     part = "body" if piece.is_spacer else piece.kind
 
@@ -745,7 +836,7 @@ class GeometryPipeline:
                         )
                         continue
 
-                    with _use_geometry_backend(eff_backend):
+                    with _use_geometry_backend(piece_backend):
                         dec_fn = decorated_lid_fn or partial(
                             self._decorated_lid, manifest
                         )
@@ -762,10 +853,14 @@ class GeometryPipeline:
                                 if body_inserts
                                 else None
                             )
-                        _apply_sdf_res(solid, eff_res)
-                        if parts:
-                            for p_solid in parts:
-                                _apply_sdf_res(p_solid, eff_res)
+                        if piece_backend == "sdf":
+                            _apply_sdf_res(solid, piece_res)
+                            if parts:
+                                for p_solid in parts:
+                                    _apply_sdf_res(p_solid, piece_res)
+                            built_for_piece.append(solid)
+                            if parts:
+                                built_for_piece.extend(parts)
 
                     geometry_check = not force
                     exporter.write_piece(
@@ -779,6 +874,8 @@ class GeometryPipeline:
                         force=force,
                         geometry_check=geometry_check,
                     )
+                if piece_backend == "sdf" and built_for_piece:
+                    _release_sdf_caches(built_for_piece)
 
             if build.packing is not None and wanted is None:
                 self._write_layout_pdf(manifest, build, out_dir, exporter)

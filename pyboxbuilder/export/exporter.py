@@ -396,12 +396,25 @@ def _export_3mf(payload: Bosl2Solid | list[Bosl2Solid] | None, path: Path) -> bo
     # for a file, and the alternative was reporting success having written none.
     export = require("openscad", f"write {path.name}").export
 
-    combined = solids[0]
-    for solid in solids[1:]:
+    from pybosl2.shapes3d.base import CsgSolid
+
+    # Mesh each SdfSolid individually via `.to_csg()` so multi-color MMU parts
+    # keep their separate colors in the exported 3MF.
+    csg_solids: list[Bosl2Solid] = []
+    for solid in solids:
+        if isinstance(solid, CsgSolid):
+            csg_solids.append(solid)
+        elif hasattr(solid, "to_csg"):
+            csg_solids.append(solid.to_csg())
+        else:
+            csg_solids.append(solid)
+
+    combined = csg_solids[0]
+    for solid in csg_solids[1:]:
         combined = combined | solid
     # `export` only takes native PyOpenSCAD objects; `.shape` is how a
     # pybosl2 wrapper crosses that boundary.
-    export(getattr(combined, "shape", combined), str(path))
+    export(combined.shape if isinstance(combined, CsgSolid) else combined, str(path))
     if not path.exists():
         raise RuntimeError(
             f"exporting {path} reported success but wrote no file. "
