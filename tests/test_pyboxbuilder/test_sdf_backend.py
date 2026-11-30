@@ -363,3 +363,48 @@ def test_voronoi_lid_builds_cleanly_on_sdf() -> None:
         dec, _ = p._decorated_lid(lid_piece, "single")
         assert dec is not None
         assert type(dec).__name__ == "SdfSolid"
+
+
+def test_sdf_octree_cap_and_thin_wall_guard(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Large trays cap SDF res to <= 1024 octree extent; too-thin walls raise ValueError."""
+    from pyboxbuilder.export.exporter import BoxExporter
+
+    seen_res: list[int] = []
+
+    def fake_write_piece(
+        self: BoxExporter,
+        label: str,
+        part: str,
+        mode: str,
+        solid: Any = None,
+        inserts: Any = None,
+        size: Any = None,
+        fingerprint: str = "",
+        force: bool = False,
+        geometry_check: bool = True,
+    ) -> None:
+        if hasattr(solid, "res"):
+            seen_res.append(solid.res)
+        self.state.written.append(f"{self.game}/{mode}/{label}_{part}.3mf")
+
+    monkeypatch.setattr(BoxExporter, "write_piece", fake_write_piece)
+
+    # 250 mm box with sdf_res=6 caps to 1024 // 250 == 4 (1.6mm floor * 4 = 6.4 >= 4.0 -> OK)
+    big = Project("BigTrayCap", export_backend="sdf", sdf_res=6)
+    big.box(BoxType.NO_LID, "Big", size=(250.0, 100.0, 40.0))
+    big.export(out_dir=tmp_path, force=True)
+    assert seen_res == [4, 4]
+
+    # Too-coarse res for a 1.6 mm floor (1.6 * 2 = 3.2 < 4.0 voxels) raises ValueError
+    coarse = Project("CoarseErr", wall_thickness=2.0, floor_thickness=1.6, export_backend="sdf", sdf_res=2)
+    coarse.box(BoxType.NO_LID, "Tray", size=(60.0, 50.0, 20.0))
+    with pytest.raises(ValueError, match="too thin for SDF export"):
+        coarse.export(out_dir=tmp_path, force=True)
+
+    # Huge box + thin 1.0 mm floor (capped to res=2 -> 2.0 < 4.0 voxels) raises ValueError
+    thin_big = Project("ThinBigErr", wall_thickness=1.0, floor_thickness=1.0, export_backend="sdf", sdf_res=6)
+    thin_big.box(BoxType.NO_LID, "HugeThin", size=(350.0, 100.0, 40.0))
+    with pytest.raises(ValueError, match="too thin for SDF export"):
+        thin_big.export(out_dir=tmp_path, force=True)

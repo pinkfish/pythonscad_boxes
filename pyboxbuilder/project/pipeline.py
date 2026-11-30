@@ -29,6 +29,12 @@ STANDALONE_GAP_MM = 10.0
 
 _VALID_BACKENDS = frozenset({"csg", "sdf"})
 
+SDF_MAX_OCTREE_EXTENT = 1024
+"""Maximum ``max_dim * res`` before capping SDF resolution to avoid libfive's 2048 octree cliff."""
+
+SDF_MIN_WALL_VOXELS = 4.0
+"""Minimum voxels across the thinnest wall or floor for safe SDF meshing without dropouts."""
+
 
 def _normalize_backend(backend: str | None) -> str | None:
     """Validate and normalize a geometry backend name (``"csg"`` or ``"sdf"``)."""
@@ -82,6 +88,45 @@ def _release_sdf_caches(solids: Iterable[Any]) -> None:
             obj._mesh_cache = None
         if hasattr(obj, "_baked_cache"):
             obj._baked_cache = None
+
+
+def _resolve_piece_sdf_res(
+    manifest: ProjectManifest,
+    piece: Piece,
+    requested_res: int | None,
+) -> int | None:
+    """Compute effective SDF resolution for *piece* and error if walls are too thin.
+
+    Caps *requested_res* so ``max(piece.size) * res <= SDF_MAX_OCTREE_EXTENT``
+    (avoiding libfive's 1024 -> 2048 octree memory cliff on large trays), then
+    verifies that the thinnest wall or floor spans at least ``SDF_MIN_WALL_VOXELS``
+    voxels. Raises ``ValueError`` when a piece is too thin to mesh cleanly.
+    """
+    eff_res = requested_res
+    max_dim = max(piece.size) if piece.size else 0.0
+    if eff_res is not None and max_dim > 0.0:
+        octree_cap = max(1, int(SDF_MAX_OCTREE_EXTENT // max_dim))
+        eff_res = min(eff_res, octree_cap)
+
+    check_res = eff_res if eff_res is not None else 10
+    builder = piece.builder
+    wall_t = (
+        getattr(builder, "wall_thickness", None) if builder is not None else None
+    ) or manifest.wall_thickness
+    floor_t = (
+        getattr(builder, "floor_thickness", None) if builder is not None else None
+    ) or manifest.floor_thickness
+    min_t = min(float(wall_t), float(floor_t))
+    voxels = min_t * check_res
+    if voxels < SDF_MIN_WALL_VOXELS - 1e-9:
+        voxel_mm = 1.0 / check_res
+        raise ValueError(
+            f"Piece '{piece.label}' has a {min_t:g} mm wall/floor, which is too thin "
+            f"for SDF export at effective res={check_res} ({voxel_mm:.2f} mm/voxel; "
+            f"needs >= {SDF_MIN_WALL_VOXELS:g} voxels, got {voxels:.1f}). "
+            "Increase wall/floor thickness, raise --sdf-res, or export with --backend csg."
+        )
+    return eff_res
 
 
 class GeometryPipeline:
@@ -755,12 +800,17 @@ class GeometryPipeline:
                     if (eff_backend == "sdf" and piece.kind == "lid")
                     else eff_backend
                 )
+                piece_res = (
+                    _resolve_piece_sdf_res(manifest, piece, eff_res)
+                    if piece_backend == "sdf"
+                    else None
+                )
                 built_for_piece: list[Any] = []
                 for mode in ("mmu", "single"):
                     fp_fn = fingerprint_fn or partial(self._fingerprint, manifest)
                     fingerprint = fp_fn(piece, mode)
                     if piece_backend == "sdf":
-                        suffix = f":sdf:{eff_res}" if eff_res is not None else ":sdf"
+                        suffix = f":sdf:{piece_res}" if piece_res is not None else ":sdf"
                         fingerprint = f"{fingerprint}{suffix}"
                     part = "body" if piece.is_spacer else piece.kind
 
@@ -790,10 +840,10 @@ class GeometryPipeline:
                                 else None
                             )
                         if piece_backend == "sdf":
-                            _apply_sdf_res(solid, eff_res)
+                            _apply_sdf_res(solid, piece_res)
                             if parts:
                                 for p_solid in parts:
-                                    _apply_sdf_res(p_solid, eff_res)
+                                    _apply_sdf_res(p_solid, piece_res)
                             built_for_piece.append(solid)
                             if parts:
                                 built_for_piece.extend(parts)
