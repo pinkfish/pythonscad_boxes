@@ -590,8 +590,13 @@
 <span class="w">    </span><span class="sd">"""Corner radius for ElementShape.ROUNDED_RECT."""</span>
     <span class="n">corner_rounding</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.5</span>
 <span class="w">    </span><span class="sd">"""Corner rounding radius for ElementShape.RECT (default 0.5mm, 0 for sharp)."""</span>
-    <span class="n">bottom_rounding</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0</span>
-<span class="w">    </span><span class="sd">"""Bottom corner fillet radius in mm."""</span>
+    <span class="n">bottom_rounding</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<span class="w">    </span><span class="sd">"""Bottom corner fillet radius in mm.</span>
+
+<span class="sd">    ``None`` (default) automatically applies a smooth curved bottom fillet to</span>
+<span class="sd">    circular finger-bite cutouts (FR-108) while keeping piece seats flat.</span>
+<span class="sd">    Pass ``0.0`` explicitly to force a sharp 90° bottom edge.</span>
+<span class="sd">    """</span>
     <span class="n">label</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
 <span class="w">    </span><span class="sd">"""Optional identifier, handy for tests and layout diagnostics."""</span>
     <span class="n">pull_out</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
@@ -1609,6 +1614,44 @@
 <span class="c1"># ------------------------------------------------------------------ geometry</span>
 
 
+<span class="n">_FINGER_BITE_TOKENS</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"bite"</span><span class="p">,</span> <span class="s2">"scoop"</span><span class="p">,</span> <span class="s2">"finger"</span><span class="p">,</span> <span class="s2">"notch"</span><span class="p">)</span>
+
+
+<div class="viewcode-block" id="is_finger_bite_element">
+<a class="viewcode-back" href="../../../_autosummary/pyboxbuilder.compartments.element.is_finger_bite_element.html#pyboxbuilder.compartments.element.is_finger_bite_element">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">is_finger_bite_element</span><span class="p">(</span><span class="n">element</span><span class="p">:</span> <span class="n">CompartmentElement</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Return True when ``element`` represents a finger-access cutout (FR-108)."""</span>
+    <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">color</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">False</span>
+    <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">shape</span> <span class="ow">is</span> <span class="n">ElementShape</span><span class="o">.</span><span class="n">SPHERE_SCOOP</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">True</span>
+    <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">pull_out</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">False</span>
+    <span class="n">lbl</span> <span class="o">=</span> <span class="p">(</span><span class="n">element</span><span class="o">.</span><span class="n">label</span> <span class="ow">or</span> <span class="s2">""</span><span class="p">)</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span>
+    <span class="k">return</span> <span class="nb">any</span><span class="p">(</span><span class="n">tok</span> <span class="ow">in</span> <span class="n">lbl</span> <span class="k">for</span> <span class="n">tok</span> <span class="ow">in</span> <span class="n">_FINGER_BITE_TOKENS</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="effective_bottom_rounding">
+<a class="viewcode-back" href="../../../_autosummary/pyboxbuilder.compartments.element.effective_bottom_rounding.html#pyboxbuilder.compartments.element.effective_bottom_rounding">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">effective_bottom_rounding</span><span class="p">(</span><span class="n">element</span><span class="p">:</span> <span class="n">CompartmentElement</span><span class="p">,</span> <span class="n">depth</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Resolve the bottom fillet radius for ``element`` (FR-108).</span>
+
+<span class="sd">    Explicit ``bottom_rounding`` values (including ``0.0``) are always honored.</span>
+<span class="sd">    When ``bottom_rounding is None`` and ``element`` is a circular finger-bite</span>
+<span class="sd">    cutout, returns a smooth curved fillet ``min(radius * 0.9, depth * 0.45)``</span>
+<span class="sd">    so finger access never leaves a sharp cylindrical bottom edge.</span>
+<span class="sd">    """</span>
+    <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">bottom_rounding</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">element</span><span class="o">.</span><span class="n">bottom_rounding</span><span class="p">))</span>
+    <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">shape</span> <span class="ow">is</span> <span class="n">ElementShape</span><span class="o">.</span><span class="n">CIRCLE</span> <span class="ow">and</span> <span class="n">is_finger_bite_element</span><span class="p">(</span><span class="n">element</span><span class="p">):</span>
+        <span class="n">base_w</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">element</span><span class="o">.</span><span class="n">base_footprint</span>
+        <span class="n">radius</span> <span class="o">=</span> <span class="n">base_w</span> <span class="o">/</span> <span class="mf">2.0</span>
+        <span class="k">return</span> <span class="nb">round</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="n">radius</span> <span class="o">*</span> <span class="mf">0.9</span><span class="p">,</span> <span class="n">depth</span> <span class="o">*</span> <span class="mf">0.45</span><span class="p">)),</span> <span class="mi">4</span><span class="p">)</span>
+    <span class="k">return</span> <span class="mf">0.0</span></div>
+
+
+
 <div class="viewcode-block" id="build_element">
 <a class="viewcode-back" href="../../../_autosummary/pyboxbuilder.compartments.element.build_element.html#pyboxbuilder.compartments.element.build_element">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">build_element</span><span class="p">(</span>
@@ -1629,6 +1672,7 @@
     <span class="n">depth</span> <span class="o">=</span> <span class="n">element</span><span class="o">.</span><span class="n">depth</span> <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">depth</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">default_depth</span>
     <span class="n">actual_z_offset</span> <span class="o">=</span> <span class="n">element</span><span class="o">.</span><span class="n">z_offset</span> <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">z_offset</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="p">(</span><span class="n">default_depth</span> <span class="o">-</span> <span class="n">depth</span><span class="p">)</span>
     <span class="n">base_w</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">element</span><span class="o">.</span><span class="n">base_footprint</span>
+    <span class="n">eff_bottom_rounding</span> <span class="o">=</span> <span class="n">effective_bottom_rounding</span><span class="p">(</span><span class="n">element</span><span class="p">,</span> <span class="n">depth</span><span class="p">)</span>
 
     <span class="c1"># A scoop is a ball resting ON the floor, not a well sunk into it, so it</span>
     <span class="c1"># lifts by its radius while every other shape lifts by half its depth.</span>
@@ -1649,9 +1693,9 @@
             <span class="n">valign</span><span class="o">=</span><span class="s2">"center"</span>
         <span class="p">)</span><span class="o">.</span><span class="n">linear_extrude</span><span class="p">(</span><span class="n">height</span><span class="o">=</span><span class="n">depth</span><span class="p">)</span><span class="o">.</span><span class="n">translate</span><span class="p">([</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="o">-</span><span class="n">depth</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">])</span>
     <span class="k">elif</span> <span class="n">element</span><span class="o">.</span><span class="n">shape</span> <span class="ow">is</span> <span class="n">ElementShape</span><span class="o">.</span><span class="n">CIRCLE</span><span class="p">:</span>
-        <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">bottom_rounding</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">eff_bottom_rounding</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
             <span class="n">solid</span> <span class="o">=</span> <span class="n">cylinder</span><span class="p">(</span>
-                <span class="n">height</span><span class="o">=</span><span class="n">depth</span><span class="p">,</span> <span class="n">radius</span><span class="o">=</span><span class="n">base_w</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="n">rounding1</span><span class="o">=</span><span class="n">element</span><span class="o">.</span><span class="n">bottom_rounding</span><span class="p">,</span>
+                <span class="n">height</span><span class="o">=</span><span class="n">depth</span><span class="p">,</span> <span class="n">radius</span><span class="o">=</span><span class="n">base_w</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="n">rounding1</span><span class="o">=</span><span class="n">eff_bottom_rounding</span><span class="p">,</span>
                 <span class="o">**</span><span class="n">precision_kwargs</span><span class="p">()</span>
             <span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
@@ -1666,12 +1710,12 @@
     <span class="k">elif</span> <span class="n">element</span><span class="o">.</span><span class="n">shape</span> <span class="ow">is</span> <span class="n">ElementShape</span><span class="o">.</span><span class="n">ROUNDED_RECT</span><span class="p">:</span>
         <span class="n">solid</span> <span class="o">=</span> <span class="n">cuboid</span><span class="p">([</span><span class="n">w</span><span class="p">,</span> <span class="n">l</span><span class="p">,</span> <span class="n">depth</span><span class="p">],</span> <span class="n">rounding</span><span class="o">=</span><span class="n">element</span><span class="o">.</span><span class="n">corner_radius</span><span class="p">,</span> <span class="n">edges</span><span class="o">=</span><span class="n">vertical_edges</span><span class="p">(),</span>
                        <span class="o">**</span><span class="n">precision_kwargs</span><span class="p">())</span>
-        <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">bottom_rounding</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">eff_bottom_rounding</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
             <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="kn">import</span> <span class="n">Anchor</span>
 
             <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.rounding</span><span class="w"> </span><span class="kn">import</span> <span class="n">round_edges</span>
             <span class="n">solid</span> <span class="o">=</span> <span class="n">round_edges</span><span class="p">(</span>
-                <span class="n">solid</span><span class="p">,</span> <span class="p">[</span><span class="n">w</span><span class="p">,</span> <span class="n">l</span><span class="p">,</span> <span class="n">depth</span><span class="p">],</span> <span class="n">element</span><span class="o">.</span><span class="n">bottom_rounding</span><span class="p">,</span> <span class="p">[</span><span class="n">Anchor</span><span class="o">.</span><span class="n">BOTTOM</span><span class="p">],</span>
+                <span class="n">solid</span><span class="p">,</span> <span class="p">[</span><span class="n">w</span><span class="p">,</span> <span class="n">l</span><span class="p">,</span> <span class="n">depth</span><span class="p">],</span> <span class="n">eff_bottom_rounding</span><span class="p">,</span> <span class="p">[</span><span class="n">Anchor</span><span class="o">.</span><span class="n">BOTTOM</span><span class="p">],</span>
                 <span class="n">at</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="n">w</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="n">l</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="n">depth</span> <span class="o">/</span> <span class="mi">2</span><span class="p">),</span>
             <span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
@@ -1680,12 +1724,12 @@
                            <span class="o">**</span><span class="n">precision_kwargs</span><span class="p">())</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="n">solid</span> <span class="o">=</span> <span class="n">cuboid</span><span class="p">([</span><span class="n">w</span><span class="p">,</span> <span class="n">l</span><span class="p">,</span> <span class="n">depth</span><span class="p">])</span>
-        <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">bottom_rounding</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">eff_bottom_rounding</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
             <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="kn">import</span> <span class="n">Anchor</span>
 
             <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.rounding</span><span class="w"> </span><span class="kn">import</span> <span class="n">round_edges</span>
             <span class="n">solid</span> <span class="o">=</span> <span class="n">round_edges</span><span class="p">(</span>
-                <span class="n">solid</span><span class="p">,</span> <span class="p">[</span><span class="n">w</span><span class="p">,</span> <span class="n">l</span><span class="p">,</span> <span class="n">depth</span><span class="p">],</span> <span class="n">element</span><span class="o">.</span><span class="n">bottom_rounding</span><span class="p">,</span> <span class="p">[</span><span class="n">Anchor</span><span class="o">.</span><span class="n">BOTTOM</span><span class="p">],</span>
+                <span class="n">solid</span><span class="p">,</span> <span class="p">[</span><span class="n">w</span><span class="p">,</span> <span class="n">l</span><span class="p">,</span> <span class="n">depth</span><span class="p">],</span> <span class="n">eff_bottom_rounding</span><span class="p">,</span> <span class="p">[</span><span class="n">Anchor</span><span class="o">.</span><span class="n">BOTTOM</span><span class="p">],</span>
                 <span class="n">at</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="n">w</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="n">l</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="n">depth</span> <span class="o">/</span> <span class="mi">2</span><span class="p">),</span>
             <span class="p">)</span>
 
@@ -3055,6 +3099,42 @@
     <span class="n">interior_l</span> <span class="o">=</span> <span class="n">box_size</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">wall_thickness</span>
     <span class="k">return</span> <span class="n">centered</span><span class="p">(</span>
         <span class="n">shape_file</span><span class="p">,</span> <span class="p">(</span><span class="n">interior_w</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="n">interior_l</span> <span class="o">/</span> <span class="mi">2</span><span class="p">),</span> <span class="n">element_size</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="finger_bite">
+<a class="viewcode-back" href="../../../_autosummary/pyboxbuilder.compartments.element.finger_bite.html#pyboxbuilder.compartments.element.finger_bite">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">finger_bite</span><span class="p">(</span>
+    <span class="n">center</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">],</span>
+    <span class="n">diameter</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+    <span class="n">depth</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">z_offset</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">spherical</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">bottom_rounding</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">label</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">CompartmentElement</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Return a smooth curved finger-access cutout centered at ``center`` (FR-108).</span>
+
+<span class="sd">    Uses a spherical fingertip dish (``ElementShape.SPHERE_SCOOP``) by default</span>
+<span class="sd">    for shallow cutouts (``depth &lt; diameter / 2``) or whenever</span>
+<span class="sd">    ``spherical=True``, and a smoothly bottom-rounded circular cutout</span>
+<span class="sd">    (``ElementShape.CIRCLE`` with automatic ``bottom_rounding``) for deeper</span>
+<span class="sd">    card/tile wells.</span>
+<span class="sd">    """</span>
+    <span class="n">use_sphere</span> <span class="o">=</span> <span class="p">(</span><span class="n">depth</span> <span class="o">&lt;</span> <span class="n">diameter</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">)</span> <span class="k">if</span> <span class="n">spherical</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">spherical</span>
+    <span class="n">radius</span> <span class="o">=</span> <span class="n">diameter</span> <span class="o">/</span> <span class="mf">2.0</span>
+    <span class="n">shape</span> <span class="o">=</span> <span class="n">ElementShape</span><span class="o">.</span><span class="n">SPHERE_SCOOP</span> <span class="k">if</span> <span class="n">use_sphere</span> <span class="k">else</span> <span class="n">ElementShape</span><span class="o">.</span><span class="n">CIRCLE</span>
+    <span class="k">return</span> <span class="n">CompartmentElement</span><span class="p">(</span>
+        <span class="n">shape</span><span class="o">=</span><span class="n">shape</span><span class="p">,</span>
+        <span class="n">size</span><span class="o">=</span><span class="p">(</span><span class="n">diameter</span><span class="p">,</span> <span class="n">diameter</span><span class="p">),</span>
+        <span class="n">offset</span><span class="o">=</span><span class="p">(</span><span class="n">center</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="n">radius</span><span class="p">,</span> <span class="n">center</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">radius</span><span class="p">),</span>
+        <span class="n">depth</span><span class="o">=</span><span class="n">depth</span><span class="p">,</span>
+        <span class="n">z_offset</span><span class="o">=</span><span class="n">z_offset</span><span class="p">,</span>
+        <span class="n">bottom_rounding</span><span class="o">=</span><span class="n">bottom_rounding</span><span class="p">,</span>
+        <span class="n">pull_out</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+        <span class="n">label</span><span class="o">=</span><span class="n">label</span> <span class="ow">or</span> <span class="s2">"FingerBite"</span><span class="p">,</span>
     <span class="p">)</span></div>
 
 </code></pre></div>

@@ -1,0 +1,6 @@
+pyboxbuilder.compartments.element.finger\_bite
+==============================================
+
+.. currentmodule:: pyboxbuilder.compartments.element
+
+.. autofunction:: finger_bite

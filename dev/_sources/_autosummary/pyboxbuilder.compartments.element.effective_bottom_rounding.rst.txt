@@ -1,0 +1,6 @@
+pyboxbuilder.compartments.element.effective\_bottom\_rounding
+=============================================================
+
+.. currentmodule:: pyboxbuilder.compartments.element
+
+.. autofunction:: effective_bottom_rounding

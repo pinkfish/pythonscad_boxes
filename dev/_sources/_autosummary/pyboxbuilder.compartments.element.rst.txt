@@ -36,11 +36,14 @@ pyboxbuilder.compartments.element
       centered_in_box
       distribute_2d_bounds
       distribute_linear_gap
+      effective_bottom_rounding
       elements_bounding_box
       elements_footprint
       elements_overlap
       extrude_region
+      finger_bite
       grid_pack
+      is_finger_bite_element
       normalize_elements
       pack_elements
       pack_into_compartment
