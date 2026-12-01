@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/irish_gauge/CompanyBox_Belfast_body.stl?v=4454e216,../_stl/boxes/irish_gauge/CompanyBox_Belfast_lid.stl?v=a9e53676,../_stl/boxes/irish_gauge/CompanyBox_Cork_body.stl?v=ea511be8,../_stl/boxes/irish_gauge/CompanyBox_Cork_lid.stl?v=b7615587,../_stl/boxes/irish_gauge/CompanyBox_Midland_body.stl?v=e24a5888,../_stl/boxes/irish_gauge/CompanyBox_Midland_lid.stl?v=60bd9154,../_stl/boxes/irish_gauge/CompanyBox_Waterford_body.stl?v=6b2ba470,../_stl/boxes/irish_gauge/CompanyBox_Waterford_lid.stl?v=2b74692f,../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_body.stl?v=31c4c525,../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_lid.stl?v=fa0bb068,../_stl/boxes/irish_gauge/MoneyAndDividendsBox_body.stl?v=fa77d1cb,../_stl/boxes/irish_gauge/MoneyAndDividendsBox_lid.stl?v=44a15cd6,../_stl/boxes/irish_gauge/spacer_1.stl?v=ccc7f3e9,../_stl/boxes/irish_gauge/spacer_2.stl?v=fe5460df,../_stl/boxes/irish_gauge/spacer_3.stl?v=989f7652
+.. stl:: ../_stl/boxes/irish_gauge/CompanyBox_Belfast_body.stl?v=4454e216,../_stl/boxes/irish_gauge/CompanyBox_Belfast_lid.stl?v=a9e53676,../_stl/boxes/irish_gauge/CompanyBox_Cork_body.stl?v=ea511be8,../_stl/boxes/irish_gauge/CompanyBox_Cork_lid.stl?v=b7615587,../_stl/boxes/irish_gauge/CompanyBox_Midland_body.stl?v=e24a5888,../_stl/boxes/irish_gauge/CompanyBox_Midland_lid.stl?v=60bd9154,../_stl/boxes/irish_gauge/CompanyBox_Waterford_body.stl?v=6b2ba470,../_stl/boxes/irish_gauge/CompanyBox_Waterford_lid.stl?v=0c7a055b,../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_body.stl?v=31c4c525,../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_lid.stl?v=e66a39ab,../_stl/boxes/irish_gauge/MoneyAndDividendsBox_body.stl?v=fa77d1cb,../_stl/boxes/irish_gauge/MoneyAndDividendsBox_lid.stl?v=d5f964e7,../_stl/boxes/irish_gauge/spacer_1.stl?v=ccc7f3e9,../_stl/boxes/irish_gauge/spacer_2.stl?v=fe5460df,../_stl/boxes/irish_gauge/spacer_3.stl?v=989f7652
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/irish_gauge/CompanyBox_Belfast_body.stl?v=4454e216" data-stl-combine="../_stl/boxes/irish_gauge/CompanyBox_Belfast_body.stl?v=4454e216,../_stl/boxes/irish_gauge/CompanyBox_Belfast_lid.stl?v=a9e53676,../_stl/boxes/irish_gauge/CompanyBox_Cork_body.stl?v=ea511be8,../_stl/boxes/irish_gauge/CompanyBox_Cork_lid.stl?v=b7615587,../_stl/boxes/irish_gauge/CompanyBox_Midland_body.stl?v=e24a5888,../_stl/boxes/irish_gauge/CompanyBox_Midland_lid.stl?v=60bd9154,../_stl/boxes/irish_gauge/CompanyBox_Waterford_body.stl?v=6b2ba470,../_stl/boxes/irish_gauge/CompanyBox_Waterford_lid.stl?v=2b74692f,../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_body.stl?v=31c4c525,../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_lid.stl?v=fa0bb068,../_stl/boxes/irish_gauge/MoneyAndDividendsBox_body.stl?v=fa77d1cb,../_stl/boxes/irish_gauge/MoneyAndDividendsBox_lid.stl?v=44a15cd6,../_stl/boxes/irish_gauge/spacer_1.stl?v=ccc7f3e9,../_stl/boxes/irish_gauge/spacer_2.stl?v=fe5460df,../_stl/boxes/irish_gauge/spacer_3.stl?v=989f7652" download="IrishGauge_full_packing.stl">⬇ Download Full Box Packing STL (<code>IrishGauge_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/irish_gauge/CompanyBox_Belfast_body.stl?v=4454e216" data-stl-combine="../_stl/boxes/irish_gauge/CompanyBox_Belfast_body.stl?v=4454e216,../_stl/boxes/irish_gauge/CompanyBox_Belfast_lid.stl?v=a9e53676,../_stl/boxes/irish_gauge/CompanyBox_Cork_body.stl?v=ea511be8,../_stl/boxes/irish_gauge/CompanyBox_Cork_lid.stl?v=b7615587,../_stl/boxes/irish_gauge/CompanyBox_Midland_body.stl?v=e24a5888,../_stl/boxes/irish_gauge/CompanyBox_Midland_lid.stl?v=60bd9154,../_stl/boxes/irish_gauge/CompanyBox_Waterford_body.stl?v=6b2ba470,../_stl/boxes/irish_gauge/CompanyBox_Waterford_lid.stl?v=0c7a055b,../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_body.stl?v=31c4c525,../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_lid.stl?v=e66a39ab,../_stl/boxes/irish_gauge/MoneyAndDividendsBox_body.stl?v=fa77d1cb,../_stl/boxes/irish_gauge/MoneyAndDividendsBox_lid.stl?v=d5f964e7,../_stl/boxes/irish_gauge/spacer_1.stl?v=ccc7f3e9,../_stl/boxes/irish_gauge/spacer_2.stl?v=fe5460df,../_stl/boxes/irish_gauge/spacer_3.stl?v=989f7652" download="IrishGauge_full_packing.stl">⬇ Download Full Box Packing STL (<code>IrishGauge_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -272,12 +272,12 @@ CompanyBox_Waterford
 
 **Assembled Box (CompanyBox_Waterford — Body + Lid)**
 
-.. stl:: ../_stl/boxes/irish_gauge/CompanyBox_Waterford_body.stl?v=6b2ba470,../_stl/boxes/irish_gauge/CompanyBox_Waterford_lid.stl?v=2b74692f
+.. stl:: ../_stl/boxes/irish_gauge/CompanyBox_Waterford_body.stl?v=6b2ba470,../_stl/boxes/irish_gauge/CompanyBox_Waterford_lid.stl?v=0c7a055b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/irish_gauge/CompanyBox_Waterford_body.stl?v=6b2ba470" data-stl-combine="../_stl/boxes/irish_gauge/CompanyBox_Waterford_body.stl?v=6b2ba470,../_stl/boxes/irish_gauge/CompanyBox_Waterford_lid.stl?v=2b74692f" download="CompanyBox_Waterford_assembled.stl">⬇ Download Assembled CompanyBox_Waterford STL (<code>CompanyBox_Waterford_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/irish_gauge/CompanyBox_Waterford_body.stl?v=6b2ba470" data-stl-combine="../_stl/boxes/irish_gauge/CompanyBox_Waterford_body.stl?v=6b2ba470,../_stl/boxes/irish_gauge/CompanyBox_Waterford_lid.stl?v=0c7a055b" download="CompanyBox_Waterford_assembled.stl">⬇ Download Assembled CompanyBox_Waterford STL (<code>CompanyBox_Waterford_assembled.stl</code>)</a></p>
 
 **Part: CompanyBox_Waterford Body**
 
@@ -290,12 +290,12 @@ CompanyBox_Waterford
 
 **Part: CompanyBox_Waterford Lid**
 
-.. stl:: ../_stl/boxes/irish_gauge/CompanyBox_Waterford_lid.stl?v=2b74692f
+.. stl:: ../_stl/boxes/irish_gauge/CompanyBox_Waterford_lid.stl?v=0c7a055b
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/irish_gauge/CompanyBox_Waterford_lid.stl?v=2b74692f" download="CompanyBox_Waterford_lid.stl">⬇ Download CompanyBox_Waterford Lid STL (<code>CompanyBox_Waterford_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/irish_gauge/CompanyBox_Waterford_lid.stl?v=0c7a055b" download="CompanyBox_Waterford_lid.stl">⬇ Download CompanyBox_Waterford Lid STL (<code>CompanyBox_Waterford_lid.stl</code>)</a></p>
 
 .. _box-irish_gauge-companybox_greatsouthern:
 
@@ -312,12 +312,12 @@ CompanyBox_GreatSouthern
 
 **Assembled Box (CompanyBox_GreatSouthern — Body + Lid)**
 
-.. stl:: ../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_body.stl?v=31c4c525,../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_lid.stl?v=fa0bb068
+.. stl:: ../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_body.stl?v=31c4c525,../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_lid.stl?v=e66a39ab
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_body.stl?v=31c4c525" data-stl-combine="../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_body.stl?v=31c4c525,../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_lid.stl?v=fa0bb068" download="CompanyBox_GreatSouthern_assembled.stl">⬇ Download Assembled CompanyBox_GreatSouthern STL (<code>CompanyBox_GreatSouthern_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_body.stl?v=31c4c525" data-stl-combine="../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_body.stl?v=31c4c525,../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_lid.stl?v=e66a39ab" download="CompanyBox_GreatSouthern_assembled.stl">⬇ Download Assembled CompanyBox_GreatSouthern STL (<code>CompanyBox_GreatSouthern_assembled.stl</code>)</a></p>
 
 **Part: CompanyBox_GreatSouthern Body**
 
@@ -330,12 +330,12 @@ CompanyBox_GreatSouthern
 
 **Part: CompanyBox_GreatSouthern Lid**
 
-.. stl:: ../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_lid.stl?v=fa0bb068
+.. stl:: ../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_lid.stl?v=e66a39ab
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_lid.stl?v=fa0bb068" download="CompanyBox_GreatSouthern_lid.stl">⬇ Download CompanyBox_GreatSouthern Lid STL (<code>CompanyBox_GreatSouthern_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/irish_gauge/CompanyBox_GreatSouthern_lid.stl?v=e66a39ab" download="CompanyBox_GreatSouthern_lid.stl">⬇ Download CompanyBox_GreatSouthern Lid STL (<code>CompanyBox_GreatSouthern_lid.stl</code>)</a></p>
 
 .. _box-irish_gauge-moneyanddividendsbox:
 
@@ -350,12 +350,12 @@ MoneyAndDividendsBox
 
 **Assembled Box (MoneyAndDividendsBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/irish_gauge/MoneyAndDividendsBox_body.stl?v=fa77d1cb,../_stl/boxes/irish_gauge/MoneyAndDividendsBox_lid.stl?v=44a15cd6
+.. stl:: ../_stl/boxes/irish_gauge/MoneyAndDividendsBox_body.stl?v=fa77d1cb,../_stl/boxes/irish_gauge/MoneyAndDividendsBox_lid.stl?v=d5f964e7
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/irish_gauge/MoneyAndDividendsBox_body.stl?v=fa77d1cb" data-stl-combine="../_stl/boxes/irish_gauge/MoneyAndDividendsBox_body.stl?v=fa77d1cb,../_stl/boxes/irish_gauge/MoneyAndDividendsBox_lid.stl?v=44a15cd6" download="MoneyAndDividendsBox_assembled.stl">⬇ Download Assembled MoneyAndDividendsBox STL (<code>MoneyAndDividendsBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/irish_gauge/MoneyAndDividendsBox_body.stl?v=fa77d1cb" data-stl-combine="../_stl/boxes/irish_gauge/MoneyAndDividendsBox_body.stl?v=fa77d1cb,../_stl/boxes/irish_gauge/MoneyAndDividendsBox_lid.stl?v=d5f964e7" download="MoneyAndDividendsBox_assembled.stl">⬇ Download Assembled MoneyAndDividendsBox STL (<code>MoneyAndDividendsBox_assembled.stl</code>)</a></p>
 
 **Part: MoneyAndDividendsBox Body**
 
@@ -368,12 +368,12 @@ MoneyAndDividendsBox
 
 **Part: MoneyAndDividendsBox Lid**
 
-.. stl:: ../_stl/boxes/irish_gauge/MoneyAndDividendsBox_lid.stl?v=44a15cd6
+.. stl:: ../_stl/boxes/irish_gauge/MoneyAndDividendsBox_lid.stl?v=d5f964e7
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/irish_gauge/MoneyAndDividendsBox_lid.stl?v=44a15cd6" download="MoneyAndDividendsBox_lid.stl">⬇ Download MoneyAndDividendsBox Lid STL (<code>MoneyAndDividendsBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/irish_gauge/MoneyAndDividendsBox_lid.stl?v=d5f964e7" download="MoneyAndDividendsBox_lid.stl">⬇ Download MoneyAndDividendsBox Lid STL (<code>MoneyAndDividendsBox_lid.stl</code>)</a></p>
 
 Spacer Trays
 ------------

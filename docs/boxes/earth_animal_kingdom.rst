@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=deb1b0f1,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=57497dd8,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_body.stl?v=1d87572c,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_lid.stl?v=353e8996,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=4be59bfc,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=41118b6d,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=2685ac8a,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=0c3bdcf5,../_stl/boxes/earth_animal_kingdom/spacer_1.stl?v=720458b3,../_stl/boxes/earth_animal_kingdom/spacer_2.stl?v=2efb4f1f,../_stl/boxes/earth_animal_kingdom/spacer_3.stl?v=a3a6937b
+.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=deb1b0f1,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=57497dd8,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_body.stl?v=1d87572c,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_lid.stl?v=353e8996,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=4be59bfc,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=41118b6d,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=939fae01,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=1e1715c3,../_stl/boxes/earth_animal_kingdom/spacer_1.stl?v=720458b3,../_stl/boxes/earth_animal_kingdom/spacer_2.stl?v=2efb4f1f,../_stl/boxes/earth_animal_kingdom/spacer_3.stl?v=a3a6937b
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=deb1b0f1" data-stl-combine="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=deb1b0f1,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=57497dd8,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_body.stl?v=1d87572c,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_lid.stl?v=353e8996,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=4be59bfc,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=41118b6d,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=2685ac8a,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=0c3bdcf5,../_stl/boxes/earth_animal_kingdom/spacer_1.stl?v=720458b3,../_stl/boxes/earth_animal_kingdom/spacer_2.stl?v=2efb4f1f,../_stl/boxes/earth_animal_kingdom/spacer_3.stl?v=a3a6937b" download="EarthAnimalKingdom_full_packing.stl">⬇ Download Full Box Packing STL (<code>EarthAnimalKingdom_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=deb1b0f1" data-stl-combine="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=deb1b0f1,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=57497dd8,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_body.stl?v=1d87572c,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_lid.stl?v=353e8996,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=4be59bfc,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=41118b6d,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=939fae01,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=1e1715c3,../_stl/boxes/earth_animal_kingdom/spacer_1.stl?v=720458b3,../_stl/boxes/earth_animal_kingdom/spacer_2.stl?v=2efb4f1f,../_stl/boxes/earth_animal_kingdom/spacer_3.stl?v=a3a6937b" download="EarthAnimalKingdom_full_packing.stl">⬇ Download Full Box Packing STL (<code>EarthAnimalKingdom_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -241,12 +241,12 @@ AnimalTokensBox_1
 
 **Assembled Box (AnimalTokensBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=2685ac8a
+.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=939fae01
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972" data-stl-combine="../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=2685ac8a" download="AnimalTokensBox_1_assembled.stl">⬇ Download Assembled AnimalTokensBox_1 STL (<code>AnimalTokensBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972" data-stl-combine="../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=939fae01" download="AnimalTokensBox_1_assembled.stl">⬇ Download Assembled AnimalTokensBox_1 STL (<code>AnimalTokensBox_1_assembled.stl</code>)</a></p>
 
 **Part: AnimalTokensBox_1 Body**
 
@@ -259,12 +259,12 @@ AnimalTokensBox_1
 
 **Part: AnimalTokensBox_1 Lid**
 
-.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=2685ac8a
+.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=939fae01
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=2685ac8a" download="AnimalTokensBox_1_lid.stl">⬇ Download AnimalTokensBox_1 Lid STL (<code>AnimalTokensBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=939fae01" download="AnimalTokensBox_1_lid.stl">⬇ Download AnimalTokensBox_1 Lid STL (<code>AnimalTokensBox_1_lid.stl</code>)</a></p>
 
 .. _box-earth_animal_kingdom-animaltokensbox_2:
 
@@ -279,12 +279,12 @@ AnimalTokensBox_2
 
 **Assembled Box (AnimalTokensBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=0c3bdcf5
+.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=1e1715c3
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e" data-stl-combine="../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=0c3bdcf5" download="AnimalTokensBox_2_assembled.stl">⬇ Download Assembled AnimalTokensBox_2 STL (<code>AnimalTokensBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e" data-stl-combine="../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=1e1715c3" download="AnimalTokensBox_2_assembled.stl">⬇ Download Assembled AnimalTokensBox_2 STL (<code>AnimalTokensBox_2_assembled.stl</code>)</a></p>
 
 **Part: AnimalTokensBox_2 Body**
 
@@ -297,12 +297,12 @@ AnimalTokensBox_2
 
 **Part: AnimalTokensBox_2 Lid**
 
-.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=0c3bdcf5
+.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=1e1715c3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=0c3bdcf5" download="AnimalTokensBox_2_lid.stl">⬇ Download AnimalTokensBox_2 Lid STL (<code>AnimalTokensBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=1e1715c3" download="AnimalTokensBox_2_lid.stl">⬇ Download AnimalTokensBox_2 Lid STL (<code>AnimalTokensBox_2_lid.stl</code>)</a></p>
 
 Spacer Trays
 ------------

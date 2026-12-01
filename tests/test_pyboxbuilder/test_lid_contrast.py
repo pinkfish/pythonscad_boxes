@@ -98,3 +98,24 @@ def test_all_39_examples_meet_wcag_lid_contrast() -> None:
             if resolved.logo is not None and resolved.text_color is not None and resolved.logo_color is not None:
                 cr_logo = contrast_ratio(resolved.logo_color, resolved.text_color)
                 assert cr_logo >= 1.25, f"{path.stem}/{b.label}: logo/text CR={cr_logo:.2f} < 1.25"
+
+
+def test_side_logo_reserves_width_and_never_falls_back_to_background() -> None:
+    """Long framed labels with logo_position='left' reserve width so image_slot is never dropped."""
+    from pyboxbuilder.lid.decorate import _build_label
+
+    lid = LidBuilder(
+        text="Money 50-100-200-500",
+        label_mode=LabelMode.FRAMED,
+        label_shape=LabelShape.DOUBLE_FRAME,
+        logo="coin.svg",
+        logo_position="left",
+        label_logo_size_mm=16.0,
+    )
+    lbl = _build_label(lid, 216.0, 102.0, "mmu")
+    assert lbl is not None
+    assert lbl.image_slot is not None
+    cx, _cy, w, h = lbl.image_slot
+    assert w >= 10.0 and h >= 10.0
+    # Left slot sits to the left of the lid center (216 / 2 = 108)
+    assert cx < 108.0
