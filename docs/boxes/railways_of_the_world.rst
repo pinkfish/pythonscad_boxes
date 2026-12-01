@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxEasternUS_body.stl?v=f8f0c92e,../_stl/boxes/railways_of_the_world/CardBoxEasternUS_lid.stl?v=59ca1576,../_stl/boxes/railways_of_the_world/CardBoxAustralia_body.stl?v=1bb07a29,../_stl/boxes/railways_of_the_world/CardBoxAustralia_lid.stl?v=67099e5f,../_stl/boxes/railways_of_the_world/CardBoxSweden_body.stl?v=46e4964f,../_stl/boxes/railways_of_the_world/CardBoxSweden_lid.stl?v=502b4c70,../_stl/boxes/railways_of_the_world/CardBoxMexico_body.stl?v=a3e90c53,../_stl/boxes/railways_of_the_world/CardBoxMexico_lid.stl?v=68f1a920,../_stl/boxes/railways_of_the_world/CardBoxPortugal_body.stl?v=c5bc3d05,../_stl/boxes/railways_of_the_world/CardBoxPortugal_lid.stl?v=3bf8db5a,../_stl/boxes/railways_of_the_world/EmptyCityBox1_body.stl?v=0c21baef,../_stl/boxes/railways_of_the_world/EmptyCityBox1_lid.stl?v=6a319c33,../_stl/boxes/railways_of_the_world/EmptyCityBox2_body.stl?v=8293aea3,../_stl/boxes/railways_of_the_world/EmptyCityBox2_lid.stl?v=dbb6ac91,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_red_body.stl?v=b7dc5eb2,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_red_lid.stl?v=a7f018d0,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_body.stl?v=41ec1531,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_lid.stl?v=8a09d73d,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_green_body.stl?v=d4771d8b,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_green_lid.stl?v=cdd021f9,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_yellow_body.stl?v=3978b98e,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_yellow_lid.stl?v=0dfc0833,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_black_body.stl?v=3ccd17e4,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_black_lid.stl?v=9ae6631d,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_purple_body.stl?v=c66b2aad,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_purple_lid.stl?v=c75f73ab,../_stl/boxes/railways_of_the_world/PlayerBox_red_body.stl?v=b4a89db6,../_stl/boxes/railways_of_the_world/PlayerBox_red_lid.stl?v=492b00d6,../_stl/boxes/railways_of_the_world/PlayerBox_blue_body.stl?v=07e10a40,../_stl/boxes/railways_of_the_world/PlayerBox_blue_lid.stl?v=7dd2d770,../_stl/boxes/railways_of_the_world/PlayerBox_green_body.stl?v=7f4873d8,../_stl/boxes/railways_of_the_world/PlayerBox_green_lid.stl?v=f0cdd29f,../_stl/boxes/railways_of_the_world/PlayerBox_yellow_body.stl?v=fa5e7e4d,../_stl/boxes/railways_of_the_world/PlayerBox_yellow_lid.stl?v=975c09ef,../_stl/boxes/railways_of_the_world/PlayerBox_black_body.stl?v=322fc6e8,../_stl/boxes/railways_of_the_world/PlayerBox_black_lid.stl?v=2bdab523,../_stl/boxes/railways_of_the_world/PlayerBox_purple_body.stl?v=c85d8456,../_stl/boxes/railways_of_the_world/PlayerBox_purple_lid.stl?v=e814c2cd,../_stl/boxes/railways_of_the_world/HexBox1_body.stl?v=8fe0a05f,../_stl/boxes/railways_of_the_world/HexBox1_lid.stl?v=a910b3f4,../_stl/boxes/railways_of_the_world/HexBox2_body.stl?v=ebc8c321,../_stl/boxes/railways_of_the_world/HexBox2_lid.stl?v=c8bc7ef4,../_stl/boxes/railways_of_the_world/MoneyBox_body.stl?v=b7de2238,../_stl/boxes/railways_of_the_world/MoneyBox_lid.stl?v=62c08e04,../_stl/boxes/railways_of_the_world/NewCityBox_body.stl?v=b379a42d,../_stl/boxes/railways_of_the_world/NewCityBox_lid.stl?v=aaacad6e,../_stl/boxes/railways_of_the_world/AustraliaBox_body.stl?v=8384111a,../_stl/boxes/railways_of_the_world/AustraliaBox_lid.stl?v=32df4003,../_stl/boxes/railways_of_the_world/SwedenBox_body.stl?v=7b31c8f8,../_stl/boxes/railways_of_the_world/SwedenBox_lid.stl?v=73c8aa8d,../_stl/boxes/railways_of_the_world/spacer_1.stl?v=4b2d2847,../_stl/boxes/railways_of_the_world/spacer_2.stl?v=f8644dd3,../_stl/boxes/railways_of_the_world/spacer_3.stl?v=b66fed02,../_stl/boxes/railways_of_the_world/spacer_4.stl?v=11657b0b,../_stl/boxes/railways_of_the_world/spacer_5.stl?v=a4f07f1b,../_stl/boxes/railways_of_the_world/spacer_6.stl?v=179f700a
+.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxEasternUS_body.stl?v=f8f0c92e,../_stl/boxes/railways_of_the_world/CardBoxEasternUS_lid.stl?v=8e0b0846,../_stl/boxes/railways_of_the_world/CardBoxAustralia_body.stl?v=1bb07a29,../_stl/boxes/railways_of_the_world/CardBoxAustralia_lid.stl?v=e06bfc89,../_stl/boxes/railways_of_the_world/CardBoxSweden_body.stl?v=46e4964f,../_stl/boxes/railways_of_the_world/CardBoxSweden_lid.stl?v=74970f60,../_stl/boxes/railways_of_the_world/CardBoxMexico_body.stl?v=a3e90c53,../_stl/boxes/railways_of_the_world/CardBoxMexico_lid.stl?v=68f1a920,../_stl/boxes/railways_of_the_world/CardBoxPortugal_body.stl?v=c5bc3d05,../_stl/boxes/railways_of_the_world/CardBoxPortugal_lid.stl?v=3bf8db5a,../_stl/boxes/railways_of_the_world/EmptyCityBox1_body.stl?v=0c21baef,../_stl/boxes/railways_of_the_world/EmptyCityBox1_lid.stl?v=6a319c33,../_stl/boxes/railways_of_the_world/EmptyCityBox2_body.stl?v=8293aea3,../_stl/boxes/railways_of_the_world/EmptyCityBox2_lid.stl?v=dbb6ac91,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_red_body.stl?v=b7dc5eb2,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_red_lid.stl?v=a7f018d0,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_body.stl?v=41ec1531,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_lid.stl?v=ef28e844,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_green_body.stl?v=d4771d8b,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_green_lid.stl?v=cdd021f9,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_yellow_body.stl?v=3978b98e,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_yellow_lid.stl?v=0dfc0833,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_black_body.stl?v=3ccd17e4,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_black_lid.stl?v=9ae6631d,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_purple_body.stl?v=c66b2aad,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_purple_lid.stl?v=c75f73ab,../_stl/boxes/railways_of_the_world/PlayerBox_red_body.stl?v=b4a89db6,../_stl/boxes/railways_of_the_world/PlayerBox_red_lid.stl?v=492b00d6,../_stl/boxes/railways_of_the_world/PlayerBox_blue_body.stl?v=07e10a40,../_stl/boxes/railways_of_the_world/PlayerBox_blue_lid.stl?v=78d98868,../_stl/boxes/railways_of_the_world/PlayerBox_green_body.stl?v=7f4873d8,../_stl/boxes/railways_of_the_world/PlayerBox_green_lid.stl?v=f0cdd29f,../_stl/boxes/railways_of_the_world/PlayerBox_yellow_body.stl?v=fa5e7e4d,../_stl/boxes/railways_of_the_world/PlayerBox_yellow_lid.stl?v=975c09ef,../_stl/boxes/railways_of_the_world/PlayerBox_black_body.stl?v=322fc6e8,../_stl/boxes/railways_of_the_world/PlayerBox_black_lid.stl?v=2bdab523,../_stl/boxes/railways_of_the_world/PlayerBox_purple_body.stl?v=c85d8456,../_stl/boxes/railways_of_the_world/PlayerBox_purple_lid.stl?v=e814c2cd,../_stl/boxes/railways_of_the_world/HexBox1_body.stl?v=8fe0a05f,../_stl/boxes/railways_of_the_world/HexBox1_lid.stl?v=a910b3f4,../_stl/boxes/railways_of_the_world/HexBox2_body.stl?v=ebc8c321,../_stl/boxes/railways_of_the_world/HexBox2_lid.stl?v=c8bc7ef4,../_stl/boxes/railways_of_the_world/MoneyBox_body.stl?v=b7de2238,../_stl/boxes/railways_of_the_world/MoneyBox_lid.stl?v=62c08e04,../_stl/boxes/railways_of_the_world/NewCityBox_body.stl?v=b379a42d,../_stl/boxes/railways_of_the_world/NewCityBox_lid.stl?v=aaacad6e,../_stl/boxes/railways_of_the_world/AustraliaBox_body.stl?v=8384111a,../_stl/boxes/railways_of_the_world/AustraliaBox_lid.stl?v=08babb00,../_stl/boxes/railways_of_the_world/SwedenBox_body.stl?v=7b31c8f8,../_stl/boxes/railways_of_the_world/SwedenBox_lid.stl?v=519f7c41,../_stl/boxes/railways_of_the_world/spacer_1.stl?v=4b2d2847,../_stl/boxes/railways_of_the_world/spacer_2.stl?v=f8644dd3,../_stl/boxes/railways_of_the_world/spacer_3.stl?v=b66fed02,../_stl/boxes/railways_of_the_world/spacer_4.stl?v=11657b0b,../_stl/boxes/railways_of_the_world/spacer_5.stl?v=a4f07f1b,../_stl/boxes/railways_of_the_world/spacer_6.stl?v=179f700a
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxEasternUS_body.stl?v=f8f0c92e" data-stl-combine="../_stl/boxes/railways_of_the_world/CardBoxEasternUS_body.stl?v=f8f0c92e,../_stl/boxes/railways_of_the_world/CardBoxEasternUS_lid.stl?v=59ca1576,../_stl/boxes/railways_of_the_world/CardBoxAustralia_body.stl?v=1bb07a29,../_stl/boxes/railways_of_the_world/CardBoxAustralia_lid.stl?v=67099e5f,../_stl/boxes/railways_of_the_world/CardBoxSweden_body.stl?v=46e4964f,../_stl/boxes/railways_of_the_world/CardBoxSweden_lid.stl?v=502b4c70,../_stl/boxes/railways_of_the_world/CardBoxMexico_body.stl?v=a3e90c53,../_stl/boxes/railways_of_the_world/CardBoxMexico_lid.stl?v=68f1a920,../_stl/boxes/railways_of_the_world/CardBoxPortugal_body.stl?v=c5bc3d05,../_stl/boxes/railways_of_the_world/CardBoxPortugal_lid.stl?v=3bf8db5a,../_stl/boxes/railways_of_the_world/EmptyCityBox1_body.stl?v=0c21baef,../_stl/boxes/railways_of_the_world/EmptyCityBox1_lid.stl?v=6a319c33,../_stl/boxes/railways_of_the_world/EmptyCityBox2_body.stl?v=8293aea3,../_stl/boxes/railways_of_the_world/EmptyCityBox2_lid.stl?v=dbb6ac91,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_red_body.stl?v=b7dc5eb2,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_red_lid.stl?v=a7f018d0,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_body.stl?v=41ec1531,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_lid.stl?v=8a09d73d,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_green_body.stl?v=d4771d8b,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_green_lid.stl?v=cdd021f9,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_yellow_body.stl?v=3978b98e,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_yellow_lid.stl?v=0dfc0833,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_black_body.stl?v=3ccd17e4,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_black_lid.stl?v=9ae6631d,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_purple_body.stl?v=c66b2aad,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_purple_lid.stl?v=c75f73ab,../_stl/boxes/railways_of_the_world/PlayerBox_red_body.stl?v=b4a89db6,../_stl/boxes/railways_of_the_world/PlayerBox_red_lid.stl?v=492b00d6,../_stl/boxes/railways_of_the_world/PlayerBox_blue_body.stl?v=07e10a40,../_stl/boxes/railways_of_the_world/PlayerBox_blue_lid.stl?v=7dd2d770,../_stl/boxes/railways_of_the_world/PlayerBox_green_body.stl?v=7f4873d8,../_stl/boxes/railways_of_the_world/PlayerBox_green_lid.stl?v=f0cdd29f,../_stl/boxes/railways_of_the_world/PlayerBox_yellow_body.stl?v=fa5e7e4d,../_stl/boxes/railways_of_the_world/PlayerBox_yellow_lid.stl?v=975c09ef,../_stl/boxes/railways_of_the_world/PlayerBox_black_body.stl?v=322fc6e8,../_stl/boxes/railways_of_the_world/PlayerBox_black_lid.stl?v=2bdab523,../_stl/boxes/railways_of_the_world/PlayerBox_purple_body.stl?v=c85d8456,../_stl/boxes/railways_of_the_world/PlayerBox_purple_lid.stl?v=e814c2cd,../_stl/boxes/railways_of_the_world/HexBox1_body.stl?v=8fe0a05f,../_stl/boxes/railways_of_the_world/HexBox1_lid.stl?v=a910b3f4,../_stl/boxes/railways_of_the_world/HexBox2_body.stl?v=ebc8c321,../_stl/boxes/railways_of_the_world/HexBox2_lid.stl?v=c8bc7ef4,../_stl/boxes/railways_of_the_world/MoneyBox_body.stl?v=b7de2238,../_stl/boxes/railways_of_the_world/MoneyBox_lid.stl?v=62c08e04,../_stl/boxes/railways_of_the_world/NewCityBox_body.stl?v=b379a42d,../_stl/boxes/railways_of_the_world/NewCityBox_lid.stl?v=aaacad6e,../_stl/boxes/railways_of_the_world/AustraliaBox_body.stl?v=8384111a,../_stl/boxes/railways_of_the_world/AustraliaBox_lid.stl?v=32df4003,../_stl/boxes/railways_of_the_world/SwedenBox_body.stl?v=7b31c8f8,../_stl/boxes/railways_of_the_world/SwedenBox_lid.stl?v=73c8aa8d,../_stl/boxes/railways_of_the_world/spacer_1.stl?v=4b2d2847,../_stl/boxes/railways_of_the_world/spacer_2.stl?v=f8644dd3,../_stl/boxes/railways_of_the_world/spacer_3.stl?v=b66fed02,../_stl/boxes/railways_of_the_world/spacer_4.stl?v=11657b0b,../_stl/boxes/railways_of_the_world/spacer_5.stl?v=a4f07f1b,../_stl/boxes/railways_of_the_world/spacer_6.stl?v=179f700a" download="Railways of the World_full_packing.stl">⬇ Download Full Box Packing STL (<code>Railways of the World_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxEasternUS_body.stl?v=f8f0c92e" data-stl-combine="../_stl/boxes/railways_of_the_world/CardBoxEasternUS_body.stl?v=f8f0c92e,../_stl/boxes/railways_of_the_world/CardBoxEasternUS_lid.stl?v=8e0b0846,../_stl/boxes/railways_of_the_world/CardBoxAustralia_body.stl?v=1bb07a29,../_stl/boxes/railways_of_the_world/CardBoxAustralia_lid.stl?v=e06bfc89,../_stl/boxes/railways_of_the_world/CardBoxSweden_body.stl?v=46e4964f,../_stl/boxes/railways_of_the_world/CardBoxSweden_lid.stl?v=74970f60,../_stl/boxes/railways_of_the_world/CardBoxMexico_body.stl?v=a3e90c53,../_stl/boxes/railways_of_the_world/CardBoxMexico_lid.stl?v=68f1a920,../_stl/boxes/railways_of_the_world/CardBoxPortugal_body.stl?v=c5bc3d05,../_stl/boxes/railways_of_the_world/CardBoxPortugal_lid.stl?v=3bf8db5a,../_stl/boxes/railways_of_the_world/EmptyCityBox1_body.stl?v=0c21baef,../_stl/boxes/railways_of_the_world/EmptyCityBox1_lid.stl?v=6a319c33,../_stl/boxes/railways_of_the_world/EmptyCityBox2_body.stl?v=8293aea3,../_stl/boxes/railways_of_the_world/EmptyCityBox2_lid.stl?v=dbb6ac91,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_red_body.stl?v=b7dc5eb2,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_red_lid.stl?v=a7f018d0,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_body.stl?v=41ec1531,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_lid.stl?v=ef28e844,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_green_body.stl?v=d4771d8b,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_green_lid.stl?v=cdd021f9,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_yellow_body.stl?v=3978b98e,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_yellow_lid.stl?v=0dfc0833,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_black_body.stl?v=3ccd17e4,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_black_lid.stl?v=9ae6631d,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_purple_body.stl?v=c66b2aad,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_purple_lid.stl?v=c75f73ab,../_stl/boxes/railways_of_the_world/PlayerBox_red_body.stl?v=b4a89db6,../_stl/boxes/railways_of_the_world/PlayerBox_red_lid.stl?v=492b00d6,../_stl/boxes/railways_of_the_world/PlayerBox_blue_body.stl?v=07e10a40,../_stl/boxes/railways_of_the_world/PlayerBox_blue_lid.stl?v=78d98868,../_stl/boxes/railways_of_the_world/PlayerBox_green_body.stl?v=7f4873d8,../_stl/boxes/railways_of_the_world/PlayerBox_green_lid.stl?v=f0cdd29f,../_stl/boxes/railways_of_the_world/PlayerBox_yellow_body.stl?v=fa5e7e4d,../_stl/boxes/railways_of_the_world/PlayerBox_yellow_lid.stl?v=975c09ef,../_stl/boxes/railways_of_the_world/PlayerBox_black_body.stl?v=322fc6e8,../_stl/boxes/railways_of_the_world/PlayerBox_black_lid.stl?v=2bdab523,../_stl/boxes/railways_of_the_world/PlayerBox_purple_body.stl?v=c85d8456,../_stl/boxes/railways_of_the_world/PlayerBox_purple_lid.stl?v=e814c2cd,../_stl/boxes/railways_of_the_world/HexBox1_body.stl?v=8fe0a05f,../_stl/boxes/railways_of_the_world/HexBox1_lid.stl?v=a910b3f4,../_stl/boxes/railways_of_the_world/HexBox2_body.stl?v=ebc8c321,../_stl/boxes/railways_of_the_world/HexBox2_lid.stl?v=c8bc7ef4,../_stl/boxes/railways_of_the_world/MoneyBox_body.stl?v=b7de2238,../_stl/boxes/railways_of_the_world/MoneyBox_lid.stl?v=62c08e04,../_stl/boxes/railways_of_the_world/NewCityBox_body.stl?v=b379a42d,../_stl/boxes/railways_of_the_world/NewCityBox_lid.stl?v=aaacad6e,../_stl/boxes/railways_of_the_world/AustraliaBox_body.stl?v=8384111a,../_stl/boxes/railways_of_the_world/AustraliaBox_lid.stl?v=08babb00,../_stl/boxes/railways_of_the_world/SwedenBox_body.stl?v=7b31c8f8,../_stl/boxes/railways_of_the_world/SwedenBox_lid.stl?v=519f7c41,../_stl/boxes/railways_of_the_world/spacer_1.stl?v=4b2d2847,../_stl/boxes/railways_of_the_world/spacer_2.stl?v=f8644dd3,../_stl/boxes/railways_of_the_world/spacer_3.stl?v=b66fed02,../_stl/boxes/railways_of_the_world/spacer_4.stl?v=11657b0b,../_stl/boxes/railways_of_the_world/spacer_5.stl?v=a4f07f1b,../_stl/boxes/railways_of_the_world/spacer_6.stl?v=179f700a" download="Railways of the World_full_packing.stl">⬇ Download Full Box Packing STL (<code>Railways of the World_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -296,12 +296,12 @@ CardBoxEasternUS
 
 **Assembled Box (CardBoxEasternUS — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxEasternUS_body.stl?v=f8f0c92e,../_stl/boxes/railways_of_the_world/CardBoxEasternUS_lid.stl?v=59ca1576
+.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxEasternUS_body.stl?v=f8f0c92e,../_stl/boxes/railways_of_the_world/CardBoxEasternUS_lid.stl?v=8e0b0846
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxEasternUS_body.stl?v=f8f0c92e" data-stl-combine="../_stl/boxes/railways_of_the_world/CardBoxEasternUS_body.stl?v=f8f0c92e,../_stl/boxes/railways_of_the_world/CardBoxEasternUS_lid.stl?v=59ca1576" download="CardBoxEasternUS_assembled.stl">⬇ Download Assembled CardBoxEasternUS STL (<code>CardBoxEasternUS_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxEasternUS_body.stl?v=f8f0c92e" data-stl-combine="../_stl/boxes/railways_of_the_world/CardBoxEasternUS_body.stl?v=f8f0c92e,../_stl/boxes/railways_of_the_world/CardBoxEasternUS_lid.stl?v=8e0b0846" download="CardBoxEasternUS_assembled.stl">⬇ Download Assembled CardBoxEasternUS STL (<code>CardBoxEasternUS_assembled.stl</code>)</a></p>
 
 **Part: CardBoxEasternUS Body**
 
@@ -314,12 +314,12 @@ CardBoxEasternUS
 
 **Part: CardBoxEasternUS Lid**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxEasternUS_lid.stl?v=59ca1576
+.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxEasternUS_lid.stl?v=8e0b0846
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxEasternUS_lid.stl?v=59ca1576" download="CardBoxEasternUS_lid.stl">⬇ Download CardBoxEasternUS Lid STL (<code>CardBoxEasternUS_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxEasternUS_lid.stl?v=8e0b0846" download="CardBoxEasternUS_lid.stl">⬇ Download CardBoxEasternUS Lid STL (<code>CardBoxEasternUS_lid.stl</code>)</a></p>
 
 .. _box-railways_of_the_world-cardboxaustralia:
 
@@ -334,12 +334,12 @@ CardBoxAustralia
 
 **Assembled Box (CardBoxAustralia — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxAustralia_body.stl?v=1bb07a29,../_stl/boxes/railways_of_the_world/CardBoxAustralia_lid.stl?v=67099e5f
+.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxAustralia_body.stl?v=1bb07a29,../_stl/boxes/railways_of_the_world/CardBoxAustralia_lid.stl?v=e06bfc89
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxAustralia_body.stl?v=1bb07a29" data-stl-combine="../_stl/boxes/railways_of_the_world/CardBoxAustralia_body.stl?v=1bb07a29,../_stl/boxes/railways_of_the_world/CardBoxAustralia_lid.stl?v=67099e5f" download="CardBoxAustralia_assembled.stl">⬇ Download Assembled CardBoxAustralia STL (<code>CardBoxAustralia_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxAustralia_body.stl?v=1bb07a29" data-stl-combine="../_stl/boxes/railways_of_the_world/CardBoxAustralia_body.stl?v=1bb07a29,../_stl/boxes/railways_of_the_world/CardBoxAustralia_lid.stl?v=e06bfc89" download="CardBoxAustralia_assembled.stl">⬇ Download Assembled CardBoxAustralia STL (<code>CardBoxAustralia_assembled.stl</code>)</a></p>
 
 **Part: CardBoxAustralia Body**
 
@@ -352,12 +352,12 @@ CardBoxAustralia
 
 **Part: CardBoxAustralia Lid**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxAustralia_lid.stl?v=67099e5f
+.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxAustralia_lid.stl?v=e06bfc89
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxAustralia_lid.stl?v=67099e5f" download="CardBoxAustralia_lid.stl">⬇ Download CardBoxAustralia Lid STL (<code>CardBoxAustralia_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxAustralia_lid.stl?v=e06bfc89" download="CardBoxAustralia_lid.stl">⬇ Download CardBoxAustralia Lid STL (<code>CardBoxAustralia_lid.stl</code>)</a></p>
 
 .. _box-railways_of_the_world-cardboxsweden:
 
@@ -372,12 +372,12 @@ CardBoxSweden
 
 **Assembled Box (CardBoxSweden — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxSweden_body.stl?v=46e4964f,../_stl/boxes/railways_of_the_world/CardBoxSweden_lid.stl?v=502b4c70
+.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxSweden_body.stl?v=46e4964f,../_stl/boxes/railways_of_the_world/CardBoxSweden_lid.stl?v=74970f60
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxSweden_body.stl?v=46e4964f" data-stl-combine="../_stl/boxes/railways_of_the_world/CardBoxSweden_body.stl?v=46e4964f,../_stl/boxes/railways_of_the_world/CardBoxSweden_lid.stl?v=502b4c70" download="CardBoxSweden_assembled.stl">⬇ Download Assembled CardBoxSweden STL (<code>CardBoxSweden_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxSweden_body.stl?v=46e4964f" data-stl-combine="../_stl/boxes/railways_of_the_world/CardBoxSweden_body.stl?v=46e4964f,../_stl/boxes/railways_of_the_world/CardBoxSweden_lid.stl?v=74970f60" download="CardBoxSweden_assembled.stl">⬇ Download Assembled CardBoxSweden STL (<code>CardBoxSweden_assembled.stl</code>)</a></p>
 
 **Part: CardBoxSweden Body**
 
@@ -390,12 +390,12 @@ CardBoxSweden
 
 **Part: CardBoxSweden Lid**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxSweden_lid.stl?v=502b4c70
+.. stl:: ../_stl/boxes/railways_of_the_world/CardBoxSweden_lid.stl?v=74970f60
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxSweden_lid.stl?v=502b4c70" download="CardBoxSweden_lid.stl">⬇ Download CardBoxSweden Lid STL (<code>CardBoxSweden_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/CardBoxSweden_lid.stl?v=74970f60" download="CardBoxSweden_lid.stl">⬇ Download CardBoxSweden Lid STL (<code>CardBoxSweden_lid.stl</code>)</a></p>
 
 .. _box-railways_of_the_world-cardboxmexico:
 
@@ -604,12 +604,12 @@ PlayerBoxTrains_blue
 
 **Assembled Box (PlayerBoxTrains_blue — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_body.stl?v=41ec1531,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_lid.stl?v=8a09d73d
+.. stl:: ../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_body.stl?v=41ec1531,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_lid.stl?v=ef28e844
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_body.stl?v=41ec1531" data-stl-combine="../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_body.stl?v=41ec1531,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_lid.stl?v=8a09d73d" download="PlayerBoxTrains_blue_assembled.stl">⬇ Download Assembled PlayerBoxTrains_blue STL (<code>PlayerBoxTrains_blue_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_body.stl?v=41ec1531" data-stl-combine="../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_body.stl?v=41ec1531,../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_lid.stl?v=ef28e844" download="PlayerBoxTrains_blue_assembled.stl">⬇ Download Assembled PlayerBoxTrains_blue STL (<code>PlayerBoxTrains_blue_assembled.stl</code>)</a></p>
 
 **Part: PlayerBoxTrains_blue Body**
 
@@ -622,12 +622,12 @@ PlayerBoxTrains_blue
 
 **Part: PlayerBoxTrains_blue Lid**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_lid.stl?v=8a09d73d
+.. stl:: ../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_lid.stl?v=ef28e844
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_lid.stl?v=8a09d73d" download="PlayerBoxTrains_blue_lid.stl">⬇ Download PlayerBoxTrains_blue Lid STL (<code>PlayerBoxTrains_blue_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/PlayerBoxTrains_blue_lid.stl?v=ef28e844" download="PlayerBoxTrains_blue_lid.stl">⬇ Download PlayerBoxTrains_blue Lid STL (<code>PlayerBoxTrains_blue_lid.stl</code>)</a></p>
 
 .. _box-railways_of_the_world-playerboxtrains_green:
 
@@ -840,12 +840,12 @@ PlayerBox_blue
 
 **Assembled Box (PlayerBox_blue — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/PlayerBox_blue_body.stl?v=07e10a40,../_stl/boxes/railways_of_the_world/PlayerBox_blue_lid.stl?v=7dd2d770
+.. stl:: ../_stl/boxes/railways_of_the_world/PlayerBox_blue_body.stl?v=07e10a40,../_stl/boxes/railways_of_the_world/PlayerBox_blue_lid.stl?v=78d98868
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/PlayerBox_blue_body.stl?v=07e10a40" data-stl-combine="../_stl/boxes/railways_of_the_world/PlayerBox_blue_body.stl?v=07e10a40,../_stl/boxes/railways_of_the_world/PlayerBox_blue_lid.stl?v=7dd2d770" download="PlayerBox_blue_assembled.stl">⬇ Download Assembled PlayerBox_blue STL (<code>PlayerBox_blue_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/PlayerBox_blue_body.stl?v=07e10a40" data-stl-combine="../_stl/boxes/railways_of_the_world/PlayerBox_blue_body.stl?v=07e10a40,../_stl/boxes/railways_of_the_world/PlayerBox_blue_lid.stl?v=78d98868" download="PlayerBox_blue_assembled.stl">⬇ Download Assembled PlayerBox_blue STL (<code>PlayerBox_blue_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_blue Body**
 
@@ -858,12 +858,12 @@ PlayerBox_blue
 
 **Part: PlayerBox_blue Lid**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/PlayerBox_blue_lid.stl?v=7dd2d770
+.. stl:: ../_stl/boxes/railways_of_the_world/PlayerBox_blue_lid.stl?v=78d98868
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/PlayerBox_blue_lid.stl?v=7dd2d770" download="PlayerBox_blue_lid.stl">⬇ Download PlayerBox_blue Lid STL (<code>PlayerBox_blue_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/PlayerBox_blue_lid.stl?v=78d98868" download="PlayerBox_blue_lid.stl">⬇ Download PlayerBox_blue Lid STL (<code>PlayerBox_blue_lid.stl</code>)</a></p>
 
 .. _box-railways_of_the_world-playerbox_green:
 
@@ -1182,12 +1182,12 @@ AustraliaBox
 
 **Assembled Box (AustraliaBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/AustraliaBox_body.stl?v=8384111a,../_stl/boxes/railways_of_the_world/AustraliaBox_lid.stl?v=32df4003
+.. stl:: ../_stl/boxes/railways_of_the_world/AustraliaBox_body.stl?v=8384111a,../_stl/boxes/railways_of_the_world/AustraliaBox_lid.stl?v=08babb00
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/AustraliaBox_body.stl?v=8384111a" data-stl-combine="../_stl/boxes/railways_of_the_world/AustraliaBox_body.stl?v=8384111a,../_stl/boxes/railways_of_the_world/AustraliaBox_lid.stl?v=32df4003" download="AustraliaBox_assembled.stl">⬇ Download Assembled AustraliaBox STL (<code>AustraliaBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/AustraliaBox_body.stl?v=8384111a" data-stl-combine="../_stl/boxes/railways_of_the_world/AustraliaBox_body.stl?v=8384111a,../_stl/boxes/railways_of_the_world/AustraliaBox_lid.stl?v=08babb00" download="AustraliaBox_assembled.stl">⬇ Download Assembled AustraliaBox STL (<code>AustraliaBox_assembled.stl</code>)</a></p>
 
 **Part: AustraliaBox Body**
 
@@ -1200,12 +1200,12 @@ AustraliaBox
 
 **Part: AustraliaBox Lid**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/AustraliaBox_lid.stl?v=32df4003
+.. stl:: ../_stl/boxes/railways_of_the_world/AustraliaBox_lid.stl?v=08babb00
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/AustraliaBox_lid.stl?v=32df4003" download="AustraliaBox_lid.stl">⬇ Download AustraliaBox Lid STL (<code>AustraliaBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/AustraliaBox_lid.stl?v=08babb00" download="AustraliaBox_lid.stl">⬇ Download AustraliaBox Lid STL (<code>AustraliaBox_lid.stl</code>)</a></p>
 
 .. _box-railways_of_the_world-swedenbox:
 
@@ -1220,12 +1220,12 @@ SwedenBox
 
 **Assembled Box (SwedenBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/SwedenBox_body.stl?v=7b31c8f8,../_stl/boxes/railways_of_the_world/SwedenBox_lid.stl?v=73c8aa8d
+.. stl:: ../_stl/boxes/railways_of_the_world/SwedenBox_body.stl?v=7b31c8f8,../_stl/boxes/railways_of_the_world/SwedenBox_lid.stl?v=519f7c41
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/SwedenBox_body.stl?v=7b31c8f8" data-stl-combine="../_stl/boxes/railways_of_the_world/SwedenBox_body.stl?v=7b31c8f8,../_stl/boxes/railways_of_the_world/SwedenBox_lid.stl?v=73c8aa8d" download="SwedenBox_assembled.stl">⬇ Download Assembled SwedenBox STL (<code>SwedenBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/SwedenBox_body.stl?v=7b31c8f8" data-stl-combine="../_stl/boxes/railways_of_the_world/SwedenBox_body.stl?v=7b31c8f8,../_stl/boxes/railways_of_the_world/SwedenBox_lid.stl?v=519f7c41" download="SwedenBox_assembled.stl">⬇ Download Assembled SwedenBox STL (<code>SwedenBox_assembled.stl</code>)</a></p>
 
 **Part: SwedenBox Body**
 
@@ -1238,12 +1238,12 @@ SwedenBox
 
 **Part: SwedenBox Lid**
 
-.. stl:: ../_stl/boxes/railways_of_the_world/SwedenBox_lid.stl?v=73c8aa8d
+.. stl:: ../_stl/boxes/railways_of_the_world/SwedenBox_lid.stl?v=519f7c41
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railways_of_the_world/SwedenBox_lid.stl?v=73c8aa8d" download="SwedenBox_lid.stl">⬇ Download SwedenBox Lid STL (<code>SwedenBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railways_of_the_world/SwedenBox_lid.stl?v=519f7c41" download="SwedenBox_lid.stl">⬇ Download SwedenBox Lid STL (<code>SwedenBox_lid.stl</code>)</a></p>
 
 Spacer Trays
 ------------

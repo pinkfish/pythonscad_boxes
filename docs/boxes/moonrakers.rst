@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Thrusters_body.stl?v=f61c6538,../_stl/boxes/moonrakers/CardBox_Thrusters_lid.stl?v=39917704,../_stl/boxes/moonrakers/CardBox_Damage_body.stl?v=e531863c,../_stl/boxes/moonrakers/CardBox_Damage_lid.stl?v=7964e058,../_stl/boxes/moonrakers/CardBox_Reactor_body.stl?v=12549e23,../_stl/boxes/moonrakers/CardBox_Reactor_lid.stl?v=52ad819b,../_stl/boxes/moonrakers/CardBox_Miss_body.stl?v=e41d845a,../_stl/boxes/moonrakers/CardBox_Miss_lid.stl?v=3b9f0d9f,../_stl/boxes/moonrakers/CardBox_Shield_body.stl?v=c51449a7,../_stl/boxes/moonrakers/CardBox_Shield_lid.stl?v=955eced4,../_stl/boxes/moonrakers/CardBox_Reference_body.stl?v=a7184d77,../_stl/boxes/moonrakers/CardBox_Reference_lid.stl?v=93a253dd,../_stl/boxes/moonrakers/CardBox_Crew_body.stl?v=0f59adc8,../_stl/boxes/moonrakers/CardBox_Crew_lid.stl?v=f18e3d4a,../_stl/boxes/moonrakers/CardBox_Contracts_body.stl?v=959efe67,../_stl/boxes/moonrakers/CardBox_Contracts_lid.stl?v=f78ec3a0,../_stl/boxes/moonrakers/CardBox_Ships_body.stl?v=e3b33a4b,../_stl/boxes/moonrakers/CardBox_Ships_lid.stl?v=e7c2c86d,../_stl/boxes/moonrakers/CardBox_Objectives_body.stl?v=056adfd2,../_stl/boxes/moonrakers/CardBox_Objectives_lid.stl?v=990e328b,../_stl/boxes/moonrakers/DiceAndTokensBox_body.stl?v=84a3ddb0,../_stl/boxes/moonrakers/DiceAndTokensBox_lid.stl?v=e48952ec,../_stl/boxes/moonrakers/spacer_1.stl?v=24f37aa5,../_stl/boxes/moonrakers/spacer_2.stl?v=746efaa0
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Thrusters_body.stl?v=f61c6538,../_stl/boxes/moonrakers/CardBox_Thrusters_lid.stl?v=02177b69,../_stl/boxes/moonrakers/CardBox_Damage_body.stl?v=e531863c,../_stl/boxes/moonrakers/CardBox_Damage_lid.stl?v=111b729b,../_stl/boxes/moonrakers/CardBox_Reactor_body.stl?v=12549e23,../_stl/boxes/moonrakers/CardBox_Reactor_lid.stl?v=fb95ce62,../_stl/boxes/moonrakers/CardBox_Miss_body.stl?v=e41d845a,../_stl/boxes/moonrakers/CardBox_Miss_lid.stl?v=a164bd81,../_stl/boxes/moonrakers/CardBox_Shield_body.stl?v=c51449a7,../_stl/boxes/moonrakers/CardBox_Shield_lid.stl?v=0c9755d4,../_stl/boxes/moonrakers/CardBox_Reference_body.stl?v=a7184d77,../_stl/boxes/moonrakers/CardBox_Reference_lid.stl?v=1f3a43e2,../_stl/boxes/moonrakers/CardBox_Crew_body.stl?v=0f59adc8,../_stl/boxes/moonrakers/CardBox_Crew_lid.stl?v=5013aa39,../_stl/boxes/moonrakers/CardBox_Contracts_body.stl?v=959efe67,../_stl/boxes/moonrakers/CardBox_Contracts_lid.stl?v=e737457e,../_stl/boxes/moonrakers/CardBox_Ships_body.stl?v=e3b33a4b,../_stl/boxes/moonrakers/CardBox_Ships_lid.stl?v=9a3d4ede,../_stl/boxes/moonrakers/CardBox_Objectives_body.stl?v=056adfd2,../_stl/boxes/moonrakers/CardBox_Objectives_lid.stl?v=9853b92d,../_stl/boxes/moonrakers/DiceAndTokensBox_body.stl?v=84a3ddb0,../_stl/boxes/moonrakers/DiceAndTokensBox_lid.stl?v=e37a9d6b,../_stl/boxes/moonrakers/spacer_1.stl?v=24f37aa5,../_stl/boxes/moonrakers/spacer_2.stl?v=746efaa0
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Thrusters_body.stl?v=f61c6538" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Thrusters_body.stl?v=f61c6538,../_stl/boxes/moonrakers/CardBox_Thrusters_lid.stl?v=39917704,../_stl/boxes/moonrakers/CardBox_Damage_body.stl?v=e531863c,../_stl/boxes/moonrakers/CardBox_Damage_lid.stl?v=7964e058,../_stl/boxes/moonrakers/CardBox_Reactor_body.stl?v=12549e23,../_stl/boxes/moonrakers/CardBox_Reactor_lid.stl?v=52ad819b,../_stl/boxes/moonrakers/CardBox_Miss_body.stl?v=e41d845a,../_stl/boxes/moonrakers/CardBox_Miss_lid.stl?v=3b9f0d9f,../_stl/boxes/moonrakers/CardBox_Shield_body.stl?v=c51449a7,../_stl/boxes/moonrakers/CardBox_Shield_lid.stl?v=955eced4,../_stl/boxes/moonrakers/CardBox_Reference_body.stl?v=a7184d77,../_stl/boxes/moonrakers/CardBox_Reference_lid.stl?v=93a253dd,../_stl/boxes/moonrakers/CardBox_Crew_body.stl?v=0f59adc8,../_stl/boxes/moonrakers/CardBox_Crew_lid.stl?v=f18e3d4a,../_stl/boxes/moonrakers/CardBox_Contracts_body.stl?v=959efe67,../_stl/boxes/moonrakers/CardBox_Contracts_lid.stl?v=f78ec3a0,../_stl/boxes/moonrakers/CardBox_Ships_body.stl?v=e3b33a4b,../_stl/boxes/moonrakers/CardBox_Ships_lid.stl?v=e7c2c86d,../_stl/boxes/moonrakers/CardBox_Objectives_body.stl?v=056adfd2,../_stl/boxes/moonrakers/CardBox_Objectives_lid.stl?v=990e328b,../_stl/boxes/moonrakers/DiceAndTokensBox_body.stl?v=84a3ddb0,../_stl/boxes/moonrakers/DiceAndTokensBox_lid.stl?v=e48952ec,../_stl/boxes/moonrakers/spacer_1.stl?v=24f37aa5,../_stl/boxes/moonrakers/spacer_2.stl?v=746efaa0" download="Moonrakers_full_packing.stl">⬇ Download Full Box Packing STL (<code>Moonrakers_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Thrusters_body.stl?v=f61c6538" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Thrusters_body.stl?v=f61c6538,../_stl/boxes/moonrakers/CardBox_Thrusters_lid.stl?v=02177b69,../_stl/boxes/moonrakers/CardBox_Damage_body.stl?v=e531863c,../_stl/boxes/moonrakers/CardBox_Damage_lid.stl?v=111b729b,../_stl/boxes/moonrakers/CardBox_Reactor_body.stl?v=12549e23,../_stl/boxes/moonrakers/CardBox_Reactor_lid.stl?v=fb95ce62,../_stl/boxes/moonrakers/CardBox_Miss_body.stl?v=e41d845a,../_stl/boxes/moonrakers/CardBox_Miss_lid.stl?v=a164bd81,../_stl/boxes/moonrakers/CardBox_Shield_body.stl?v=c51449a7,../_stl/boxes/moonrakers/CardBox_Shield_lid.stl?v=0c9755d4,../_stl/boxes/moonrakers/CardBox_Reference_body.stl?v=a7184d77,../_stl/boxes/moonrakers/CardBox_Reference_lid.stl?v=1f3a43e2,../_stl/boxes/moonrakers/CardBox_Crew_body.stl?v=0f59adc8,../_stl/boxes/moonrakers/CardBox_Crew_lid.stl?v=5013aa39,../_stl/boxes/moonrakers/CardBox_Contracts_body.stl?v=959efe67,../_stl/boxes/moonrakers/CardBox_Contracts_lid.stl?v=e737457e,../_stl/boxes/moonrakers/CardBox_Ships_body.stl?v=e3b33a4b,../_stl/boxes/moonrakers/CardBox_Ships_lid.stl?v=9a3d4ede,../_stl/boxes/moonrakers/CardBox_Objectives_body.stl?v=056adfd2,../_stl/boxes/moonrakers/CardBox_Objectives_lid.stl?v=9853b92d,../_stl/boxes/moonrakers/DiceAndTokensBox_body.stl?v=84a3ddb0,../_stl/boxes/moonrakers/DiceAndTokensBox_lid.stl?v=e37a9d6b,../_stl/boxes/moonrakers/spacer_1.stl?v=24f37aa5,../_stl/boxes/moonrakers/spacer_2.stl?v=746efaa0" download="Moonrakers_full_packing.stl">⬇ Download Full Box Packing STL (<code>Moonrakers_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -199,12 +199,12 @@ CardBox_Thrusters
 
 **Assembled Box (CardBox_Thrusters — Body + Lid)**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Thrusters_body.stl?v=f61c6538,../_stl/boxes/moonrakers/CardBox_Thrusters_lid.stl?v=39917704
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Thrusters_body.stl?v=f61c6538,../_stl/boxes/moonrakers/CardBox_Thrusters_lid.stl?v=02177b69
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Thrusters_body.stl?v=f61c6538" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Thrusters_body.stl?v=f61c6538,../_stl/boxes/moonrakers/CardBox_Thrusters_lid.stl?v=39917704" download="CardBox_Thrusters_assembled.stl">⬇ Download Assembled CardBox_Thrusters STL (<code>CardBox_Thrusters_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Thrusters_body.stl?v=f61c6538" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Thrusters_body.stl?v=f61c6538,../_stl/boxes/moonrakers/CardBox_Thrusters_lid.stl?v=02177b69" download="CardBox_Thrusters_assembled.stl">⬇ Download Assembled CardBox_Thrusters STL (<code>CardBox_Thrusters_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Thrusters Body**
 
@@ -217,12 +217,12 @@ CardBox_Thrusters
 
 **Part: CardBox_Thrusters Lid**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Thrusters_lid.stl?v=39917704
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Thrusters_lid.stl?v=02177b69
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Thrusters_lid.stl?v=39917704" download="CardBox_Thrusters_lid.stl">⬇ Download CardBox_Thrusters Lid STL (<code>CardBox_Thrusters_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Thrusters_lid.stl?v=02177b69" download="CardBox_Thrusters_lid.stl">⬇ Download CardBox_Thrusters Lid STL (<code>CardBox_Thrusters_lid.stl</code>)</a></p>
 
 .. _box-moonrakers-cardbox_damage:
 
@@ -239,12 +239,12 @@ CardBox_Damage
 
 **Assembled Box (CardBox_Damage — Body + Lid)**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Damage_body.stl?v=e531863c,../_stl/boxes/moonrakers/CardBox_Damage_lid.stl?v=7964e058
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Damage_body.stl?v=e531863c,../_stl/boxes/moonrakers/CardBox_Damage_lid.stl?v=111b729b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Damage_body.stl?v=e531863c" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Damage_body.stl?v=e531863c,../_stl/boxes/moonrakers/CardBox_Damage_lid.stl?v=7964e058" download="CardBox_Damage_assembled.stl">⬇ Download Assembled CardBox_Damage STL (<code>CardBox_Damage_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Damage_body.stl?v=e531863c" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Damage_body.stl?v=e531863c,../_stl/boxes/moonrakers/CardBox_Damage_lid.stl?v=111b729b" download="CardBox_Damage_assembled.stl">⬇ Download Assembled CardBox_Damage STL (<code>CardBox_Damage_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Damage Body**
 
@@ -257,12 +257,12 @@ CardBox_Damage
 
 **Part: CardBox_Damage Lid**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Damage_lid.stl?v=7964e058
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Damage_lid.stl?v=111b729b
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Damage_lid.stl?v=7964e058" download="CardBox_Damage_lid.stl">⬇ Download CardBox_Damage Lid STL (<code>CardBox_Damage_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Damage_lid.stl?v=111b729b" download="CardBox_Damage_lid.stl">⬇ Download CardBox_Damage Lid STL (<code>CardBox_Damage_lid.stl</code>)</a></p>
 
 .. _box-moonrakers-cardbox_reactor:
 
@@ -279,12 +279,12 @@ CardBox_Reactor
 
 **Assembled Box (CardBox_Reactor — Body + Lid)**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Reactor_body.stl?v=12549e23,../_stl/boxes/moonrakers/CardBox_Reactor_lid.stl?v=52ad819b
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Reactor_body.stl?v=12549e23,../_stl/boxes/moonrakers/CardBox_Reactor_lid.stl?v=fb95ce62
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Reactor_body.stl?v=12549e23" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Reactor_body.stl?v=12549e23,../_stl/boxes/moonrakers/CardBox_Reactor_lid.stl?v=52ad819b" download="CardBox_Reactor_assembled.stl">⬇ Download Assembled CardBox_Reactor STL (<code>CardBox_Reactor_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Reactor_body.stl?v=12549e23" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Reactor_body.stl?v=12549e23,../_stl/boxes/moonrakers/CardBox_Reactor_lid.stl?v=fb95ce62" download="CardBox_Reactor_assembled.stl">⬇ Download Assembled CardBox_Reactor STL (<code>CardBox_Reactor_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Reactor Body**
 
@@ -297,12 +297,12 @@ CardBox_Reactor
 
 **Part: CardBox_Reactor Lid**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Reactor_lid.stl?v=52ad819b
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Reactor_lid.stl?v=fb95ce62
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Reactor_lid.stl?v=52ad819b" download="CardBox_Reactor_lid.stl">⬇ Download CardBox_Reactor Lid STL (<code>CardBox_Reactor_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Reactor_lid.stl?v=fb95ce62" download="CardBox_Reactor_lid.stl">⬇ Download CardBox_Reactor Lid STL (<code>CardBox_Reactor_lid.stl</code>)</a></p>
 
 .. _box-moonrakers-cardbox_miss:
 
@@ -319,12 +319,12 @@ CardBox_Miss
 
 **Assembled Box (CardBox_Miss — Body + Lid)**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Miss_body.stl?v=e41d845a,../_stl/boxes/moonrakers/CardBox_Miss_lid.stl?v=3b9f0d9f
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Miss_body.stl?v=e41d845a,../_stl/boxes/moonrakers/CardBox_Miss_lid.stl?v=a164bd81
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Miss_body.stl?v=e41d845a" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Miss_body.stl?v=e41d845a,../_stl/boxes/moonrakers/CardBox_Miss_lid.stl?v=3b9f0d9f" download="CardBox_Miss_assembled.stl">⬇ Download Assembled CardBox_Miss STL (<code>CardBox_Miss_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Miss_body.stl?v=e41d845a" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Miss_body.stl?v=e41d845a,../_stl/boxes/moonrakers/CardBox_Miss_lid.stl?v=a164bd81" download="CardBox_Miss_assembled.stl">⬇ Download Assembled CardBox_Miss STL (<code>CardBox_Miss_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Miss Body**
 
@@ -337,12 +337,12 @@ CardBox_Miss
 
 **Part: CardBox_Miss Lid**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Miss_lid.stl?v=3b9f0d9f
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Miss_lid.stl?v=a164bd81
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Miss_lid.stl?v=3b9f0d9f" download="CardBox_Miss_lid.stl">⬇ Download CardBox_Miss Lid STL (<code>CardBox_Miss_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Miss_lid.stl?v=a164bd81" download="CardBox_Miss_lid.stl">⬇ Download CardBox_Miss Lid STL (<code>CardBox_Miss_lid.stl</code>)</a></p>
 
 .. _box-moonrakers-cardbox_shield:
 
@@ -359,12 +359,12 @@ CardBox_Shield
 
 **Assembled Box (CardBox_Shield — Body + Lid)**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Shield_body.stl?v=c51449a7,../_stl/boxes/moonrakers/CardBox_Shield_lid.stl?v=955eced4
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Shield_body.stl?v=c51449a7,../_stl/boxes/moonrakers/CardBox_Shield_lid.stl?v=0c9755d4
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Shield_body.stl?v=c51449a7" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Shield_body.stl?v=c51449a7,../_stl/boxes/moonrakers/CardBox_Shield_lid.stl?v=955eced4" download="CardBox_Shield_assembled.stl">⬇ Download Assembled CardBox_Shield STL (<code>CardBox_Shield_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Shield_body.stl?v=c51449a7" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Shield_body.stl?v=c51449a7,../_stl/boxes/moonrakers/CardBox_Shield_lid.stl?v=0c9755d4" download="CardBox_Shield_assembled.stl">⬇ Download Assembled CardBox_Shield STL (<code>CardBox_Shield_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Shield Body**
 
@@ -377,12 +377,12 @@ CardBox_Shield
 
 **Part: CardBox_Shield Lid**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Shield_lid.stl?v=955eced4
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Shield_lid.stl?v=0c9755d4
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Shield_lid.stl?v=955eced4" download="CardBox_Shield_lid.stl">⬇ Download CardBox_Shield Lid STL (<code>CardBox_Shield_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Shield_lid.stl?v=0c9755d4" download="CardBox_Shield_lid.stl">⬇ Download CardBox_Shield Lid STL (<code>CardBox_Shield_lid.stl</code>)</a></p>
 
 .. _box-moonrakers-cardbox_reference:
 
@@ -399,12 +399,12 @@ CardBox_Reference
 
 **Assembled Box (CardBox_Reference — Body + Lid)**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Reference_body.stl?v=a7184d77,../_stl/boxes/moonrakers/CardBox_Reference_lid.stl?v=93a253dd
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Reference_body.stl?v=a7184d77,../_stl/boxes/moonrakers/CardBox_Reference_lid.stl?v=1f3a43e2
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Reference_body.stl?v=a7184d77" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Reference_body.stl?v=a7184d77,../_stl/boxes/moonrakers/CardBox_Reference_lid.stl?v=93a253dd" download="CardBox_Reference_assembled.stl">⬇ Download Assembled CardBox_Reference STL (<code>CardBox_Reference_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Reference_body.stl?v=a7184d77" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Reference_body.stl?v=a7184d77,../_stl/boxes/moonrakers/CardBox_Reference_lid.stl?v=1f3a43e2" download="CardBox_Reference_assembled.stl">⬇ Download Assembled CardBox_Reference STL (<code>CardBox_Reference_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Reference Body**
 
@@ -417,12 +417,12 @@ CardBox_Reference
 
 **Part: CardBox_Reference Lid**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Reference_lid.stl?v=93a253dd
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Reference_lid.stl?v=1f3a43e2
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Reference_lid.stl?v=93a253dd" download="CardBox_Reference_lid.stl">⬇ Download CardBox_Reference Lid STL (<code>CardBox_Reference_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Reference_lid.stl?v=1f3a43e2" download="CardBox_Reference_lid.stl">⬇ Download CardBox_Reference Lid STL (<code>CardBox_Reference_lid.stl</code>)</a></p>
 
 .. _box-moonrakers-cardbox_crew:
 
@@ -439,12 +439,12 @@ CardBox_Crew
 
 **Assembled Box (CardBox_Crew — Body + Lid)**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Crew_body.stl?v=0f59adc8,../_stl/boxes/moonrakers/CardBox_Crew_lid.stl?v=f18e3d4a
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Crew_body.stl?v=0f59adc8,../_stl/boxes/moonrakers/CardBox_Crew_lid.stl?v=5013aa39
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Crew_body.stl?v=0f59adc8" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Crew_body.stl?v=0f59adc8,../_stl/boxes/moonrakers/CardBox_Crew_lid.stl?v=f18e3d4a" download="CardBox_Crew_assembled.stl">⬇ Download Assembled CardBox_Crew STL (<code>CardBox_Crew_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Crew_body.stl?v=0f59adc8" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Crew_body.stl?v=0f59adc8,../_stl/boxes/moonrakers/CardBox_Crew_lid.stl?v=5013aa39" download="CardBox_Crew_assembled.stl">⬇ Download Assembled CardBox_Crew STL (<code>CardBox_Crew_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Crew Body**
 
@@ -457,12 +457,12 @@ CardBox_Crew
 
 **Part: CardBox_Crew Lid**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Crew_lid.stl?v=f18e3d4a
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Crew_lid.stl?v=5013aa39
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Crew_lid.stl?v=f18e3d4a" download="CardBox_Crew_lid.stl">⬇ Download CardBox_Crew Lid STL (<code>CardBox_Crew_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Crew_lid.stl?v=5013aa39" download="CardBox_Crew_lid.stl">⬇ Download CardBox_Crew Lid STL (<code>CardBox_Crew_lid.stl</code>)</a></p>
 
 .. _box-moonrakers-cardbox_contracts:
 
@@ -479,12 +479,12 @@ CardBox_Contracts
 
 **Assembled Box (CardBox_Contracts — Body + Lid)**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Contracts_body.stl?v=959efe67,../_stl/boxes/moonrakers/CardBox_Contracts_lid.stl?v=f78ec3a0
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Contracts_body.stl?v=959efe67,../_stl/boxes/moonrakers/CardBox_Contracts_lid.stl?v=e737457e
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Contracts_body.stl?v=959efe67" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Contracts_body.stl?v=959efe67,../_stl/boxes/moonrakers/CardBox_Contracts_lid.stl?v=f78ec3a0" download="CardBox_Contracts_assembled.stl">⬇ Download Assembled CardBox_Contracts STL (<code>CardBox_Contracts_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Contracts_body.stl?v=959efe67" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Contracts_body.stl?v=959efe67,../_stl/boxes/moonrakers/CardBox_Contracts_lid.stl?v=e737457e" download="CardBox_Contracts_assembled.stl">⬇ Download Assembled CardBox_Contracts STL (<code>CardBox_Contracts_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Contracts Body**
 
@@ -497,12 +497,12 @@ CardBox_Contracts
 
 **Part: CardBox_Contracts Lid**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Contracts_lid.stl?v=f78ec3a0
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Contracts_lid.stl?v=e737457e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Contracts_lid.stl?v=f78ec3a0" download="CardBox_Contracts_lid.stl">⬇ Download CardBox_Contracts Lid STL (<code>CardBox_Contracts_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Contracts_lid.stl?v=e737457e" download="CardBox_Contracts_lid.stl">⬇ Download CardBox_Contracts Lid STL (<code>CardBox_Contracts_lid.stl</code>)</a></p>
 
 .. _box-moonrakers-cardbox_ships:
 
@@ -519,12 +519,12 @@ CardBox_Ships
 
 **Assembled Box (CardBox_Ships — Body + Lid)**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Ships_body.stl?v=e3b33a4b,../_stl/boxes/moonrakers/CardBox_Ships_lid.stl?v=e7c2c86d
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Ships_body.stl?v=e3b33a4b,../_stl/boxes/moonrakers/CardBox_Ships_lid.stl?v=9a3d4ede
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Ships_body.stl?v=e3b33a4b" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Ships_body.stl?v=e3b33a4b,../_stl/boxes/moonrakers/CardBox_Ships_lid.stl?v=e7c2c86d" download="CardBox_Ships_assembled.stl">⬇ Download Assembled CardBox_Ships STL (<code>CardBox_Ships_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Ships_body.stl?v=e3b33a4b" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Ships_body.stl?v=e3b33a4b,../_stl/boxes/moonrakers/CardBox_Ships_lid.stl?v=9a3d4ede" download="CardBox_Ships_assembled.stl">⬇ Download Assembled CardBox_Ships STL (<code>CardBox_Ships_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Ships Body**
 
@@ -537,12 +537,12 @@ CardBox_Ships
 
 **Part: CardBox_Ships Lid**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Ships_lid.stl?v=e7c2c86d
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Ships_lid.stl?v=9a3d4ede
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Ships_lid.stl?v=e7c2c86d" download="CardBox_Ships_lid.stl">⬇ Download CardBox_Ships Lid STL (<code>CardBox_Ships_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Ships_lid.stl?v=9a3d4ede" download="CardBox_Ships_lid.stl">⬇ Download CardBox_Ships Lid STL (<code>CardBox_Ships_lid.stl</code>)</a></p>
 
 .. _box-moonrakers-cardbox_objectives:
 
@@ -557,12 +557,12 @@ CardBox_Objectives
 
 **Assembled Box (CardBox_Objectives — Body + Lid)**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Objectives_body.stl?v=056adfd2,../_stl/boxes/moonrakers/CardBox_Objectives_lid.stl?v=990e328b
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Objectives_body.stl?v=056adfd2,../_stl/boxes/moonrakers/CardBox_Objectives_lid.stl?v=9853b92d
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Objectives_body.stl?v=056adfd2" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Objectives_body.stl?v=056adfd2,../_stl/boxes/moonrakers/CardBox_Objectives_lid.stl?v=990e328b" download="CardBox_Objectives_assembled.stl">⬇ Download Assembled CardBox_Objectives STL (<code>CardBox_Objectives_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Objectives_body.stl?v=056adfd2" data-stl-combine="../_stl/boxes/moonrakers/CardBox_Objectives_body.stl?v=056adfd2,../_stl/boxes/moonrakers/CardBox_Objectives_lid.stl?v=9853b92d" download="CardBox_Objectives_assembled.stl">⬇ Download Assembled CardBox_Objectives STL (<code>CardBox_Objectives_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Objectives Body**
 
@@ -575,12 +575,12 @@ CardBox_Objectives
 
 **Part: CardBox_Objectives Lid**
 
-.. stl:: ../_stl/boxes/moonrakers/CardBox_Objectives_lid.stl?v=990e328b
+.. stl:: ../_stl/boxes/moonrakers/CardBox_Objectives_lid.stl?v=9853b92d
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/CardBox_Objectives_lid.stl?v=990e328b" download="CardBox_Objectives_lid.stl">⬇ Download CardBox_Objectives Lid STL (<code>CardBox_Objectives_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/CardBox_Objectives_lid.stl?v=9853b92d" download="CardBox_Objectives_lid.stl">⬇ Download CardBox_Objectives Lid STL (<code>CardBox_Objectives_lid.stl</code>)</a></p>
 
 .. _box-moonrakers-diceandtokensbox:
 
@@ -595,12 +595,12 @@ DiceAndTokensBox
 
 **Assembled Box (DiceAndTokensBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/moonrakers/DiceAndTokensBox_body.stl?v=84a3ddb0,../_stl/boxes/moonrakers/DiceAndTokensBox_lid.stl?v=e48952ec
+.. stl:: ../_stl/boxes/moonrakers/DiceAndTokensBox_body.stl?v=84a3ddb0,../_stl/boxes/moonrakers/DiceAndTokensBox_lid.stl?v=e37a9d6b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/DiceAndTokensBox_body.stl?v=84a3ddb0" data-stl-combine="../_stl/boxes/moonrakers/DiceAndTokensBox_body.stl?v=84a3ddb0,../_stl/boxes/moonrakers/DiceAndTokensBox_lid.stl?v=e48952ec" download="DiceAndTokensBox_assembled.stl">⬇ Download Assembled DiceAndTokensBox STL (<code>DiceAndTokensBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/DiceAndTokensBox_body.stl?v=84a3ddb0" data-stl-combine="../_stl/boxes/moonrakers/DiceAndTokensBox_body.stl?v=84a3ddb0,../_stl/boxes/moonrakers/DiceAndTokensBox_lid.stl?v=e37a9d6b" download="DiceAndTokensBox_assembled.stl">⬇ Download Assembled DiceAndTokensBox STL (<code>DiceAndTokensBox_assembled.stl</code>)</a></p>
 
 **Part: DiceAndTokensBox Body**
 
@@ -613,12 +613,12 @@ DiceAndTokensBox
 
 **Part: DiceAndTokensBox Lid**
 
-.. stl:: ../_stl/boxes/moonrakers/DiceAndTokensBox_lid.stl?v=e48952ec
+.. stl:: ../_stl/boxes/moonrakers/DiceAndTokensBox_lid.stl?v=e37a9d6b
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/moonrakers/DiceAndTokensBox_lid.stl?v=e48952ec" download="DiceAndTokensBox_lid.stl">⬇ Download DiceAndTokensBox Lid STL (<code>DiceAndTokensBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/moonrakers/DiceAndTokensBox_lid.stl?v=e37a9d6b" download="DiceAndTokensBox_lid.stl">⬇ Download DiceAndTokensBox Lid STL (<code>DiceAndTokensBox_lid.stl</code>)</a></p>
 
 Spacer Trays
 ------------

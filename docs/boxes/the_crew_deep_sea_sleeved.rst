@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Deck_body.stl?v=45e7a125,../_stl/boxes/the_crew_deep_sea_sleeved/Deck_lid.stl?v=29fa46ee,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_body.stl?v=dd834aeb,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_lid.stl?v=52579a65,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_body.stl?v=d55a64ff,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_lid.stl?v=d08fc179,../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_body.stl?v=194b5f6f,../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_lid.stl?v=adade4e3,../_stl/boxes/the_crew_deep_sea_sleeved/spacer_1.stl?v=0de9791f,../_stl/boxes/the_crew_deep_sea_sleeved/spacer_2.stl?v=7dcb26be
+.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Deck_body.stl?v=45e7a125,../_stl/boxes/the_crew_deep_sea_sleeved/Deck_lid.stl?v=e1164235,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_body.stl?v=dd834aeb,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_lid.stl?v=9c5abc12,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_body.stl?v=d55a64ff,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_lid.stl?v=b8a39176,../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_body.stl?v=194b5f6f,../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_lid.stl?v=78d0b70b,../_stl/boxes/the_crew_deep_sea_sleeved/spacer_1.stl?v=0de9791f,../_stl/boxes/the_crew_deep_sea_sleeved/spacer_2.stl?v=7dcb26be
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Deck_body.stl?v=45e7a125" data-stl-combine="../_stl/boxes/the_crew_deep_sea_sleeved/Deck_body.stl?v=45e7a125,../_stl/boxes/the_crew_deep_sea_sleeved/Deck_lid.stl?v=29fa46ee,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_body.stl?v=dd834aeb,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_lid.stl?v=52579a65,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_body.stl?v=d55a64ff,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_lid.stl?v=d08fc179,../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_body.stl?v=194b5f6f,../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_lid.stl?v=adade4e3,../_stl/boxes/the_crew_deep_sea_sleeved/spacer_1.stl?v=0de9791f,../_stl/boxes/the_crew_deep_sea_sleeved/spacer_2.stl?v=7dcb26be" download="TheCrewDeepSeaSleeved_full_packing.stl">⬇ Download Full Box Packing STL (<code>TheCrewDeepSeaSleeved_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Deck_body.stl?v=45e7a125" data-stl-combine="../_stl/boxes/the_crew_deep_sea_sleeved/Deck_body.stl?v=45e7a125,../_stl/boxes/the_crew_deep_sea_sleeved/Deck_lid.stl?v=e1164235,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_body.stl?v=dd834aeb,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_lid.stl?v=9c5abc12,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_body.stl?v=d55a64ff,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_lid.stl?v=b8a39176,../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_body.stl?v=194b5f6f,../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_lid.stl?v=78d0b70b,../_stl/boxes/the_crew_deep_sea_sleeved/spacer_1.stl?v=0de9791f,../_stl/boxes/the_crew_deep_sea_sleeved/spacer_2.stl?v=7dcb26be" download="TheCrewDeepSeaSleeved_full_packing.stl">⬇ Download Full Box Packing STL (<code>TheCrewDeepSeaSleeved_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -123,12 +123,12 @@ Deck
 
 **Assembled Box (Deck — Body + Lid)**
 
-.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Deck_body.stl?v=45e7a125,../_stl/boxes/the_crew_deep_sea_sleeved/Deck_lid.stl?v=29fa46ee
+.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Deck_body.stl?v=45e7a125,../_stl/boxes/the_crew_deep_sea_sleeved/Deck_lid.stl?v=e1164235
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Deck_body.stl?v=45e7a125" data-stl-combine="../_stl/boxes/the_crew_deep_sea_sleeved/Deck_body.stl?v=45e7a125,../_stl/boxes/the_crew_deep_sea_sleeved/Deck_lid.stl?v=29fa46ee" download="Deck_assembled.stl">⬇ Download Assembled Deck STL (<code>Deck_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Deck_body.stl?v=45e7a125" data-stl-combine="../_stl/boxes/the_crew_deep_sea_sleeved/Deck_body.stl?v=45e7a125,../_stl/boxes/the_crew_deep_sea_sleeved/Deck_lid.stl?v=e1164235" download="Deck_assembled.stl">⬇ Download Assembled Deck STL (<code>Deck_assembled.stl</code>)</a></p>
 
 **Part: Deck Body**
 
@@ -141,12 +141,12 @@ Deck
 
 **Part: Deck Lid**
 
-.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Deck_lid.stl?v=29fa46ee
+.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Deck_lid.stl?v=e1164235
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Deck_lid.stl?v=29fa46ee" download="Deck_lid.stl">⬇ Download Deck Lid STL (<code>Deck_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Deck_lid.stl?v=e1164235" download="Deck_lid.stl">⬇ Download Deck Lid STL (<code>Deck_lid.stl</code>)</a></p>
 
 .. _box-the_crew_deep_sea_sleeved-tasks1:
 
@@ -161,12 +161,12 @@ Tasks1
 
 **Assembled Box (Tasks1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_body.stl?v=dd834aeb,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_lid.stl?v=52579a65
+.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_body.stl?v=dd834aeb,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_lid.stl?v=9c5abc12
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_body.stl?v=dd834aeb" data-stl-combine="../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_body.stl?v=dd834aeb,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_lid.stl?v=52579a65" download="Tasks1_assembled.stl">⬇ Download Assembled Tasks1 STL (<code>Tasks1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_body.stl?v=dd834aeb" data-stl-combine="../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_body.stl?v=dd834aeb,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_lid.stl?v=9c5abc12" download="Tasks1_assembled.stl">⬇ Download Assembled Tasks1 STL (<code>Tasks1_assembled.stl</code>)</a></p>
 
 **Part: Tasks1 Body**
 
@@ -179,12 +179,12 @@ Tasks1
 
 **Part: Tasks1 Lid**
 
-.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_lid.stl?v=52579a65
+.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_lid.stl?v=9c5abc12
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_lid.stl?v=52579a65" download="Tasks1_lid.stl">⬇ Download Tasks1 Lid STL (<code>Tasks1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Tasks1_lid.stl?v=9c5abc12" download="Tasks1_lid.stl">⬇ Download Tasks1 Lid STL (<code>Tasks1_lid.stl</code>)</a></p>
 
 .. _box-the_crew_deep_sea_sleeved-tasks2:
 
@@ -199,12 +199,12 @@ Tasks2
 
 **Assembled Box (Tasks2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_body.stl?v=d55a64ff,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_lid.stl?v=d08fc179
+.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_body.stl?v=d55a64ff,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_lid.stl?v=b8a39176
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_body.stl?v=d55a64ff" data-stl-combine="../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_body.stl?v=d55a64ff,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_lid.stl?v=d08fc179" download="Tasks2_assembled.stl">⬇ Download Assembled Tasks2 STL (<code>Tasks2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_body.stl?v=d55a64ff" data-stl-combine="../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_body.stl?v=d55a64ff,../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_lid.stl?v=b8a39176" download="Tasks2_assembled.stl">⬇ Download Assembled Tasks2 STL (<code>Tasks2_assembled.stl</code>)</a></p>
 
 **Part: Tasks2 Body**
 
@@ -217,12 +217,12 @@ Tasks2
 
 **Part: Tasks2 Lid**
 
-.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_lid.stl?v=d08fc179
+.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_lid.stl?v=b8a39176
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_lid.stl?v=d08fc179" download="Tasks2_lid.stl">⬇ Download Tasks2 Lid STL (<code>Tasks2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Tasks2_lid.stl?v=b8a39176" download="Tasks2_lid.stl">⬇ Download Tasks2 Lid STL (<code>Tasks2_lid.stl</code>)</a></p>
 
 .. _box-the_crew_deep_sea_sleeved-accessories:
 
@@ -237,12 +237,12 @@ Accessories
 
 **Assembled Box (Accessories — Body + Lid)**
 
-.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_body.stl?v=194b5f6f,../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_lid.stl?v=adade4e3
+.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_body.stl?v=194b5f6f,../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_lid.stl?v=78d0b70b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_body.stl?v=194b5f6f" data-stl-combine="../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_body.stl?v=194b5f6f,../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_lid.stl?v=adade4e3" download="Accessories_assembled.stl">⬇ Download Assembled Accessories STL (<code>Accessories_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_body.stl?v=194b5f6f" data-stl-combine="../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_body.stl?v=194b5f6f,../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_lid.stl?v=78d0b70b" download="Accessories_assembled.stl">⬇ Download Assembled Accessories STL (<code>Accessories_assembled.stl</code>)</a></p>
 
 **Part: Accessories Body**
 
@@ -255,12 +255,12 @@ Accessories
 
 **Part: Accessories Lid**
 
-.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_lid.stl?v=adade4e3
+.. stl:: ../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_lid.stl?v=78d0b70b
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_lid.stl?v=adade4e3" download="Accessories_lid.stl">⬇ Download Accessories Lid STL (<code>Accessories_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/the_crew_deep_sea_sleeved/Accessories_lid.stl?v=78d0b70b" download="Accessories_lid.stl">⬇ Download Accessories Lid STL (<code>Accessories_lid.stl</code>)</a></p>
 
 Spacer Trays
 ------------

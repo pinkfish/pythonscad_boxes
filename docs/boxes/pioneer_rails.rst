@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/pioneer_rails/PencilBox_body.stl?v=12a9d019,../_stl/boxes/pioneer_rails/PencilBox_lid.stl?v=4eb10d04,../_stl/boxes/pioneer_rails/CardBox_GoalCards_body.stl?v=2a9bda89,../_stl/boxes/pioneer_rails/CardBox_GoalCards_lid.stl?v=48d04e4b,../_stl/boxes/pioneer_rails/CardBox_PlayingCards_body.stl?v=4a036638,../_stl/boxes/pioneer_rails/CardBox_PlayingCards_lid.stl?v=0b667810,../_stl/boxes/pioneer_rails/CardBox_ForestCards_body.stl?v=f4f040a8,../_stl/boxes/pioneer_rails/CardBox_ForestCards_lid.stl?v=2d3efb2d,../_stl/boxes/pioneer_rails/CardBox_CompanyCards_body.stl?v=692930aa,../_stl/boxes/pioneer_rails/CardBox_CompanyCards_lid.stl?v=2fa1b856,../_stl/boxes/pioneer_rails/spacer_1.stl?v=e6bedff4
+.. stl:: ../_stl/boxes/pioneer_rails/PencilBox_body.stl?v=12a9d019,../_stl/boxes/pioneer_rails/PencilBox_lid.stl?v=3caa2551,../_stl/boxes/pioneer_rails/CardBox_GoalCards_body.stl?v=2a9bda89,../_stl/boxes/pioneer_rails/CardBox_GoalCards_lid.stl?v=48d04e4b,../_stl/boxes/pioneer_rails/CardBox_PlayingCards_body.stl?v=4a036638,../_stl/boxes/pioneer_rails/CardBox_PlayingCards_lid.stl?v=0b667810,../_stl/boxes/pioneer_rails/CardBox_ForestCards_body.stl?v=f4f040a8,../_stl/boxes/pioneer_rails/CardBox_ForestCards_lid.stl?v=2d3efb2d,../_stl/boxes/pioneer_rails/CardBox_CompanyCards_body.stl?v=692930aa,../_stl/boxes/pioneer_rails/CardBox_CompanyCards_lid.stl?v=2fa1b856,../_stl/boxes/pioneer_rails/spacer_1.stl?v=e6bedff4
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/pioneer_rails/PencilBox_body.stl?v=12a9d019" data-stl-combine="../_stl/boxes/pioneer_rails/PencilBox_body.stl?v=12a9d019,../_stl/boxes/pioneer_rails/PencilBox_lid.stl?v=4eb10d04,../_stl/boxes/pioneer_rails/CardBox_GoalCards_body.stl?v=2a9bda89,../_stl/boxes/pioneer_rails/CardBox_GoalCards_lid.stl?v=48d04e4b,../_stl/boxes/pioneer_rails/CardBox_PlayingCards_body.stl?v=4a036638,../_stl/boxes/pioneer_rails/CardBox_PlayingCards_lid.stl?v=0b667810,../_stl/boxes/pioneer_rails/CardBox_ForestCards_body.stl?v=f4f040a8,../_stl/boxes/pioneer_rails/CardBox_ForestCards_lid.stl?v=2d3efb2d,../_stl/boxes/pioneer_rails/CardBox_CompanyCards_body.stl?v=692930aa,../_stl/boxes/pioneer_rails/CardBox_CompanyCards_lid.stl?v=2fa1b856,../_stl/boxes/pioneer_rails/spacer_1.stl?v=e6bedff4" download="PioneerRails_full_packing.stl">⬇ Download Full Box Packing STL (<code>PioneerRails_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/pioneer_rails/PencilBox_body.stl?v=12a9d019" data-stl-combine="../_stl/boxes/pioneer_rails/PencilBox_body.stl?v=12a9d019,../_stl/boxes/pioneer_rails/PencilBox_lid.stl?v=3caa2551,../_stl/boxes/pioneer_rails/CardBox_GoalCards_body.stl?v=2a9bda89,../_stl/boxes/pioneer_rails/CardBox_GoalCards_lid.stl?v=48d04e4b,../_stl/boxes/pioneer_rails/CardBox_PlayingCards_body.stl?v=4a036638,../_stl/boxes/pioneer_rails/CardBox_PlayingCards_lid.stl?v=0b667810,../_stl/boxes/pioneer_rails/CardBox_ForestCards_body.stl?v=f4f040a8,../_stl/boxes/pioneer_rails/CardBox_ForestCards_lid.stl?v=2d3efb2d,../_stl/boxes/pioneer_rails/CardBox_CompanyCards_body.stl?v=692930aa,../_stl/boxes/pioneer_rails/CardBox_CompanyCards_lid.stl?v=2fa1b856,../_stl/boxes/pioneer_rails/spacer_1.stl?v=e6bedff4" download="PioneerRails_full_packing.stl">⬇ Download Full Box Packing STL (<code>PioneerRails_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -138,12 +138,12 @@ PencilBox
 
 **Assembled Box (PencilBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/pioneer_rails/PencilBox_body.stl?v=12a9d019,../_stl/boxes/pioneer_rails/PencilBox_lid.stl?v=4eb10d04
+.. stl:: ../_stl/boxes/pioneer_rails/PencilBox_body.stl?v=12a9d019,../_stl/boxes/pioneer_rails/PencilBox_lid.stl?v=3caa2551
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/pioneer_rails/PencilBox_body.stl?v=12a9d019" data-stl-combine="../_stl/boxes/pioneer_rails/PencilBox_body.stl?v=12a9d019,../_stl/boxes/pioneer_rails/PencilBox_lid.stl?v=4eb10d04" download="PencilBox_assembled.stl">⬇ Download Assembled PencilBox STL (<code>PencilBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/pioneer_rails/PencilBox_body.stl?v=12a9d019" data-stl-combine="../_stl/boxes/pioneer_rails/PencilBox_body.stl?v=12a9d019,../_stl/boxes/pioneer_rails/PencilBox_lid.stl?v=3caa2551" download="PencilBox_assembled.stl">⬇ Download Assembled PencilBox STL (<code>PencilBox_assembled.stl</code>)</a></p>
 
 **Part: PencilBox Body**
 
@@ -156,12 +156,12 @@ PencilBox
 
 **Part: PencilBox Lid**
 
-.. stl:: ../_stl/boxes/pioneer_rails/PencilBox_lid.stl?v=4eb10d04
+.. stl:: ../_stl/boxes/pioneer_rails/PencilBox_lid.stl?v=3caa2551
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/pioneer_rails/PencilBox_lid.stl?v=4eb10d04" download="PencilBox_lid.stl">⬇ Download PencilBox Lid STL (<code>PencilBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/pioneer_rails/PencilBox_lid.stl?v=3caa2551" download="PencilBox_lid.stl">⬇ Download PencilBox Lid STL (<code>PencilBox_lid.stl</code>)</a></p>
 
 .. _box-pioneer_rails-cardbox_goalcards:
 

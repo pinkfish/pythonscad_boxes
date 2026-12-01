@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_body.stl?v=f4024156,../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_lid.stl?v=400bd55b,../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_body.stl?v=30acbde2,../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_lid.stl?v=b30e437a,../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_body.stl?v=6f2b4943,../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_lid.stl?v=517459df,../_stl/boxes/maglev_metro_vol2/MiddleBoxSpacer_body.stl?v=bdc9b571,../_stl/boxes/maglev_metro_vol2/SummonBox_body.stl?v=877846b3,../_stl/boxes/maglev_metro_vol2/SummonBox_lid.stl?v=ec52671a,../_stl/boxes/maglev_metro_vol2/PlayerBoxSpacer_body.stl?v=e4924612,../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_body.stl?v=7c98351e,../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_lid.stl?v=72cafa2d,../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_body.stl?v=d6caa3f9,../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_lid.stl?v=0b399110,../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_body.stl?v=ba981603,../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_lid.stl?v=6b83abe5,../_stl/boxes/maglev_metro_vol2/NanobotBox_1_body.stl?v=113669ab,../_stl/boxes/maglev_metro_vol2/NanobotBox_1_lid.stl?v=8b9e3bd1,../_stl/boxes/maglev_metro_vol2/NanobotBox_2_body.stl?v=778f1aa2,../_stl/boxes/maglev_metro_vol2/NanobotBox_2_lid.stl?v=eba15e13,../_stl/boxes/maglev_metro_vol2/NanobotBox_3_body.stl?v=6f3db020,../_stl/boxes/maglev_metro_vol2/NanobotBox_3_lid.stl?v=077c859e,../_stl/boxes/maglev_metro_vol2/OutbackGhostTilesBox_body.stl?v=9689ad03,../_stl/boxes/maglev_metro_vol2/MetroTokenBox_body.stl?v=404e089d,../_stl/boxes/maglev_metro_vol2/MetroTokenBox_lid.stl?v=3aab1138,../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_body.stl?v=6c404d71,../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_lid.stl?v=096a7923,../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_body.stl?v=eca70075,../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_lid.stl?v=b404ed8f,../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_body.stl?v=884eb7f5,../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_lid.stl?v=a8840f16,../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_body.stl?v=da5e14ac,../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_lid.stl?v=4b3acbc1,../_stl/boxes/maglev_metro_vol2/spacer_1.stl?v=ec035117,../_stl/boxes/maglev_metro_vol2/spacer_2.stl?v=6fd49b98
+.. stl:: ../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_body.stl?v=f4024156,../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_lid.stl?v=7bc2deb0,../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_body.stl?v=30acbde2,../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_lid.stl?v=49e06643,../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_body.stl?v=6f2b4943,../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_lid.stl?v=5d8cc72a,../_stl/boxes/maglev_metro_vol2/MiddleBoxSpacer_body.stl?v=bdc9b571,../_stl/boxes/maglev_metro_vol2/SummonBox_body.stl?v=877846b3,../_stl/boxes/maglev_metro_vol2/SummonBox_lid.stl?v=76622479,../_stl/boxes/maglev_metro_vol2/PlayerBoxSpacer_body.stl?v=e4924612,../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_body.stl?v=7c98351e,../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_lid.stl?v=d47fab83,../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_body.stl?v=d6caa3f9,../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_lid.stl?v=4f40c65b,../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_body.stl?v=ba981603,../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_lid.stl?v=c963b749,../_stl/boxes/maglev_metro_vol2/NanobotBox_1_body.stl?v=113669ab,../_stl/boxes/maglev_metro_vol2/NanobotBox_1_lid.stl?v=7f93fc63,../_stl/boxes/maglev_metro_vol2/NanobotBox_2_body.stl?v=778f1aa2,../_stl/boxes/maglev_metro_vol2/NanobotBox_2_lid.stl?v=707f838b,../_stl/boxes/maglev_metro_vol2/NanobotBox_3_body.stl?v=6f3db020,../_stl/boxes/maglev_metro_vol2/NanobotBox_3_lid.stl?v=ac5b1dd2,../_stl/boxes/maglev_metro_vol2/OutbackGhostTilesBox_body.stl?v=9689ad03,../_stl/boxes/maglev_metro_vol2/MetroTokenBox_body.stl?v=404e089d,../_stl/boxes/maglev_metro_vol2/MetroTokenBox_lid.stl?v=480380f7,../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_body.stl?v=6c404d71,../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_lid.stl?v=39c19f01,../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_body.stl?v=eca70075,../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_lid.stl?v=fa2a3f2b,../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_body.stl?v=884eb7f5,../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_lid.stl?v=cfd07bf1,../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_body.stl?v=da5e14ac,../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_lid.stl?v=06249401,../_stl/boxes/maglev_metro_vol2/spacer_1.stl?v=ec035117,../_stl/boxes/maglev_metro_vol2/spacer_2.stl?v=6fd49b98
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_body.stl?v=f4024156" data-stl-combine="../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_body.stl?v=f4024156,../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_lid.stl?v=400bd55b,../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_body.stl?v=30acbde2,../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_lid.stl?v=b30e437a,../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_body.stl?v=6f2b4943,../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_lid.stl?v=517459df,../_stl/boxes/maglev_metro_vol2/MiddleBoxSpacer_body.stl?v=bdc9b571,../_stl/boxes/maglev_metro_vol2/SummonBox_body.stl?v=877846b3,../_stl/boxes/maglev_metro_vol2/SummonBox_lid.stl?v=ec52671a,../_stl/boxes/maglev_metro_vol2/PlayerBoxSpacer_body.stl?v=e4924612,../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_body.stl?v=7c98351e,../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_lid.stl?v=72cafa2d,../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_body.stl?v=d6caa3f9,../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_lid.stl?v=0b399110,../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_body.stl?v=ba981603,../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_lid.stl?v=6b83abe5,../_stl/boxes/maglev_metro_vol2/NanobotBox_1_body.stl?v=113669ab,../_stl/boxes/maglev_metro_vol2/NanobotBox_1_lid.stl?v=8b9e3bd1,../_stl/boxes/maglev_metro_vol2/NanobotBox_2_body.stl?v=778f1aa2,../_stl/boxes/maglev_metro_vol2/NanobotBox_2_lid.stl?v=eba15e13,../_stl/boxes/maglev_metro_vol2/NanobotBox_3_body.stl?v=6f3db020,../_stl/boxes/maglev_metro_vol2/NanobotBox_3_lid.stl?v=077c859e,../_stl/boxes/maglev_metro_vol2/OutbackGhostTilesBox_body.stl?v=9689ad03,../_stl/boxes/maglev_metro_vol2/MetroTokenBox_body.stl?v=404e089d,../_stl/boxes/maglev_metro_vol2/MetroTokenBox_lid.stl?v=3aab1138,../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_body.stl?v=6c404d71,../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_lid.stl?v=096a7923,../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_body.stl?v=eca70075,../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_lid.stl?v=b404ed8f,../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_body.stl?v=884eb7f5,../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_lid.stl?v=a8840f16,../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_body.stl?v=da5e14ac,../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_lid.stl?v=4b3acbc1,../_stl/boxes/maglev_metro_vol2/spacer_1.stl?v=ec035117,../_stl/boxes/maglev_metro_vol2/spacer_2.stl?v=6fd49b98" download="MaglevMetroVol2_full_packing.stl">⬇ Download Full Box Packing STL (<code>MaglevMetroVol2_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_body.stl?v=f4024156" data-stl-combine="../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_body.stl?v=f4024156,../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_lid.stl?v=7bc2deb0,../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_body.stl?v=30acbde2,../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_lid.stl?v=49e06643,../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_body.stl?v=6f2b4943,../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_lid.stl?v=5d8cc72a,../_stl/boxes/maglev_metro_vol2/MiddleBoxSpacer_body.stl?v=bdc9b571,../_stl/boxes/maglev_metro_vol2/SummonBox_body.stl?v=877846b3,../_stl/boxes/maglev_metro_vol2/SummonBox_lid.stl?v=76622479,../_stl/boxes/maglev_metro_vol2/PlayerBoxSpacer_body.stl?v=e4924612,../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_body.stl?v=7c98351e,../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_lid.stl?v=d47fab83,../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_body.stl?v=d6caa3f9,../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_lid.stl?v=4f40c65b,../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_body.stl?v=ba981603,../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_lid.stl?v=c963b749,../_stl/boxes/maglev_metro_vol2/NanobotBox_1_body.stl?v=113669ab,../_stl/boxes/maglev_metro_vol2/NanobotBox_1_lid.stl?v=7f93fc63,../_stl/boxes/maglev_metro_vol2/NanobotBox_2_body.stl?v=778f1aa2,../_stl/boxes/maglev_metro_vol2/NanobotBox_2_lid.stl?v=707f838b,../_stl/boxes/maglev_metro_vol2/NanobotBox_3_body.stl?v=6f3db020,../_stl/boxes/maglev_metro_vol2/NanobotBox_3_lid.stl?v=ac5b1dd2,../_stl/boxes/maglev_metro_vol2/OutbackGhostTilesBox_body.stl?v=9689ad03,../_stl/boxes/maglev_metro_vol2/MetroTokenBox_body.stl?v=404e089d,../_stl/boxes/maglev_metro_vol2/MetroTokenBox_lid.stl?v=480380f7,../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_body.stl?v=6c404d71,../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_lid.stl?v=39c19f01,../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_body.stl?v=eca70075,../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_lid.stl?v=fa2a3f2b,../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_body.stl?v=884eb7f5,../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_lid.stl?v=cfd07bf1,../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_body.stl?v=da5e14ac,../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_lid.stl?v=06249401,../_stl/boxes/maglev_metro_vol2/spacer_1.stl?v=ec035117,../_stl/boxes/maglev_metro_vol2/spacer_2.stl?v=6fd49b98" download="MaglevMetroVol2_full_packing.stl">⬇ Download Full Box Packing STL (<code>MaglevMetroVol2_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -248,12 +248,12 @@ ExtraTilesBox
 
 **Assembled Box (ExtraTilesBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_body.stl?v=f4024156,../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_lid.stl?v=400bd55b
+.. stl:: ../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_body.stl?v=f4024156,../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_lid.stl?v=7bc2deb0
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_body.stl?v=f4024156" data-stl-combine="../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_body.stl?v=f4024156,../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_lid.stl?v=400bd55b" download="ExtraTilesBox_assembled.stl">⬇ Download Assembled ExtraTilesBox STL (<code>ExtraTilesBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_body.stl?v=f4024156" data-stl-combine="../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_body.stl?v=f4024156,../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_lid.stl?v=7bc2deb0" download="ExtraTilesBox_assembled.stl">⬇ Download Assembled ExtraTilesBox STL (<code>ExtraTilesBox_assembled.stl</code>)</a></p>
 
 **Part: ExtraTilesBox Body**
 
@@ -266,12 +266,12 @@ ExtraTilesBox
 
 **Part: ExtraTilesBox Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_lid.stl?v=400bd55b
+.. stl:: ../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_lid.stl?v=7bc2deb0
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_lid.stl?v=400bd55b" download="ExtraTilesBox_lid.stl">⬇ Download ExtraTilesBox Lid STL (<code>ExtraTilesBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/ExtraTilesBox_lid.stl?v=7bc2deb0" download="ExtraTilesBox_lid.stl">⬇ Download ExtraTilesBox Lid STL (<code>ExtraTilesBox_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-upgradetilebox:
 
@@ -286,12 +286,12 @@ UpgradeTileBox
 
 **Assembled Box (UpgradeTileBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_body.stl?v=30acbde2,../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_lid.stl?v=b30e437a
+.. stl:: ../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_body.stl?v=30acbde2,../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_lid.stl?v=49e06643
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_body.stl?v=30acbde2" data-stl-combine="../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_body.stl?v=30acbde2,../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_lid.stl?v=b30e437a" download="UpgradeTileBox_assembled.stl">⬇ Download Assembled UpgradeTileBox STL (<code>UpgradeTileBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_body.stl?v=30acbde2" data-stl-combine="../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_body.stl?v=30acbde2,../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_lid.stl?v=49e06643" download="UpgradeTileBox_assembled.stl">⬇ Download Assembled UpgradeTileBox STL (<code>UpgradeTileBox_assembled.stl</code>)</a></p>
 
 **Part: UpgradeTileBox Body**
 
@@ -304,12 +304,12 @@ UpgradeTileBox
 
 **Part: UpgradeTileBox Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_lid.stl?v=b30e437a
+.. stl:: ../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_lid.stl?v=49e06643
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_lid.stl?v=b30e437a" download="UpgradeTileBox_lid.stl">⬇ Download UpgradeTileBox Lid STL (<code>UpgradeTileBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/UpgradeTileBox_lid.stl?v=49e06643" download="UpgradeTileBox_lid.stl">⬇ Download UpgradeTileBox Lid STL (<code>UpgradeTileBox_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-expansioncardsbox:
 
@@ -324,12 +324,12 @@ ExpansionCardsBox
 
 **Assembled Box (ExpansionCardsBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_body.stl?v=6f2b4943,../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_lid.stl?v=517459df
+.. stl:: ../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_body.stl?v=6f2b4943,../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_lid.stl?v=5d8cc72a
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_body.stl?v=6f2b4943" data-stl-combine="../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_body.stl?v=6f2b4943,../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_lid.stl?v=517459df" download="ExpansionCardsBox_assembled.stl">⬇ Download Assembled ExpansionCardsBox STL (<code>ExpansionCardsBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_body.stl?v=6f2b4943" data-stl-combine="../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_body.stl?v=6f2b4943,../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_lid.stl?v=5d8cc72a" download="ExpansionCardsBox_assembled.stl">⬇ Download Assembled ExpansionCardsBox STL (<code>ExpansionCardsBox_assembled.stl</code>)</a></p>
 
 **Part: ExpansionCardsBox Body**
 
@@ -342,12 +342,12 @@ ExpansionCardsBox
 
 **Part: ExpansionCardsBox Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_lid.stl?v=517459df
+.. stl:: ../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_lid.stl?v=5d8cc72a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_lid.stl?v=517459df" download="ExpansionCardsBox_lid.stl">⬇ Download ExpansionCardsBox Lid STL (<code>ExpansionCardsBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/ExpansionCardsBox_lid.stl?v=5d8cc72a" download="ExpansionCardsBox_lid.stl">⬇ Download ExpansionCardsBox Lid STL (<code>ExpansionCardsBox_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-middleboxspacer:
 
@@ -380,12 +380,12 @@ SummonBox
 
 **Assembled Box (SummonBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/SummonBox_body.stl?v=877846b3,../_stl/boxes/maglev_metro_vol2/SummonBox_lid.stl?v=ec52671a
+.. stl:: ../_stl/boxes/maglev_metro_vol2/SummonBox_body.stl?v=877846b3,../_stl/boxes/maglev_metro_vol2/SummonBox_lid.stl?v=76622479
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/SummonBox_body.stl?v=877846b3" data-stl-combine="../_stl/boxes/maglev_metro_vol2/SummonBox_body.stl?v=877846b3,../_stl/boxes/maglev_metro_vol2/SummonBox_lid.stl?v=ec52671a" download="SummonBox_assembled.stl">⬇ Download Assembled SummonBox STL (<code>SummonBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/SummonBox_body.stl?v=877846b3" data-stl-combine="../_stl/boxes/maglev_metro_vol2/SummonBox_body.stl?v=877846b3,../_stl/boxes/maglev_metro_vol2/SummonBox_lid.stl?v=76622479" download="SummonBox_assembled.stl">⬇ Download Assembled SummonBox STL (<code>SummonBox_assembled.stl</code>)</a></p>
 
 **Part: SummonBox Body**
 
@@ -398,12 +398,12 @@ SummonBox
 
 **Part: SummonBox Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/SummonBox_lid.stl?v=ec52671a
+.. stl:: ../_stl/boxes/maglev_metro_vol2/SummonBox_lid.stl?v=76622479
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/SummonBox_lid.stl?v=ec52671a" download="SummonBox_lid.stl">⬇ Download SummonBox Lid STL (<code>SummonBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/SummonBox_lid.stl?v=76622479" download="SummonBox_lid.stl">⬇ Download SummonBox Lid STL (<code>SummonBox_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-playerboxspacer:
 
@@ -436,12 +436,12 @@ RobotBox_Silver
 
 **Assembled Box (RobotBox_Silver — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_body.stl?v=7c98351e,../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_lid.stl?v=72cafa2d
+.. stl:: ../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_body.stl?v=7c98351e,../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_lid.stl?v=d47fab83
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_body.stl?v=7c98351e" data-stl-combine="../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_body.stl?v=7c98351e,../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_lid.stl?v=72cafa2d" download="RobotBox_Silver_assembled.stl">⬇ Download Assembled RobotBox_Silver STL (<code>RobotBox_Silver_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_body.stl?v=7c98351e" data-stl-combine="../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_body.stl?v=7c98351e,../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_lid.stl?v=d47fab83" download="RobotBox_Silver_assembled.stl">⬇ Download Assembled RobotBox_Silver STL (<code>RobotBox_Silver_assembled.stl</code>)</a></p>
 
 **Part: RobotBox_Silver Body**
 
@@ -454,12 +454,12 @@ RobotBox_Silver
 
 **Part: RobotBox_Silver Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_lid.stl?v=72cafa2d
+.. stl:: ../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_lid.stl?v=d47fab83
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_lid.stl?v=72cafa2d" download="RobotBox_Silver_lid.stl">⬇ Download RobotBox_Silver Lid STL (<code>RobotBox_Silver_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/RobotBox_Silver_lid.stl?v=d47fab83" download="RobotBox_Silver_lid.stl">⬇ Download RobotBox_Silver Lid STL (<code>RobotBox_Silver_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-robotbox_gold:
 
@@ -474,12 +474,12 @@ RobotBox_Gold
 
 **Assembled Box (RobotBox_Gold — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_body.stl?v=d6caa3f9,../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_lid.stl?v=0b399110
+.. stl:: ../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_body.stl?v=d6caa3f9,../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_lid.stl?v=4f40c65b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_body.stl?v=d6caa3f9" data-stl-combine="../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_body.stl?v=d6caa3f9,../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_lid.stl?v=0b399110" download="RobotBox_Gold_assembled.stl">⬇ Download Assembled RobotBox_Gold STL (<code>RobotBox_Gold_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_body.stl?v=d6caa3f9" data-stl-combine="../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_body.stl?v=d6caa3f9,../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_lid.stl?v=4f40c65b" download="RobotBox_Gold_assembled.stl">⬇ Download Assembled RobotBox_Gold STL (<code>RobotBox_Gold_assembled.stl</code>)</a></p>
 
 **Part: RobotBox_Gold Body**
 
@@ -492,12 +492,12 @@ RobotBox_Gold
 
 **Part: RobotBox_Gold Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_lid.stl?v=0b399110
+.. stl:: ../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_lid.stl?v=4f40c65b
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_lid.stl?v=0b399110" download="RobotBox_Gold_lid.stl">⬇ Download RobotBox_Gold Lid STL (<code>RobotBox_Gold_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/RobotBox_Gold_lid.stl?v=4f40c65b" download="RobotBox_Gold_lid.stl">⬇ Download RobotBox_Gold Lid STL (<code>RobotBox_Gold_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-robotbox_orange:
 
@@ -512,12 +512,12 @@ RobotBox_Orange
 
 **Assembled Box (RobotBox_Orange — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_body.stl?v=ba981603,../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_lid.stl?v=6b83abe5
+.. stl:: ../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_body.stl?v=ba981603,../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_lid.stl?v=c963b749
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_body.stl?v=ba981603" data-stl-combine="../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_body.stl?v=ba981603,../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_lid.stl?v=6b83abe5" download="RobotBox_Orange_assembled.stl">⬇ Download Assembled RobotBox_Orange STL (<code>RobotBox_Orange_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_body.stl?v=ba981603" data-stl-combine="../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_body.stl?v=ba981603,../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_lid.stl?v=c963b749" download="RobotBox_Orange_assembled.stl">⬇ Download Assembled RobotBox_Orange STL (<code>RobotBox_Orange_assembled.stl</code>)</a></p>
 
 **Part: RobotBox_Orange Body**
 
@@ -530,12 +530,12 @@ RobotBox_Orange
 
 **Part: RobotBox_Orange Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_lid.stl?v=6b83abe5
+.. stl:: ../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_lid.stl?v=c963b749
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_lid.stl?v=6b83abe5" download="RobotBox_Orange_lid.stl">⬇ Download RobotBox_Orange Lid STL (<code>RobotBox_Orange_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/RobotBox_Orange_lid.stl?v=c963b749" download="RobotBox_Orange_lid.stl">⬇ Download RobotBox_Orange Lid STL (<code>RobotBox_Orange_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-nanobotbox_1:
 
@@ -550,12 +550,12 @@ NanobotBox_1
 
 **Assembled Box (NanobotBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/NanobotBox_1_body.stl?v=113669ab,../_stl/boxes/maglev_metro_vol2/NanobotBox_1_lid.stl?v=8b9e3bd1
+.. stl:: ../_stl/boxes/maglev_metro_vol2/NanobotBox_1_body.stl?v=113669ab,../_stl/boxes/maglev_metro_vol2/NanobotBox_1_lid.stl?v=7f93fc63
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/NanobotBox_1_body.stl?v=113669ab" data-stl-combine="../_stl/boxes/maglev_metro_vol2/NanobotBox_1_body.stl?v=113669ab,../_stl/boxes/maglev_metro_vol2/NanobotBox_1_lid.stl?v=8b9e3bd1" download="NanobotBox_1_assembled.stl">⬇ Download Assembled NanobotBox_1 STL (<code>NanobotBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/NanobotBox_1_body.stl?v=113669ab" data-stl-combine="../_stl/boxes/maglev_metro_vol2/NanobotBox_1_body.stl?v=113669ab,../_stl/boxes/maglev_metro_vol2/NanobotBox_1_lid.stl?v=7f93fc63" download="NanobotBox_1_assembled.stl">⬇ Download Assembled NanobotBox_1 STL (<code>NanobotBox_1_assembled.stl</code>)</a></p>
 
 **Part: NanobotBox_1 Body**
 
@@ -568,12 +568,12 @@ NanobotBox_1
 
 **Part: NanobotBox_1 Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/NanobotBox_1_lid.stl?v=8b9e3bd1
+.. stl:: ../_stl/boxes/maglev_metro_vol2/NanobotBox_1_lid.stl?v=7f93fc63
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/NanobotBox_1_lid.stl?v=8b9e3bd1" download="NanobotBox_1_lid.stl">⬇ Download NanobotBox_1 Lid STL (<code>NanobotBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/NanobotBox_1_lid.stl?v=7f93fc63" download="NanobotBox_1_lid.stl">⬇ Download NanobotBox_1 Lid STL (<code>NanobotBox_1_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-nanobotbox_2:
 
@@ -588,12 +588,12 @@ NanobotBox_2
 
 **Assembled Box (NanobotBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/NanobotBox_2_body.stl?v=778f1aa2,../_stl/boxes/maglev_metro_vol2/NanobotBox_2_lid.stl?v=eba15e13
+.. stl:: ../_stl/boxes/maglev_metro_vol2/NanobotBox_2_body.stl?v=778f1aa2,../_stl/boxes/maglev_metro_vol2/NanobotBox_2_lid.stl?v=707f838b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/NanobotBox_2_body.stl?v=778f1aa2" data-stl-combine="../_stl/boxes/maglev_metro_vol2/NanobotBox_2_body.stl?v=778f1aa2,../_stl/boxes/maglev_metro_vol2/NanobotBox_2_lid.stl?v=eba15e13" download="NanobotBox_2_assembled.stl">⬇ Download Assembled NanobotBox_2 STL (<code>NanobotBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/NanobotBox_2_body.stl?v=778f1aa2" data-stl-combine="../_stl/boxes/maglev_metro_vol2/NanobotBox_2_body.stl?v=778f1aa2,../_stl/boxes/maglev_metro_vol2/NanobotBox_2_lid.stl?v=707f838b" download="NanobotBox_2_assembled.stl">⬇ Download Assembled NanobotBox_2 STL (<code>NanobotBox_2_assembled.stl</code>)</a></p>
 
 **Part: NanobotBox_2 Body**
 
@@ -606,12 +606,12 @@ NanobotBox_2
 
 **Part: NanobotBox_2 Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/NanobotBox_2_lid.stl?v=eba15e13
+.. stl:: ../_stl/boxes/maglev_metro_vol2/NanobotBox_2_lid.stl?v=707f838b
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/NanobotBox_2_lid.stl?v=eba15e13" download="NanobotBox_2_lid.stl">⬇ Download NanobotBox_2 Lid STL (<code>NanobotBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/NanobotBox_2_lid.stl?v=707f838b" download="NanobotBox_2_lid.stl">⬇ Download NanobotBox_2 Lid STL (<code>NanobotBox_2_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-nanobotbox_3:
 
@@ -626,12 +626,12 @@ NanobotBox_3
 
 **Assembled Box (NanobotBox_3 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/NanobotBox_3_body.stl?v=6f3db020,../_stl/boxes/maglev_metro_vol2/NanobotBox_3_lid.stl?v=077c859e
+.. stl:: ../_stl/boxes/maglev_metro_vol2/NanobotBox_3_body.stl?v=6f3db020,../_stl/boxes/maglev_metro_vol2/NanobotBox_3_lid.stl?v=ac5b1dd2
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/NanobotBox_3_body.stl?v=6f3db020" data-stl-combine="../_stl/boxes/maglev_metro_vol2/NanobotBox_3_body.stl?v=6f3db020,../_stl/boxes/maglev_metro_vol2/NanobotBox_3_lid.stl?v=077c859e" download="NanobotBox_3_assembled.stl">⬇ Download Assembled NanobotBox_3 STL (<code>NanobotBox_3_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/NanobotBox_3_body.stl?v=6f3db020" data-stl-combine="../_stl/boxes/maglev_metro_vol2/NanobotBox_3_body.stl?v=6f3db020,../_stl/boxes/maglev_metro_vol2/NanobotBox_3_lid.stl?v=ac5b1dd2" download="NanobotBox_3_assembled.stl">⬇ Download Assembled NanobotBox_3 STL (<code>NanobotBox_3_assembled.stl</code>)</a></p>
 
 **Part: NanobotBox_3 Body**
 
@@ -644,12 +644,12 @@ NanobotBox_3
 
 **Part: NanobotBox_3 Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/NanobotBox_3_lid.stl?v=077c859e
+.. stl:: ../_stl/boxes/maglev_metro_vol2/NanobotBox_3_lid.stl?v=ac5b1dd2
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/NanobotBox_3_lid.stl?v=077c859e" download="NanobotBox_3_lid.stl">⬇ Download NanobotBox_3 Lid STL (<code>NanobotBox_3_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/NanobotBox_3_lid.stl?v=ac5b1dd2" download="NanobotBox_3_lid.stl">⬇ Download NanobotBox_3 Lid STL (<code>NanobotBox_3_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-outbackghosttilesbox:
 
@@ -684,12 +684,12 @@ MetroTokenBox
 
 **Assembled Box (MetroTokenBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/MetroTokenBox_body.stl?v=404e089d,../_stl/boxes/maglev_metro_vol2/MetroTokenBox_lid.stl?v=3aab1138
+.. stl:: ../_stl/boxes/maglev_metro_vol2/MetroTokenBox_body.stl?v=404e089d,../_stl/boxes/maglev_metro_vol2/MetroTokenBox_lid.stl?v=480380f7
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/MetroTokenBox_body.stl?v=404e089d" data-stl-combine="../_stl/boxes/maglev_metro_vol2/MetroTokenBox_body.stl?v=404e089d,../_stl/boxes/maglev_metro_vol2/MetroTokenBox_lid.stl?v=3aab1138" download="MetroTokenBox_assembled.stl">⬇ Download Assembled MetroTokenBox STL (<code>MetroTokenBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/MetroTokenBox_body.stl?v=404e089d" data-stl-combine="../_stl/boxes/maglev_metro_vol2/MetroTokenBox_body.stl?v=404e089d,../_stl/boxes/maglev_metro_vol2/MetroTokenBox_lid.stl?v=480380f7" download="MetroTokenBox_assembled.stl">⬇ Download Assembled MetroTokenBox STL (<code>MetroTokenBox_assembled.stl</code>)</a></p>
 
 **Part: MetroTokenBox Body**
 
@@ -702,12 +702,12 @@ MetroTokenBox
 
 **Part: MetroTokenBox Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/MetroTokenBox_lid.stl?v=3aab1138
+.. stl:: ../_stl/boxes/maglev_metro_vol2/MetroTokenBox_lid.stl?v=480380f7
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/MetroTokenBox_lid.stl?v=3aab1138" download="MetroTokenBox_lid.stl">⬇ Download MetroTokenBox Lid STL (<code>MetroTokenBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/MetroTokenBox_lid.stl?v=480380f7" download="MetroTokenBox_lid.stl">⬇ Download MetroTokenBox Lid STL (<code>MetroTokenBox_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-commuterbox_pink:
 
@@ -722,12 +722,12 @@ CommuterBox_Pink
 
 **Assembled Box (CommuterBox_Pink — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_body.stl?v=6c404d71,../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_lid.stl?v=096a7923
+.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_body.stl?v=6c404d71,../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_lid.stl?v=39c19f01
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_body.stl?v=6c404d71" data-stl-combine="../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_body.stl?v=6c404d71,../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_lid.stl?v=096a7923" download="CommuterBox_Pink_assembled.stl">⬇ Download Assembled CommuterBox_Pink STL (<code>CommuterBox_Pink_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_body.stl?v=6c404d71" data-stl-combine="../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_body.stl?v=6c404d71,../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_lid.stl?v=39c19f01" download="CommuterBox_Pink_assembled.stl">⬇ Download Assembled CommuterBox_Pink STL (<code>CommuterBox_Pink_assembled.stl</code>)</a></p>
 
 **Part: CommuterBox_Pink Body**
 
@@ -740,12 +740,12 @@ CommuterBox_Pink
 
 **Part: CommuterBox_Pink Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_lid.stl?v=096a7923
+.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_lid.stl?v=39c19f01
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_lid.stl?v=096a7923" download="CommuterBox_Pink_lid.stl">⬇ Download CommuterBox_Pink Lid STL (<code>CommuterBox_Pink_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Pink_lid.stl?v=39c19f01" download="CommuterBox_Pink_lid.stl">⬇ Download CommuterBox_Pink Lid STL (<code>CommuterBox_Pink_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-commuterbox_aqua:
 
@@ -760,12 +760,12 @@ CommuterBox_Aqua
 
 **Assembled Box (CommuterBox_Aqua — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_body.stl?v=eca70075,../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_lid.stl?v=b404ed8f
+.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_body.stl?v=eca70075,../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_lid.stl?v=fa2a3f2b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_body.stl?v=eca70075" data-stl-combine="../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_body.stl?v=eca70075,../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_lid.stl?v=b404ed8f" download="CommuterBox_Aqua_assembled.stl">⬇ Download Assembled CommuterBox_Aqua STL (<code>CommuterBox_Aqua_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_body.stl?v=eca70075" data-stl-combine="../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_body.stl?v=eca70075,../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_lid.stl?v=fa2a3f2b" download="CommuterBox_Aqua_assembled.stl">⬇ Download Assembled CommuterBox_Aqua STL (<code>CommuterBox_Aqua_assembled.stl</code>)</a></p>
 
 **Part: CommuterBox_Aqua Body**
 
@@ -778,12 +778,12 @@ CommuterBox_Aqua
 
 **Part: CommuterBox_Aqua Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_lid.stl?v=b404ed8f
+.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_lid.stl?v=fa2a3f2b
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_lid.stl?v=b404ed8f" download="CommuterBox_Aqua_lid.stl">⬇ Download CommuterBox_Aqua Lid STL (<code>CommuterBox_Aqua_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Aqua_lid.stl?v=fa2a3f2b" download="CommuterBox_Aqua_lid.stl">⬇ Download CommuterBox_Aqua Lid STL (<code>CommuterBox_Aqua_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-commuterbox_coral:
 
@@ -798,12 +798,12 @@ CommuterBox_Coral
 
 **Assembled Box (CommuterBox_Coral — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_body.stl?v=884eb7f5,../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_lid.stl?v=a8840f16
+.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_body.stl?v=884eb7f5,../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_lid.stl?v=cfd07bf1
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_body.stl?v=884eb7f5" data-stl-combine="../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_body.stl?v=884eb7f5,../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_lid.stl?v=a8840f16" download="CommuterBox_Coral_assembled.stl">⬇ Download Assembled CommuterBox_Coral STL (<code>CommuterBox_Coral_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_body.stl?v=884eb7f5" data-stl-combine="../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_body.stl?v=884eb7f5,../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_lid.stl?v=cfd07bf1" download="CommuterBox_Coral_assembled.stl">⬇ Download Assembled CommuterBox_Coral STL (<code>CommuterBox_Coral_assembled.stl</code>)</a></p>
 
 **Part: CommuterBox_Coral Body**
 
@@ -816,12 +816,12 @@ CommuterBox_Coral
 
 **Part: CommuterBox_Coral Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_lid.stl?v=a8840f16
+.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_lid.stl?v=cfd07bf1
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_lid.stl?v=a8840f16" download="CommuterBox_Coral_lid.stl">⬇ Download CommuterBox_Coral Lid STL (<code>CommuterBox_Coral_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Coral_lid.stl?v=cfd07bf1" download="CommuterBox_Coral_lid.stl">⬇ Download CommuterBox_Coral Lid STL (<code>CommuterBox_Coral_lid.stl</code>)</a></p>
 
 .. _box-maglev_metro_vol2-commuterbox_purple:
 
@@ -836,12 +836,12 @@ CommuterBox_Purple
 
 **Assembled Box (CommuterBox_Purple — Body + Lid)**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_body.stl?v=da5e14ac,../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_lid.stl?v=4b3acbc1
+.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_body.stl?v=da5e14ac,../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_lid.stl?v=06249401
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_body.stl?v=da5e14ac" data-stl-combine="../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_body.stl?v=da5e14ac,../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_lid.stl?v=4b3acbc1" download="CommuterBox_Purple_assembled.stl">⬇ Download Assembled CommuterBox_Purple STL (<code>CommuterBox_Purple_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_body.stl?v=da5e14ac" data-stl-combine="../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_body.stl?v=da5e14ac,../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_lid.stl?v=06249401" download="CommuterBox_Purple_assembled.stl">⬇ Download Assembled CommuterBox_Purple STL (<code>CommuterBox_Purple_assembled.stl</code>)</a></p>
 
 **Part: CommuterBox_Purple Body**
 
@@ -854,12 +854,12 @@ CommuterBox_Purple
 
 **Part: CommuterBox_Purple Lid**
 
-.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_lid.stl?v=4b3acbc1
+.. stl:: ../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_lid.stl?v=06249401
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_lid.stl?v=4b3acbc1" download="CommuterBox_Purple_lid.stl">⬇ Download CommuterBox_Purple Lid STL (<code>CommuterBox_Purple_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/maglev_metro_vol2/CommuterBox_Purple_lid.stl?v=06249401" download="CommuterBox_Purple_lid.stl">⬇ Download CommuterBox_Purple Lid STL (<code>CommuterBox_Purple_lid.stl</code>)</a></p>
 
 Spacer Trays
 ------------

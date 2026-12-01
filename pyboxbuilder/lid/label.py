@@ -317,9 +317,23 @@ def build_label(
     if label_w <= 0 or label_l <= 0 or not text or not text.strip():
         return None
 
+    is_vertical = (length > width) and not diagonal
+    text_budget_w, text_budget_l = width, length
+    if (
+        label_mode is LabelMode.FRAMED
+        and logo_position in ("left", "right")
+        and not diagonal
+    ):
+        slot_gap = max(2.2, gap * 1.4)
+        logo_reserve = (logo_size_mm if logo_size_mm is not None else 14.0) + slot_gap
+        if is_vertical:
+            text_budget_l = max(length * 0.45, length - logo_reserve)
+        else:
+            text_budget_w = max(width * 0.45, width - logo_reserve)
+
     size = text_height_for(
-        width,
-        length,
+        text_budget_w,
+        text_budget_l,
         text,
         border_margin_mm,
         diagonal,
@@ -337,7 +351,6 @@ def build_label(
     # Set at the nominal size and scale to fit, so the result is exactly as
     # large as the label area allows whatever the font does.
     solid = _set_text(text, diagonal, width, length, font=font, text_spacing=text_spacing)
-    is_vertical = (length > width) and not diagonal
     if is_vertical:
         solid = solid.rotate([0.0, 0.0, 90.0])
     scale = size / NOMINAL_SIZE_MM

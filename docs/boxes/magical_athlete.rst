@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/magical_athlete/AthleteCardsBox_body.stl?v=8db9180b,../_stl/boxes/magical_athlete/AthleteCardsBox_lid.stl?v=1b362f95,../_stl/boxes/magical_athlete/DiceBox_body.stl?v=422844a6,../_stl/boxes/magical_athlete/DiceBox_lid.stl?v=6ff2a5c2,../_stl/boxes/magical_athlete/AwardMedalBox_body.stl?v=edf0584b,../_stl/boxes/magical_athlete/AwardMedalBox_lid.stl?v=d970796d,../_stl/boxes/magical_athlete/AthletePiecesBox_1_body.stl?v=17240706,../_stl/boxes/magical_athlete/AthletePiecesBox_1_lid.stl?v=4eab9a66,../_stl/boxes/magical_athlete/AthletePiecesBox_2_body.stl?v=bad52eb5,../_stl/boxes/magical_athlete/AthletePiecesBox_2_lid.stl?v=bcb15364,../_stl/boxes/magical_athlete/BigBabyBox_body.stl?v=e1feb987,../_stl/boxes/magical_athlete/BigBabyBox_lid.stl?v=52a2c441,../_stl/boxes/magical_athlete/AwardTokensBox_1_body.stl?v=1028de2c,../_stl/boxes/magical_athlete/AwardTokensBox_1_lid.stl?v=89e27445,../_stl/boxes/magical_athlete/AwardTokensBox_3_body.stl?v=d23f3d16,../_stl/boxes/magical_athlete/AwardTokensBox_3_lid.stl?v=9db8be5c
+.. stl:: ../_stl/boxes/magical_athlete/AthleteCardsBox_body.stl?v=8db9180b,../_stl/boxes/magical_athlete/AthleteCardsBox_lid.stl?v=28225077,../_stl/boxes/magical_athlete/DiceBox_body.stl?v=422844a6,../_stl/boxes/magical_athlete/DiceBox_lid.stl?v=15518e18,../_stl/boxes/magical_athlete/AwardMedalBox_body.stl?v=edf0584b,../_stl/boxes/magical_athlete/AwardMedalBox_lid.stl?v=c711ba51,../_stl/boxes/magical_athlete/AthletePiecesBox_1_body.stl?v=17240706,../_stl/boxes/magical_athlete/AthletePiecesBox_1_lid.stl?v=16a6cc57,../_stl/boxes/magical_athlete/AthletePiecesBox_2_body.stl?v=bad52eb5,../_stl/boxes/magical_athlete/AthletePiecesBox_2_lid.stl?v=3074ba00,../_stl/boxes/magical_athlete/BigBabyBox_body.stl?v=e1feb987,../_stl/boxes/magical_athlete/BigBabyBox_lid.stl?v=f25ceb8e,../_stl/boxes/magical_athlete/AwardTokensBox_1_body.stl?v=1028de2c,../_stl/boxes/magical_athlete/AwardTokensBox_1_lid.stl?v=720c304c,../_stl/boxes/magical_athlete/AwardTokensBox_3_body.stl?v=d23f3d16,../_stl/boxes/magical_athlete/AwardTokensBox_3_lid.stl?v=ecada364
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/AthleteCardsBox_body.stl?v=8db9180b" data-stl-combine="../_stl/boxes/magical_athlete/AthleteCardsBox_body.stl?v=8db9180b,../_stl/boxes/magical_athlete/AthleteCardsBox_lid.stl?v=1b362f95,../_stl/boxes/magical_athlete/DiceBox_body.stl?v=422844a6,../_stl/boxes/magical_athlete/DiceBox_lid.stl?v=6ff2a5c2,../_stl/boxes/magical_athlete/AwardMedalBox_body.stl?v=edf0584b,../_stl/boxes/magical_athlete/AwardMedalBox_lid.stl?v=d970796d,../_stl/boxes/magical_athlete/AthletePiecesBox_1_body.stl?v=17240706,../_stl/boxes/magical_athlete/AthletePiecesBox_1_lid.stl?v=4eab9a66,../_stl/boxes/magical_athlete/AthletePiecesBox_2_body.stl?v=bad52eb5,../_stl/boxes/magical_athlete/AthletePiecesBox_2_lid.stl?v=bcb15364,../_stl/boxes/magical_athlete/BigBabyBox_body.stl?v=e1feb987,../_stl/boxes/magical_athlete/BigBabyBox_lid.stl?v=52a2c441,../_stl/boxes/magical_athlete/AwardTokensBox_1_body.stl?v=1028de2c,../_stl/boxes/magical_athlete/AwardTokensBox_1_lid.stl?v=89e27445,../_stl/boxes/magical_athlete/AwardTokensBox_3_body.stl?v=d23f3d16,../_stl/boxes/magical_athlete/AwardTokensBox_3_lid.stl?v=9db8be5c" download="MagicalAthlete_full_packing.stl">⬇ Download Full Box Packing STL (<code>MagicalAthlete_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/AthleteCardsBox_body.stl?v=8db9180b" data-stl-combine="../_stl/boxes/magical_athlete/AthleteCardsBox_body.stl?v=8db9180b,../_stl/boxes/magical_athlete/AthleteCardsBox_lid.stl?v=28225077,../_stl/boxes/magical_athlete/DiceBox_body.stl?v=422844a6,../_stl/boxes/magical_athlete/DiceBox_lid.stl?v=15518e18,../_stl/boxes/magical_athlete/AwardMedalBox_body.stl?v=edf0584b,../_stl/boxes/magical_athlete/AwardMedalBox_lid.stl?v=c711ba51,../_stl/boxes/magical_athlete/AthletePiecesBox_1_body.stl?v=17240706,../_stl/boxes/magical_athlete/AthletePiecesBox_1_lid.stl?v=16a6cc57,../_stl/boxes/magical_athlete/AthletePiecesBox_2_body.stl?v=bad52eb5,../_stl/boxes/magical_athlete/AthletePiecesBox_2_lid.stl?v=3074ba00,../_stl/boxes/magical_athlete/BigBabyBox_body.stl?v=e1feb987,../_stl/boxes/magical_athlete/BigBabyBox_lid.stl?v=f25ceb8e,../_stl/boxes/magical_athlete/AwardTokensBox_1_body.stl?v=1028de2c,../_stl/boxes/magical_athlete/AwardTokensBox_1_lid.stl?v=720c304c,../_stl/boxes/magical_athlete/AwardTokensBox_3_body.stl?v=d23f3d16,../_stl/boxes/magical_athlete/AwardTokensBox_3_lid.stl?v=ecada364" download="MagicalAthlete_full_packing.stl">⬇ Download Full Box Packing STL (<code>MagicalAthlete_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -151,12 +151,12 @@ AthleteCardsBox
 
 **Assembled Box (AthleteCardsBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/magical_athlete/AthleteCardsBox_body.stl?v=8db9180b,../_stl/boxes/magical_athlete/AthleteCardsBox_lid.stl?v=1b362f95
+.. stl:: ../_stl/boxes/magical_athlete/AthleteCardsBox_body.stl?v=8db9180b,../_stl/boxes/magical_athlete/AthleteCardsBox_lid.stl?v=28225077
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/AthleteCardsBox_body.stl?v=8db9180b" data-stl-combine="../_stl/boxes/magical_athlete/AthleteCardsBox_body.stl?v=8db9180b,../_stl/boxes/magical_athlete/AthleteCardsBox_lid.stl?v=1b362f95" download="AthleteCardsBox_assembled.stl">⬇ Download Assembled AthleteCardsBox STL (<code>AthleteCardsBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/AthleteCardsBox_body.stl?v=8db9180b" data-stl-combine="../_stl/boxes/magical_athlete/AthleteCardsBox_body.stl?v=8db9180b,../_stl/boxes/magical_athlete/AthleteCardsBox_lid.stl?v=28225077" download="AthleteCardsBox_assembled.stl">⬇ Download Assembled AthleteCardsBox STL (<code>AthleteCardsBox_assembled.stl</code>)</a></p>
 
 **Part: AthleteCardsBox Body**
 
@@ -169,12 +169,12 @@ AthleteCardsBox
 
 **Part: AthleteCardsBox Lid**
 
-.. stl:: ../_stl/boxes/magical_athlete/AthleteCardsBox_lid.stl?v=1b362f95
+.. stl:: ../_stl/boxes/magical_athlete/AthleteCardsBox_lid.stl?v=28225077
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/AthleteCardsBox_lid.stl?v=1b362f95" download="AthleteCardsBox_lid.stl">⬇ Download AthleteCardsBox Lid STL (<code>AthleteCardsBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/AthleteCardsBox_lid.stl?v=28225077" download="AthleteCardsBox_lid.stl">⬇ Download AthleteCardsBox Lid STL (<code>AthleteCardsBox_lid.stl</code>)</a></p>
 
 .. _box-magical_athlete-dicebox:
 
@@ -189,12 +189,12 @@ DiceBox
 
 **Assembled Box (DiceBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/magical_athlete/DiceBox_body.stl?v=422844a6,../_stl/boxes/magical_athlete/DiceBox_lid.stl?v=6ff2a5c2
+.. stl:: ../_stl/boxes/magical_athlete/DiceBox_body.stl?v=422844a6,../_stl/boxes/magical_athlete/DiceBox_lid.stl?v=15518e18
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/DiceBox_body.stl?v=422844a6" data-stl-combine="../_stl/boxes/magical_athlete/DiceBox_body.stl?v=422844a6,../_stl/boxes/magical_athlete/DiceBox_lid.stl?v=6ff2a5c2" download="DiceBox_assembled.stl">⬇ Download Assembled DiceBox STL (<code>DiceBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/DiceBox_body.stl?v=422844a6" data-stl-combine="../_stl/boxes/magical_athlete/DiceBox_body.stl?v=422844a6,../_stl/boxes/magical_athlete/DiceBox_lid.stl?v=15518e18" download="DiceBox_assembled.stl">⬇ Download Assembled DiceBox STL (<code>DiceBox_assembled.stl</code>)</a></p>
 
 **Part: DiceBox Body**
 
@@ -207,12 +207,12 @@ DiceBox
 
 **Part: DiceBox Lid**
 
-.. stl:: ../_stl/boxes/magical_athlete/DiceBox_lid.stl?v=6ff2a5c2
+.. stl:: ../_stl/boxes/magical_athlete/DiceBox_lid.stl?v=15518e18
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/DiceBox_lid.stl?v=6ff2a5c2" download="DiceBox_lid.stl">⬇ Download DiceBox Lid STL (<code>DiceBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/DiceBox_lid.stl?v=15518e18" download="DiceBox_lid.stl">⬇ Download DiceBox Lid STL (<code>DiceBox_lid.stl</code>)</a></p>
 
 .. _box-magical_athlete-awardmedalbox:
 
@@ -227,12 +227,12 @@ AwardMedalBox
 
 **Assembled Box (AwardMedalBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/magical_athlete/AwardMedalBox_body.stl?v=edf0584b,../_stl/boxes/magical_athlete/AwardMedalBox_lid.stl?v=d970796d
+.. stl:: ../_stl/boxes/magical_athlete/AwardMedalBox_body.stl?v=edf0584b,../_stl/boxes/magical_athlete/AwardMedalBox_lid.stl?v=c711ba51
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/AwardMedalBox_body.stl?v=edf0584b" data-stl-combine="../_stl/boxes/magical_athlete/AwardMedalBox_body.stl?v=edf0584b,../_stl/boxes/magical_athlete/AwardMedalBox_lid.stl?v=d970796d" download="AwardMedalBox_assembled.stl">⬇ Download Assembled AwardMedalBox STL (<code>AwardMedalBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/AwardMedalBox_body.stl?v=edf0584b" data-stl-combine="../_stl/boxes/magical_athlete/AwardMedalBox_body.stl?v=edf0584b,../_stl/boxes/magical_athlete/AwardMedalBox_lid.stl?v=c711ba51" download="AwardMedalBox_assembled.stl">⬇ Download Assembled AwardMedalBox STL (<code>AwardMedalBox_assembled.stl</code>)</a></p>
 
 **Part: AwardMedalBox Body**
 
@@ -245,12 +245,12 @@ AwardMedalBox
 
 **Part: AwardMedalBox Lid**
 
-.. stl:: ../_stl/boxes/magical_athlete/AwardMedalBox_lid.stl?v=d970796d
+.. stl:: ../_stl/boxes/magical_athlete/AwardMedalBox_lid.stl?v=c711ba51
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/AwardMedalBox_lid.stl?v=d970796d" download="AwardMedalBox_lid.stl">⬇ Download AwardMedalBox Lid STL (<code>AwardMedalBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/AwardMedalBox_lid.stl?v=c711ba51" download="AwardMedalBox_lid.stl">⬇ Download AwardMedalBox Lid STL (<code>AwardMedalBox_lid.stl</code>)</a></p>
 
 .. _box-magical_athlete-athletepiecesbox_1:
 
@@ -265,12 +265,12 @@ AthletePiecesBox_1
 
 **Assembled Box (AthletePiecesBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/magical_athlete/AthletePiecesBox_1_body.stl?v=17240706,../_stl/boxes/magical_athlete/AthletePiecesBox_1_lid.stl?v=4eab9a66
+.. stl:: ../_stl/boxes/magical_athlete/AthletePiecesBox_1_body.stl?v=17240706,../_stl/boxes/magical_athlete/AthletePiecesBox_1_lid.stl?v=16a6cc57
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/AthletePiecesBox_1_body.stl?v=17240706" data-stl-combine="../_stl/boxes/magical_athlete/AthletePiecesBox_1_body.stl?v=17240706,../_stl/boxes/magical_athlete/AthletePiecesBox_1_lid.stl?v=4eab9a66" download="AthletePiecesBox_1_assembled.stl">⬇ Download Assembled AthletePiecesBox_1 STL (<code>AthletePiecesBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/AthletePiecesBox_1_body.stl?v=17240706" data-stl-combine="../_stl/boxes/magical_athlete/AthletePiecesBox_1_body.stl?v=17240706,../_stl/boxes/magical_athlete/AthletePiecesBox_1_lid.stl?v=16a6cc57" download="AthletePiecesBox_1_assembled.stl">⬇ Download Assembled AthletePiecesBox_1 STL (<code>AthletePiecesBox_1_assembled.stl</code>)</a></p>
 
 **Part: AthletePiecesBox_1 Body**
 
@@ -283,12 +283,12 @@ AthletePiecesBox_1
 
 **Part: AthletePiecesBox_1 Lid**
 
-.. stl:: ../_stl/boxes/magical_athlete/AthletePiecesBox_1_lid.stl?v=4eab9a66
+.. stl:: ../_stl/boxes/magical_athlete/AthletePiecesBox_1_lid.stl?v=16a6cc57
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/AthletePiecesBox_1_lid.stl?v=4eab9a66" download="AthletePiecesBox_1_lid.stl">⬇ Download AthletePiecesBox_1 Lid STL (<code>AthletePiecesBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/AthletePiecesBox_1_lid.stl?v=16a6cc57" download="AthletePiecesBox_1_lid.stl">⬇ Download AthletePiecesBox_1 Lid STL (<code>AthletePiecesBox_1_lid.stl</code>)</a></p>
 
 .. _box-magical_athlete-athletepiecesbox_2:
 
@@ -303,12 +303,12 @@ AthletePiecesBox_2
 
 **Assembled Box (AthletePiecesBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/magical_athlete/AthletePiecesBox_2_body.stl?v=bad52eb5,../_stl/boxes/magical_athlete/AthletePiecesBox_2_lid.stl?v=bcb15364
+.. stl:: ../_stl/boxes/magical_athlete/AthletePiecesBox_2_body.stl?v=bad52eb5,../_stl/boxes/magical_athlete/AthletePiecesBox_2_lid.stl?v=3074ba00
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/AthletePiecesBox_2_body.stl?v=bad52eb5" data-stl-combine="../_stl/boxes/magical_athlete/AthletePiecesBox_2_body.stl?v=bad52eb5,../_stl/boxes/magical_athlete/AthletePiecesBox_2_lid.stl?v=bcb15364" download="AthletePiecesBox_2_assembled.stl">⬇ Download Assembled AthletePiecesBox_2 STL (<code>AthletePiecesBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/AthletePiecesBox_2_body.stl?v=bad52eb5" data-stl-combine="../_stl/boxes/magical_athlete/AthletePiecesBox_2_body.stl?v=bad52eb5,../_stl/boxes/magical_athlete/AthletePiecesBox_2_lid.stl?v=3074ba00" download="AthletePiecesBox_2_assembled.stl">⬇ Download Assembled AthletePiecesBox_2 STL (<code>AthletePiecesBox_2_assembled.stl</code>)</a></p>
 
 **Part: AthletePiecesBox_2 Body**
 
@@ -321,12 +321,12 @@ AthletePiecesBox_2
 
 **Part: AthletePiecesBox_2 Lid**
 
-.. stl:: ../_stl/boxes/magical_athlete/AthletePiecesBox_2_lid.stl?v=bcb15364
+.. stl:: ../_stl/boxes/magical_athlete/AthletePiecesBox_2_lid.stl?v=3074ba00
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/AthletePiecesBox_2_lid.stl?v=bcb15364" download="AthletePiecesBox_2_lid.stl">⬇ Download AthletePiecesBox_2 Lid STL (<code>AthletePiecesBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/AthletePiecesBox_2_lid.stl?v=3074ba00" download="AthletePiecesBox_2_lid.stl">⬇ Download AthletePiecesBox_2 Lid STL (<code>AthletePiecesBox_2_lid.stl</code>)</a></p>
 
 .. _box-magical_athlete-bigbabybox:
 
@@ -341,12 +341,12 @@ BigBabyBox
 
 **Assembled Box (BigBabyBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/magical_athlete/BigBabyBox_body.stl?v=e1feb987,../_stl/boxes/magical_athlete/BigBabyBox_lid.stl?v=52a2c441
+.. stl:: ../_stl/boxes/magical_athlete/BigBabyBox_body.stl?v=e1feb987,../_stl/boxes/magical_athlete/BigBabyBox_lid.stl?v=f25ceb8e
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/BigBabyBox_body.stl?v=e1feb987" data-stl-combine="../_stl/boxes/magical_athlete/BigBabyBox_body.stl?v=e1feb987,../_stl/boxes/magical_athlete/BigBabyBox_lid.stl?v=52a2c441" download="BigBabyBox_assembled.stl">⬇ Download Assembled BigBabyBox STL (<code>BigBabyBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/BigBabyBox_body.stl?v=e1feb987" data-stl-combine="../_stl/boxes/magical_athlete/BigBabyBox_body.stl?v=e1feb987,../_stl/boxes/magical_athlete/BigBabyBox_lid.stl?v=f25ceb8e" download="BigBabyBox_assembled.stl">⬇ Download Assembled BigBabyBox STL (<code>BigBabyBox_assembled.stl</code>)</a></p>
 
 **Part: BigBabyBox Body**
 
@@ -359,12 +359,12 @@ BigBabyBox
 
 **Part: BigBabyBox Lid**
 
-.. stl:: ../_stl/boxes/magical_athlete/BigBabyBox_lid.stl?v=52a2c441
+.. stl:: ../_stl/boxes/magical_athlete/BigBabyBox_lid.stl?v=f25ceb8e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/BigBabyBox_lid.stl?v=52a2c441" download="BigBabyBox_lid.stl">⬇ Download BigBabyBox Lid STL (<code>BigBabyBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/BigBabyBox_lid.stl?v=f25ceb8e" download="BigBabyBox_lid.stl">⬇ Download BigBabyBox Lid STL (<code>BigBabyBox_lid.stl</code>)</a></p>
 
 .. _box-magical_athlete-awardtokensbox_1:
 
@@ -379,12 +379,12 @@ AwardTokensBox_1
 
 **Assembled Box (AwardTokensBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/magical_athlete/AwardTokensBox_1_body.stl?v=1028de2c,../_stl/boxes/magical_athlete/AwardTokensBox_1_lid.stl?v=89e27445
+.. stl:: ../_stl/boxes/magical_athlete/AwardTokensBox_1_body.stl?v=1028de2c,../_stl/boxes/magical_athlete/AwardTokensBox_1_lid.stl?v=720c304c
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/AwardTokensBox_1_body.stl?v=1028de2c" data-stl-combine="../_stl/boxes/magical_athlete/AwardTokensBox_1_body.stl?v=1028de2c,../_stl/boxes/magical_athlete/AwardTokensBox_1_lid.stl?v=89e27445" download="AwardTokensBox_1_assembled.stl">⬇ Download Assembled AwardTokensBox_1 STL (<code>AwardTokensBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/AwardTokensBox_1_body.stl?v=1028de2c" data-stl-combine="../_stl/boxes/magical_athlete/AwardTokensBox_1_body.stl?v=1028de2c,../_stl/boxes/magical_athlete/AwardTokensBox_1_lid.stl?v=720c304c" download="AwardTokensBox_1_assembled.stl">⬇ Download Assembled AwardTokensBox_1 STL (<code>AwardTokensBox_1_assembled.stl</code>)</a></p>
 
 **Part: AwardTokensBox_1 Body**
 
@@ -397,12 +397,12 @@ AwardTokensBox_1
 
 **Part: AwardTokensBox_1 Lid**
 
-.. stl:: ../_stl/boxes/magical_athlete/AwardTokensBox_1_lid.stl?v=89e27445
+.. stl:: ../_stl/boxes/magical_athlete/AwardTokensBox_1_lid.stl?v=720c304c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/AwardTokensBox_1_lid.stl?v=89e27445" download="AwardTokensBox_1_lid.stl">⬇ Download AwardTokensBox_1 Lid STL (<code>AwardTokensBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/AwardTokensBox_1_lid.stl?v=720c304c" download="AwardTokensBox_1_lid.stl">⬇ Download AwardTokensBox_1 Lid STL (<code>AwardTokensBox_1_lid.stl</code>)</a></p>
 
 .. _box-magical_athlete-awardtokensbox_3:
 
@@ -417,12 +417,12 @@ AwardTokensBox_3
 
 **Assembled Box (AwardTokensBox_3 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/magical_athlete/AwardTokensBox_3_body.stl?v=d23f3d16,../_stl/boxes/magical_athlete/AwardTokensBox_3_lid.stl?v=9db8be5c
+.. stl:: ../_stl/boxes/magical_athlete/AwardTokensBox_3_body.stl?v=d23f3d16,../_stl/boxes/magical_athlete/AwardTokensBox_3_lid.stl?v=ecada364
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/AwardTokensBox_3_body.stl?v=d23f3d16" data-stl-combine="../_stl/boxes/magical_athlete/AwardTokensBox_3_body.stl?v=d23f3d16,../_stl/boxes/magical_athlete/AwardTokensBox_3_lid.stl?v=9db8be5c" download="AwardTokensBox_3_assembled.stl">⬇ Download Assembled AwardTokensBox_3 STL (<code>AwardTokensBox_3_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/AwardTokensBox_3_body.stl?v=d23f3d16" data-stl-combine="../_stl/boxes/magical_athlete/AwardTokensBox_3_body.stl?v=d23f3d16,../_stl/boxes/magical_athlete/AwardTokensBox_3_lid.stl?v=ecada364" download="AwardTokensBox_3_assembled.stl">⬇ Download Assembled AwardTokensBox_3 STL (<code>AwardTokensBox_3_assembled.stl</code>)</a></p>
 
 **Part: AwardTokensBox_3 Body**
 
@@ -435,9 +435,9 @@ AwardTokensBox_3
 
 **Part: AwardTokensBox_3 Lid**
 
-.. stl:: ../_stl/boxes/magical_athlete/AwardTokensBox_3_lid.stl?v=9db8be5c
+.. stl:: ../_stl/boxes/magical_athlete/AwardTokensBox_3_lid.stl?v=ecada364
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/magical_athlete/AwardTokensBox_3_lid.stl?v=9db8be5c" download="AwardTokensBox_3_lid.stl">⬇ Download AwardTokensBox_3 Lid STL (<code>AwardTokensBox_3_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/magical_athlete/AwardTokensBox_3_lid.stl?v=ecada364" download="AwardTokensBox_3_lid.stl">⬇ Download AwardTokensBox_3 Lid STL (<code>AwardTokensBox_3_lid.stl</code>)</a></p>
