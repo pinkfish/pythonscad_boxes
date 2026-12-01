@@ -193,11 +193,17 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
     """MiddleBox: 40 circular token wells (14 rows), Trains well, stepped Private well."""
     elems: list[CompartmentElement] = []
     # 1. 14 rows of small circular token wells (d=6mm, depth=3mm flush with top)
+    #    paired with smooth spherical fingertip scoops (matching 1835.scad's sphere cutouts)
     token_depths = (1, 1, 3, 3, 3, 3, 3, 3, 3, 4, 3, 3, 4, 4)
     tok_d = 6.0
     tok_r = tok_d / 2.0
     tok_depth = 3.0
     tok_z = middle_inner_h - tok_depth  # 10.0mm
+    cut_overshoot = 2.0  # punch cleanly through the top surface (no coplanar skin)
+    scoop_d = 11.0
+    scoop_r = scoop_d / 2.0
+    scoop_depth = 2.6
+    scoop_z = middle_inner_h - scoop_depth  # 10.4mm (smoothly dips 2.6mm below top surface)
     for i, count in enumerate(token_depths):
         col_idx = i if i < 4 else i + 1
         cx = 5.0 + col_idx * 14.0 + tok_r
@@ -208,19 +214,20 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
                     shape=ElementShape.CIRCLE,
                     size=(tok_d, tok_d),
                     offset=(cx - tok_r, cy - tok_r),
-                    depth=tok_depth,
+                    depth=tok_depth + cut_overshoot,
                     z_offset=tok_z,
                     pull_out=False,
                     label=f"Token_{i}_{j}",
                 )
             )
+            scoop_cy = cy + 2.5
             elems.append(
                 CompartmentElement(
-                    shape=ElementShape.CIRCLE,
-                    size=(tok_d, tok_d),
-                    offset=(cx - tok_r, cy),
-                    depth=tok_depth,
-                    z_offset=tok_z,
+                    shape=ElementShape.SPHERE_SCOOP,
+                    size=(scoop_d, scoop_d),
+                    offset=(cx - scoop_r, scoop_cy - scoop_r),
+                    depth=scoop_depth,
+                    z_offset=scoop_z,
                     pull_out=False,
                     label=f"TokenBite_{i}_{j}",
                 )
@@ -234,7 +241,8 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
             shape=ElementShape.RECT,
             size=(trains_w, trains_l),
             offset=(41.0, 49.0),
-            depth=middle_inner_h,
+            depth=middle_inner_h + cut_overshoot,
+            z_offset=0.0,
             pull_out=False,
             label="TrainsCards",
         )
@@ -244,7 +252,8 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
             shape=ElementShape.CIRCLE,
             size=(20.0, 20.0),
             offset=(41.0 - 10.0, 49.0 + trains_l / 2.0 - 10.0),
-            depth=middle_inner_h,
+            depth=middle_inner_h + cut_overshoot,
+            z_offset=0.0,
             pull_out=False,
             label="TrainsBite",
         )
@@ -258,7 +267,7 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
             shape=ElementShape.RECT,
             size=(share_length, share_width),
             offset=(124.0, 49.0),
-            depth=priv_depth,
+            depth=priv_depth + cut_overshoot,
             z_offset=priv_z,
             pull_out=False,
             label="PrivateCards",
@@ -269,7 +278,7 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
             shape=ElementShape.CIRCLE,
             size=(20.0, 20.0),
             offset=(124.0 + share_length - 10.0, 49.0 + share_width / 2.0 - 10.0),
-            depth=priv_depth,
+            depth=priv_depth + cut_overshoot,
             z_offset=priv_z,
             pull_out=False,
             label="PrivateBite",
