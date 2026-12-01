@@ -1980,7 +1980,15 @@
 
     <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="kn">import</span> <span class="n">Color</span>
 
-    <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.lid.color_layers</span><span class="w"> </span><span class="kn">import</span> <span class="n">resolve_colors</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.lid.color_layers</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+        <span class="n">MIN_LABEL_CONTRAST</span><span class="p">,</span>
+        <span class="n">contrast_ratio</span><span class="p">,</span>
+        <span class="n">contrasting_logo_color</span><span class="p">,</span>
+        <span class="n">contrasting_plaque_color</span><span class="p">,</span>
+        <span class="n">relative_luminance</span><span class="p">,</span>
+        <span class="n">resolve_colors</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.preview</span><span class="w"> </span><span class="kn">import</span> <span class="n">lid_color</span> <span class="k">as</span> <span class="n">preview_lid_color</span>
 
     <span class="n">pat</span> <span class="o">=</span> <span class="n">_pattern_of</span><span class="p">(</span><span class="n">builder</span><span class="p">)</span> <span class="k">if</span> <span class="n">builder</span><span class="o">.</span><span class="n">pattern</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="kc">None</span>
     <span class="n">pattern_c</span> <span class="o">=</span> <span class="n">builder</span><span class="o">.</span><span class="n">pattern_color</span>
@@ -1996,9 +2004,56 @@
         <span class="n">builder</span><span class="o">.</span><span class="n">frame_color</span><span class="p">,</span>
         <span class="n">pattern_c</span><span class="p">,</span>
     <span class="p">)</span>
+
+    <span class="n">lid_surface</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">preview_lid_color</span><span class="p">(</span><span class="n">body_color</span><span class="p">)</span> <span class="k">if</span> <span class="n">body_color</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">Color</span><span class="p">(</span><span class="s2">"#c8c8c8"</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="n">text_color</span> <span class="o">=</span> <span class="n">colors</span><span class="o">.</span><span class="n">text_color</span>
+    <span class="n">label_bg</span> <span class="o">=</span> <span class="n">builder</span><span class="o">.</span><span class="n">label_background_color</span>
+    <span class="n">accent_source</span> <span class="o">=</span> <span class="n">builder</span><span class="o">.</span><span class="n">frame_color</span> <span class="ow">or</span> <span class="n">body_color</span>
+    <span class="k">if</span> <span class="p">(</span>
+        <span class="n">label_bg</span> <span class="ow">is</span> <span class="kc">None</span>
+        <span class="ow">and</span> <span class="n">builder</span><span class="o">.</span><span class="n">text</span>
+        <span class="ow">and</span> <span class="n">text_color</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
+        <span class="ow">and</span> <span class="n">contrast_ratio</span><span class="p">(</span><span class="n">text_color</span><span class="p">,</span> <span class="n">lid_surface</span><span class="p">)</span> <span class="o">&lt;</span> <span class="n">MIN_LABEL_CONTRAST</span>
+    <span class="p">):</span>
+        <span class="n">has_shaped_plaque</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="n">builder</span><span class="o">.</span><span class="n">label_mode</span> <span class="ow">is</span> <span class="n">LabelMode</span><span class="o">.</span><span class="n">FRAMED</span>
+            <span class="ow">and</span> <span class="n">builder</span><span class="o">.</span><span class="n">label_shape</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="kc">None</span><span class="p">,</span> <span class="n">LabelShape</span><span class="o">.</span><span class="n">RECT</span><span class="p">)</span>
+            <span class="ow">and</span> <span class="n">builder</span><span class="o">.</span><span class="n">label_solid_background</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">True</span>
+        <span class="p">)</span>
+        <span class="k">if</span> <span class="n">has_shaped_plaque</span><span class="p">:</span>
+            <span class="n">label_bg</span> <span class="o">=</span> <span class="n">contrasting_plaque_color</span><span class="p">(</span><span class="n">text_color</span><span class="p">,</span> <span class="n">accent_source</span><span class="p">)</span>
+        <span class="k">elif</span> <span class="n">contrast_ratio</span><span class="p">(</span><span class="n">text_color</span><span class="p">,</span> <span class="n">lid_surface</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">2.5</span> <span class="ow">and</span> <span class="p">(</span>
+            <span class="n">relative_luminance</span><span class="p">(</span><span class="n">text_color</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mf">0.75</span> <span class="ow">or</span> <span class="n">relative_luminance</span><span class="p">(</span><span class="n">text_color</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.08</span>
+        <span class="p">):</span>
+            <span class="c1"># Only flip washed-out near-white/near-black ink on frameless lids;</span>
+            <span class="c1"># preserve intentional chromatic text colours (e.g. explicit red).</span>
+            <span class="n">dark_ink</span><span class="p">,</span> <span class="n">light_ink</span> <span class="o">=</span> <span class="n">Color</span><span class="p">(</span><span class="s2">"#1a1a1a"</span><span class="p">),</span> <span class="n">Color</span><span class="p">(</span><span class="s2">"#ffffff"</span><span class="p">)</span>
+            <span class="n">text_color</span> <span class="o">=</span> <span class="p">(</span>
+                <span class="n">dark_ink</span>
+                <span class="k">if</span> <span class="n">contrast_ratio</span><span class="p">(</span><span class="n">dark_ink</span><span class="p">,</span> <span class="n">lid_surface</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="n">contrast_ratio</span><span class="p">(</span><span class="n">light_ink</span><span class="p">,</span> <span class="n">lid_surface</span><span class="p">)</span>
+                <span class="k">else</span> <span class="n">light_ink</span>
+            <span class="p">)</span>
+
+    <span class="n">effective_surface</span> <span class="o">=</span> <span class="n">label_bg</span> <span class="k">if</span> <span class="n">label_bg</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">lid_surface</span>
     <span class="n">logo_color</span> <span class="o">=</span> <span class="n">builder</span><span class="o">.</span><span class="n">logo_color</span>
-    <span class="k">if</span> <span class="n">logo_color</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
-        <span class="n">logo_color</span> <span class="o">=</span> <span class="n">colors</span><span class="o">.</span><span class="n">text_color</span>
+    <span class="n">has_logo</span> <span class="o">=</span> <span class="n">builder</span><span class="o">.</span><span class="n">logo</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">builder</span><span class="o">.</span><span class="n">logo</span> <span class="o">!=</span> <span class="p">()</span> <span class="ow">and</span> <span class="n">builder</span><span class="o">.</span><span class="n">logo</span> <span class="o">!=</span> <span class="p">[]</span>
+    <span class="k">if</span> <span class="n">has_logo</span><span class="p">:</span>
+        <span class="n">needs_logo_contrast</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="n">logo_color</span> <span class="ow">is</span> <span class="kc">None</span>
+            <span class="ow">or</span> <span class="n">contrast_ratio</span><span class="p">(</span><span class="n">logo_color</span><span class="p">,</span> <span class="n">effective_surface</span><span class="p">)</span> <span class="o">&lt;</span> <span class="n">MIN_LABEL_CONTRAST</span>
+            <span class="ow">or</span> <span class="p">(</span>
+                <span class="n">text_color</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
+                <span class="ow">and</span> <span class="n">contrast_ratio</span><span class="p">(</span><span class="n">logo_color</span><span class="p">,</span> <span class="n">text_color</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">1.25</span>
+            <span class="p">)</span>
+        <span class="p">)</span>
+        <span class="k">if</span> <span class="n">needs_logo_contrast</span><span class="p">:</span>
+            <span class="n">logo_color</span> <span class="o">=</span> <span class="n">contrasting_logo_color</span><span class="p">(</span>
+                <span class="n">effective_surface</span><span class="p">,</span> <span class="n">text_color</span><span class="p">,</span> <span class="n">accent_source</span>
+            <span class="p">)</span>
+    <span class="k">elif</span> <span class="n">logo_color</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">logo_color</span> <span class="o">=</span> <span class="n">text_color</span>
 
     <span class="n">pattern_colors</span> <span class="o">=</span> <span class="n">builder</span><span class="o">.</span><span class="n">pattern_colors</span>
     <span class="k">if</span> <span class="n">pattern_colors</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">pat</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">pat</span><span class="o">.</span><span class="n">colors</span><span class="p">:</span>
@@ -2006,8 +2061,9 @@
 
     <span class="k">return</span> <span class="n">replace</span><span class="p">(</span>
         <span class="n">builder</span><span class="p">,</span>
-        <span class="n">text_color</span><span class="o">=</span><span class="n">colors</span><span class="o">.</span><span class="n">text_color</span><span class="p">,</span>
+        <span class="n">text_color</span><span class="o">=</span><span class="n">text_color</span><span class="p">,</span>
         <span class="n">frame_color</span><span class="o">=</span><span class="n">colors</span><span class="o">.</span><span class="n">frame_color</span><span class="p">,</span>
+        <span class="n">label_background_color</span><span class="o">=</span><span class="n">label_bg</span><span class="p">,</span>
         <span class="n">pattern_color</span><span class="o">=</span><span class="n">colors</span><span class="o">.</span><span class="n">pattern_color</span><span class="p">,</span>
         <span class="n">pattern_colors</span><span class="o">=</span><span class="n">pattern_colors</span><span class="p">,</span>
         <span class="n">logo_color</span><span class="o">=</span><span class="n">logo_color</span><span class="p">,</span>

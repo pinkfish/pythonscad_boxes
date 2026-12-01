@@ -1,0 +1,6 @@
+pyboxbuilder.lid.color\_layers.contrasting\_logo\_color
+=======================================================
+
+.. currentmodule:: pyboxbuilder.lid.color_layers
+
+.. autofunction:: contrasting_logo_color

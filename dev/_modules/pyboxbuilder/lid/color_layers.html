@@ -643,6 +643,97 @@
         <span class="n">h</span> <span class="o">=</span> <span class="p">(</span><span class="n">h</span> <span class="o">+</span> <span class="n">shift</span><span class="p">)</span> <span class="o">%</span> <span class="mf">1.0</span>
     <span class="n">r</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">colorsys</span><span class="o">.</span><span class="n">hls_to_rgb</span><span class="p">(</span><span class="n">h</span><span class="p">,</span> <span class="n">l</span><span class="p">,</span> <span class="n">s</span><span class="p">)</span>
     <span class="k">return</span> <span class="n">Color</span><span class="p">([</span><span class="n">r</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">b</span><span class="p">])</span>
+
+
+<span class="n">MIN_LABEL_CONTRAST</span> <span class="o">=</span> <span class="mf">4.5</span>
+<span class="sd">"""Minimum WCAG AA contrast ratio for readable lid labels and icons."""</span>
+
+
+<div class="viewcode-block" id="relative_luminance">
+<a class="viewcode-back" href="../../../_autosummary/pyboxbuilder.lid.color_layers.relative_luminance.html#pyboxbuilder.lid.color_layers.relative_luminance">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">relative_luminance</span><span class="p">(</span><span class="n">color</span><span class="p">:</span> <span class="n">Color</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Return WCAG 2.1 relative luminance in ``[0.0, 1.0]`` for *color*."""</span>
+    <span class="n">r</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">color</span><span class="o">.</span><span class="n">rgba</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_lin</span><span class="p">(</span><span class="n">c</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">c</span> <span class="o">/</span> <span class="mf">12.92</span> <span class="k">if</span> <span class="n">c</span> <span class="o">&lt;=</span> <span class="mf">0.03928</span> <span class="k">else</span> <span class="p">((</span><span class="n">c</span> <span class="o">+</span> <span class="mf">0.055</span><span class="p">)</span> <span class="o">/</span> <span class="mf">1.055</span><span class="p">)</span> <span class="o">**</span> <span class="mf">2.4</span>
+
+    <span class="k">return</span> <span class="mf">0.2126</span> <span class="o">*</span> <span class="n">_lin</span><span class="p">(</span><span class="n">r</span><span class="p">)</span> <span class="o">+</span> <span class="mf">0.7152</span> <span class="o">*</span> <span class="n">_lin</span><span class="p">(</span><span class="n">g</span><span class="p">)</span> <span class="o">+</span> <span class="mf">0.0722</span> <span class="o">*</span> <span class="n">_lin</span><span class="p">(</span><span class="n">b</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="contrast_ratio">
+<a class="viewcode-back" href="../../../_autosummary/pyboxbuilder.lid.color_layers.contrast_ratio.html#pyboxbuilder.lid.color_layers.contrast_ratio">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">contrast_ratio</span><span class="p">(</span><span class="n">c1</span><span class="p">:</span> <span class="n">Color</span><span class="p">,</span> <span class="n">c2</span><span class="p">:</span> <span class="n">Color</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Return WCAG 2.1 contrast ratio in ``[1.0, 21.0]`` between *c1* and *c2*."""</span>
+    <span class="n">l1</span> <span class="o">=</span> <span class="n">relative_luminance</span><span class="p">(</span><span class="n">c1</span><span class="p">)</span>
+    <span class="n">l2</span> <span class="o">=</span> <span class="n">relative_luminance</span><span class="p">(</span><span class="n">c2</span><span class="p">)</span>
+    <span class="n">hi</span><span class="p">,</span> <span class="n">lo</span> <span class="o">=</span> <span class="p">(</span><span class="n">l1</span><span class="p">,</span> <span class="n">l2</span><span class="p">)</span> <span class="k">if</span> <span class="n">l1</span> <span class="o">&gt;=</span> <span class="n">l2</span> <span class="k">else</span> <span class="p">(</span><span class="n">l2</span><span class="p">,</span> <span class="n">l1</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">hi</span> <span class="o">+</span> <span class="mf">0.05</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">lo</span> <span class="o">+</span> <span class="mf">0.05</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="contrasting_plaque_color">
+<a class="viewcode-back" href="../../../_autosummary/pyboxbuilder.lid.color_layers.contrasting_plaque_color.html#pyboxbuilder.lid.color_layers.contrasting_plaque_color">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">contrasting_plaque_color</span><span class="p">(</span><span class="n">text_color</span><span class="p">:</span> <span class="n">Color</span><span class="p">,</span> <span class="n">accent</span><span class="p">:</span> <span class="n">Color</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Color</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Derive a rich, high-contrast framed-label plaque colour for *text_color*."""</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">colorsys</span>
+
+    <span class="n">is_light_text</span> <span class="o">=</span> <span class="n">relative_luminance</span><span class="p">(</span><span class="n">text_color</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mf">0.4</span>
+    <span class="k">if</span> <span class="n">accent</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">r</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">accent</span><span class="o">.</span><span class="n">rgba</span>
+        <span class="n">h</span><span class="p">,</span> <span class="n">_l</span><span class="p">,</span> <span class="n">s</span> <span class="o">=</span> <span class="n">colorsys</span><span class="o">.</span><span class="n">rgb_to_hls</span><span class="p">(</span><span class="n">r</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">s</span> <span class="o">&gt;=</span> <span class="mf">0.12</span><span class="p">:</span>
+            <span class="n">target_l</span> <span class="o">=</span> <span class="mf">0.14</span> <span class="k">if</span> <span class="n">is_light_text</span> <span class="k">else</span> <span class="mf">0.92</span>
+            <span class="n">target_s</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="mf">0.55</span><span class="p">)</span> <span class="k">if</span> <span class="n">is_light_text</span> <span class="k">else</span> <span class="nb">min</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">)</span>
+            <span class="n">nr</span><span class="p">,</span> <span class="n">ng</span><span class="p">,</span> <span class="n">nb</span> <span class="o">=</span> <span class="n">colorsys</span><span class="o">.</span><span class="n">hls_to_rgb</span><span class="p">(</span><span class="n">h</span><span class="p">,</span> <span class="n">target_l</span><span class="p">,</span> <span class="n">target_s</span><span class="p">)</span>
+            <span class="n">candidate</span> <span class="o">=</span> <span class="n">Color</span><span class="p">([</span><span class="n">nr</span><span class="p">,</span> <span class="n">ng</span><span class="p">,</span> <span class="n">nb</span><span class="p">])</span>
+            <span class="k">if</span> <span class="n">contrast_ratio</span><span class="p">(</span><span class="n">text_color</span><span class="p">,</span> <span class="n">candidate</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="n">MIN_LABEL_CONTRAST</span><span class="p">:</span>
+                <span class="k">return</span> <span class="n">candidate</span>
+
+    <span class="n">fallback</span> <span class="o">=</span> <span class="n">Color</span><span class="p">(</span><span class="s2">"#1e242b"</span><span class="p">)</span> <span class="k">if</span> <span class="n">is_light_text</span> <span class="k">else</span> <span class="n">Color</span><span class="p">(</span><span class="s2">"#f4f4f0"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">contrast_ratio</span><span class="p">(</span><span class="n">text_color</span><span class="p">,</span> <span class="n">fallback</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="n">MIN_LABEL_CONTRAST</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">fallback</span>
+    <span class="k">return</span> <span class="n">Color</span><span class="p">(</span><span class="s2">"#111418"</span><span class="p">)</span> <span class="k">if</span> <span class="n">is_light_text</span> <span class="k">else</span> <span class="n">Color</span><span class="p">(</span><span class="s2">"#ffffff"</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="contrasting_logo_color">
+<a class="viewcode-back" href="../../../_autosummary/pyboxbuilder.lid.color_layers.contrasting_logo_color.html#pyboxbuilder.lid.color_layers.contrasting_logo_color">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">contrasting_logo_color</span><span class="p">(</span>
+    <span class="n">surface_color</span><span class="p">:</span> <span class="n">Color</span><span class="p">,</span>
+    <span class="n">text_color</span><span class="p">:</span> <span class="n">Color</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">accent</span><span class="p">:</span> <span class="n">Color</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Color</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Pick a vivid icon colour that contrasts cleanly with *surface_color* and *text_color*."""</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">colorsys</span>
+
+    <span class="n">dark_surface</span> <span class="o">=</span> <span class="n">relative_luminance</span><span class="p">(</span><span class="n">surface_color</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.35</span>
+    <span class="k">if</span> <span class="n">accent</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">r</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">accent</span><span class="o">.</span><span class="n">rgba</span>
+        <span class="n">h</span><span class="p">,</span> <span class="n">_l</span><span class="p">,</span> <span class="n">s</span> <span class="o">=</span> <span class="n">colorsys</span><span class="o">.</span><span class="n">rgb_to_hls</span><span class="p">(</span><span class="n">r</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">s</span> <span class="o">&gt;=</span> <span class="mf">0.22</span><span class="p">:</span>
+            <span class="n">target_l</span> <span class="o">=</span> <span class="mf">0.68</span> <span class="k">if</span> <span class="n">dark_surface</span> <span class="k">else</span> <span class="mf">0.24</span>
+            <span class="n">target_s</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.70</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="mf">0.90</span><span class="p">))</span>
+            <span class="n">nr</span><span class="p">,</span> <span class="n">ng</span><span class="p">,</span> <span class="n">nb</span> <span class="o">=</span> <span class="n">colorsys</span><span class="o">.</span><span class="n">hls_to_rgb</span><span class="p">(</span><span class="n">h</span><span class="p">,</span> <span class="n">target_l</span><span class="p">,</span> <span class="n">target_s</span><span class="p">)</span>
+            <span class="n">candidate</span> <span class="o">=</span> <span class="n">Color</span><span class="p">([</span><span class="n">nr</span><span class="p">,</span> <span class="n">ng</span><span class="p">,</span> <span class="n">nb</span><span class="p">])</span>
+            <span class="n">ok_surface</span> <span class="o">=</span> <span class="n">contrast_ratio</span><span class="p">(</span><span class="n">candidate</span><span class="p">,</span> <span class="n">surface_color</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="n">MIN_LABEL_CONTRAST</span>
+            <span class="n">ok_text</span> <span class="o">=</span> <span class="n">text_color</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">contrast_ratio</span><span class="p">(</span><span class="n">candidate</span><span class="p">,</span> <span class="n">text_color</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mf">1.35</span>
+            <span class="k">if</span> <span class="n">ok_surface</span> <span class="ow">and</span> <span class="n">ok_text</span><span class="p">:</span>
+                <span class="k">return</span> <span class="n">candidate</span>
+
+    <span class="n">fallbacks</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="p">(</span><span class="n">Color</span><span class="p">(</span><span class="s2">"#f4c430"</span><span class="p">),</span> <span class="n">Color</span><span class="p">(</span><span class="s2">"#38bdf8"</span><span class="p">),</span> <span class="n">Color</span><span class="p">(</span><span class="s2">"#ffffff"</span><span class="p">))</span>
+        <span class="k">if</span> <span class="n">dark_surface</span>
+        <span class="k">else</span> <span class="p">(</span><span class="n">Color</span><span class="p">(</span><span class="s2">"#8b1e1e"</span><span class="p">),</span> <span class="n">Color</span><span class="p">(</span><span class="s2">"#1e40af"</span><span class="p">),</span> <span class="n">Color</span><span class="p">(</span><span class="s2">"#1a1a1a"</span><span class="p">))</span>
+    <span class="p">)</span>
+    <span class="k">for</span> <span class="n">fb</span> <span class="ow">in</span> <span class="n">fallbacks</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">contrast_ratio</span><span class="p">(</span><span class="n">fb</span><span class="p">,</span> <span class="n">surface_color</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="n">MIN_LABEL_CONTRAST</span> <span class="ow">and</span> <span class="p">(</span>
+            <span class="n">text_color</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">contrast_ratio</span><span class="p">(</span><span class="n">fb</span><span class="p">,</span> <span class="n">text_color</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mf">1.25</span>
+        <span class="p">):</span>
+            <span class="k">return</span> <span class="n">fb</span>
+    <span class="k">return</span> <span class="n">Color</span><span class="p">(</span><span class="s2">"#ffffff"</span><span class="p">)</span> <span class="k">if</span> <span class="n">dark_surface</span> <span class="k">else</span> <span class="n">Color</span><span class="p">(</span><span class="s2">"#1a1a1a"</span><span class="p">)</span></div>
+
 </code></pre></div>
 
 

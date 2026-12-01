@@ -27,6 +27,10 @@ pyboxbuilder.lid.color\_layers
       :toctree:
       :nosignatures:
    
+      contrast_ratio
+      contrasting_logo_color
+      contrasting_plaque_color
+      relative_luminance
       resolve_colors
    
    

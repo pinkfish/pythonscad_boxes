@@ -1,0 +1,6 @@
+pyboxbuilder.lid.color\_layers.relative\_luminance
+==================================================
+
+.. currentmodule:: pyboxbuilder.lid.color_layers
+
+.. autofunction:: relative_luminance

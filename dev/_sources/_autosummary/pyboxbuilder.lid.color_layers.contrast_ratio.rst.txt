@@ -1,0 +1,6 @@
+pyboxbuilder.lid.color\_layers.contrast\_ratio
+==============================================
+
+.. currentmodule:: pyboxbuilder.lid.color_layers
+
+.. autofunction:: contrast_ratio
