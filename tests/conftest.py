@@ -62,11 +62,59 @@ def pytest_addoption(parser: pytest.Parser) -> None:
         default=False,
         help="Run only pyboxbuilder base tests, skipping game box insert tests in boxes/ and test_ci_smoke.py",
     )
+    parser.addoption(
+        "--changed-only",
+        action="store_true",
+        default=False,
+        help="Run only base and game tests affected by git changes since --changed-base (via scripts/dep_graph.py).",
+    )
+    parser.addoption(
+        "--changed-base",
+        action="store",
+        default="origin/main",
+        help="Git base ref used by --changed-only (default: origin/main).",
+    )
+    parser.addoption(
+        "--changed-files",
+        action="store",
+        default=None,
+        help="Optional comma-separated repo-relative changed file list for --changed-only (bypasses git diff).",
+    )
+
+
+def pytest_configure(config: pytest.Config) -> None:
+    """Precompute the allowed test file set when --changed-only is active."""
+    config._changed_allowed_tests = None  # type: ignore[attr-defined]
+    if not config.getoption("--changed-only", default=False):
+        return
+    from scripts.dep_graph import DependencyGraph, git_changed_files
+
+    repo_root = Path(__file__).resolve().parent.parent
+    explicit = config.getoption("--changed-files", default=None)
+    if explicit is not None:
+        changed = [f.strip() for f in explicit.split(",") if f.strip()]
+    else:
+        base = config.getoption("--changed-base", default="origin/main")
+        changed = git_changed_files(base, repo_root=repo_root, include_working_tree=True)
+
+    report = DependencyGraph(repo_root=repo_root).analyze_changes(changed)
+    config._changed_allowed_tests = {  # type: ignore[attr-defined]
+        (repo_root / rel).resolve() for rel in report.all_tests
+    }
 
 
 def pytest_ignore_collect(collection_path: Path, config: pytest.Config) -> bool | None:
-    """Skip game box insert tests when --base-only is active."""
+    """Skip game box insert tests when --base-only is active, or unaffected tests under --changed-only."""
     if config.getoption("--base-only", default=False) and is_box_example_path(collection_path):
+        return True
+    allowed: set[Path] | None = getattr(config, "_changed_allowed_tests", None)
+    if (
+        allowed is not None
+        and collection_path.is_file()
+        and collection_path.suffix == ".py"
+        and collection_path.name.startswith("test_")
+        and collection_path.resolve() not in allowed
+    ):
         return True
     return None
 

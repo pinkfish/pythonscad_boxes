@@ -14,7 +14,62 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # Fast stdlib-only dependency-graph analysis on Linux to decide which base
+  # tests and game tests actually need to run on macos-15.
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      run_tests: ${{ steps.impact.outputs.run_tests }}
+      pyboxbuilder_changed: ${{ steps.impact.outputs.pyboxbuilder_changed }}
+      all_base_tests_selected: ${{ steps.impact.outputs.all_base_tests_selected }}
+      affected_games: ${{ steps.impact.outputs.affected_games }}
+      affected_base_tests: ${{ steps.impact.outputs.affected_base_tests }}
+      affected_game_tests: ${{ steps.impact.outputs.affected_game_tests }}
+      all_tests: ${{ steps.impact.outputs.all_tests }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Compute affected tests via dependency graph
+        id: impact
+        run: |
+          if [[ "${{ github.event_name }}" == "pull_request" ]]; then
+            python3 scripts/dep_graph.py --base "origin/${{ github.base_ref }}" --format summary
+            python3 scripts/dep_graph.py --base "origin/${{ github.base_ref }}" --format github-output >> "$GITHUB_OUTPUT"
+          elif [[ "${{ github.event_name }}" == "push" && "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]]; then
+            # On pushes to main, run full base coverage plus any affected game tests.
+            python3 scripts/dep_graph.py --base "${{ github.event.before }}" --format summary
+            GAME_TESTS=$(python3 scripts/dep_graph.py --base "${{ github.event.before }}" --format game-tests)
+            GAMES=$(python3 scripts/dep_graph.py --base "${{ github.event.before }}" --format games)
+            {
+              echo "run_tests=true"
+              echo "pyboxbuilder_changed=true"
+              echo "all_base_tests_selected=true"
+              echo "affected_games=${GAMES}"
+              echo "affected_base_tests="
+              echo "affected_game_tests=${GAME_TESTS}"
+              echo "all_tests=${GAME_TESTS}"
+            } >> "$GITHUB_OUTPUT"
+          else
+            {
+              echo "run_tests=true"
+              echo "pyboxbuilder_changed=true"
+              echo "all_base_tests_selected=true"
+              echo "affected_games="
+              echo "affected_base_tests="
+              echo "affected_game_tests="
+              echo "all_tests="
+            } >> "$GITHUB_OUTPUT"
+          fi
+
   test:
+    needs: changes
+    if: needs.changes.outputs.run_tests == 'true'
     runs-on: macos-15
     steps:
       # Full history: diff-cover compares against `origin/<base ref>` on PRs.
@@ -34,10 +89,10 @@ jobs:
             "pybosl2>=0.8.0" numpy fpdf2 shapely pillow "pythonscad>=1.2.0"
           pip install -e .
 
-      # Pure-Python tests of the base library with coverage.
-      # --base-only dynamically excludes game-specific box insert test suites in
-      # boxes/ and test_ci_smoke.py. `-k "not export"` drops export-focused classes.
-      - name: Run fast pure-Python base tests with coverage
+      # Full base suite with >=85% coverage when all base tests are selected
+      # (pushes to main, workflow_dispatch, or shared test infra changes).
+      - name: Run full pure-Python base tests with coverage
+        if: needs.changes.outputs.all_base_tests_selected == 'true'
         env:
           PYTHONPATH: ".:tests"
         run: |
@@ -50,17 +105,71 @@ jobs:
             --cov-report=term \
             --cov-fail-under=85
 
-      - name: Check diff coverage (>=80% on new/modified code)
-        if: github.event_name == 'pull_request'
+      # Targeted base tests on PRs when only a subset of pyboxbuilder/ or tests/ changed.
+      - name: Run affected base tests
+        if: needs.changes.outputs.all_base_tests_selected != 'true' && needs.changes.outputs.affected_base_tests != ''
+        env:
+          PYTHONPATH: ".:tests"
+          BASE_TESTS: ${{ needs.changes.outputs.affected_base_tests }}
+          PYBOX_CHANGED: ${{ needs.changes.outputs.pyboxbuilder_changed }}
         run: |
-          diff-cover coverage.xml \
-            --compare-branch=origin/${{ github.base_ref }} \
-            --fail-under=80 \
-            --html-report=diff-coverage.html
+          COV_ARGS=""
+          if [[ "$PYBOX_CHANGED" == "true" ]]; then
+            COV_ARGS="--cov=pyboxbuilder --cov-report=xml --cov-report=term"
+          fi
+          set +e
+          # shellcheck disable=SC2086
+          python -m pytest $BASE_TESTS -q -n auto \
+            -k "not export" \
+            $COV_ARGS
+          rc=$?
+          set -e
+          # Exit code 5 = all collected tests were deselected by `-k "not export"`.
+          if [[ $rc -ne 0 && $rc -ne 5 ]]; then
+            exit $rc
+          fi
+
+      # Targeted game tests for every game affected by changes (directly or via base deps).
+      - name: Run affected game tests
+        if: needs.changes.outputs.affected_game_tests != ''
+        env:
+          PYTHONPATH: ".:tests"
+          GAME_TESTS: ${{ needs.changes.outputs.affected_game_tests }}
+          PYBOX_CHANGED: ${{ needs.changes.outputs.pyboxbuilder_changed }}
+        run: |
+          COV_ARGS=""
+          if [[ "$PYBOX_CHANGED" == "true" ]]; then
+            if [[ -f coverage.xml ]]; then
+              COV_ARGS="--cov=pyboxbuilder --cov-append --cov-report=xml"
+            else
+              COV_ARGS="--cov=pyboxbuilder --cov-report=xml"
+            fi
+          fi
+          set +e
+          # shellcheck disable=SC2086
+          python -m pytest $GAME_TESTS -q -n auto \
+            -k "not export" \
+            $COV_ARGS
+          rc=$?
+          set -e
+          if [[ $rc -ne 0 && $rc -ne 5 ]]; then
+            exit $rc
+          fi
+
+      - name: Check diff coverage (>=80% on new/modified code)
+        if: github.event_name == 'pull_request' && needs.changes.outputs.pyboxbuilder_changed == 'true'
+        run: |
+          if [[ -f coverage.xml ]]; then
+            diff-cover coverage.xml \
+              --compare-branch=origin/${{ github.base_ref }} \
+              --fail-under=80 \
+              --html-report=diff-coverage.html
+          fi
 
       - name: Upload diff coverage HTML (PR only)
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && needs.changes.outputs.pyboxbuilder_changed == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: diff-coverage-report
           path: diff-coverage.html
+          if-no-files-found: ignore

@@ -14,7 +14,35 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      run_lint_and_type: ${{ steps.impact.outputs.run_lint_and_type }}
+      run_docs: ${{ steps.impact.outputs.run_docs }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Detect changed areas
+        id: impact
+        run: |
+          if [[ "${{ github.event_name }}" == "pull_request" ]]; then
+            python3 scripts/dep_graph.py --base "origin/${{ github.base_ref }}" --format github-output >> "$GITHUB_OUTPUT"
+          else
+            {
+              echo "run_lint_and_type=true"
+              echo "run_docs=true"
+            } >> "$GITHUB_OUTPUT"
+          fi
+
   lint-and-type:
+    needs: changes
+    if: needs.changes.outputs.run_lint_and_type == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -41,6 +69,8 @@ jobs:
         run: mypy pyboxbuilder/
 
   docs:
+    needs: changes
+    if: needs.changes.outputs.run_docs == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

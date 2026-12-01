@@ -17,6 +17,7 @@ For each ``boxes/<game>/<game>.py`` project, this script:
 
 from __future__ import annotations
 
+import argparse
 import ast
 import hashlib
 import json
@@ -214,7 +215,7 @@ def html_packing_pdf(uri: str, filename: str) -> str:
     )
 
 
-def process_game(game_slug: str) -> dict[str, Any]:
+def process_game(game_slug: str, *, force: bool = False) -> dict[str, Any]:
     """Build STL files and RST page for a single game insert."""
     t0 = time.time()
     script_path = BOXES_DIR / game_slug / f"{game_slug}.py"
@@ -255,7 +256,7 @@ def process_game(game_slug: str) -> dict[str, Any]:
         missing_keys: set[tuple[str, str]] = set()
         for key, fname, stl_path in expected_files:
             part_filenames[key] = fname
-            if stl_path.is_file() and stl_path.stat().st_size > 84:
+            if not force and stl_path.is_file() and stl_path.stat().st_size > 84:
                 with open(stl_path, "rb") as f:
                     hdr = f.read(84)
                     total_tris += struct.unpack("<I", hdr[80:84])[0]
@@ -319,7 +320,7 @@ def process_game(game_slug: str) -> dict[str, Any]:
         pdf_dir = PDF_BOXES_DIR / game_slug
         pdf_dir.mkdir(parents=True, exist_ok=True)
         pdf_path = pdf_dir / pdf_fname
-        if should_regenerate_layout(build.packing, pdf_path):
+        if force or should_regenerate_layout(build.packing, pdf_path):
             generate_layout_pdf(
                 build.packing,
                 pdf_path,
@@ -746,18 +747,83 @@ def write_index_rst(results: list[dict[str, Any]]) -> None:
     (DOCS_BOXES_DIR / "index.rst").write_text("\n".join(lines), encoding="utf-8")
 
 
-def main() -> None:
-    """Entry point to generate STLs and RST documentation for all game inserts."""
+def main(argv: list[str] | None = None) -> None:
+    """Entry point to generate STLs and RST documentation for game inserts."""
+    parser = argparse.ArgumentParser(
+        description="Generate STL meshes and Sphinx docs for board-game inserts.",
+    )
+    parser.add_argument(
+        "--games",
+        nargs="+",
+        default=None,
+        help="Only regenerate the specified game slug(s).",
+    )
+    parser.add_argument(
+        "--changed",
+        action="store_true",
+        help="Only regenerate games affected by changes since --base (using scripts/dep_graph.py).",
+    )
+    parser.add_argument(
+        "--base",
+        default="origin/main",
+        help="Git base ref for --changed (default: origin/main).",
+    )
+    parser.add_argument(
+        "--working-tree",
+        action="store_true",
+        help="Include unstaged, staged, and untracked working-tree files with --changed.",
+    )
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Force overwrite of existing STL/PDF files for selected games.",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Print which games would be regenerated without generating files.",
+    )
+    args = parser.parse_args(argv)
+
     t_start = time.time()
-    game_slugs = sorted(
+    all_slugs = sorted(
         p.parent.name
         for p in BOXES_DIR.glob("*/*.py")
         if p.stem == p.parent.name
     )
-    print(f"Generating STLs and docs pages for {len(game_slugs)} games...")
+
+    is_subset = False
+    force = args.force
+    if args.games is not None:
+        unknown = sorted(set(args.games) - set(all_slugs))
+        if unknown:
+            parser.error(f"Unknown game slug(s): {', '.join(unknown)}")
+        game_slugs = sorted(set(args.games))
+        is_subset = len(game_slugs) < len(all_slugs)
+    elif args.changed:
+        from scripts.dep_graph import DependencyGraph, git_changed_files
+
+        changed = git_changed_files(args.base, include_working_tree=args.working_tree)
+        report = DependencyGraph().analyze_changes(changed)
+        game_slugs = [g for g in report.affected_games if g in all_slugs]
+        is_subset = len(game_slugs) < len(all_slugs)
+        force = True  # Changed games must overwrite their stale STLs
+        if not game_slugs:
+            print("No games affected by current changes; nothing to regenerate.")
+            return
+    else:
+        game_slugs = all_slugs
+
+    if args.dry_run:
+        print(f"Would regenerate {len(game_slugs)} game(s) (force={force}):")
+        for slug in game_slugs:
+            print(f"  - {slug}")
+        return
+
+    print(f"Generating STLs and docs pages for {len(game_slugs)} game(s) (force={force})...")
     results: list[dict[str, Any]] = []
-    with ProcessPoolExecutor(max_workers=8) as pool:
-        futs = {pool.submit(process_game, slug): slug for slug in game_slugs}
+    with ProcessPoolExecutor(max_workers=min(8, max(1, len(game_slugs)))) as pool:
+        futs = {pool.submit(process_game, slug, force=force): slug for slug in game_slugs}
         for fut in as_completed(futs):
             slug = futs[fut]
             res = fut.result()
@@ -768,10 +834,11 @@ def main() -> None:
                 f"{res['tris']:7d} tris in {res['elapsed']:.1f}s"
             )
 
-    write_index_rst(results)
+    if not is_subset:
+        write_index_rst(results)
     total_tris = sum(r["tris"] for r in results)
     print(
-        f"Done! {len(results)} games, {total_tris:,} triangles (~{total_tris * 50 / 1e6:.1f} MB) "
+        f"Done! {len(results)} game(s), {total_tris:,} triangles (~{total_tris * 50 / 1e6:.1f} MB) "
         f"in {time.time() - t_start:.1f}s"
     )
 
