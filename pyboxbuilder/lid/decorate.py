@@ -1436,7 +1436,15 @@ def _with_accent_colors(builder: LidBuilder, body_color: Color | None) -> LidBui
 
     from pybosl2 import Color
 
-    from pyboxbuilder.lid.color_layers import resolve_colors
+    from pyboxbuilder.lid.color_layers import (
+        MIN_LABEL_CONTRAST,
+        contrast_ratio,
+        contrasting_logo_color,
+        contrasting_plaque_color,
+        relative_luminance,
+        resolve_colors,
+    )
+    from pyboxbuilder.preview import lid_color as preview_lid_color
 
     pat = _pattern_of(builder) if builder.pattern is not None else None
     pattern_c = builder.pattern_color
@@ -1452,9 +1460,56 @@ def _with_accent_colors(builder: LidBuilder, body_color: Color | None) -> LidBui
         builder.frame_color,
         pattern_c,
     )
+
+    lid_surface = (
+        preview_lid_color(body_color) if body_color is not None else Color("#c8c8c8")
+    )
+    text_color = colors.text_color
+    label_bg = builder.label_background_color
+    accent_source = builder.frame_color or body_color
+    if (
+        label_bg is None
+        and builder.text
+        and text_color is not None
+        and contrast_ratio(text_color, lid_surface) < MIN_LABEL_CONTRAST
+    ):
+        has_shaped_plaque = (
+            builder.label_mode is LabelMode.FRAMED
+            and builder.label_shape not in (None, LabelShape.RECT)
+            and builder.label_solid_background is not True
+        )
+        if has_shaped_plaque:
+            label_bg = contrasting_plaque_color(text_color, accent_source)
+        elif contrast_ratio(text_color, lid_surface) < 2.5 and (
+            relative_luminance(text_color) > 0.75 or relative_luminance(text_color) < 0.08
+        ):
+            # Only flip washed-out near-white/near-black ink on frameless lids;
+            # preserve intentional chromatic text colours (e.g. explicit red).
+            dark_ink, light_ink = Color("#1a1a1a"), Color("#ffffff")
+            text_color = (
+                dark_ink
+                if contrast_ratio(dark_ink, lid_surface) >= contrast_ratio(light_ink, lid_surface)
+                else light_ink
+            )
+
+    effective_surface = label_bg if label_bg is not None else lid_surface
     logo_color = builder.logo_color
-    if logo_color is None:
-        logo_color = colors.text_color
+    has_logo = builder.logo is not None and builder.logo != () and builder.logo != []
+    if has_logo:
+        needs_logo_contrast = (
+            logo_color is None
+            or contrast_ratio(logo_color, effective_surface) < MIN_LABEL_CONTRAST
+            or (
+                text_color is not None
+                and contrast_ratio(logo_color, text_color) < 1.25
+            )
+        )
+        if needs_logo_contrast:
+            logo_color = contrasting_logo_color(
+                effective_surface, text_color, accent_source
+            )
+    elif logo_color is None:
+        logo_color = text_color
 
     pattern_colors = builder.pattern_colors
     if pattern_colors is None and pat is not None and pat.colors:
@@ -1462,8 +1517,9 @@ def _with_accent_colors(builder: LidBuilder, body_color: Color | None) -> LidBui
 
     return replace(
         builder,
-        text_color=colors.text_color,
+        text_color=text_color,
         frame_color=colors.frame_color,
+        label_background_color=label_bg,
         pattern_color=colors.pattern_color,
         pattern_colors=pattern_colors,
         logo_color=logo_color,
