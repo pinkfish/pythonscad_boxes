@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/1835/MoneyBox_1_body.stl?v=1601c30f,../_stl/boxes/1835/MoneyBox_1_lid.stl?v=c3f0f884,../_stl/boxes/1835/MoneyBox_2_body.stl?v=615135b7,../_stl/boxes/1835/MoneyBox_2_lid.stl?v=b024d47d,../_stl/boxes/1835/MiddleBox_body.stl?v=4deac64e,../_stl/boxes/1835/MiddleBox_lid.stl?v=773d2497,../_stl/boxes/1835/HexBox_1_body.stl?v=e5cf50d7,../_stl/boxes/1835/HexBox_1_lid.stl?v=3d75a313,../_stl/boxes/1835/HexBox_2_body.stl?v=0c01a42e,../_stl/boxes/1835/HexBox_2_lid.stl?v=86ea8b72,../_stl/boxes/1835/HexBox_3_body.stl?v=0c3d1f33,../_stl/boxes/1835/HexBox_3_lid.stl?v=78d0504a,../_stl/boxes/1835/HexBox_4_body.stl?v=64866a62,../_stl/boxes/1835/HexBox_4_lid.stl?v=76a33be3,../_stl/boxes/1835/SharesBox_1_body.stl?v=a19beb33,../_stl/boxes/1835/SharesBox_1_lid.stl?v=e45cd121,../_stl/boxes/1835/SharesBox_2_body.stl?v=779705bd,../_stl/boxes/1835/SharesBox_2_lid.stl?v=9acea8e9,../_stl/boxes/1835/SharesBox_3_body.stl?v=62c3c73a,../_stl/boxes/1835/SharesBox_3_lid.stl?v=47331500,../_stl/boxes/1835/SharesBox_4_body.stl?v=6582b4c2,../_stl/boxes/1835/SharesBox_4_lid.stl?v=92d42b30,../_stl/boxes/1835/FirstPlayerBox_body.stl?v=36e8ff8a,../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=16ce0f84,../_stl/boxes/1835/spacer_1.stl?v=831a9633
+.. stl:: ../_stl/boxes/1835/MoneyBox_1_body.stl?v=624e9919,../_stl/boxes/1835/MoneyBox_1_lid.stl?v=ca253c1a,../_stl/boxes/1835/MoneyBox_2_body.stl?v=7db2ce02,../_stl/boxes/1835/MoneyBox_2_lid.stl?v=28dd212a,../_stl/boxes/1835/MiddleBox_body.stl?v=351ef8a4,../_stl/boxes/1835/MiddleBox_lid.stl?v=77e0a23d,../_stl/boxes/1835/HexBox_1_body.stl?v=38fe3f4c,../_stl/boxes/1835/HexBox_1_lid.stl?v=1da03493,../_stl/boxes/1835/HexBox_2_body.stl?v=842c6858,../_stl/boxes/1835/HexBox_2_lid.stl?v=65d20904,../_stl/boxes/1835/HexBox_3_body.stl?v=3839da9a,../_stl/boxes/1835/HexBox_3_lid.stl?v=4476c2b4,../_stl/boxes/1835/HexBox_4_body.stl?v=38fc450a,../_stl/boxes/1835/HexBox_4_lid.stl?v=5a79605a,../_stl/boxes/1835/SharesBox_1_body.stl?v=ef1d6b6c,../_stl/boxes/1835/SharesBox_1_lid.stl?v=5c893bc5,../_stl/boxes/1835/SharesBox_2_body.stl?v=64c9d747,../_stl/boxes/1835/SharesBox_2_lid.stl?v=b6297de8,../_stl/boxes/1835/SharesBox_3_body.stl?v=78919979,../_stl/boxes/1835/SharesBox_3_lid.stl?v=0384c9d4,../_stl/boxes/1835/SharesBox_4_body.stl?v=f19ec22c,../_stl/boxes/1835/SharesBox_4_lid.stl?v=897f386a,../_stl/boxes/1835/FirstPlayerBox_body.stl?v=d4bd4fd0,../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=c559b130,../_stl/boxes/1835/spacer_1.stl?v=831a9633
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/MoneyBox_1_body.stl?v=1601c30f" data-stl-combine="../_stl/boxes/1835/MoneyBox_1_body.stl?v=1601c30f,../_stl/boxes/1835/MoneyBox_1_lid.stl?v=c3f0f884,../_stl/boxes/1835/MoneyBox_2_body.stl?v=615135b7,../_stl/boxes/1835/MoneyBox_2_lid.stl?v=b024d47d,../_stl/boxes/1835/MiddleBox_body.stl?v=4deac64e,../_stl/boxes/1835/MiddleBox_lid.stl?v=773d2497,../_stl/boxes/1835/HexBox_1_body.stl?v=e5cf50d7,../_stl/boxes/1835/HexBox_1_lid.stl?v=3d75a313,../_stl/boxes/1835/HexBox_2_body.stl?v=0c01a42e,../_stl/boxes/1835/HexBox_2_lid.stl?v=86ea8b72,../_stl/boxes/1835/HexBox_3_body.stl?v=0c3d1f33,../_stl/boxes/1835/HexBox_3_lid.stl?v=78d0504a,../_stl/boxes/1835/HexBox_4_body.stl?v=64866a62,../_stl/boxes/1835/HexBox_4_lid.stl?v=76a33be3,../_stl/boxes/1835/SharesBox_1_body.stl?v=a19beb33,../_stl/boxes/1835/SharesBox_1_lid.stl?v=e45cd121,../_stl/boxes/1835/SharesBox_2_body.stl?v=779705bd,../_stl/boxes/1835/SharesBox_2_lid.stl?v=9acea8e9,../_stl/boxes/1835/SharesBox_3_body.stl?v=62c3c73a,../_stl/boxes/1835/SharesBox_3_lid.stl?v=47331500,../_stl/boxes/1835/SharesBox_4_body.stl?v=6582b4c2,../_stl/boxes/1835/SharesBox_4_lid.stl?v=92d42b30,../_stl/boxes/1835/FirstPlayerBox_body.stl?v=36e8ff8a,../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=16ce0f84,../_stl/boxes/1835/spacer_1.stl?v=831a9633" download="EighteenThirtyFive_full_packing.stl">⬇ Download Full Box Packing STL (<code>EighteenThirtyFive_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/MoneyBox_1_body.stl?v=624e9919" data-stl-combine="../_stl/boxes/1835/MoneyBox_1_body.stl?v=624e9919,../_stl/boxes/1835/MoneyBox_1_lid.stl?v=ca253c1a,../_stl/boxes/1835/MoneyBox_2_body.stl?v=7db2ce02,../_stl/boxes/1835/MoneyBox_2_lid.stl?v=28dd212a,../_stl/boxes/1835/MiddleBox_body.stl?v=351ef8a4,../_stl/boxes/1835/MiddleBox_lid.stl?v=77e0a23d,../_stl/boxes/1835/HexBox_1_body.stl?v=38fe3f4c,../_stl/boxes/1835/HexBox_1_lid.stl?v=1da03493,../_stl/boxes/1835/HexBox_2_body.stl?v=842c6858,../_stl/boxes/1835/HexBox_2_lid.stl?v=65d20904,../_stl/boxes/1835/HexBox_3_body.stl?v=3839da9a,../_stl/boxes/1835/HexBox_3_lid.stl?v=4476c2b4,../_stl/boxes/1835/HexBox_4_body.stl?v=38fc450a,../_stl/boxes/1835/HexBox_4_lid.stl?v=5a79605a,../_stl/boxes/1835/SharesBox_1_body.stl?v=ef1d6b6c,../_stl/boxes/1835/SharesBox_1_lid.stl?v=5c893bc5,../_stl/boxes/1835/SharesBox_2_body.stl?v=64c9d747,../_stl/boxes/1835/SharesBox_2_lid.stl?v=b6297de8,../_stl/boxes/1835/SharesBox_3_body.stl?v=78919979,../_stl/boxes/1835/SharesBox_3_lid.stl?v=0384c9d4,../_stl/boxes/1835/SharesBox_4_body.stl?v=f19ec22c,../_stl/boxes/1835/SharesBox_4_lid.stl?v=897f386a,../_stl/boxes/1835/FirstPlayerBox_body.stl?v=d4bd4fd0,../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=c559b130,../_stl/boxes/1835/spacer_1.stl?v=831a9633" download="EighteenThirtyFive_full_packing.stl">⬇ Download Full Box Packing STL (<code>EighteenThirtyFive_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -182,30 +182,30 @@ MoneyBox_1
 
 **Assembled Box (MoneyBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/MoneyBox_1_body.stl?v=1601c30f,../_stl/boxes/1835/MoneyBox_1_lid.stl?v=c3f0f884
+.. stl:: ../_stl/boxes/1835/MoneyBox_1_body.stl?v=624e9919,../_stl/boxes/1835/MoneyBox_1_lid.stl?v=ca253c1a
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/MoneyBox_1_body.stl?v=1601c30f" data-stl-combine="../_stl/boxes/1835/MoneyBox_1_body.stl?v=1601c30f,../_stl/boxes/1835/MoneyBox_1_lid.stl?v=c3f0f884" download="MoneyBox_1_assembled.stl">⬇ Download Assembled MoneyBox_1 STL (<code>MoneyBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/MoneyBox_1_body.stl?v=624e9919" data-stl-combine="../_stl/boxes/1835/MoneyBox_1_body.stl?v=624e9919,../_stl/boxes/1835/MoneyBox_1_lid.stl?v=ca253c1a" download="MoneyBox_1_assembled.stl">⬇ Download Assembled MoneyBox_1 STL (<code>MoneyBox_1_assembled.stl</code>)</a></p>
 
 **Part: MoneyBox_1 Body**
 
-.. stl:: ../_stl/boxes/1835/MoneyBox_1_body.stl?v=1601c30f
+.. stl:: ../_stl/boxes/1835/MoneyBox_1_body.stl?v=624e9919
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/MoneyBox_1_body.stl?v=1601c30f" download="MoneyBox_1_body.stl">⬇ Download MoneyBox_1 Body STL (<code>MoneyBox_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/MoneyBox_1_body.stl?v=624e9919" download="MoneyBox_1_body.stl">⬇ Download MoneyBox_1 Body STL (<code>MoneyBox_1_body.stl</code>)</a></p>
 
 **Part: MoneyBox_1 Lid**
 
-.. stl:: ../_stl/boxes/1835/MoneyBox_1_lid.stl?v=c3f0f884
+.. stl:: ../_stl/boxes/1835/MoneyBox_1_lid.stl?v=ca253c1a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/MoneyBox_1_lid.stl?v=c3f0f884" download="MoneyBox_1_lid.stl">⬇ Download MoneyBox_1 Lid STL (<code>MoneyBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/MoneyBox_1_lid.stl?v=ca253c1a" download="MoneyBox_1_lid.stl">⬇ Download MoneyBox_1 Lid STL (<code>MoneyBox_1_lid.stl</code>)</a></p>
 
 .. _box-1835-moneybox_2:
 
@@ -220,30 +220,30 @@ MoneyBox_2
 
 **Assembled Box (MoneyBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/MoneyBox_2_body.stl?v=615135b7,../_stl/boxes/1835/MoneyBox_2_lid.stl?v=b024d47d
+.. stl:: ../_stl/boxes/1835/MoneyBox_2_body.stl?v=7db2ce02,../_stl/boxes/1835/MoneyBox_2_lid.stl?v=28dd212a
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/MoneyBox_2_body.stl?v=615135b7" data-stl-combine="../_stl/boxes/1835/MoneyBox_2_body.stl?v=615135b7,../_stl/boxes/1835/MoneyBox_2_lid.stl?v=b024d47d" download="MoneyBox_2_assembled.stl">⬇ Download Assembled MoneyBox_2 STL (<code>MoneyBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/MoneyBox_2_body.stl?v=7db2ce02" data-stl-combine="../_stl/boxes/1835/MoneyBox_2_body.stl?v=7db2ce02,../_stl/boxes/1835/MoneyBox_2_lid.stl?v=28dd212a" download="MoneyBox_2_assembled.stl">⬇ Download Assembled MoneyBox_2 STL (<code>MoneyBox_2_assembled.stl</code>)</a></p>
 
 **Part: MoneyBox_2 Body**
 
-.. stl:: ../_stl/boxes/1835/MoneyBox_2_body.stl?v=615135b7
+.. stl:: ../_stl/boxes/1835/MoneyBox_2_body.stl?v=7db2ce02
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/MoneyBox_2_body.stl?v=615135b7" download="MoneyBox_2_body.stl">⬇ Download MoneyBox_2 Body STL (<code>MoneyBox_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/MoneyBox_2_body.stl?v=7db2ce02" download="MoneyBox_2_body.stl">⬇ Download MoneyBox_2 Body STL (<code>MoneyBox_2_body.stl</code>)</a></p>
 
 **Part: MoneyBox_2 Lid**
 
-.. stl:: ../_stl/boxes/1835/MoneyBox_2_lid.stl?v=b024d47d
+.. stl:: ../_stl/boxes/1835/MoneyBox_2_lid.stl?v=28dd212a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/MoneyBox_2_lid.stl?v=b024d47d" download="MoneyBox_2_lid.stl">⬇ Download MoneyBox_2 Lid STL (<code>MoneyBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/MoneyBox_2_lid.stl?v=28dd212a" download="MoneyBox_2_lid.stl">⬇ Download MoneyBox_2 Lid STL (<code>MoneyBox_2_lid.stl</code>)</a></p>
 
 .. _box-1835-middlebox:
 
@@ -258,30 +258,30 @@ MiddleBox
 
 **Assembled Box (MiddleBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/MiddleBox_body.stl?v=4deac64e,../_stl/boxes/1835/MiddleBox_lid.stl?v=773d2497
+.. stl:: ../_stl/boxes/1835/MiddleBox_body.stl?v=351ef8a4,../_stl/boxes/1835/MiddleBox_lid.stl?v=77e0a23d
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/MiddleBox_body.stl?v=4deac64e" data-stl-combine="../_stl/boxes/1835/MiddleBox_body.stl?v=4deac64e,../_stl/boxes/1835/MiddleBox_lid.stl?v=773d2497" download="MiddleBox_assembled.stl">⬇ Download Assembled MiddleBox STL (<code>MiddleBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/MiddleBox_body.stl?v=351ef8a4" data-stl-combine="../_stl/boxes/1835/MiddleBox_body.stl?v=351ef8a4,../_stl/boxes/1835/MiddleBox_lid.stl?v=77e0a23d" download="MiddleBox_assembled.stl">⬇ Download Assembled MiddleBox STL (<code>MiddleBox_assembled.stl</code>)</a></p>
 
 **Part: MiddleBox Body**
 
-.. stl:: ../_stl/boxes/1835/MiddleBox_body.stl?v=4deac64e
+.. stl:: ../_stl/boxes/1835/MiddleBox_body.stl?v=351ef8a4
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/MiddleBox_body.stl?v=4deac64e" download="MiddleBox_body.stl">⬇ Download MiddleBox Body STL (<code>MiddleBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/MiddleBox_body.stl?v=351ef8a4" download="MiddleBox_body.stl">⬇ Download MiddleBox Body STL (<code>MiddleBox_body.stl</code>)</a></p>
 
 **Part: MiddleBox Lid**
 
-.. stl:: ../_stl/boxes/1835/MiddleBox_lid.stl?v=773d2497
+.. stl:: ../_stl/boxes/1835/MiddleBox_lid.stl?v=77e0a23d
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/MiddleBox_lid.stl?v=773d2497" download="MiddleBox_lid.stl">⬇ Download MiddleBox Lid STL (<code>MiddleBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/MiddleBox_lid.stl?v=77e0a23d" download="MiddleBox_lid.stl">⬇ Download MiddleBox Lid STL (<code>MiddleBox_lid.stl</code>)</a></p>
 
 .. _box-1835-hexbox_1:
 
@@ -298,30 +298,30 @@ HexBox_1
 
 **Assembled Box (HexBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/HexBox_1_body.stl?v=e5cf50d7,../_stl/boxes/1835/HexBox_1_lid.stl?v=3d75a313
+.. stl:: ../_stl/boxes/1835/HexBox_1_body.stl?v=38fe3f4c,../_stl/boxes/1835/HexBox_1_lid.stl?v=1da03493
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_1_body.stl?v=e5cf50d7" data-stl-combine="../_stl/boxes/1835/HexBox_1_body.stl?v=e5cf50d7,../_stl/boxes/1835/HexBox_1_lid.stl?v=3d75a313" download="HexBox_1_assembled.stl">⬇ Download Assembled HexBox_1 STL (<code>HexBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_1_body.stl?v=38fe3f4c" data-stl-combine="../_stl/boxes/1835/HexBox_1_body.stl?v=38fe3f4c,../_stl/boxes/1835/HexBox_1_lid.stl?v=1da03493" download="HexBox_1_assembled.stl">⬇ Download Assembled HexBox_1 STL (<code>HexBox_1_assembled.stl</code>)</a></p>
 
 **Part: HexBox_1 Body**
 
-.. stl:: ../_stl/boxes/1835/HexBox_1_body.stl?v=e5cf50d7
+.. stl:: ../_stl/boxes/1835/HexBox_1_body.stl?v=38fe3f4c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_1_body.stl?v=e5cf50d7" download="HexBox_1_body.stl">⬇ Download HexBox_1 Body STL (<code>HexBox_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_1_body.stl?v=38fe3f4c" download="HexBox_1_body.stl">⬇ Download HexBox_1 Body STL (<code>HexBox_1_body.stl</code>)</a></p>
 
 **Part: HexBox_1 Lid**
 
-.. stl:: ../_stl/boxes/1835/HexBox_1_lid.stl?v=3d75a313
+.. stl:: ../_stl/boxes/1835/HexBox_1_lid.stl?v=1da03493
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_1_lid.stl?v=3d75a313" download="HexBox_1_lid.stl">⬇ Download HexBox_1 Lid STL (<code>HexBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_1_lid.stl?v=1da03493" download="HexBox_1_lid.stl">⬇ Download HexBox_1 Lid STL (<code>HexBox_1_lid.stl</code>)</a></p>
 
 .. _box-1835-hexbox_2:
 
@@ -338,30 +338,30 @@ HexBox_2
 
 **Assembled Box (HexBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/HexBox_2_body.stl?v=0c01a42e,../_stl/boxes/1835/HexBox_2_lid.stl?v=86ea8b72
+.. stl:: ../_stl/boxes/1835/HexBox_2_body.stl?v=842c6858,../_stl/boxes/1835/HexBox_2_lid.stl?v=65d20904
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_2_body.stl?v=0c01a42e" data-stl-combine="../_stl/boxes/1835/HexBox_2_body.stl?v=0c01a42e,../_stl/boxes/1835/HexBox_2_lid.stl?v=86ea8b72" download="HexBox_2_assembled.stl">⬇ Download Assembled HexBox_2 STL (<code>HexBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_2_body.stl?v=842c6858" data-stl-combine="../_stl/boxes/1835/HexBox_2_body.stl?v=842c6858,../_stl/boxes/1835/HexBox_2_lid.stl?v=65d20904" download="HexBox_2_assembled.stl">⬇ Download Assembled HexBox_2 STL (<code>HexBox_2_assembled.stl</code>)</a></p>
 
 **Part: HexBox_2 Body**
 
-.. stl:: ../_stl/boxes/1835/HexBox_2_body.stl?v=0c01a42e
+.. stl:: ../_stl/boxes/1835/HexBox_2_body.stl?v=842c6858
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_2_body.stl?v=0c01a42e" download="HexBox_2_body.stl">⬇ Download HexBox_2 Body STL (<code>HexBox_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_2_body.stl?v=842c6858" download="HexBox_2_body.stl">⬇ Download HexBox_2 Body STL (<code>HexBox_2_body.stl</code>)</a></p>
 
 **Part: HexBox_2 Lid**
 
-.. stl:: ../_stl/boxes/1835/HexBox_2_lid.stl?v=86ea8b72
+.. stl:: ../_stl/boxes/1835/HexBox_2_lid.stl?v=65d20904
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_2_lid.stl?v=86ea8b72" download="HexBox_2_lid.stl">⬇ Download HexBox_2 Lid STL (<code>HexBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_2_lid.stl?v=65d20904" download="HexBox_2_lid.stl">⬇ Download HexBox_2 Lid STL (<code>HexBox_2_lid.stl</code>)</a></p>
 
 .. _box-1835-hexbox_3:
 
@@ -378,30 +378,30 @@ HexBox_3
 
 **Assembled Box (HexBox_3 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/HexBox_3_body.stl?v=0c3d1f33,../_stl/boxes/1835/HexBox_3_lid.stl?v=78d0504a
+.. stl:: ../_stl/boxes/1835/HexBox_3_body.stl?v=3839da9a,../_stl/boxes/1835/HexBox_3_lid.stl?v=4476c2b4
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_3_body.stl?v=0c3d1f33" data-stl-combine="../_stl/boxes/1835/HexBox_3_body.stl?v=0c3d1f33,../_stl/boxes/1835/HexBox_3_lid.stl?v=78d0504a" download="HexBox_3_assembled.stl">⬇ Download Assembled HexBox_3 STL (<code>HexBox_3_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_3_body.stl?v=3839da9a" data-stl-combine="../_stl/boxes/1835/HexBox_3_body.stl?v=3839da9a,../_stl/boxes/1835/HexBox_3_lid.stl?v=4476c2b4" download="HexBox_3_assembled.stl">⬇ Download Assembled HexBox_3 STL (<code>HexBox_3_assembled.stl</code>)</a></p>
 
 **Part: HexBox_3 Body**
 
-.. stl:: ../_stl/boxes/1835/HexBox_3_body.stl?v=0c3d1f33
+.. stl:: ../_stl/boxes/1835/HexBox_3_body.stl?v=3839da9a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_3_body.stl?v=0c3d1f33" download="HexBox_3_body.stl">⬇ Download HexBox_3 Body STL (<code>HexBox_3_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_3_body.stl?v=3839da9a" download="HexBox_3_body.stl">⬇ Download HexBox_3 Body STL (<code>HexBox_3_body.stl</code>)</a></p>
 
 **Part: HexBox_3 Lid**
 
-.. stl:: ../_stl/boxes/1835/HexBox_3_lid.stl?v=78d0504a
+.. stl:: ../_stl/boxes/1835/HexBox_3_lid.stl?v=4476c2b4
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_3_lid.stl?v=78d0504a" download="HexBox_3_lid.stl">⬇ Download HexBox_3 Lid STL (<code>HexBox_3_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_3_lid.stl?v=4476c2b4" download="HexBox_3_lid.stl">⬇ Download HexBox_3 Lid STL (<code>HexBox_3_lid.stl</code>)</a></p>
 
 .. _box-1835-hexbox_4:
 
@@ -418,30 +418,30 @@ HexBox_4
 
 **Assembled Box (HexBox_4 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/HexBox_4_body.stl?v=64866a62,../_stl/boxes/1835/HexBox_4_lid.stl?v=76a33be3
+.. stl:: ../_stl/boxes/1835/HexBox_4_body.stl?v=38fc450a,../_stl/boxes/1835/HexBox_4_lid.stl?v=5a79605a
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_4_body.stl?v=64866a62" data-stl-combine="../_stl/boxes/1835/HexBox_4_body.stl?v=64866a62,../_stl/boxes/1835/HexBox_4_lid.stl?v=76a33be3" download="HexBox_4_assembled.stl">⬇ Download Assembled HexBox_4 STL (<code>HexBox_4_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_4_body.stl?v=38fc450a" data-stl-combine="../_stl/boxes/1835/HexBox_4_body.stl?v=38fc450a,../_stl/boxes/1835/HexBox_4_lid.stl?v=5a79605a" download="HexBox_4_assembled.stl">⬇ Download Assembled HexBox_4 STL (<code>HexBox_4_assembled.stl</code>)</a></p>
 
 **Part: HexBox_4 Body**
 
-.. stl:: ../_stl/boxes/1835/HexBox_4_body.stl?v=64866a62
+.. stl:: ../_stl/boxes/1835/HexBox_4_body.stl?v=38fc450a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_4_body.stl?v=64866a62" download="HexBox_4_body.stl">⬇ Download HexBox_4 Body STL (<code>HexBox_4_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_4_body.stl?v=38fc450a" download="HexBox_4_body.stl">⬇ Download HexBox_4 Body STL (<code>HexBox_4_body.stl</code>)</a></p>
 
 **Part: HexBox_4 Lid**
 
-.. stl:: ../_stl/boxes/1835/HexBox_4_lid.stl?v=76a33be3
+.. stl:: ../_stl/boxes/1835/HexBox_4_lid.stl?v=5a79605a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_4_lid.stl?v=76a33be3" download="HexBox_4_lid.stl">⬇ Download HexBox_4 Lid STL (<code>HexBox_4_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_4_lid.stl?v=5a79605a" download="HexBox_4_lid.stl">⬇ Download HexBox_4 Lid STL (<code>HexBox_4_lid.stl</code>)</a></p>
 
 .. _box-1835-sharesbox_1:
 
@@ -452,34 +452,34 @@ SharesBox_1
 - **Outer Dimensions**: ``138 × 53.4359 × 8.75 mm``
 - **Packed Position**: ``(0, 244.564, 0)``
 - **Pieces / Contents**: 18x Company Share Certificates
-- **Compartments (2)**: ``Shares_1`` (W=50%), ``Shares_2`` (W=50%)
+- **Compartments (2)**: ``BY_Bayern`` (W=50%), ``SX_Sachsen`` (W=50%)
 
 **Assembled Box (SharesBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/SharesBox_1_body.stl?v=a19beb33,../_stl/boxes/1835/SharesBox_1_lid.stl?v=e45cd121
+.. stl:: ../_stl/boxes/1835/SharesBox_1_body.stl?v=ef1d6b6c,../_stl/boxes/1835/SharesBox_1_lid.stl?v=5c893bc5
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/SharesBox_1_body.stl?v=a19beb33" data-stl-combine="../_stl/boxes/1835/SharesBox_1_body.stl?v=a19beb33,../_stl/boxes/1835/SharesBox_1_lid.stl?v=e45cd121" download="SharesBox_1_assembled.stl">⬇ Download Assembled SharesBox_1 STL (<code>SharesBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/SharesBox_1_body.stl?v=ef1d6b6c" data-stl-combine="../_stl/boxes/1835/SharesBox_1_body.stl?v=ef1d6b6c,../_stl/boxes/1835/SharesBox_1_lid.stl?v=5c893bc5" download="SharesBox_1_assembled.stl">⬇ Download Assembled SharesBox_1 STL (<code>SharesBox_1_assembled.stl</code>)</a></p>
 
 **Part: SharesBox_1 Body**
 
-.. stl:: ../_stl/boxes/1835/SharesBox_1_body.stl?v=a19beb33
+.. stl:: ../_stl/boxes/1835/SharesBox_1_body.stl?v=ef1d6b6c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/SharesBox_1_body.stl?v=a19beb33" download="SharesBox_1_body.stl">⬇ Download SharesBox_1 Body STL (<code>SharesBox_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/SharesBox_1_body.stl?v=ef1d6b6c" download="SharesBox_1_body.stl">⬇ Download SharesBox_1 Body STL (<code>SharesBox_1_body.stl</code>)</a></p>
 
 **Part: SharesBox_1 Lid**
 
-.. stl:: ../_stl/boxes/1835/SharesBox_1_lid.stl?v=e45cd121
+.. stl:: ../_stl/boxes/1835/SharesBox_1_lid.stl?v=5c893bc5
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/SharesBox_1_lid.stl?v=e45cd121" download="SharesBox_1_lid.stl">⬇ Download SharesBox_1 Lid STL (<code>SharesBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/SharesBox_1_lid.stl?v=5c893bc5" download="SharesBox_1_lid.stl">⬇ Download SharesBox_1 Lid STL (<code>SharesBox_1_lid.stl</code>)</a></p>
 
 .. _box-1835-sharesbox_2:
 
@@ -490,34 +490,34 @@ SharesBox_2
 - **Outer Dimensions**: ``138 × 53.4359 × 8.75 mm``
 - **Packed Position**: ``(0, 244.564, 8.75)``
 - **Pieces / Contents**: 18x Company Share Certificates
-- **Compartments (2)**: ``Shares_1`` (W=50%), ``Shares_2`` (W=50%)
+- **Compartments (2)**: ``BA_Baden`` (W=50%), ``WT_Wuerttemberg`` (W=50%)
 
 **Assembled Box (SharesBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/SharesBox_2_body.stl?v=779705bd,../_stl/boxes/1835/SharesBox_2_lid.stl?v=9acea8e9
+.. stl:: ../_stl/boxes/1835/SharesBox_2_body.stl?v=64c9d747,../_stl/boxes/1835/SharesBox_2_lid.stl?v=b6297de8
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/SharesBox_2_body.stl?v=779705bd" data-stl-combine="../_stl/boxes/1835/SharesBox_2_body.stl?v=779705bd,../_stl/boxes/1835/SharesBox_2_lid.stl?v=9acea8e9" download="SharesBox_2_assembled.stl">⬇ Download Assembled SharesBox_2 STL (<code>SharesBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/SharesBox_2_body.stl?v=64c9d747" data-stl-combine="../_stl/boxes/1835/SharesBox_2_body.stl?v=64c9d747,../_stl/boxes/1835/SharesBox_2_lid.stl?v=b6297de8" download="SharesBox_2_assembled.stl">⬇ Download Assembled SharesBox_2 STL (<code>SharesBox_2_assembled.stl</code>)</a></p>
 
 **Part: SharesBox_2 Body**
 
-.. stl:: ../_stl/boxes/1835/SharesBox_2_body.stl?v=779705bd
+.. stl:: ../_stl/boxes/1835/SharesBox_2_body.stl?v=64c9d747
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/SharesBox_2_body.stl?v=779705bd" download="SharesBox_2_body.stl">⬇ Download SharesBox_2 Body STL (<code>SharesBox_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/SharesBox_2_body.stl?v=64c9d747" download="SharesBox_2_body.stl">⬇ Download SharesBox_2 Body STL (<code>SharesBox_2_body.stl</code>)</a></p>
 
 **Part: SharesBox_2 Lid**
 
-.. stl:: ../_stl/boxes/1835/SharesBox_2_lid.stl?v=9acea8e9
+.. stl:: ../_stl/boxes/1835/SharesBox_2_lid.stl?v=b6297de8
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/SharesBox_2_lid.stl?v=9acea8e9" download="SharesBox_2_lid.stl">⬇ Download SharesBox_2 Lid STL (<code>SharesBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/SharesBox_2_lid.stl?v=b6297de8" download="SharesBox_2_lid.stl">⬇ Download SharesBox_2 Lid STL (<code>SharesBox_2_lid.stl</code>)</a></p>
 
 .. _box-1835-sharesbox_3:
 
@@ -528,34 +528,34 @@ SharesBox_3
 - **Outer Dimensions**: ``138 × 53.4359 × 8.75 mm``
 - **Packed Position**: ``(0, 244.564, 17.5)``
 - **Pieces / Contents**: 20x Company Share Certificates
-- **Compartments (2)**: ``Shares_1`` (W=50%), ``Shares_2`` (W=50%)
+- **Compartments (2)**: ``HE_Hessen`` (W=50%), ``PR_Preussen`` (W=50%)
 
 **Assembled Box (SharesBox_3 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/SharesBox_3_body.stl?v=62c3c73a,../_stl/boxes/1835/SharesBox_3_lid.stl?v=47331500
+.. stl:: ../_stl/boxes/1835/SharesBox_3_body.stl?v=78919979,../_stl/boxes/1835/SharesBox_3_lid.stl?v=0384c9d4
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/SharesBox_3_body.stl?v=62c3c73a" data-stl-combine="../_stl/boxes/1835/SharesBox_3_body.stl?v=62c3c73a,../_stl/boxes/1835/SharesBox_3_lid.stl?v=47331500" download="SharesBox_3_assembled.stl">⬇ Download Assembled SharesBox_3 STL (<code>SharesBox_3_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/SharesBox_3_body.stl?v=78919979" data-stl-combine="../_stl/boxes/1835/SharesBox_3_body.stl?v=78919979,../_stl/boxes/1835/SharesBox_3_lid.stl?v=0384c9d4" download="SharesBox_3_assembled.stl">⬇ Download Assembled SharesBox_3 STL (<code>SharesBox_3_assembled.stl</code>)</a></p>
 
 **Part: SharesBox_3 Body**
 
-.. stl:: ../_stl/boxes/1835/SharesBox_3_body.stl?v=62c3c73a
+.. stl:: ../_stl/boxes/1835/SharesBox_3_body.stl?v=78919979
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/SharesBox_3_body.stl?v=62c3c73a" download="SharesBox_3_body.stl">⬇ Download SharesBox_3 Body STL (<code>SharesBox_3_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/SharesBox_3_body.stl?v=78919979" download="SharesBox_3_body.stl">⬇ Download SharesBox_3 Body STL (<code>SharesBox_3_body.stl</code>)</a></p>
 
 **Part: SharesBox_3 Lid**
 
-.. stl:: ../_stl/boxes/1835/SharesBox_3_lid.stl?v=47331500
+.. stl:: ../_stl/boxes/1835/SharesBox_3_lid.stl?v=0384c9d4
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/SharesBox_3_lid.stl?v=47331500" download="SharesBox_3_lid.stl">⬇ Download SharesBox_3 Lid STL (<code>SharesBox_3_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/SharesBox_3_lid.stl?v=0384c9d4" download="SharesBox_3_lid.stl">⬇ Download SharesBox_3 Lid STL (<code>SharesBox_3_lid.stl</code>)</a></p>
 
 .. _box-1835-sharesbox_4:
 
@@ -566,34 +566,34 @@ SharesBox_4
 - **Outer Dimensions**: ``138 × 53.4359 × 8.75 mm``
 - **Packed Position**: ``(0, 244.564, 26.25)``
 - **Pieces / Contents**: 12x Company Share Certificates
-- **Compartments (2)**: ``Shares_1`` (W=50%), ``Shares_2`` (W=50%)
+- **Compartments (2)**: ``MS_Mecklenburg`` (W=50%), ``OL_Oldenburg`` (W=50%)
 
 **Assembled Box (SharesBox_4 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/SharesBox_4_body.stl?v=6582b4c2,../_stl/boxes/1835/SharesBox_4_lid.stl?v=92d42b30
+.. stl:: ../_stl/boxes/1835/SharesBox_4_body.stl?v=f19ec22c,../_stl/boxes/1835/SharesBox_4_lid.stl?v=897f386a
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/SharesBox_4_body.stl?v=6582b4c2" data-stl-combine="../_stl/boxes/1835/SharesBox_4_body.stl?v=6582b4c2,../_stl/boxes/1835/SharesBox_4_lid.stl?v=92d42b30" download="SharesBox_4_assembled.stl">⬇ Download Assembled SharesBox_4 STL (<code>SharesBox_4_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/SharesBox_4_body.stl?v=f19ec22c" data-stl-combine="../_stl/boxes/1835/SharesBox_4_body.stl?v=f19ec22c,../_stl/boxes/1835/SharesBox_4_lid.stl?v=897f386a" download="SharesBox_4_assembled.stl">⬇ Download Assembled SharesBox_4 STL (<code>SharesBox_4_assembled.stl</code>)</a></p>
 
 **Part: SharesBox_4 Body**
 
-.. stl:: ../_stl/boxes/1835/SharesBox_4_body.stl?v=6582b4c2
+.. stl:: ../_stl/boxes/1835/SharesBox_4_body.stl?v=f19ec22c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/SharesBox_4_body.stl?v=6582b4c2" download="SharesBox_4_body.stl">⬇ Download SharesBox_4 Body STL (<code>SharesBox_4_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/SharesBox_4_body.stl?v=f19ec22c" download="SharesBox_4_body.stl">⬇ Download SharesBox_4 Body STL (<code>SharesBox_4_body.stl</code>)</a></p>
 
 **Part: SharesBox_4 Lid**
 
-.. stl:: ../_stl/boxes/1835/SharesBox_4_lid.stl?v=92d42b30
+.. stl:: ../_stl/boxes/1835/SharesBox_4_lid.stl?v=897f386a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/SharesBox_4_lid.stl?v=92d42b30" download="SharesBox_4_lid.stl">⬇ Download SharesBox_4 Lid STL (<code>SharesBox_4_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/SharesBox_4_lid.stl?v=897f386a" download="SharesBox_4_lid.stl">⬇ Download SharesBox_4 Lid STL (<code>SharesBox_4_lid.stl</code>)</a></p>
 
 .. _box-1835-firstplayerbox:
 
@@ -608,30 +608,30 @@ FirstPlayerBox
 
 **Assembled Box (FirstPlayerBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/FirstPlayerBox_body.stl?v=36e8ff8a,../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=16ce0f84
+.. stl:: ../_stl/boxes/1835/FirstPlayerBox_body.stl?v=d4bd4fd0,../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=c559b130
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/FirstPlayerBox_body.stl?v=36e8ff8a" data-stl-combine="../_stl/boxes/1835/FirstPlayerBox_body.stl?v=36e8ff8a,../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=16ce0f84" download="FirstPlayerBox_assembled.stl">⬇ Download Assembled FirstPlayerBox STL (<code>FirstPlayerBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/FirstPlayerBox_body.stl?v=d4bd4fd0" data-stl-combine="../_stl/boxes/1835/FirstPlayerBox_body.stl?v=d4bd4fd0,../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=c559b130" download="FirstPlayerBox_assembled.stl">⬇ Download Assembled FirstPlayerBox STL (<code>FirstPlayerBox_assembled.stl</code>)</a></p>
 
 **Part: FirstPlayerBox Body**
 
-.. stl:: ../_stl/boxes/1835/FirstPlayerBox_body.stl?v=36e8ff8a
+.. stl:: ../_stl/boxes/1835/FirstPlayerBox_body.stl?v=d4bd4fd0
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/FirstPlayerBox_body.stl?v=36e8ff8a" download="FirstPlayerBox_body.stl">⬇ Download FirstPlayerBox Body STL (<code>FirstPlayerBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/FirstPlayerBox_body.stl?v=d4bd4fd0" download="FirstPlayerBox_body.stl">⬇ Download FirstPlayerBox Body STL (<code>FirstPlayerBox_body.stl</code>)</a></p>
 
 **Part: FirstPlayerBox Lid**
 
-.. stl:: ../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=16ce0f84
+.. stl:: ../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=c559b130
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=16ce0f84" download="FirstPlayerBox_lid.stl">⬇ Download FirstPlayerBox Lid STL (<code>FirstPlayerBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=c559b130" download="FirstPlayerBox_lid.stl">⬇ Download FirstPlayerBox Lid STL (<code>FirstPlayerBox_lid.stl</code>)</a></p>
 
 Spacer Trays
 ------------

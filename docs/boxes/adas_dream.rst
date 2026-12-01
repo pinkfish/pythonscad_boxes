@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Red_body.stl?v=bd393f34,../_stl/boxes/adas_dream/PlayerBox_Red_lid.stl?v=ca462aa3,../_stl/boxes/adas_dream/PlayerBox_Blue_body.stl?v=6de9d50e,../_stl/boxes/adas_dream/PlayerBox_Blue_lid.stl?v=84ee2ab7,../_stl/boxes/adas_dream/PlayerBox_Green_body.stl?v=63c44a33,../_stl/boxes/adas_dream/PlayerBox_Green_lid.stl?v=c1fa2a01,../_stl/boxes/adas_dream/PlayerBox_Purple_body.stl?v=a8d5851f,../_stl/boxes/adas_dream/PlayerBox_Purple_lid.stl?v=a87a51f0,../_stl/boxes/adas_dream/ScoringBox_body.stl?v=2dc2e329,../_stl/boxes/adas_dream/ScoringBox_lid.stl?v=3a77da02,../_stl/boxes/adas_dream/VisitorBox_body.stl?v=d857c5ca,../_stl/boxes/adas_dream/VisitorBox_lid.stl?v=95f1c500,../_stl/boxes/adas_dream/MoneyBox_body.stl?v=fdd93698,../_stl/boxes/adas_dream/MoneyBox_lid.stl?v=16450d08,../_stl/boxes/adas_dream/OtherCardBox_body.stl?v=9edc33f1,../_stl/boxes/adas_dream/OtherCardBox_lid.stl?v=5334892b,../_stl/boxes/adas_dream/TierCardBox_body.stl?v=3bec0359,../_stl/boxes/adas_dream/TierCardBox_lid.stl?v=de1a636f,../_stl/boxes/adas_dream/AssignmentCardBox_body.stl?v=e8dabcd0,../_stl/boxes/adas_dream/AssignmentCardBox_lid.stl?v=c874222f,../_stl/boxes/adas_dream/BookBox_body.stl?v=82cbc844,../_stl/boxes/adas_dream/BookBox_lid.stl?v=3a6dcee4,../_stl/boxes/adas_dream/AssignmentBox_body.stl?v=7fb65a4a,../_stl/boxes/adas_dream/AssignmentBox_lid.stl?v=508ec9b4,../_stl/boxes/adas_dream/DiceBox_body.stl?v=edda6338,../_stl/boxes/adas_dream/DiceBox_lid.stl?v=688e743d,../_stl/boxes/adas_dream/FirstPlayerBox_body.stl?v=6301dc0f,../_stl/boxes/adas_dream/FirstPlayerBox_lid.stl?v=2d5e898c,../_stl/boxes/adas_dream/AlternativeObjectiveBox_body.stl?v=3a8fa406,../_stl/boxes/adas_dream/AlternativeObjectiveBox_lid.stl?v=940e9a2a,../_stl/boxes/adas_dream/BreakthroughBox_body.stl?v=ba3aa626,../_stl/boxes/adas_dream/BreakthroughBox_lid.stl?v=69d1a0d1,../_stl/boxes/adas_dream/ScorePadBox_body.stl?v=e2342c52,../_stl/boxes/adas_dream/ScorePadBox_lid.stl?v=41658012,../_stl/boxes/adas_dream/ProgramBox_body.stl?v=0c7b6b38,../_stl/boxes/adas_dream/ProgramBox_lid.stl?v=7adb223f,../_stl/boxes/adas_dream/UniversityBox_body.stl?v=4104d5d7,../_stl/boxes/adas_dream/UniversityBox_lid.stl?v=91215ed2,../_stl/boxes/adas_dream/ResourceBox_Brass_body.stl?v=19deeee2,../_stl/boxes/adas_dream/ResourceBox_Brass_lid.stl?v=9c2a9527,../_stl/boxes/adas_dream/ResourceBox_Coal_body.stl?v=bb7369b5,../_stl/boxes/adas_dream/ResourceBox_Coal_lid.stl?v=29b7fa6d,../_stl/boxes/adas_dream/GearBox_AddGears_body.stl?v=96157413,../_stl/boxes/adas_dream/GearBox_AddGears_lid.stl?v=f3e2ea50,../_stl/boxes/adas_dream/GearBox_SubGears_body.stl?v=e58113c7,../_stl/boxes/adas_dream/GearBox_SubGears_lid.stl?v=1b7585b0,../_stl/boxes/adas_dream/GearBox_MulGears_body.stl?v=2c8e5e8b,../_stl/boxes/adas_dream/GearBox_MulGears_lid.stl?v=74789c27,../_stl/boxes/adas_dream/SpacerSide_body.stl?v=5effc66c,../_stl/boxes/adas_dream/ObjectiveBox_body.stl?v=3cd9c46e,../_stl/boxes/adas_dream/ObjectiveBox_lid.stl?v=4ce75487,../_stl/boxes/adas_dream/spacer_1.stl?v=ae60068c,../_stl/boxes/adas_dream/spacer_2.stl?v=d262e75b,../_stl/boxes/adas_dream/spacer_3.stl?v=f697d202
+.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Red_body.stl?v=bd393f34,../_stl/boxes/adas_dream/PlayerBox_Red_lid.stl?v=c4a7d701,../_stl/boxes/adas_dream/PlayerBox_Blue_body.stl?v=6de9d50e,../_stl/boxes/adas_dream/PlayerBox_Blue_lid.stl?v=3a66afd6,../_stl/boxes/adas_dream/PlayerBox_Green_body.stl?v=63c44a33,../_stl/boxes/adas_dream/PlayerBox_Green_lid.stl?v=8612024d,../_stl/boxes/adas_dream/PlayerBox_Purple_body.stl?v=a8d5851f,../_stl/boxes/adas_dream/PlayerBox_Purple_lid.stl?v=93f45f1c,../_stl/boxes/adas_dream/ScoringBox_body.stl?v=2dc2e329,../_stl/boxes/adas_dream/ScoringBox_lid.stl?v=5e26928c,../_stl/boxes/adas_dream/VisitorBox_body.stl?v=d857c5ca,../_stl/boxes/adas_dream/VisitorBox_lid.stl?v=95f1c500,../_stl/boxes/adas_dream/MoneyBox_body.stl?v=fdd93698,../_stl/boxes/adas_dream/MoneyBox_lid.stl?v=4e5d2717,../_stl/boxes/adas_dream/OtherCardBox_body.stl?v=9edc33f1,../_stl/boxes/adas_dream/OtherCardBox_lid.stl?v=47c3ce29,../_stl/boxes/adas_dream/TierCardBox_body.stl?v=3bec0359,../_stl/boxes/adas_dream/TierCardBox_lid.stl?v=67c6240b,../_stl/boxes/adas_dream/AssignmentCardBox_body.stl?v=e8dabcd0,../_stl/boxes/adas_dream/AssignmentCardBox_lid.stl?v=457cc339,../_stl/boxes/adas_dream/BookBox_body.stl?v=82cbc844,../_stl/boxes/adas_dream/BookBox_lid.stl?v=0d4fa345,../_stl/boxes/adas_dream/AssignmentBox_body.stl?v=7fb65a4a,../_stl/boxes/adas_dream/AssignmentBox_lid.stl?v=4b7f55a7,../_stl/boxes/adas_dream/DiceBox_body.stl?v=edda6338,../_stl/boxes/adas_dream/DiceBox_lid.stl?v=56c4367d,../_stl/boxes/adas_dream/FirstPlayerBox_body.stl?v=6301dc0f,../_stl/boxes/adas_dream/FirstPlayerBox_lid.stl?v=2d5e898c,../_stl/boxes/adas_dream/AlternativeObjectiveBox_body.stl?v=3a8fa406,../_stl/boxes/adas_dream/AlternativeObjectiveBox_lid.stl?v=f143a517,../_stl/boxes/adas_dream/BreakthroughBox_body.stl?v=ba3aa626,../_stl/boxes/adas_dream/BreakthroughBox_lid.stl?v=69d1a0d1,../_stl/boxes/adas_dream/ScorePadBox_body.stl?v=e2342c52,../_stl/boxes/adas_dream/ScorePadBox_lid.stl?v=5d00ce97,../_stl/boxes/adas_dream/ProgramBox_body.stl?v=0c7b6b38,../_stl/boxes/adas_dream/ProgramBox_lid.stl?v=7adb223f,../_stl/boxes/adas_dream/UniversityBox_body.stl?v=4104d5d7,../_stl/boxes/adas_dream/UniversityBox_lid.stl?v=91215ed2,../_stl/boxes/adas_dream/ResourceBox_Brass_body.stl?v=19deeee2,../_stl/boxes/adas_dream/ResourceBox_Brass_lid.stl?v=4c9c8641,../_stl/boxes/adas_dream/ResourceBox_Coal_body.stl?v=bb7369b5,../_stl/boxes/adas_dream/ResourceBox_Coal_lid.stl?v=69ee932b,../_stl/boxes/adas_dream/GearBox_AddGears_body.stl?v=96157413,../_stl/boxes/adas_dream/GearBox_AddGears_lid.stl?v=c7bceedf,../_stl/boxes/adas_dream/GearBox_SubGears_body.stl?v=e58113c7,../_stl/boxes/adas_dream/GearBox_SubGears_lid.stl?v=290c18df,../_stl/boxes/adas_dream/GearBox_MulGears_body.stl?v=2c8e5e8b,../_stl/boxes/adas_dream/GearBox_MulGears_lid.stl?v=6843b5fe,../_stl/boxes/adas_dream/SpacerSide_body.stl?v=5effc66c,../_stl/boxes/adas_dream/ObjectiveBox_body.stl?v=3cd9c46e,../_stl/boxes/adas_dream/ObjectiveBox_lid.stl?v=4ce75487,../_stl/boxes/adas_dream/spacer_1.stl?v=ae60068c,../_stl/boxes/adas_dream/spacer_2.stl?v=d262e75b,../_stl/boxes/adas_dream/spacer_3.stl?v=f697d202
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Red_body.stl?v=bd393f34" data-stl-combine="../_stl/boxes/adas_dream/PlayerBox_Red_body.stl?v=bd393f34,../_stl/boxes/adas_dream/PlayerBox_Red_lid.stl?v=ca462aa3,../_stl/boxes/adas_dream/PlayerBox_Blue_body.stl?v=6de9d50e,../_stl/boxes/adas_dream/PlayerBox_Blue_lid.stl?v=84ee2ab7,../_stl/boxes/adas_dream/PlayerBox_Green_body.stl?v=63c44a33,../_stl/boxes/adas_dream/PlayerBox_Green_lid.stl?v=c1fa2a01,../_stl/boxes/adas_dream/PlayerBox_Purple_body.stl?v=a8d5851f,../_stl/boxes/adas_dream/PlayerBox_Purple_lid.stl?v=a87a51f0,../_stl/boxes/adas_dream/ScoringBox_body.stl?v=2dc2e329,../_stl/boxes/adas_dream/ScoringBox_lid.stl?v=3a77da02,../_stl/boxes/adas_dream/VisitorBox_body.stl?v=d857c5ca,../_stl/boxes/adas_dream/VisitorBox_lid.stl?v=95f1c500,../_stl/boxes/adas_dream/MoneyBox_body.stl?v=fdd93698,../_stl/boxes/adas_dream/MoneyBox_lid.stl?v=16450d08,../_stl/boxes/adas_dream/OtherCardBox_body.stl?v=9edc33f1,../_stl/boxes/adas_dream/OtherCardBox_lid.stl?v=5334892b,../_stl/boxes/adas_dream/TierCardBox_body.stl?v=3bec0359,../_stl/boxes/adas_dream/TierCardBox_lid.stl?v=de1a636f,../_stl/boxes/adas_dream/AssignmentCardBox_body.stl?v=e8dabcd0,../_stl/boxes/adas_dream/AssignmentCardBox_lid.stl?v=c874222f,../_stl/boxes/adas_dream/BookBox_body.stl?v=82cbc844,../_stl/boxes/adas_dream/BookBox_lid.stl?v=3a6dcee4,../_stl/boxes/adas_dream/AssignmentBox_body.stl?v=7fb65a4a,../_stl/boxes/adas_dream/AssignmentBox_lid.stl?v=508ec9b4,../_stl/boxes/adas_dream/DiceBox_body.stl?v=edda6338,../_stl/boxes/adas_dream/DiceBox_lid.stl?v=688e743d,../_stl/boxes/adas_dream/FirstPlayerBox_body.stl?v=6301dc0f,../_stl/boxes/adas_dream/FirstPlayerBox_lid.stl?v=2d5e898c,../_stl/boxes/adas_dream/AlternativeObjectiveBox_body.stl?v=3a8fa406,../_stl/boxes/adas_dream/AlternativeObjectiveBox_lid.stl?v=940e9a2a,../_stl/boxes/adas_dream/BreakthroughBox_body.stl?v=ba3aa626,../_stl/boxes/adas_dream/BreakthroughBox_lid.stl?v=69d1a0d1,../_stl/boxes/adas_dream/ScorePadBox_body.stl?v=e2342c52,../_stl/boxes/adas_dream/ScorePadBox_lid.stl?v=41658012,../_stl/boxes/adas_dream/ProgramBox_body.stl?v=0c7b6b38,../_stl/boxes/adas_dream/ProgramBox_lid.stl?v=7adb223f,../_stl/boxes/adas_dream/UniversityBox_body.stl?v=4104d5d7,../_stl/boxes/adas_dream/UniversityBox_lid.stl?v=91215ed2,../_stl/boxes/adas_dream/ResourceBox_Brass_body.stl?v=19deeee2,../_stl/boxes/adas_dream/ResourceBox_Brass_lid.stl?v=9c2a9527,../_stl/boxes/adas_dream/ResourceBox_Coal_body.stl?v=bb7369b5,../_stl/boxes/adas_dream/ResourceBox_Coal_lid.stl?v=29b7fa6d,../_stl/boxes/adas_dream/GearBox_AddGears_body.stl?v=96157413,../_stl/boxes/adas_dream/GearBox_AddGears_lid.stl?v=f3e2ea50,../_stl/boxes/adas_dream/GearBox_SubGears_body.stl?v=e58113c7,../_stl/boxes/adas_dream/GearBox_SubGears_lid.stl?v=1b7585b0,../_stl/boxes/adas_dream/GearBox_MulGears_body.stl?v=2c8e5e8b,../_stl/boxes/adas_dream/GearBox_MulGears_lid.stl?v=74789c27,../_stl/boxes/adas_dream/SpacerSide_body.stl?v=5effc66c,../_stl/boxes/adas_dream/ObjectiveBox_body.stl?v=3cd9c46e,../_stl/boxes/adas_dream/ObjectiveBox_lid.stl?v=4ce75487,../_stl/boxes/adas_dream/spacer_1.stl?v=ae60068c,../_stl/boxes/adas_dream/spacer_2.stl?v=d262e75b,../_stl/boxes/adas_dream/spacer_3.stl?v=f697d202" download="AdasDream_full_packing.stl">⬇ Download Full Box Packing STL (<code>AdasDream_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Red_body.stl?v=bd393f34" data-stl-combine="../_stl/boxes/adas_dream/PlayerBox_Red_body.stl?v=bd393f34,../_stl/boxes/adas_dream/PlayerBox_Red_lid.stl?v=c4a7d701,../_stl/boxes/adas_dream/PlayerBox_Blue_body.stl?v=6de9d50e,../_stl/boxes/adas_dream/PlayerBox_Blue_lid.stl?v=3a66afd6,../_stl/boxes/adas_dream/PlayerBox_Green_body.stl?v=63c44a33,../_stl/boxes/adas_dream/PlayerBox_Green_lid.stl?v=8612024d,../_stl/boxes/adas_dream/PlayerBox_Purple_body.stl?v=a8d5851f,../_stl/boxes/adas_dream/PlayerBox_Purple_lid.stl?v=93f45f1c,../_stl/boxes/adas_dream/ScoringBox_body.stl?v=2dc2e329,../_stl/boxes/adas_dream/ScoringBox_lid.stl?v=5e26928c,../_stl/boxes/adas_dream/VisitorBox_body.stl?v=d857c5ca,../_stl/boxes/adas_dream/VisitorBox_lid.stl?v=95f1c500,../_stl/boxes/adas_dream/MoneyBox_body.stl?v=fdd93698,../_stl/boxes/adas_dream/MoneyBox_lid.stl?v=4e5d2717,../_stl/boxes/adas_dream/OtherCardBox_body.stl?v=9edc33f1,../_stl/boxes/adas_dream/OtherCardBox_lid.stl?v=47c3ce29,../_stl/boxes/adas_dream/TierCardBox_body.stl?v=3bec0359,../_stl/boxes/adas_dream/TierCardBox_lid.stl?v=67c6240b,../_stl/boxes/adas_dream/AssignmentCardBox_body.stl?v=e8dabcd0,../_stl/boxes/adas_dream/AssignmentCardBox_lid.stl?v=457cc339,../_stl/boxes/adas_dream/BookBox_body.stl?v=82cbc844,../_stl/boxes/adas_dream/BookBox_lid.stl?v=0d4fa345,../_stl/boxes/adas_dream/AssignmentBox_body.stl?v=7fb65a4a,../_stl/boxes/adas_dream/AssignmentBox_lid.stl?v=4b7f55a7,../_stl/boxes/adas_dream/DiceBox_body.stl?v=edda6338,../_stl/boxes/adas_dream/DiceBox_lid.stl?v=56c4367d,../_stl/boxes/adas_dream/FirstPlayerBox_body.stl?v=6301dc0f,../_stl/boxes/adas_dream/FirstPlayerBox_lid.stl?v=2d5e898c,../_stl/boxes/adas_dream/AlternativeObjectiveBox_body.stl?v=3a8fa406,../_stl/boxes/adas_dream/AlternativeObjectiveBox_lid.stl?v=f143a517,../_stl/boxes/adas_dream/BreakthroughBox_body.stl?v=ba3aa626,../_stl/boxes/adas_dream/BreakthroughBox_lid.stl?v=69d1a0d1,../_stl/boxes/adas_dream/ScorePadBox_body.stl?v=e2342c52,../_stl/boxes/adas_dream/ScorePadBox_lid.stl?v=5d00ce97,../_stl/boxes/adas_dream/ProgramBox_body.stl?v=0c7b6b38,../_stl/boxes/adas_dream/ProgramBox_lid.stl?v=7adb223f,../_stl/boxes/adas_dream/UniversityBox_body.stl?v=4104d5d7,../_stl/boxes/adas_dream/UniversityBox_lid.stl?v=91215ed2,../_stl/boxes/adas_dream/ResourceBox_Brass_body.stl?v=19deeee2,../_stl/boxes/adas_dream/ResourceBox_Brass_lid.stl?v=4c9c8641,../_stl/boxes/adas_dream/ResourceBox_Coal_body.stl?v=bb7369b5,../_stl/boxes/adas_dream/ResourceBox_Coal_lid.stl?v=69ee932b,../_stl/boxes/adas_dream/GearBox_AddGears_body.stl?v=96157413,../_stl/boxes/adas_dream/GearBox_AddGears_lid.stl?v=c7bceedf,../_stl/boxes/adas_dream/GearBox_SubGears_body.stl?v=e58113c7,../_stl/boxes/adas_dream/GearBox_SubGears_lid.stl?v=290c18df,../_stl/boxes/adas_dream/GearBox_MulGears_body.stl?v=2c8e5e8b,../_stl/boxes/adas_dream/GearBox_MulGears_lid.stl?v=6843b5fe,../_stl/boxes/adas_dream/SpacerSide_body.stl?v=5effc66c,../_stl/boxes/adas_dream/ObjectiveBox_body.stl?v=3cd9c46e,../_stl/boxes/adas_dream/ObjectiveBox_lid.stl?v=4ce75487,../_stl/boxes/adas_dream/spacer_1.stl?v=ae60068c,../_stl/boxes/adas_dream/spacer_2.stl?v=d262e75b,../_stl/boxes/adas_dream/spacer_3.stl?v=f697d202" download="AdasDream_full_packing.stl">⬇ Download Full Box Packing STL (<code>AdasDream_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -345,12 +345,12 @@ PlayerBox_Red
 
 **Assembled Box (PlayerBox_Red — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Red_body.stl?v=bd393f34,../_stl/boxes/adas_dream/PlayerBox_Red_lid.stl?v=ca462aa3
+.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Red_body.stl?v=bd393f34,../_stl/boxes/adas_dream/PlayerBox_Red_lid.stl?v=c4a7d701
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Red_body.stl?v=bd393f34" data-stl-combine="../_stl/boxes/adas_dream/PlayerBox_Red_body.stl?v=bd393f34,../_stl/boxes/adas_dream/PlayerBox_Red_lid.stl?v=ca462aa3" download="PlayerBox_Red_assembled.stl">⬇ Download Assembled PlayerBox_Red STL (<code>PlayerBox_Red_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Red_body.stl?v=bd393f34" data-stl-combine="../_stl/boxes/adas_dream/PlayerBox_Red_body.stl?v=bd393f34,../_stl/boxes/adas_dream/PlayerBox_Red_lid.stl?v=c4a7d701" download="PlayerBox_Red_assembled.stl">⬇ Download Assembled PlayerBox_Red STL (<code>PlayerBox_Red_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Red Body**
 
@@ -363,12 +363,12 @@ PlayerBox_Red
 
 **Part: PlayerBox_Red Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Red_lid.stl?v=ca462aa3
+.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Red_lid.stl?v=c4a7d701
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Red_lid.stl?v=ca462aa3" download="PlayerBox_Red_lid.stl">⬇ Download PlayerBox_Red Lid STL (<code>PlayerBox_Red_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Red_lid.stl?v=c4a7d701" download="PlayerBox_Red_lid.stl">⬇ Download PlayerBox_Red Lid STL (<code>PlayerBox_Red_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-playerbox_blue:
 
@@ -385,12 +385,12 @@ PlayerBox_Blue
 
 **Assembled Box (PlayerBox_Blue — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Blue_body.stl?v=6de9d50e,../_stl/boxes/adas_dream/PlayerBox_Blue_lid.stl?v=84ee2ab7
+.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Blue_body.stl?v=6de9d50e,../_stl/boxes/adas_dream/PlayerBox_Blue_lid.stl?v=3a66afd6
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Blue_body.stl?v=6de9d50e" data-stl-combine="../_stl/boxes/adas_dream/PlayerBox_Blue_body.stl?v=6de9d50e,../_stl/boxes/adas_dream/PlayerBox_Blue_lid.stl?v=84ee2ab7" download="PlayerBox_Blue_assembled.stl">⬇ Download Assembled PlayerBox_Blue STL (<code>PlayerBox_Blue_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Blue_body.stl?v=6de9d50e" data-stl-combine="../_stl/boxes/adas_dream/PlayerBox_Blue_body.stl?v=6de9d50e,../_stl/boxes/adas_dream/PlayerBox_Blue_lid.stl?v=3a66afd6" download="PlayerBox_Blue_assembled.stl">⬇ Download Assembled PlayerBox_Blue STL (<code>PlayerBox_Blue_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Blue Body**
 
@@ -403,12 +403,12 @@ PlayerBox_Blue
 
 **Part: PlayerBox_Blue Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Blue_lid.stl?v=84ee2ab7
+.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Blue_lid.stl?v=3a66afd6
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Blue_lid.stl?v=84ee2ab7" download="PlayerBox_Blue_lid.stl">⬇ Download PlayerBox_Blue Lid STL (<code>PlayerBox_Blue_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Blue_lid.stl?v=3a66afd6" download="PlayerBox_Blue_lid.stl">⬇ Download PlayerBox_Blue Lid STL (<code>PlayerBox_Blue_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-playerbox_green:
 
@@ -425,12 +425,12 @@ PlayerBox_Green
 
 **Assembled Box (PlayerBox_Green — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Green_body.stl?v=63c44a33,../_stl/boxes/adas_dream/PlayerBox_Green_lid.stl?v=c1fa2a01
+.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Green_body.stl?v=63c44a33,../_stl/boxes/adas_dream/PlayerBox_Green_lid.stl?v=8612024d
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Green_body.stl?v=63c44a33" data-stl-combine="../_stl/boxes/adas_dream/PlayerBox_Green_body.stl?v=63c44a33,../_stl/boxes/adas_dream/PlayerBox_Green_lid.stl?v=c1fa2a01" download="PlayerBox_Green_assembled.stl">⬇ Download Assembled PlayerBox_Green STL (<code>PlayerBox_Green_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Green_body.stl?v=63c44a33" data-stl-combine="../_stl/boxes/adas_dream/PlayerBox_Green_body.stl?v=63c44a33,../_stl/boxes/adas_dream/PlayerBox_Green_lid.stl?v=8612024d" download="PlayerBox_Green_assembled.stl">⬇ Download Assembled PlayerBox_Green STL (<code>PlayerBox_Green_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Green Body**
 
@@ -443,12 +443,12 @@ PlayerBox_Green
 
 **Part: PlayerBox_Green Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Green_lid.stl?v=c1fa2a01
+.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Green_lid.stl?v=8612024d
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Green_lid.stl?v=c1fa2a01" download="PlayerBox_Green_lid.stl">⬇ Download PlayerBox_Green Lid STL (<code>PlayerBox_Green_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Green_lid.stl?v=8612024d" download="PlayerBox_Green_lid.stl">⬇ Download PlayerBox_Green Lid STL (<code>PlayerBox_Green_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-playerbox_purple:
 
@@ -465,12 +465,12 @@ PlayerBox_Purple
 
 **Assembled Box (PlayerBox_Purple — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Purple_body.stl?v=a8d5851f,../_stl/boxes/adas_dream/PlayerBox_Purple_lid.stl?v=a87a51f0
+.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Purple_body.stl?v=a8d5851f,../_stl/boxes/adas_dream/PlayerBox_Purple_lid.stl?v=93f45f1c
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Purple_body.stl?v=a8d5851f" data-stl-combine="../_stl/boxes/adas_dream/PlayerBox_Purple_body.stl?v=a8d5851f,../_stl/boxes/adas_dream/PlayerBox_Purple_lid.stl?v=a87a51f0" download="PlayerBox_Purple_assembled.stl">⬇ Download Assembled PlayerBox_Purple STL (<code>PlayerBox_Purple_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Purple_body.stl?v=a8d5851f" data-stl-combine="../_stl/boxes/adas_dream/PlayerBox_Purple_body.stl?v=a8d5851f,../_stl/boxes/adas_dream/PlayerBox_Purple_lid.stl?v=93f45f1c" download="PlayerBox_Purple_assembled.stl">⬇ Download Assembled PlayerBox_Purple STL (<code>PlayerBox_Purple_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Purple Body**
 
@@ -483,12 +483,12 @@ PlayerBox_Purple
 
 **Part: PlayerBox_Purple Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Purple_lid.stl?v=a87a51f0
+.. stl:: ../_stl/boxes/adas_dream/PlayerBox_Purple_lid.stl?v=93f45f1c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Purple_lid.stl?v=a87a51f0" download="PlayerBox_Purple_lid.stl">⬇ Download PlayerBox_Purple Lid STL (<code>PlayerBox_Purple_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/PlayerBox_Purple_lid.stl?v=93f45f1c" download="PlayerBox_Purple_lid.stl">⬇ Download PlayerBox_Purple Lid STL (<code>PlayerBox_Purple_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-scoringbox:
 
@@ -503,12 +503,12 @@ ScoringBox
 
 **Assembled Box (ScoringBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/ScoringBox_body.stl?v=2dc2e329,../_stl/boxes/adas_dream/ScoringBox_lid.stl?v=3a77da02
+.. stl:: ../_stl/boxes/adas_dream/ScoringBox_body.stl?v=2dc2e329,../_stl/boxes/adas_dream/ScoringBox_lid.stl?v=5e26928c
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/ScoringBox_body.stl?v=2dc2e329" data-stl-combine="../_stl/boxes/adas_dream/ScoringBox_body.stl?v=2dc2e329,../_stl/boxes/adas_dream/ScoringBox_lid.stl?v=3a77da02" download="ScoringBox_assembled.stl">⬇ Download Assembled ScoringBox STL (<code>ScoringBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/ScoringBox_body.stl?v=2dc2e329" data-stl-combine="../_stl/boxes/adas_dream/ScoringBox_body.stl?v=2dc2e329,../_stl/boxes/adas_dream/ScoringBox_lid.stl?v=5e26928c" download="ScoringBox_assembled.stl">⬇ Download Assembled ScoringBox STL (<code>ScoringBox_assembled.stl</code>)</a></p>
 
 **Part: ScoringBox Body**
 
@@ -521,12 +521,12 @@ ScoringBox
 
 **Part: ScoringBox Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/ScoringBox_lid.stl?v=3a77da02
+.. stl:: ../_stl/boxes/adas_dream/ScoringBox_lid.stl?v=5e26928c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/ScoringBox_lid.stl?v=3a77da02" download="ScoringBox_lid.stl">⬇ Download ScoringBox Lid STL (<code>ScoringBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/ScoringBox_lid.stl?v=5e26928c" download="ScoringBox_lid.stl">⬇ Download ScoringBox Lid STL (<code>ScoringBox_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-visitorbox:
 
@@ -579,12 +579,12 @@ MoneyBox
 
 **Assembled Box (MoneyBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/MoneyBox_body.stl?v=fdd93698,../_stl/boxes/adas_dream/MoneyBox_lid.stl?v=16450d08
+.. stl:: ../_stl/boxes/adas_dream/MoneyBox_body.stl?v=fdd93698,../_stl/boxes/adas_dream/MoneyBox_lid.stl?v=4e5d2717
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/MoneyBox_body.stl?v=fdd93698" data-stl-combine="../_stl/boxes/adas_dream/MoneyBox_body.stl?v=fdd93698,../_stl/boxes/adas_dream/MoneyBox_lid.stl?v=16450d08" download="MoneyBox_assembled.stl">⬇ Download Assembled MoneyBox STL (<code>MoneyBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/MoneyBox_body.stl?v=fdd93698" data-stl-combine="../_stl/boxes/adas_dream/MoneyBox_body.stl?v=fdd93698,../_stl/boxes/adas_dream/MoneyBox_lid.stl?v=4e5d2717" download="MoneyBox_assembled.stl">⬇ Download Assembled MoneyBox STL (<code>MoneyBox_assembled.stl</code>)</a></p>
 
 **Part: MoneyBox Body**
 
@@ -597,12 +597,12 @@ MoneyBox
 
 **Part: MoneyBox Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/MoneyBox_lid.stl?v=16450d08
+.. stl:: ../_stl/boxes/adas_dream/MoneyBox_lid.stl?v=4e5d2717
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/MoneyBox_lid.stl?v=16450d08" download="MoneyBox_lid.stl">⬇ Download MoneyBox Lid STL (<code>MoneyBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/MoneyBox_lid.stl?v=4e5d2717" download="MoneyBox_lid.stl">⬇ Download MoneyBox Lid STL (<code>MoneyBox_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-othercardbox:
 
@@ -619,12 +619,12 @@ OtherCardBox
 
 **Assembled Box (OtherCardBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/OtherCardBox_body.stl?v=9edc33f1,../_stl/boxes/adas_dream/OtherCardBox_lid.stl?v=5334892b
+.. stl:: ../_stl/boxes/adas_dream/OtherCardBox_body.stl?v=9edc33f1,../_stl/boxes/adas_dream/OtherCardBox_lid.stl?v=47c3ce29
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/OtherCardBox_body.stl?v=9edc33f1" data-stl-combine="../_stl/boxes/adas_dream/OtherCardBox_body.stl?v=9edc33f1,../_stl/boxes/adas_dream/OtherCardBox_lid.stl?v=5334892b" download="OtherCardBox_assembled.stl">⬇ Download Assembled OtherCardBox STL (<code>OtherCardBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/OtherCardBox_body.stl?v=9edc33f1" data-stl-combine="../_stl/boxes/adas_dream/OtherCardBox_body.stl?v=9edc33f1,../_stl/boxes/adas_dream/OtherCardBox_lid.stl?v=47c3ce29" download="OtherCardBox_assembled.stl">⬇ Download Assembled OtherCardBox STL (<code>OtherCardBox_assembled.stl</code>)</a></p>
 
 **Part: OtherCardBox Body**
 
@@ -637,12 +637,12 @@ OtherCardBox
 
 **Part: OtherCardBox Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/OtherCardBox_lid.stl?v=5334892b
+.. stl:: ../_stl/boxes/adas_dream/OtherCardBox_lid.stl?v=47c3ce29
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/OtherCardBox_lid.stl?v=5334892b" download="OtherCardBox_lid.stl">⬇ Download OtherCardBox Lid STL (<code>OtherCardBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/OtherCardBox_lid.stl?v=47c3ce29" download="OtherCardBox_lid.stl">⬇ Download OtherCardBox Lid STL (<code>OtherCardBox_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-tiercardbox:
 
@@ -659,12 +659,12 @@ TierCardBox
 
 **Assembled Box (TierCardBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/TierCardBox_body.stl?v=3bec0359,../_stl/boxes/adas_dream/TierCardBox_lid.stl?v=de1a636f
+.. stl:: ../_stl/boxes/adas_dream/TierCardBox_body.stl?v=3bec0359,../_stl/boxes/adas_dream/TierCardBox_lid.stl?v=67c6240b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/TierCardBox_body.stl?v=3bec0359" data-stl-combine="../_stl/boxes/adas_dream/TierCardBox_body.stl?v=3bec0359,../_stl/boxes/adas_dream/TierCardBox_lid.stl?v=de1a636f" download="TierCardBox_assembled.stl">⬇ Download Assembled TierCardBox STL (<code>TierCardBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/TierCardBox_body.stl?v=3bec0359" data-stl-combine="../_stl/boxes/adas_dream/TierCardBox_body.stl?v=3bec0359,../_stl/boxes/adas_dream/TierCardBox_lid.stl?v=67c6240b" download="TierCardBox_assembled.stl">⬇ Download Assembled TierCardBox STL (<code>TierCardBox_assembled.stl</code>)</a></p>
 
 **Part: TierCardBox Body**
 
@@ -677,12 +677,12 @@ TierCardBox
 
 **Part: TierCardBox Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/TierCardBox_lid.stl?v=de1a636f
+.. stl:: ../_stl/boxes/adas_dream/TierCardBox_lid.stl?v=67c6240b
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/TierCardBox_lid.stl?v=de1a636f" download="TierCardBox_lid.stl">⬇ Download TierCardBox Lid STL (<code>TierCardBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/TierCardBox_lid.stl?v=67c6240b" download="TierCardBox_lid.stl">⬇ Download TierCardBox Lid STL (<code>TierCardBox_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-assignmentcardbox:
 
@@ -697,12 +697,12 @@ AssignmentCardBox
 
 **Assembled Box (AssignmentCardBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/AssignmentCardBox_body.stl?v=e8dabcd0,../_stl/boxes/adas_dream/AssignmentCardBox_lid.stl?v=c874222f
+.. stl:: ../_stl/boxes/adas_dream/AssignmentCardBox_body.stl?v=e8dabcd0,../_stl/boxes/adas_dream/AssignmentCardBox_lid.stl?v=457cc339
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/AssignmentCardBox_body.stl?v=e8dabcd0" data-stl-combine="../_stl/boxes/adas_dream/AssignmentCardBox_body.stl?v=e8dabcd0,../_stl/boxes/adas_dream/AssignmentCardBox_lid.stl?v=c874222f" download="AssignmentCardBox_assembled.stl">⬇ Download Assembled AssignmentCardBox STL (<code>AssignmentCardBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/AssignmentCardBox_body.stl?v=e8dabcd0" data-stl-combine="../_stl/boxes/adas_dream/AssignmentCardBox_body.stl?v=e8dabcd0,../_stl/boxes/adas_dream/AssignmentCardBox_lid.stl?v=457cc339" download="AssignmentCardBox_assembled.stl">⬇ Download Assembled AssignmentCardBox STL (<code>AssignmentCardBox_assembled.stl</code>)</a></p>
 
 **Part: AssignmentCardBox Body**
 
@@ -715,12 +715,12 @@ AssignmentCardBox
 
 **Part: AssignmentCardBox Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/AssignmentCardBox_lid.stl?v=c874222f
+.. stl:: ../_stl/boxes/adas_dream/AssignmentCardBox_lid.stl?v=457cc339
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/AssignmentCardBox_lid.stl?v=c874222f" download="AssignmentCardBox_lid.stl">⬇ Download AssignmentCardBox Lid STL (<code>AssignmentCardBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/AssignmentCardBox_lid.stl?v=457cc339" download="AssignmentCardBox_lid.stl">⬇ Download AssignmentCardBox Lid STL (<code>AssignmentCardBox_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-bookbox:
 
@@ -735,12 +735,12 @@ BookBox
 
 **Assembled Box (BookBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/BookBox_body.stl?v=82cbc844,../_stl/boxes/adas_dream/BookBox_lid.stl?v=3a6dcee4
+.. stl:: ../_stl/boxes/adas_dream/BookBox_body.stl?v=82cbc844,../_stl/boxes/adas_dream/BookBox_lid.stl?v=0d4fa345
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/BookBox_body.stl?v=82cbc844" data-stl-combine="../_stl/boxes/adas_dream/BookBox_body.stl?v=82cbc844,../_stl/boxes/adas_dream/BookBox_lid.stl?v=3a6dcee4" download="BookBox_assembled.stl">⬇ Download Assembled BookBox STL (<code>BookBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/BookBox_body.stl?v=82cbc844" data-stl-combine="../_stl/boxes/adas_dream/BookBox_body.stl?v=82cbc844,../_stl/boxes/adas_dream/BookBox_lid.stl?v=0d4fa345" download="BookBox_assembled.stl">⬇ Download Assembled BookBox STL (<code>BookBox_assembled.stl</code>)</a></p>
 
 **Part: BookBox Body**
 
@@ -753,12 +753,12 @@ BookBox
 
 **Part: BookBox Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/BookBox_lid.stl?v=3a6dcee4
+.. stl:: ../_stl/boxes/adas_dream/BookBox_lid.stl?v=0d4fa345
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/BookBox_lid.stl?v=3a6dcee4" download="BookBox_lid.stl">⬇ Download BookBox Lid STL (<code>BookBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/BookBox_lid.stl?v=0d4fa345" download="BookBox_lid.stl">⬇ Download BookBox Lid STL (<code>BookBox_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-assignmentbox:
 
@@ -773,12 +773,12 @@ AssignmentBox
 
 **Assembled Box (AssignmentBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/AssignmentBox_body.stl?v=7fb65a4a,../_stl/boxes/adas_dream/AssignmentBox_lid.stl?v=508ec9b4
+.. stl:: ../_stl/boxes/adas_dream/AssignmentBox_body.stl?v=7fb65a4a,../_stl/boxes/adas_dream/AssignmentBox_lid.stl?v=4b7f55a7
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/AssignmentBox_body.stl?v=7fb65a4a" data-stl-combine="../_stl/boxes/adas_dream/AssignmentBox_body.stl?v=7fb65a4a,../_stl/boxes/adas_dream/AssignmentBox_lid.stl?v=508ec9b4" download="AssignmentBox_assembled.stl">⬇ Download Assembled AssignmentBox STL (<code>AssignmentBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/AssignmentBox_body.stl?v=7fb65a4a" data-stl-combine="../_stl/boxes/adas_dream/AssignmentBox_body.stl?v=7fb65a4a,../_stl/boxes/adas_dream/AssignmentBox_lid.stl?v=4b7f55a7" download="AssignmentBox_assembled.stl">⬇ Download Assembled AssignmentBox STL (<code>AssignmentBox_assembled.stl</code>)</a></p>
 
 **Part: AssignmentBox Body**
 
@@ -791,12 +791,12 @@ AssignmentBox
 
 **Part: AssignmentBox Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/AssignmentBox_lid.stl?v=508ec9b4
+.. stl:: ../_stl/boxes/adas_dream/AssignmentBox_lid.stl?v=4b7f55a7
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/AssignmentBox_lid.stl?v=508ec9b4" download="AssignmentBox_lid.stl">⬇ Download AssignmentBox Lid STL (<code>AssignmentBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/AssignmentBox_lid.stl?v=4b7f55a7" download="AssignmentBox_lid.stl">⬇ Download AssignmentBox Lid STL (<code>AssignmentBox_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-dicebox:
 
@@ -811,12 +811,12 @@ DiceBox
 
 **Assembled Box (DiceBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/DiceBox_body.stl?v=edda6338,../_stl/boxes/adas_dream/DiceBox_lid.stl?v=688e743d
+.. stl:: ../_stl/boxes/adas_dream/DiceBox_body.stl?v=edda6338,../_stl/boxes/adas_dream/DiceBox_lid.stl?v=56c4367d
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/DiceBox_body.stl?v=edda6338" data-stl-combine="../_stl/boxes/adas_dream/DiceBox_body.stl?v=edda6338,../_stl/boxes/adas_dream/DiceBox_lid.stl?v=688e743d" download="DiceBox_assembled.stl">⬇ Download Assembled DiceBox STL (<code>DiceBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/DiceBox_body.stl?v=edda6338" data-stl-combine="../_stl/boxes/adas_dream/DiceBox_body.stl?v=edda6338,../_stl/boxes/adas_dream/DiceBox_lid.stl?v=56c4367d" download="DiceBox_assembled.stl">⬇ Download Assembled DiceBox STL (<code>DiceBox_assembled.stl</code>)</a></p>
 
 **Part: DiceBox Body**
 
@@ -829,12 +829,12 @@ DiceBox
 
 **Part: DiceBox Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/DiceBox_lid.stl?v=688e743d
+.. stl:: ../_stl/boxes/adas_dream/DiceBox_lid.stl?v=56c4367d
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/DiceBox_lid.stl?v=688e743d" download="DiceBox_lid.stl">⬇ Download DiceBox Lid STL (<code>DiceBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/DiceBox_lid.stl?v=56c4367d" download="DiceBox_lid.stl">⬇ Download DiceBox Lid STL (<code>DiceBox_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-firstplayerbox:
 
@@ -887,12 +887,12 @@ AlternativeObjectiveBox
 
 **Assembled Box (AlternativeObjectiveBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/AlternativeObjectiveBox_body.stl?v=3a8fa406,../_stl/boxes/adas_dream/AlternativeObjectiveBox_lid.stl?v=940e9a2a
+.. stl:: ../_stl/boxes/adas_dream/AlternativeObjectiveBox_body.stl?v=3a8fa406,../_stl/boxes/adas_dream/AlternativeObjectiveBox_lid.stl?v=f143a517
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/AlternativeObjectiveBox_body.stl?v=3a8fa406" data-stl-combine="../_stl/boxes/adas_dream/AlternativeObjectiveBox_body.stl?v=3a8fa406,../_stl/boxes/adas_dream/AlternativeObjectiveBox_lid.stl?v=940e9a2a" download="AlternativeObjectiveBox_assembled.stl">⬇ Download Assembled AlternativeObjectiveBox STL (<code>AlternativeObjectiveBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/AlternativeObjectiveBox_body.stl?v=3a8fa406" data-stl-combine="../_stl/boxes/adas_dream/AlternativeObjectiveBox_body.stl?v=3a8fa406,../_stl/boxes/adas_dream/AlternativeObjectiveBox_lid.stl?v=f143a517" download="AlternativeObjectiveBox_assembled.stl">⬇ Download Assembled AlternativeObjectiveBox STL (<code>AlternativeObjectiveBox_assembled.stl</code>)</a></p>
 
 **Part: AlternativeObjectiveBox Body**
 
@@ -905,12 +905,12 @@ AlternativeObjectiveBox
 
 **Part: AlternativeObjectiveBox Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/AlternativeObjectiveBox_lid.stl?v=940e9a2a
+.. stl:: ../_stl/boxes/adas_dream/AlternativeObjectiveBox_lid.stl?v=f143a517
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/AlternativeObjectiveBox_lid.stl?v=940e9a2a" download="AlternativeObjectiveBox_lid.stl">⬇ Download AlternativeObjectiveBox Lid STL (<code>AlternativeObjectiveBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/AlternativeObjectiveBox_lid.stl?v=f143a517" download="AlternativeObjectiveBox_lid.stl">⬇ Download AlternativeObjectiveBox Lid STL (<code>AlternativeObjectiveBox_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-breakthroughbox:
 
@@ -963,12 +963,12 @@ ScorePadBox
 
 **Assembled Box (ScorePadBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/ScorePadBox_body.stl?v=e2342c52,../_stl/boxes/adas_dream/ScorePadBox_lid.stl?v=41658012
+.. stl:: ../_stl/boxes/adas_dream/ScorePadBox_body.stl?v=e2342c52,../_stl/boxes/adas_dream/ScorePadBox_lid.stl?v=5d00ce97
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/ScorePadBox_body.stl?v=e2342c52" data-stl-combine="../_stl/boxes/adas_dream/ScorePadBox_body.stl?v=e2342c52,../_stl/boxes/adas_dream/ScorePadBox_lid.stl?v=41658012" download="ScorePadBox_assembled.stl">⬇ Download Assembled ScorePadBox STL (<code>ScorePadBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/ScorePadBox_body.stl?v=e2342c52" data-stl-combine="../_stl/boxes/adas_dream/ScorePadBox_body.stl?v=e2342c52,../_stl/boxes/adas_dream/ScorePadBox_lid.stl?v=5d00ce97" download="ScorePadBox_assembled.stl">⬇ Download Assembled ScorePadBox STL (<code>ScorePadBox_assembled.stl</code>)</a></p>
 
 **Part: ScorePadBox Body**
 
@@ -981,12 +981,12 @@ ScorePadBox
 
 **Part: ScorePadBox Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/ScorePadBox_lid.stl?v=41658012
+.. stl:: ../_stl/boxes/adas_dream/ScorePadBox_lid.stl?v=5d00ce97
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/ScorePadBox_lid.stl?v=41658012" download="ScorePadBox_lid.stl">⬇ Download ScorePadBox Lid STL (<code>ScorePadBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/ScorePadBox_lid.stl?v=5d00ce97" download="ScorePadBox_lid.stl">⬇ Download ScorePadBox Lid STL (<code>ScorePadBox_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-programbox:
 
@@ -1077,12 +1077,12 @@ ResourceBox_Brass
 
 **Assembled Box (ResourceBox_Brass — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/ResourceBox_Brass_body.stl?v=19deeee2,../_stl/boxes/adas_dream/ResourceBox_Brass_lid.stl?v=9c2a9527
+.. stl:: ../_stl/boxes/adas_dream/ResourceBox_Brass_body.stl?v=19deeee2,../_stl/boxes/adas_dream/ResourceBox_Brass_lid.stl?v=4c9c8641
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/ResourceBox_Brass_body.stl?v=19deeee2" data-stl-combine="../_stl/boxes/adas_dream/ResourceBox_Brass_body.stl?v=19deeee2,../_stl/boxes/adas_dream/ResourceBox_Brass_lid.stl?v=9c2a9527" download="ResourceBox_Brass_assembled.stl">⬇ Download Assembled ResourceBox_Brass STL (<code>ResourceBox_Brass_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/ResourceBox_Brass_body.stl?v=19deeee2" data-stl-combine="../_stl/boxes/adas_dream/ResourceBox_Brass_body.stl?v=19deeee2,../_stl/boxes/adas_dream/ResourceBox_Brass_lid.stl?v=4c9c8641" download="ResourceBox_Brass_assembled.stl">⬇ Download Assembled ResourceBox_Brass STL (<code>ResourceBox_Brass_assembled.stl</code>)</a></p>
 
 **Part: ResourceBox_Brass Body**
 
@@ -1095,12 +1095,12 @@ ResourceBox_Brass
 
 **Part: ResourceBox_Brass Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/ResourceBox_Brass_lid.stl?v=9c2a9527
+.. stl:: ../_stl/boxes/adas_dream/ResourceBox_Brass_lid.stl?v=4c9c8641
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/ResourceBox_Brass_lid.stl?v=9c2a9527" download="ResourceBox_Brass_lid.stl">⬇ Download ResourceBox_Brass Lid STL (<code>ResourceBox_Brass_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/ResourceBox_Brass_lid.stl?v=4c9c8641" download="ResourceBox_Brass_lid.stl">⬇ Download ResourceBox_Brass Lid STL (<code>ResourceBox_Brass_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-resourcebox_coal:
 
@@ -1115,12 +1115,12 @@ ResourceBox_Coal
 
 **Assembled Box (ResourceBox_Coal — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/ResourceBox_Coal_body.stl?v=bb7369b5,../_stl/boxes/adas_dream/ResourceBox_Coal_lid.stl?v=29b7fa6d
+.. stl:: ../_stl/boxes/adas_dream/ResourceBox_Coal_body.stl?v=bb7369b5,../_stl/boxes/adas_dream/ResourceBox_Coal_lid.stl?v=69ee932b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/ResourceBox_Coal_body.stl?v=bb7369b5" data-stl-combine="../_stl/boxes/adas_dream/ResourceBox_Coal_body.stl?v=bb7369b5,../_stl/boxes/adas_dream/ResourceBox_Coal_lid.stl?v=29b7fa6d" download="ResourceBox_Coal_assembled.stl">⬇ Download Assembled ResourceBox_Coal STL (<code>ResourceBox_Coal_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/ResourceBox_Coal_body.stl?v=bb7369b5" data-stl-combine="../_stl/boxes/adas_dream/ResourceBox_Coal_body.stl?v=bb7369b5,../_stl/boxes/adas_dream/ResourceBox_Coal_lid.stl?v=69ee932b" download="ResourceBox_Coal_assembled.stl">⬇ Download Assembled ResourceBox_Coal STL (<code>ResourceBox_Coal_assembled.stl</code>)</a></p>
 
 **Part: ResourceBox_Coal Body**
 
@@ -1133,12 +1133,12 @@ ResourceBox_Coal
 
 **Part: ResourceBox_Coal Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/ResourceBox_Coal_lid.stl?v=29b7fa6d
+.. stl:: ../_stl/boxes/adas_dream/ResourceBox_Coal_lid.stl?v=69ee932b
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/ResourceBox_Coal_lid.stl?v=29b7fa6d" download="ResourceBox_Coal_lid.stl">⬇ Download ResourceBox_Coal Lid STL (<code>ResourceBox_Coal_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/ResourceBox_Coal_lid.stl?v=69ee932b" download="ResourceBox_Coal_lid.stl">⬇ Download ResourceBox_Coal Lid STL (<code>ResourceBox_Coal_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-gearbox_addgears:
 
@@ -1153,12 +1153,12 @@ GearBox_AddGears
 
 **Assembled Box (GearBox_AddGears — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/GearBox_AddGears_body.stl?v=96157413,../_stl/boxes/adas_dream/GearBox_AddGears_lid.stl?v=f3e2ea50
+.. stl:: ../_stl/boxes/adas_dream/GearBox_AddGears_body.stl?v=96157413,../_stl/boxes/adas_dream/GearBox_AddGears_lid.stl?v=c7bceedf
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/GearBox_AddGears_body.stl?v=96157413" data-stl-combine="../_stl/boxes/adas_dream/GearBox_AddGears_body.stl?v=96157413,../_stl/boxes/adas_dream/GearBox_AddGears_lid.stl?v=f3e2ea50" download="GearBox_AddGears_assembled.stl">⬇ Download Assembled GearBox_AddGears STL (<code>GearBox_AddGears_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/GearBox_AddGears_body.stl?v=96157413" data-stl-combine="../_stl/boxes/adas_dream/GearBox_AddGears_body.stl?v=96157413,../_stl/boxes/adas_dream/GearBox_AddGears_lid.stl?v=c7bceedf" download="GearBox_AddGears_assembled.stl">⬇ Download Assembled GearBox_AddGears STL (<code>GearBox_AddGears_assembled.stl</code>)</a></p>
 
 **Part: GearBox_AddGears Body**
 
@@ -1171,12 +1171,12 @@ GearBox_AddGears
 
 **Part: GearBox_AddGears Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/GearBox_AddGears_lid.stl?v=f3e2ea50
+.. stl:: ../_stl/boxes/adas_dream/GearBox_AddGears_lid.stl?v=c7bceedf
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/GearBox_AddGears_lid.stl?v=f3e2ea50" download="GearBox_AddGears_lid.stl">⬇ Download GearBox_AddGears Lid STL (<code>GearBox_AddGears_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/GearBox_AddGears_lid.stl?v=c7bceedf" download="GearBox_AddGears_lid.stl">⬇ Download GearBox_AddGears Lid STL (<code>GearBox_AddGears_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-gearbox_subgears:
 
@@ -1191,12 +1191,12 @@ GearBox_SubGears
 
 **Assembled Box (GearBox_SubGears — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/GearBox_SubGears_body.stl?v=e58113c7,../_stl/boxes/adas_dream/GearBox_SubGears_lid.stl?v=1b7585b0
+.. stl:: ../_stl/boxes/adas_dream/GearBox_SubGears_body.stl?v=e58113c7,../_stl/boxes/adas_dream/GearBox_SubGears_lid.stl?v=290c18df
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/GearBox_SubGears_body.stl?v=e58113c7" data-stl-combine="../_stl/boxes/adas_dream/GearBox_SubGears_body.stl?v=e58113c7,../_stl/boxes/adas_dream/GearBox_SubGears_lid.stl?v=1b7585b0" download="GearBox_SubGears_assembled.stl">⬇ Download Assembled GearBox_SubGears STL (<code>GearBox_SubGears_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/GearBox_SubGears_body.stl?v=e58113c7" data-stl-combine="../_stl/boxes/adas_dream/GearBox_SubGears_body.stl?v=e58113c7,../_stl/boxes/adas_dream/GearBox_SubGears_lid.stl?v=290c18df" download="GearBox_SubGears_assembled.stl">⬇ Download Assembled GearBox_SubGears STL (<code>GearBox_SubGears_assembled.stl</code>)</a></p>
 
 **Part: GearBox_SubGears Body**
 
@@ -1209,12 +1209,12 @@ GearBox_SubGears
 
 **Part: GearBox_SubGears Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/GearBox_SubGears_lid.stl?v=1b7585b0
+.. stl:: ../_stl/boxes/adas_dream/GearBox_SubGears_lid.stl?v=290c18df
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/GearBox_SubGears_lid.stl?v=1b7585b0" download="GearBox_SubGears_lid.stl">⬇ Download GearBox_SubGears Lid STL (<code>GearBox_SubGears_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/GearBox_SubGears_lid.stl?v=290c18df" download="GearBox_SubGears_lid.stl">⬇ Download GearBox_SubGears Lid STL (<code>GearBox_SubGears_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-gearbox_mulgears:
 
@@ -1229,12 +1229,12 @@ GearBox_MulGears
 
 **Assembled Box (GearBox_MulGears — Body + Lid)**
 
-.. stl:: ../_stl/boxes/adas_dream/GearBox_MulGears_body.stl?v=2c8e5e8b,../_stl/boxes/adas_dream/GearBox_MulGears_lid.stl?v=74789c27
+.. stl:: ../_stl/boxes/adas_dream/GearBox_MulGears_body.stl?v=2c8e5e8b,../_stl/boxes/adas_dream/GearBox_MulGears_lid.stl?v=6843b5fe
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/GearBox_MulGears_body.stl?v=2c8e5e8b" data-stl-combine="../_stl/boxes/adas_dream/GearBox_MulGears_body.stl?v=2c8e5e8b,../_stl/boxes/adas_dream/GearBox_MulGears_lid.stl?v=74789c27" download="GearBox_MulGears_assembled.stl">⬇ Download Assembled GearBox_MulGears STL (<code>GearBox_MulGears_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/GearBox_MulGears_body.stl?v=2c8e5e8b" data-stl-combine="../_stl/boxes/adas_dream/GearBox_MulGears_body.stl?v=2c8e5e8b,../_stl/boxes/adas_dream/GearBox_MulGears_lid.stl?v=6843b5fe" download="GearBox_MulGears_assembled.stl">⬇ Download Assembled GearBox_MulGears STL (<code>GearBox_MulGears_assembled.stl</code>)</a></p>
 
 **Part: GearBox_MulGears Body**
 
@@ -1247,12 +1247,12 @@ GearBox_MulGears
 
 **Part: GearBox_MulGears Lid**
 
-.. stl:: ../_stl/boxes/adas_dream/GearBox_MulGears_lid.stl?v=74789c27
+.. stl:: ../_stl/boxes/adas_dream/GearBox_MulGears_lid.stl?v=6843b5fe
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/adas_dream/GearBox_MulGears_lid.stl?v=74789c27" download="GearBox_MulGears_lid.stl">⬇ Download GearBox_MulGears Lid STL (<code>GearBox_MulGears_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/adas_dream/GearBox_MulGears_lid.stl?v=6843b5fe" download="GearBox_MulGears_lid.stl">⬇ Download GearBox_MulGears Lid STL (<code>GearBox_MulGears_lid.stl</code>)</a></p>
 
 .. _box-adas_dream-spacerside:
 

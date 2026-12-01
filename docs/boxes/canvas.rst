@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/canvas/ArtCardsBox_Left_body.stl?v=ee91658b,../_stl/boxes/canvas/ArtCardsBox_Left_lid.stl?v=5109e17d,../_stl/boxes/canvas/ArtCardsBox_Right_body.stl?v=ceb87b64,../_stl/boxes/canvas/ArtCardsBox_Right_lid.stl?v=21bf52d7,../_stl/boxes/canvas/PlaymatSpacer_body.stl?v=75c083bd,../_stl/boxes/canvas/RibbonBox_Red_body.stl?v=c4fab2e9,../_stl/boxes/canvas/RibbonBox_Red_lid.stl?v=cb536451,../_stl/boxes/canvas/RibbonBox_Green_body.stl?v=810fde30,../_stl/boxes/canvas/RibbonBox_Green_lid.stl?v=26ba501b,../_stl/boxes/canvas/RibbonBox_Grey_body.stl?v=8040d9fa,../_stl/boxes/canvas/RibbonBox_Grey_lid.stl?v=53d84c9b,../_stl/boxes/canvas/RibbonBox_Blue_body.stl?v=fb0d8024,../_stl/boxes/canvas/RibbonBox_Blue_lid.stl?v=2cb67f9a,../_stl/boxes/canvas/RibbonBox_Purple_body.stl?v=83885b9d,../_stl/boxes/canvas/RibbonBox_Purple_lid.stl?v=0a9f89e5,../_stl/boxes/canvas/RibbonBox_Palette_body.stl?v=70050afb,../_stl/boxes/canvas/RibbonBox_Palette_lid.stl?v=2d025c4e
+.. stl:: ../_stl/boxes/canvas/ArtCardsBox_Left_body.stl?v=ee91658b,../_stl/boxes/canvas/ArtCardsBox_Left_lid.stl?v=571777bb,../_stl/boxes/canvas/ArtCardsBox_Right_body.stl?v=ceb87b64,../_stl/boxes/canvas/ArtCardsBox_Right_lid.stl?v=12ba4684,../_stl/boxes/canvas/PlaymatSpacer_body.stl?v=75c083bd,../_stl/boxes/canvas/RibbonBox_Red_body.stl?v=c4fab2e9,../_stl/boxes/canvas/RibbonBox_Red_lid.stl?v=7d0e337e,../_stl/boxes/canvas/RibbonBox_Green_body.stl?v=810fde30,../_stl/boxes/canvas/RibbonBox_Green_lid.stl?v=b0d28ee1,../_stl/boxes/canvas/RibbonBox_Grey_body.stl?v=8040d9fa,../_stl/boxes/canvas/RibbonBox_Grey_lid.stl?v=83e5ade2,../_stl/boxes/canvas/RibbonBox_Blue_body.stl?v=fb0d8024,../_stl/boxes/canvas/RibbonBox_Blue_lid.stl?v=c397af1d,../_stl/boxes/canvas/RibbonBox_Purple_body.stl?v=83885b9d,../_stl/boxes/canvas/RibbonBox_Purple_lid.stl?v=cc270d1b,../_stl/boxes/canvas/RibbonBox_Palette_body.stl?v=70050afb,../_stl/boxes/canvas/RibbonBox_Palette_lid.stl?v=c4dd4b17
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/ArtCardsBox_Left_body.stl?v=ee91658b" data-stl-combine="../_stl/boxes/canvas/ArtCardsBox_Left_body.stl?v=ee91658b,../_stl/boxes/canvas/ArtCardsBox_Left_lid.stl?v=5109e17d,../_stl/boxes/canvas/ArtCardsBox_Right_body.stl?v=ceb87b64,../_stl/boxes/canvas/ArtCardsBox_Right_lid.stl?v=21bf52d7,../_stl/boxes/canvas/PlaymatSpacer_body.stl?v=75c083bd,../_stl/boxes/canvas/RibbonBox_Red_body.stl?v=c4fab2e9,../_stl/boxes/canvas/RibbonBox_Red_lid.stl?v=cb536451,../_stl/boxes/canvas/RibbonBox_Green_body.stl?v=810fde30,../_stl/boxes/canvas/RibbonBox_Green_lid.stl?v=26ba501b,../_stl/boxes/canvas/RibbonBox_Grey_body.stl?v=8040d9fa,../_stl/boxes/canvas/RibbonBox_Grey_lid.stl?v=53d84c9b,../_stl/boxes/canvas/RibbonBox_Blue_body.stl?v=fb0d8024,../_stl/boxes/canvas/RibbonBox_Blue_lid.stl?v=2cb67f9a,../_stl/boxes/canvas/RibbonBox_Purple_body.stl?v=83885b9d,../_stl/boxes/canvas/RibbonBox_Purple_lid.stl?v=0a9f89e5,../_stl/boxes/canvas/RibbonBox_Palette_body.stl?v=70050afb,../_stl/boxes/canvas/RibbonBox_Palette_lid.stl?v=2d025c4e" download="Canvas_full_packing.stl">⬇ Download Full Box Packing STL (<code>Canvas_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/ArtCardsBox_Left_body.stl?v=ee91658b" data-stl-combine="../_stl/boxes/canvas/ArtCardsBox_Left_body.stl?v=ee91658b,../_stl/boxes/canvas/ArtCardsBox_Left_lid.stl?v=571777bb,../_stl/boxes/canvas/ArtCardsBox_Right_body.stl?v=ceb87b64,../_stl/boxes/canvas/ArtCardsBox_Right_lid.stl?v=12ba4684,../_stl/boxes/canvas/PlaymatSpacer_body.stl?v=75c083bd,../_stl/boxes/canvas/RibbonBox_Red_body.stl?v=c4fab2e9,../_stl/boxes/canvas/RibbonBox_Red_lid.stl?v=7d0e337e,../_stl/boxes/canvas/RibbonBox_Green_body.stl?v=810fde30,../_stl/boxes/canvas/RibbonBox_Green_lid.stl?v=b0d28ee1,../_stl/boxes/canvas/RibbonBox_Grey_body.stl?v=8040d9fa,../_stl/boxes/canvas/RibbonBox_Grey_lid.stl?v=83e5ade2,../_stl/boxes/canvas/RibbonBox_Blue_body.stl?v=fb0d8024,../_stl/boxes/canvas/RibbonBox_Blue_lid.stl?v=c397af1d,../_stl/boxes/canvas/RibbonBox_Purple_body.stl?v=83885b9d,../_stl/boxes/canvas/RibbonBox_Purple_lid.stl?v=cc270d1b,../_stl/boxes/canvas/RibbonBox_Palette_body.stl?v=70050afb,../_stl/boxes/canvas/RibbonBox_Palette_lid.stl?v=c4dd4b17" download="Canvas_full_packing.stl">⬇ Download Full Box Packing STL (<code>Canvas_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -156,12 +156,12 @@ ArtCardsBox_Left
 
 **Assembled Box (ArtCardsBox_Left — Body + Lid)**
 
-.. stl:: ../_stl/boxes/canvas/ArtCardsBox_Left_body.stl?v=ee91658b,../_stl/boxes/canvas/ArtCardsBox_Left_lid.stl?v=5109e17d
+.. stl:: ../_stl/boxes/canvas/ArtCardsBox_Left_body.stl?v=ee91658b,../_stl/boxes/canvas/ArtCardsBox_Left_lid.stl?v=571777bb
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/ArtCardsBox_Left_body.stl?v=ee91658b" data-stl-combine="../_stl/boxes/canvas/ArtCardsBox_Left_body.stl?v=ee91658b,../_stl/boxes/canvas/ArtCardsBox_Left_lid.stl?v=5109e17d" download="ArtCardsBox_Left_assembled.stl">⬇ Download Assembled ArtCardsBox_Left STL (<code>ArtCardsBox_Left_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/ArtCardsBox_Left_body.stl?v=ee91658b" data-stl-combine="../_stl/boxes/canvas/ArtCardsBox_Left_body.stl?v=ee91658b,../_stl/boxes/canvas/ArtCardsBox_Left_lid.stl?v=571777bb" download="ArtCardsBox_Left_assembled.stl">⬇ Download Assembled ArtCardsBox_Left STL (<code>ArtCardsBox_Left_assembled.stl</code>)</a></p>
 
 **Part: ArtCardsBox_Left Body**
 
@@ -174,12 +174,12 @@ ArtCardsBox_Left
 
 **Part: ArtCardsBox_Left Lid**
 
-.. stl:: ../_stl/boxes/canvas/ArtCardsBox_Left_lid.stl?v=5109e17d
+.. stl:: ../_stl/boxes/canvas/ArtCardsBox_Left_lid.stl?v=571777bb
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/ArtCardsBox_Left_lid.stl?v=5109e17d" download="ArtCardsBox_Left_lid.stl">⬇ Download ArtCardsBox_Left Lid STL (<code>ArtCardsBox_Left_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/ArtCardsBox_Left_lid.stl?v=571777bb" download="ArtCardsBox_Left_lid.stl">⬇ Download ArtCardsBox_Left Lid STL (<code>ArtCardsBox_Left_lid.stl</code>)</a></p>
 
 .. _box-canvas-artcardsbox_right:
 
@@ -194,12 +194,12 @@ ArtCardsBox_Right
 
 **Assembled Box (ArtCardsBox_Right — Body + Lid)**
 
-.. stl:: ../_stl/boxes/canvas/ArtCardsBox_Right_body.stl?v=ceb87b64,../_stl/boxes/canvas/ArtCardsBox_Right_lid.stl?v=21bf52d7
+.. stl:: ../_stl/boxes/canvas/ArtCardsBox_Right_body.stl?v=ceb87b64,../_stl/boxes/canvas/ArtCardsBox_Right_lid.stl?v=12ba4684
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/ArtCardsBox_Right_body.stl?v=ceb87b64" data-stl-combine="../_stl/boxes/canvas/ArtCardsBox_Right_body.stl?v=ceb87b64,../_stl/boxes/canvas/ArtCardsBox_Right_lid.stl?v=21bf52d7" download="ArtCardsBox_Right_assembled.stl">⬇ Download Assembled ArtCardsBox_Right STL (<code>ArtCardsBox_Right_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/ArtCardsBox_Right_body.stl?v=ceb87b64" data-stl-combine="../_stl/boxes/canvas/ArtCardsBox_Right_body.stl?v=ceb87b64,../_stl/boxes/canvas/ArtCardsBox_Right_lid.stl?v=12ba4684" download="ArtCardsBox_Right_assembled.stl">⬇ Download Assembled ArtCardsBox_Right STL (<code>ArtCardsBox_Right_assembled.stl</code>)</a></p>
 
 **Part: ArtCardsBox_Right Body**
 
@@ -212,12 +212,12 @@ ArtCardsBox_Right
 
 **Part: ArtCardsBox_Right Lid**
 
-.. stl:: ../_stl/boxes/canvas/ArtCardsBox_Right_lid.stl?v=21bf52d7
+.. stl:: ../_stl/boxes/canvas/ArtCardsBox_Right_lid.stl?v=12ba4684
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/ArtCardsBox_Right_lid.stl?v=21bf52d7" download="ArtCardsBox_Right_lid.stl">⬇ Download ArtCardsBox_Right Lid STL (<code>ArtCardsBox_Right_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/ArtCardsBox_Right_lid.stl?v=12ba4684" download="ArtCardsBox_Right_lid.stl">⬇ Download ArtCardsBox_Right Lid STL (<code>ArtCardsBox_Right_lid.stl</code>)</a></p>
 
 .. _box-canvas-playmatspacer:
 
@@ -250,12 +250,12 @@ RibbonBox_Red
 
 **Assembled Box (RibbonBox_Red — Body + Lid)**
 
-.. stl:: ../_stl/boxes/canvas/RibbonBox_Red_body.stl?v=c4fab2e9,../_stl/boxes/canvas/RibbonBox_Red_lid.stl?v=cb536451
+.. stl:: ../_stl/boxes/canvas/RibbonBox_Red_body.stl?v=c4fab2e9,../_stl/boxes/canvas/RibbonBox_Red_lid.stl?v=7d0e337e
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/RibbonBox_Red_body.stl?v=c4fab2e9" data-stl-combine="../_stl/boxes/canvas/RibbonBox_Red_body.stl?v=c4fab2e9,../_stl/boxes/canvas/RibbonBox_Red_lid.stl?v=cb536451" download="RibbonBox_Red_assembled.stl">⬇ Download Assembled RibbonBox_Red STL (<code>RibbonBox_Red_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/RibbonBox_Red_body.stl?v=c4fab2e9" data-stl-combine="../_stl/boxes/canvas/RibbonBox_Red_body.stl?v=c4fab2e9,../_stl/boxes/canvas/RibbonBox_Red_lid.stl?v=7d0e337e" download="RibbonBox_Red_assembled.stl">⬇ Download Assembled RibbonBox_Red STL (<code>RibbonBox_Red_assembled.stl</code>)</a></p>
 
 **Part: RibbonBox_Red Body**
 
@@ -268,12 +268,12 @@ RibbonBox_Red
 
 **Part: RibbonBox_Red Lid**
 
-.. stl:: ../_stl/boxes/canvas/RibbonBox_Red_lid.stl?v=cb536451
+.. stl:: ../_stl/boxes/canvas/RibbonBox_Red_lid.stl?v=7d0e337e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/RibbonBox_Red_lid.stl?v=cb536451" download="RibbonBox_Red_lid.stl">⬇ Download RibbonBox_Red Lid STL (<code>RibbonBox_Red_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/RibbonBox_Red_lid.stl?v=7d0e337e" download="RibbonBox_Red_lid.stl">⬇ Download RibbonBox_Red Lid STL (<code>RibbonBox_Red_lid.stl</code>)</a></p>
 
 .. _box-canvas-ribbonbox_green:
 
@@ -288,12 +288,12 @@ RibbonBox_Green
 
 **Assembled Box (RibbonBox_Green — Body + Lid)**
 
-.. stl:: ../_stl/boxes/canvas/RibbonBox_Green_body.stl?v=810fde30,../_stl/boxes/canvas/RibbonBox_Green_lid.stl?v=26ba501b
+.. stl:: ../_stl/boxes/canvas/RibbonBox_Green_body.stl?v=810fde30,../_stl/boxes/canvas/RibbonBox_Green_lid.stl?v=b0d28ee1
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/RibbonBox_Green_body.stl?v=810fde30" data-stl-combine="../_stl/boxes/canvas/RibbonBox_Green_body.stl?v=810fde30,../_stl/boxes/canvas/RibbonBox_Green_lid.stl?v=26ba501b" download="RibbonBox_Green_assembled.stl">⬇ Download Assembled RibbonBox_Green STL (<code>RibbonBox_Green_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/RibbonBox_Green_body.stl?v=810fde30" data-stl-combine="../_stl/boxes/canvas/RibbonBox_Green_body.stl?v=810fde30,../_stl/boxes/canvas/RibbonBox_Green_lid.stl?v=b0d28ee1" download="RibbonBox_Green_assembled.stl">⬇ Download Assembled RibbonBox_Green STL (<code>RibbonBox_Green_assembled.stl</code>)</a></p>
 
 **Part: RibbonBox_Green Body**
 
@@ -306,12 +306,12 @@ RibbonBox_Green
 
 **Part: RibbonBox_Green Lid**
 
-.. stl:: ../_stl/boxes/canvas/RibbonBox_Green_lid.stl?v=26ba501b
+.. stl:: ../_stl/boxes/canvas/RibbonBox_Green_lid.stl?v=b0d28ee1
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/RibbonBox_Green_lid.stl?v=26ba501b" download="RibbonBox_Green_lid.stl">⬇ Download RibbonBox_Green Lid STL (<code>RibbonBox_Green_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/RibbonBox_Green_lid.stl?v=b0d28ee1" download="RibbonBox_Green_lid.stl">⬇ Download RibbonBox_Green Lid STL (<code>RibbonBox_Green_lid.stl</code>)</a></p>
 
 .. _box-canvas-ribbonbox_grey:
 
@@ -326,12 +326,12 @@ RibbonBox_Grey
 
 **Assembled Box (RibbonBox_Grey — Body + Lid)**
 
-.. stl:: ../_stl/boxes/canvas/RibbonBox_Grey_body.stl?v=8040d9fa,../_stl/boxes/canvas/RibbonBox_Grey_lid.stl?v=53d84c9b
+.. stl:: ../_stl/boxes/canvas/RibbonBox_Grey_body.stl?v=8040d9fa,../_stl/boxes/canvas/RibbonBox_Grey_lid.stl?v=83e5ade2
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/RibbonBox_Grey_body.stl?v=8040d9fa" data-stl-combine="../_stl/boxes/canvas/RibbonBox_Grey_body.stl?v=8040d9fa,../_stl/boxes/canvas/RibbonBox_Grey_lid.stl?v=53d84c9b" download="RibbonBox_Grey_assembled.stl">⬇ Download Assembled RibbonBox_Grey STL (<code>RibbonBox_Grey_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/RibbonBox_Grey_body.stl?v=8040d9fa" data-stl-combine="../_stl/boxes/canvas/RibbonBox_Grey_body.stl?v=8040d9fa,../_stl/boxes/canvas/RibbonBox_Grey_lid.stl?v=83e5ade2" download="RibbonBox_Grey_assembled.stl">⬇ Download Assembled RibbonBox_Grey STL (<code>RibbonBox_Grey_assembled.stl</code>)</a></p>
 
 **Part: RibbonBox_Grey Body**
 
@@ -344,12 +344,12 @@ RibbonBox_Grey
 
 **Part: RibbonBox_Grey Lid**
 
-.. stl:: ../_stl/boxes/canvas/RibbonBox_Grey_lid.stl?v=53d84c9b
+.. stl:: ../_stl/boxes/canvas/RibbonBox_Grey_lid.stl?v=83e5ade2
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/RibbonBox_Grey_lid.stl?v=53d84c9b" download="RibbonBox_Grey_lid.stl">⬇ Download RibbonBox_Grey Lid STL (<code>RibbonBox_Grey_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/RibbonBox_Grey_lid.stl?v=83e5ade2" download="RibbonBox_Grey_lid.stl">⬇ Download RibbonBox_Grey Lid STL (<code>RibbonBox_Grey_lid.stl</code>)</a></p>
 
 .. _box-canvas-ribbonbox_blue:
 
@@ -364,12 +364,12 @@ RibbonBox_Blue
 
 **Assembled Box (RibbonBox_Blue — Body + Lid)**
 
-.. stl:: ../_stl/boxes/canvas/RibbonBox_Blue_body.stl?v=fb0d8024,../_stl/boxes/canvas/RibbonBox_Blue_lid.stl?v=2cb67f9a
+.. stl:: ../_stl/boxes/canvas/RibbonBox_Blue_body.stl?v=fb0d8024,../_stl/boxes/canvas/RibbonBox_Blue_lid.stl?v=c397af1d
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/RibbonBox_Blue_body.stl?v=fb0d8024" data-stl-combine="../_stl/boxes/canvas/RibbonBox_Blue_body.stl?v=fb0d8024,../_stl/boxes/canvas/RibbonBox_Blue_lid.stl?v=2cb67f9a" download="RibbonBox_Blue_assembled.stl">⬇ Download Assembled RibbonBox_Blue STL (<code>RibbonBox_Blue_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/RibbonBox_Blue_body.stl?v=fb0d8024" data-stl-combine="../_stl/boxes/canvas/RibbonBox_Blue_body.stl?v=fb0d8024,../_stl/boxes/canvas/RibbonBox_Blue_lid.stl?v=c397af1d" download="RibbonBox_Blue_assembled.stl">⬇ Download Assembled RibbonBox_Blue STL (<code>RibbonBox_Blue_assembled.stl</code>)</a></p>
 
 **Part: RibbonBox_Blue Body**
 
@@ -382,12 +382,12 @@ RibbonBox_Blue
 
 **Part: RibbonBox_Blue Lid**
 
-.. stl:: ../_stl/boxes/canvas/RibbonBox_Blue_lid.stl?v=2cb67f9a
+.. stl:: ../_stl/boxes/canvas/RibbonBox_Blue_lid.stl?v=c397af1d
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/RibbonBox_Blue_lid.stl?v=2cb67f9a" download="RibbonBox_Blue_lid.stl">⬇ Download RibbonBox_Blue Lid STL (<code>RibbonBox_Blue_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/RibbonBox_Blue_lid.stl?v=c397af1d" download="RibbonBox_Blue_lid.stl">⬇ Download RibbonBox_Blue Lid STL (<code>RibbonBox_Blue_lid.stl</code>)</a></p>
 
 .. _box-canvas-ribbonbox_purple:
 
@@ -402,12 +402,12 @@ RibbonBox_Purple
 
 **Assembled Box (RibbonBox_Purple — Body + Lid)**
 
-.. stl:: ../_stl/boxes/canvas/RibbonBox_Purple_body.stl?v=83885b9d,../_stl/boxes/canvas/RibbonBox_Purple_lid.stl?v=0a9f89e5
+.. stl:: ../_stl/boxes/canvas/RibbonBox_Purple_body.stl?v=83885b9d,../_stl/boxes/canvas/RibbonBox_Purple_lid.stl?v=cc270d1b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/RibbonBox_Purple_body.stl?v=83885b9d" data-stl-combine="../_stl/boxes/canvas/RibbonBox_Purple_body.stl?v=83885b9d,../_stl/boxes/canvas/RibbonBox_Purple_lid.stl?v=0a9f89e5" download="RibbonBox_Purple_assembled.stl">⬇ Download Assembled RibbonBox_Purple STL (<code>RibbonBox_Purple_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/RibbonBox_Purple_body.stl?v=83885b9d" data-stl-combine="../_stl/boxes/canvas/RibbonBox_Purple_body.stl?v=83885b9d,../_stl/boxes/canvas/RibbonBox_Purple_lid.stl?v=cc270d1b" download="RibbonBox_Purple_assembled.stl">⬇ Download Assembled RibbonBox_Purple STL (<code>RibbonBox_Purple_assembled.stl</code>)</a></p>
 
 **Part: RibbonBox_Purple Body**
 
@@ -420,12 +420,12 @@ RibbonBox_Purple
 
 **Part: RibbonBox_Purple Lid**
 
-.. stl:: ../_stl/boxes/canvas/RibbonBox_Purple_lid.stl?v=0a9f89e5
+.. stl:: ../_stl/boxes/canvas/RibbonBox_Purple_lid.stl?v=cc270d1b
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/RibbonBox_Purple_lid.stl?v=0a9f89e5" download="RibbonBox_Purple_lid.stl">⬇ Download RibbonBox_Purple Lid STL (<code>RibbonBox_Purple_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/RibbonBox_Purple_lid.stl?v=cc270d1b" download="RibbonBox_Purple_lid.stl">⬇ Download RibbonBox_Purple Lid STL (<code>RibbonBox_Purple_lid.stl</code>)</a></p>
 
 .. _box-canvas-ribbonbox_palette:
 
@@ -440,12 +440,12 @@ RibbonBox_Palette
 
 **Assembled Box (RibbonBox_Palette — Body + Lid)**
 
-.. stl:: ../_stl/boxes/canvas/RibbonBox_Palette_body.stl?v=70050afb,../_stl/boxes/canvas/RibbonBox_Palette_lid.stl?v=2d025c4e
+.. stl:: ../_stl/boxes/canvas/RibbonBox_Palette_body.stl?v=70050afb,../_stl/boxes/canvas/RibbonBox_Palette_lid.stl?v=c4dd4b17
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/RibbonBox_Palette_body.stl?v=70050afb" data-stl-combine="../_stl/boxes/canvas/RibbonBox_Palette_body.stl?v=70050afb,../_stl/boxes/canvas/RibbonBox_Palette_lid.stl?v=2d025c4e" download="RibbonBox_Palette_assembled.stl">⬇ Download Assembled RibbonBox_Palette STL (<code>RibbonBox_Palette_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/RibbonBox_Palette_body.stl?v=70050afb" data-stl-combine="../_stl/boxes/canvas/RibbonBox_Palette_body.stl?v=70050afb,../_stl/boxes/canvas/RibbonBox_Palette_lid.stl?v=c4dd4b17" download="RibbonBox_Palette_assembled.stl">⬇ Download Assembled RibbonBox_Palette STL (<code>RibbonBox_Palette_assembled.stl</code>)</a></p>
 
 **Part: RibbonBox_Palette Body**
 
@@ -458,9 +458,9 @@ RibbonBox_Palette
 
 **Part: RibbonBox_Palette Lid**
 
-.. stl:: ../_stl/boxes/canvas/RibbonBox_Palette_lid.stl?v=2d025c4e
+.. stl:: ../_stl/boxes/canvas/RibbonBox_Palette_lid.stl?v=c4dd4b17
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/canvas/RibbonBox_Palette_lid.stl?v=2d025c4e" download="RibbonBox_Palette_lid.stl">⬇ Download RibbonBox_Palette Lid STL (<code>RibbonBox_Palette_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/canvas/RibbonBox_Palette_lid.stl?v=c4dd4b17" download="RibbonBox_Palette_lid.stl">⬇ Download RibbonBox_Palette Lid STL (<code>RibbonBox_Palette_lid.stl</code>)</a></p>

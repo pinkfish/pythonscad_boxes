@@ -221,12 +221,15 @@ All **344** pieces across **37** component types accounted for:
    * - 6
      - Faction Boards
      - Map & Faction Boards (Folded map board, faction boards, and rulebooks in bottom bay)
-   * - 54
-     - Shared Deck Cards
-     - BaseCardBox
-   * - 6
-     - Faction Overview Cards
-     - OverviewCardBox
+   * - 2
+     - Vagabond Meeples
+     - VagabondBox (1), VagabondBox2 (1)
+   * - 2
+     - Vagabond Score Markers
+     - VagabondBox (1), VagabondBox2 (1)
+   * - 12
+     - Vagabond Relationship Markers
+     - VagabondBox (6), VagabondBox2 (6)
    * - 15
      - Riverfolk Warriors
      - RiverfolkBoxBottom
@@ -239,54 +242,12 @@ All **344** pieces across **37** component types accounted for:
    * - 1
      - Riverfolk Score Marker
      - RiverfolkBoxTop
-   * - 21
-     - Vagabond Quest & Character Cards
-     - VagabondCardBox
-   * - 2
-     - Vagabond Meeples
-     - VagabondBox (1), VagabondBox2 (1)
-   * - 2
-     - Vagabond Score Markers
-     - VagabondBox (1), VagabondBox2 (1)
-   * - 12
-     - Vagabond Relationship Markers
-     - VagabondBox (6), VagabondBox2 (6)
-   * - 2
-     - Combat Dice
-     - DiceBox
-   * - 24
-     - Vagabond Starting & Craftable Items
-     - ItemsBoxBottom (12), ItemsBoxMiddle (12)
-   * - 12
-     - Ruin Items
-     - ItemsBoxBottom (8), ItemsBoxMiddle (4)
-   * - 12
-     - Winter Clearing Markers
-     - ItemsBoxWinter
-   * - 8
-     - Extra Scenario Tokens
-     - ItemsBoxExtras
-   * - 25
-     - Marquise Warriors
-     - MarquisBoxBottom
-   * - 8
-     - Marquise Wood Tokens
-     - MarquisBoxTop
+   * - 54
+     - Shared Deck Cards
+     - BaseCardBox
    * - 6
-     - Marquise Sawmills
-     - MarquisBoxTop
-   * - 6
-     - Marquise Workshops
-     - MarquisBoxTop
-   * - 6
-     - Marquise Recruiters
-     - MarquisBoxTop
-   * - 1
-     - Marquise Keep Token
-     - MarquisBoxTop
-   * - 1
-     - Marquise Score Marker
-     - MarquisBoxTop
+     - Faction Overview Cards
+     - OverviewCardBox
    * - 10
      - Woodland Alliance Warriors
      - AllianceBoxBottom
@@ -326,6 +287,45 @@ All **344** pieces across **37** component types accounted for:
    * - 1
      - Eyrie Score Marker
      - ErieBoxTop
+   * - 24
+     - Vagabond Starting & Craftable Items
+     - ItemsBoxBottom (12), ItemsBoxMiddle (12)
+   * - 12
+     - Ruin Items
+     - ItemsBoxBottom (8), ItemsBoxMiddle (4)
+   * - 12
+     - Winter Clearing Markers
+     - ItemsBoxWinter
+   * - 8
+     - Extra Scenario Tokens
+     - ItemsBoxExtras
+   * - 25
+     - Marquise Warriors
+     - MarquisBoxBottom
+   * - 8
+     - Marquise Wood Tokens
+     - MarquisBoxTop
+   * - 6
+     - Marquise Sawmills
+     - MarquisBoxTop
+   * - 6
+     - Marquise Workshops
+     - MarquisBoxTop
+   * - 6
+     - Marquise Recruiters
+     - MarquisBoxTop
+   * - 1
+     - Marquise Keep Token
+     - MarquisBoxTop
+   * - 1
+     - Marquise Score Marker
+     - MarquisBoxTop
+   * - 21
+     - Vagabond Quest & Character Cards
+     - VagabondCardBox
+   * - 2
+     - Combat Dice
+     - DiceBox
 
 Individual Boxes & Parts
 ------------------------
