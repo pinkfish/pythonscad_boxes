@@ -128,7 +128,11 @@ def _lid(
     text: str,
     frame_color: str,
     *,
+    label_bg_color: str = "#1e242b",
+    text_color: str = "#ffffff",
     logo: str | None = None,
+    logo_color: str = "#f4c430",
+    logo_position: str = "left",
     logo_size_mm: float = 16.0,
 ) -> LidBuilder:
     return LidBuilder(
@@ -138,11 +142,12 @@ def _lid(
         label_finial=LabelFinial.SPEAR,
         font=RAILWAY_FONT,
         pattern=TRAIN_PATTERN,
-        text_color=Color("white"),
+        text_color=Color(text_color),
         frame_color=Color(frame_color),
+        label_background_color=Color(label_bg_color),
         logo=logo,
-        logo_color=Color("white") if logo else None,
-        logo_position="left",
+        logo_color=Color(logo_color) if logo else None,
+        logo_position=logo_position,
         label_logo_size_mm=logo_size_mm if logo else None,
     )
 
@@ -156,10 +161,14 @@ for idx, (m_h, denom_label) in enumerate(
         BoxType.SLIPOVER,
         f"MoneyBox_{idx}",
         size=(money_box_width, money_box_length, m_h),
+        color=Color("#2d6a4f"),
         lid=_lid(
             f"Money {denom_label}",
-            "darkgreen",
+            "#2d6a4f",
+            label_bg_color="#1b4332",
             logo=str(ASSETS / "coin.svg"),
+            logo_color="#f4c430",
+            logo_position="left",
             logo_size_mm=16.0,
         ),
     )
@@ -351,10 +360,14 @@ middle_box = project.box(
     BoxType.CAP,
     "MiddleBox",
     size=(money_box_width, money_box_length, middle_box_height),
+    color=Color("#334155"),
     lid=_lid(
         "Tokens/Trains",
-        "darkslateblue",
+        "#334155",
+        label_bg_color="#1e293b",
         logo=str(ASSETS / "locomotive.svg"),
+        logo_color="#f59e0b",
+        logo_position="left",
         logo_size_mm=16.0,
     ),
 )
@@ -370,17 +383,26 @@ middle_box.compartment(
 
 # ── 3. Track Hex Tile Boxes (4 tiers stacked, inset lid) ──────────
 hex_tiers = [
-    ("goldenrod", "Yellow Track Hex Tiles", 53),
-    ("forestgreen", "Green Track Hex Tiles", 46),
-    ("saddlebrown", "Brown Track Hex Tiles", 34),
-    ("dimgray", "Grey Track Hex Tiles", 4),
+    ("Yellow Track", "#d4a017", "#b45309", "#1f2937", "#facc15", "Yellow Track Hex Tiles", 53),
+    ("Green Track", "#2e7d32", "#15803d", "#143322", "#4ade80", "Green Track Hex Tiles", 46),
+    ("Brown Track", "#8d5524", "#78350f", "#2c1810", "#d97706", "Brown Track Hex Tiles", 34),
+    ("Grey Track", "#64748b", "#475569", "#1e293b", "#cbd5e1", "Grey Track Hex Tiles", 4),
 ]
-for tier, (color_name, tile_comp, tile_qty) in enumerate(hex_tiers):
+for tier, (tier_label, box_col, frame_col, bg_col, icon_col, tile_comp, tile_qty) in enumerate(hex_tiers):
     h_box = project.box(
         BoxType.INSET,
         f"HexBox_{tier + 1}",
         size=(hex_box_width, hex_box_length, hex_box_height),
-        lid=_lid(f"Tiles {tier + 1}", color_name),
+        color=Color(box_col),
+        lid=_lid(
+            tier_label,
+            frame_col,
+            label_bg_color=bg_col,
+            logo=str(ASSETS / "track_hex.svg"),
+            logo_color=icon_col,
+            logo_position="left",
+            logo_size_mm=16.0,
+        ),
     )
     h_box.compartment(
         "HexGrid",
@@ -390,33 +412,43 @@ for tier, (color_name, tile_comp, tile_qty) in enumerate(hex_tiers):
     )
 
 # ── 4. Railroad Company Shares (4 tiers stacked, slipover lid) ────
-_share_counts = ((9, 9), (9, 9), (8, 12), (6, 6))  # 68 total across 8 companies
-for tier in range(4):
+# Exact 8 German state railroad companies paired across the 4 share trays (68 certs total)
+_share_trays = (
+    ("BY · SX", "shares_by_sx.svg", ("BY_Bayern", 9), ("SX_Sachsen", 9)),
+    ("BA · WT", "shares_ba_wt.svg", ("BA_Baden", 9), ("WT_Wuerttemberg", 9)),
+    ("HE · PR", "shares_he_pr.svg", ("HE_Hessen", 8), ("PR_Preussen", 12)),
+    ("MS · OL", "shares_ms_ol.svg", ("MS_Mecklenburg", 6), ("OL_Oldenburg", 6)),
+)
+for tier, (pair_label, icon_file, (comp_1, count_1), (comp_2, count_2)) in enumerate(_share_trays):
     s_box = project.box(
         BoxType.SLIPOVER,
         f"SharesBox_{tier + 1}",
         size=(shares_box_width, shares_box_length, shares_box_height),
         wall_thickness=1.5,
+        color=Color("#8b1e1e"),
         lid=_lid(
-            f"Shares {tier + 1}",
-            "darkred",
-            logo=str(ASSETS / "share_cert.svg"),
-            logo_size_mm=14.0,
+            pair_label,
+            "#8b1e1e",
+            label_bg_color="#4a1010",
+            logo=str(ASSETS / icon_file),
+            logo_color="#f4c430",
+            logo_position="left",
+            logo_size_mm=15.0,
         ),
     )
     s_box.compartment(
-        "Shares_1",
+        comp_1,
         width_ratio=0.5,
         cut=FingerCut.SCOOP,
         component="Company Share Certificates",
-        count=_share_counts[tier][0],
+        count=count_1,
     )
     s_box.compartment(
-        "Shares_2",
+        comp_2,
         width_ratio=0.5,
         cut=FingerCut.SCOOP,
         component="Company Share Certificates",
-        count=_share_counts[tier][1],
+        count=count_2,
     )
 
 # ── 5. First Player Marker Box (slipover lid, 24mm; auto spacer on top)
@@ -425,7 +457,8 @@ p_box = project.box(
     "FirstPlayerBox",
     size=(first_player_box_width, first_player_box_length, first_player_box_height),
     wall_thickness=3.0,
-    lid=_lid("First", "navy"),
+    color=Color("#1e3a8a"),
+    lid=_lid("First", "#1e3a8a", label_bg_color="#0f172a"),
 )
 p_box.compartment(
     "FirstPlayerMarker",

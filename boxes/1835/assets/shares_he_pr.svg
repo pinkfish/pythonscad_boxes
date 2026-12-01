@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Hessen & Preussen (HE / PR): Prussian imperial eagle silhouette (filled shapes only) -->
+  <!-- Head & beak -->
+  <polygon fill="#000000" points="42,10 56,10 62,16 56,22 60,28 40,28 44,20 38,16" />
+  <!-- Spread wings -->
+  <polygon fill="#000000" points="42,28 10,18 6,30 22,36 8,42 14,52 38,44" />
+  <polygon fill="#000000" points="58,28 90,18 94,30 78,36 92,42 86,52 62,44" />
+  <!-- Body & tail feathers -->
+  <polygon fill="#000000" points="38,28 62,28 60,64 74,88 58,82 50,94 42,82 26,88 40,64" />
+</svg>
