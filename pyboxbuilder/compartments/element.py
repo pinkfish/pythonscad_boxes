@@ -53,8 +53,13 @@ class CompartmentElement:
     """Corner radius for ElementShape.ROUNDED_RECT."""
     corner_rounding: float = 0.5
     """Corner rounding radius for ElementShape.RECT (default 0.5mm, 0 for sharp)."""
-    bottom_rounding: float = 0.0
-    """Bottom corner fillet radius in mm."""
+    bottom_rounding: float | None = None
+    """Bottom corner fillet radius in mm.
+
+    ``None`` (default) automatically applies a smooth curved bottom fillet to
+    circular finger-bite cutouts (FR-108) while keeping piece seats flat.
+    Pass ``0.0`` explicitly to force a sharp 90° bottom edge.
+    """
     label: str | None = None
     """Optional identifier, handy for tests and layout diagnostics."""
     pull_out: bool = True
@@ -1038,6 +1043,38 @@ def _name(element: CompartmentElement) -> str:
 # ------------------------------------------------------------------ geometry
 
 
+_FINGER_BITE_TOKENS: tuple[str, ...] = ("bite", "scoop", "finger", "notch")
+
+
+def is_finger_bite_element(element: CompartmentElement) -> bool:
+    """Return True when ``element`` represents a finger-access cutout (FR-108)."""
+    if element.color is not None:
+        return False
+    if element.shape is ElementShape.SPHERE_SCOOP:
+        return True
+    if element.pull_out:
+        return False
+    lbl = (element.label or "").lower()
+    return any(tok in lbl for tok in _FINGER_BITE_TOKENS)
+
+
+def effective_bottom_rounding(element: CompartmentElement, depth: float) -> float:
+    """Resolve the bottom fillet radius for ``element`` (FR-108).
+
+    Explicit ``bottom_rounding`` values (including ``0.0``) are always honored.
+    When ``bottom_rounding is None`` and ``element`` is a circular finger-bite
+    cutout, returns a smooth curved fillet ``min(radius * 0.9, depth * 0.45)``
+    so finger access never leaves a sharp cylindrical bottom edge.
+    """
+    if element.bottom_rounding is not None:
+        return max(0.0, float(element.bottom_rounding))
+    if element.shape is ElementShape.CIRCLE and is_finger_bite_element(element):
+        base_w, _ = element.base_footprint
+        radius = base_w / 2.0
+        return round(max(0.0, min(radius * 0.9, depth * 0.45)), 4)
+    return 0.0
+
+
 def build_element(
     element: CompartmentElement, default_depth: float
 ) -> Bosl2Solid:
@@ -1056,6 +1093,7 @@ def build_element(
     depth = element.depth if element.depth is not None else default_depth
     actual_z_offset = element.z_offset if element.z_offset is not None else (default_depth - depth)
     base_w, _ = element.base_footprint
+    eff_bottom_rounding = effective_bottom_rounding(element, depth)
 
     # A scoop is a ball resting ON the floor, not a well sunk into it, so it
     # lifts by its radius while every other shape lifts by half its depth.
@@ -1076,9 +1114,9 @@ def build_element(
             valign="center"
         ).linear_extrude(height=depth).translate([0.0, 0.0, -depth / 2.0])
     elif element.shape is ElementShape.CIRCLE:
-        if element.bottom_rounding > 0:
+        if eff_bottom_rounding > 0:
             solid = cylinder(
-                height=depth, radius=base_w / 2, rounding1=element.bottom_rounding,
+                height=depth, radius=base_w / 2, rounding1=eff_bottom_rounding,
                 **precision_kwargs()
             )
         else:
@@ -1093,12 +1131,12 @@ def build_element(
     elif element.shape is ElementShape.ROUNDED_RECT:
         solid = cuboid([w, l, depth], rounding=element.corner_radius, edges=vertical_edges(),
                        **precision_kwargs())
-        if element.bottom_rounding > 0:
+        if eff_bottom_rounding > 0:
             from pybosl2 import Anchor
 
             from pyboxbuilder.rounding import round_edges
             solid = round_edges(
-                solid, [w, l, depth], element.bottom_rounding, [Anchor.BOTTOM],
+                solid, [w, l, depth], eff_bottom_rounding, [Anchor.BOTTOM],
                 at=(-w / 2, -l / 2, -depth / 2),
             )
     else:
@@ -1107,12 +1145,12 @@ def build_element(
                            **precision_kwargs())
         else:
             solid = cuboid([w, l, depth])
-        if element.bottom_rounding > 0:
+        if eff_bottom_rounding > 0:
             from pybosl2 import Anchor
 
             from pyboxbuilder.rounding import round_edges
             solid = round_edges(
-                solid, [w, l, depth], element.bottom_rounding, [Anchor.BOTTOM],
+                solid, [w, l, depth], eff_bottom_rounding, [Anchor.BOTTOM],
                 at=(-w / 2, -l / 2, -depth / 2),
             )
 
@@ -2455,4 +2493,37 @@ def centered_in_box(
     interior_l = box_size[1] - 2 * wall_thickness
     return centered(
         shape_file, (interior_w / 2, interior_l / 2), element_size, **kwargs
+    )
+
+
+def finger_bite(
+    center: tuple[float, float],
+    diameter: float,
+    depth: float,
+    *,
+    z_offset: float | None = None,
+    spherical: bool | None = None,
+    bottom_rounding: float | None = None,
+    label: str | None = None,
+) -> CompartmentElement:
+    """Return a smooth curved finger-access cutout centered at ``center`` (FR-108).
+
+    Uses a spherical fingertip dish (``ElementShape.SPHERE_SCOOP``) by default
+    for shallow cutouts (``depth < diameter / 2``) or whenever
+    ``spherical=True``, and a smoothly bottom-rounded circular cutout
+    (``ElementShape.CIRCLE`` with automatic ``bottom_rounding``) for deeper
+    card/tile wells.
+    """
+    use_sphere = (depth < diameter / 2.0) if spherical is None else spherical
+    radius = diameter / 2.0
+    shape = ElementShape.SPHERE_SCOOP if use_sphere else ElementShape.CIRCLE
+    return CompartmentElement(
+        shape=shape,
+        size=(diameter, diameter),
+        offset=(center[0] - radius, center[1] - radius),
+        depth=depth,
+        z_offset=z_offset,
+        bottom_rounding=bottom_rounding,
+        pull_out=False,
+        label=label or "FingerBite",
     )
