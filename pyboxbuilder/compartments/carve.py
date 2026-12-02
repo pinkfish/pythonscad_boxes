@@ -127,7 +127,7 @@ def default_scoop_side(
         placements: Optional sibling placements used to detect internal dividers.
 
     Returns:
-        Preferred :class:`ScoopSide` facing an exterior wall when possible.
+        Preferred :class:`~pyboxbuilder.enums.ScoopSide` facing an exterior wall when possible.
 
     """
     width, length = placement.size
