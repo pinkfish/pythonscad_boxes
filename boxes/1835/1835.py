@@ -340,20 +340,20 @@ def _hex_box_elements(
     inner_h: float,
     col_labels: tuple[str, str, str, str, str] | None = None,
 ) -> tuple[CompartmentElement, ...]:
-    """HexBox: 3x5 pointy-top hexagonal tile grid with smooth edge finger bites and optional floor labels."""
+    """HexBox: 3x5 spaced pointy-top hex grid with central push pillars, base push-out holes, and floor labels."""
     elems: list[CompartmentElement] = []
-    tw = 39.9  # tiny clearance inside 6 * tile_radius
-    p2p = tw / math.cos(math.radians(30.0))  # ~46.073mm
-    x_margin = (hex_inner_w - 5.0 * tw) / 2.0
-    y_margin = (hex_inner_l - 3.0 * p2p) / 2.0
-    bite_d = 10.0
-    bite_round = round(min((bite_d / 2.0) * 0.9, inner_h * 0.45), 2)
+    tw = 39.0  # 38.1mm 18xx hex tile + 0.9mm slip clearance
+    p2p = tw / math.cos(math.radians(30.0))  # ~45.033mm
+    col_gap = 2.6
+    row_gap = 1.4
+    x_margin = (hex_inner_w - 5.0 * tw - 4.0 * col_gap) / 2.0
+    y_margin = (hex_inner_l - 3.0 * p2p - 2.0 * row_gap) / 2.0
     cut_overshoot = 2.0
     label_depth = 0.4
     for row in range(3):
-        cy = y_margin + p2p / 2.0 + row * p2p
+        cy = y_margin + p2p / 2.0 + row * (p2p + row_gap)
         for col in range(5):
-            cx = x_margin + tw / 2.0 + col * tw
+            cx = x_margin + tw / 2.0 + col * (tw + col_gap)
             elems.append(
                 CompartmentElement(
                     shape=ElementShape.HEXAGON,
@@ -363,19 +363,23 @@ def _hex_box_elements(
                     depth=inner_h + cut_overshoot,
                     z_offset=0.0,
                     pull_out=False,
+                    push_block_height=1.2,
+                    push_block_width=10.0,
+                    push_hole_diameter=11.0,
+                    push_hole_offset=(0.0, -12.0),
                     label=f"Hex_{row}_{col}",
                 )
             )
             if col_labels is not None:
                 lbl = col_labels[col]
-                lbl_w = 22.0
-                lbl_h = 7.0
+                lbl_w = 18.0
+                lbl_h = 5.5
                 elems.append(
                     CompartmentElement(
                         shape=ElementShape.TEXT,
                         shape_file=lbl,
                         size=(lbl_w, lbl_h),
-                        offset=(cx - lbl_w / 2.0, cy - lbl_h / 2.0),
+                        offset=(cx - lbl_w / 2.0, cy + 11.5 - lbl_h / 2.0),
                         depth=label_depth,
                         z_offset=0.0,
                         color="#ffffff",
@@ -383,21 +387,6 @@ def _hex_box_elements(
                         label=f"HexLabel_{row}_{col}",
                     )
                 )
-        # Smooth bottom-rounded finger bites straddling each vertical hex edge
-        for k in range(6):
-            bx = x_margin + k * tw
-            elems.append(
-                CompartmentElement(
-                    shape=ElementShape.CIRCLE,
-                    size=(bite_d, bite_d),
-                    offset=(bx - bite_d / 2.0, cy - bite_d / 2.0),
-                    depth=inner_h + cut_overshoot,
-                    z_offset=0.0,
-                    bottom_rounding=bite_round,
-                    pull_out=False,
-                    label=f"HexBite_{row}_{k}",
-                )
-            )
     return tuple(elems)
 
 

@@ -16,12 +16,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/1835/MoneyBox_1_body.stl?v=0f5a51d1,../_stl/boxes/1835/MoneyBox_1_lid.stl?v=8fee43f7,../_stl/boxes/1835/MoneyBox_2_body.stl?v=c7a8b6ed,../_stl/boxes/1835/MoneyBox_2_lid.stl?v=ac7ba8db,../_stl/boxes/1835/MiddleBox_body.stl?v=4bfbc93e,../_stl/boxes/1835/MiddleBox_lid.stl?v=77e0a23d,../_stl/boxes/1835/HexBox_1_body.stl?v=f387be57,../_stl/boxes/1835/HexBox_1_lid.stl?v=14b57148,../_stl/boxes/1835/HexBox_2_body.stl?v=beb2605a,../_stl/boxes/1835/HexBox_2_lid.stl?v=22cd4bdb,../_stl/boxes/1835/HexBox_3_body.stl?v=0110324c,../_stl/boxes/1835/HexBox_3_lid.stl?v=b9704bdb,../_stl/boxes/1835/SharesBox_1_body.stl?v=d9d0df68,../_stl/boxes/1835/SharesBox_1_lid.stl?v=5c893bc5,../_stl/boxes/1835/SharesBox_2_body.stl?v=794aee24,../_stl/boxes/1835/SharesBox_2_lid.stl?v=b6297de8,../_stl/boxes/1835/SharesBox_3_body.stl?v=5fef8b96,../_stl/boxes/1835/SharesBox_3_lid.stl?v=0384c9d4,../_stl/boxes/1835/SharesBox_4_body.stl?v=3d46ed08,../_stl/boxes/1835/SharesBox_4_lid.stl?v=897f386a,../_stl/boxes/1835/FirstPlayerBox_body.stl?v=d4bd4fd0,../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=c559b130,../_stl/boxes/1835/spacer_1.stl?v=831a9633
+.. stl:: ../_stl/boxes/1835/MoneyBox_1_body.stl?v=0f5a51d1,../_stl/boxes/1835/MoneyBox_1_lid.stl?v=8fee43f7,../_stl/boxes/1835/MoneyBox_2_body.stl?v=c7a8b6ed,../_stl/boxes/1835/MoneyBox_2_lid.stl?v=ac7ba8db,../_stl/boxes/1835/MiddleBox_body.stl?v=4bfbc93e,../_stl/boxes/1835/MiddleBox_lid.stl?v=77e0a23d,../_stl/boxes/1835/HexBox_1_body.stl?v=4220919a,../_stl/boxes/1835/HexBox_1_lid.stl?v=14b57148,../_stl/boxes/1835/HexBox_2_body.stl?v=b74bfbc1,../_stl/boxes/1835/HexBox_2_lid.stl?v=22cd4bdb,../_stl/boxes/1835/HexBox_3_body.stl?v=78736fcb,../_stl/boxes/1835/HexBox_3_lid.stl?v=b9704bdb,../_stl/boxes/1835/SharesBox_1_body.stl?v=d9d0df68,../_stl/boxes/1835/SharesBox_1_lid.stl?v=5c893bc5,../_stl/boxes/1835/SharesBox_2_body.stl?v=794aee24,../_stl/boxes/1835/SharesBox_2_lid.stl?v=b6297de8,../_stl/boxes/1835/SharesBox_3_body.stl?v=5fef8b96,../_stl/boxes/1835/SharesBox_3_lid.stl?v=0384c9d4,../_stl/boxes/1835/SharesBox_4_body.stl?v=3d46ed08,../_stl/boxes/1835/SharesBox_4_lid.stl?v=897f386a,../_stl/boxes/1835/FirstPlayerBox_body.stl?v=d4bd4fd0,../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=c559b130,../_stl/boxes/1835/spacer_1.stl?v=831a9633
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/MoneyBox_1_body.stl?v=0f5a51d1" data-stl-combine="../_stl/boxes/1835/MoneyBox_1_body.stl?v=0f5a51d1,../_stl/boxes/1835/MoneyBox_1_lid.stl?v=8fee43f7,../_stl/boxes/1835/MoneyBox_2_body.stl?v=c7a8b6ed,../_stl/boxes/1835/MoneyBox_2_lid.stl?v=ac7ba8db,../_stl/boxes/1835/MiddleBox_body.stl?v=4bfbc93e,../_stl/boxes/1835/MiddleBox_lid.stl?v=77e0a23d,../_stl/boxes/1835/HexBox_1_body.stl?v=f387be57,../_stl/boxes/1835/HexBox_1_lid.stl?v=14b57148,../_stl/boxes/1835/HexBox_2_body.stl?v=beb2605a,../_stl/boxes/1835/HexBox_2_lid.stl?v=22cd4bdb,../_stl/boxes/1835/HexBox_3_body.stl?v=0110324c,../_stl/boxes/1835/HexBox_3_lid.stl?v=b9704bdb,../_stl/boxes/1835/SharesBox_1_body.stl?v=d9d0df68,../_stl/boxes/1835/SharesBox_1_lid.stl?v=5c893bc5,../_stl/boxes/1835/SharesBox_2_body.stl?v=794aee24,../_stl/boxes/1835/SharesBox_2_lid.stl?v=b6297de8,../_stl/boxes/1835/SharesBox_3_body.stl?v=5fef8b96,../_stl/boxes/1835/SharesBox_3_lid.stl?v=0384c9d4,../_stl/boxes/1835/SharesBox_4_body.stl?v=3d46ed08,../_stl/boxes/1835/SharesBox_4_lid.stl?v=897f386a,../_stl/boxes/1835/FirstPlayerBox_body.stl?v=d4bd4fd0,../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=c559b130,../_stl/boxes/1835/spacer_1.stl?v=831a9633" download="EighteenThirtyFive_full_packing.stl">⬇ Download Full Box Packing STL (<code>EighteenThirtyFive_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/MoneyBox_1_body.stl?v=0f5a51d1" data-stl-combine="../_stl/boxes/1835/MoneyBox_1_body.stl?v=0f5a51d1,../_stl/boxes/1835/MoneyBox_1_lid.stl?v=8fee43f7,../_stl/boxes/1835/MoneyBox_2_body.stl?v=c7a8b6ed,../_stl/boxes/1835/MoneyBox_2_lid.stl?v=ac7ba8db,../_stl/boxes/1835/MiddleBox_body.stl?v=4bfbc93e,../_stl/boxes/1835/MiddleBox_lid.stl?v=77e0a23d,../_stl/boxes/1835/HexBox_1_body.stl?v=4220919a,../_stl/boxes/1835/HexBox_1_lid.stl?v=14b57148,../_stl/boxes/1835/HexBox_2_body.stl?v=b74bfbc1,../_stl/boxes/1835/HexBox_2_lid.stl?v=22cd4bdb,../_stl/boxes/1835/HexBox_3_body.stl?v=78736fcb,../_stl/boxes/1835/HexBox_3_lid.stl?v=b9704bdb,../_stl/boxes/1835/SharesBox_1_body.stl?v=d9d0df68,../_stl/boxes/1835/SharesBox_1_lid.stl?v=5c893bc5,../_stl/boxes/1835/SharesBox_2_body.stl?v=794aee24,../_stl/boxes/1835/SharesBox_2_lid.stl?v=b6297de8,../_stl/boxes/1835/SharesBox_3_body.stl?v=5fef8b96,../_stl/boxes/1835/SharesBox_3_lid.stl?v=0384c9d4,../_stl/boxes/1835/SharesBox_4_body.stl?v=3d46ed08,../_stl/boxes/1835/SharesBox_4_lid.stl?v=897f386a,../_stl/boxes/1835/FirstPlayerBox_body.stl?v=d4bd4fd0,../_stl/boxes/1835/FirstPlayerBox_lid.stl?v=c559b130,../_stl/boxes/1835/spacer_1.stl?v=831a9633" download="EighteenThirtyFive_full_packing.stl">⬇ Download Full Box Packing STL (<code>EighteenThirtyFive_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -290,25 +290,25 @@ HexBox_1
 - **Pieces / Contents**: 53x Yellow Track Hex Tiles
 - **Stackable Mode**: ``StackableMode.PYRAMIDS``
 - **Stacking Order Key**: bottom ``flat (bottom of stack)``, top ``pyramids=2``
-- **Compartments (1)**: ``HexGrid`` (48 elements)
+- **Compartments (1)**: ``HexGrid`` (30 elements)
 
 **Assembled Box (HexBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/HexBox_1_body.stl?v=f387be57,../_stl/boxes/1835/HexBox_1_lid.stl?v=14b57148
+.. stl:: ../_stl/boxes/1835/HexBox_1_body.stl?v=4220919a,../_stl/boxes/1835/HexBox_1_lid.stl?v=14b57148
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_1_body.stl?v=f387be57" data-stl-combine="../_stl/boxes/1835/HexBox_1_body.stl?v=f387be57,../_stl/boxes/1835/HexBox_1_lid.stl?v=14b57148" download="HexBox_1_assembled.stl">⬇ Download Assembled HexBox_1 STL (<code>HexBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_1_body.stl?v=4220919a" data-stl-combine="../_stl/boxes/1835/HexBox_1_body.stl?v=4220919a,../_stl/boxes/1835/HexBox_1_lid.stl?v=14b57148" download="HexBox_1_assembled.stl">⬇ Download Assembled HexBox_1 STL (<code>HexBox_1_assembled.stl</code>)</a></p>
 
 **Part: HexBox_1 Body**
 
-.. stl:: ../_stl/boxes/1835/HexBox_1_body.stl?v=f387be57
+.. stl:: ../_stl/boxes/1835/HexBox_1_body.stl?v=4220919a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_1_body.stl?v=f387be57" download="HexBox_1_body.stl">⬇ Download HexBox_1 Body STL (<code>HexBox_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_1_body.stl?v=4220919a" download="HexBox_1_body.stl">⬇ Download HexBox_1 Body STL (<code>HexBox_1_body.stl</code>)</a></p>
 
 **Part: HexBox_1 Lid**
 
@@ -330,25 +330,25 @@ HexBox_2
 - **Pieces / Contents**: 46x Green Track Hex Tiles
 - **Stackable Mode**: ``StackableMode.PYRAMIDS``
 - **Stacking Order Key**: bottom ``pyramids=2``, top ``pyramids=3``
-- **Compartments (1)**: ``HexGrid`` (48 elements)
+- **Compartments (1)**: ``HexGrid`` (30 elements)
 
 **Assembled Box (HexBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/HexBox_2_body.stl?v=beb2605a,../_stl/boxes/1835/HexBox_2_lid.stl?v=22cd4bdb
+.. stl:: ../_stl/boxes/1835/HexBox_2_body.stl?v=b74bfbc1,../_stl/boxes/1835/HexBox_2_lid.stl?v=22cd4bdb
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_2_body.stl?v=beb2605a" data-stl-combine="../_stl/boxes/1835/HexBox_2_body.stl?v=beb2605a,../_stl/boxes/1835/HexBox_2_lid.stl?v=22cd4bdb" download="HexBox_2_assembled.stl">⬇ Download Assembled HexBox_2 STL (<code>HexBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_2_body.stl?v=b74bfbc1" data-stl-combine="../_stl/boxes/1835/HexBox_2_body.stl?v=b74bfbc1,../_stl/boxes/1835/HexBox_2_lid.stl?v=22cd4bdb" download="HexBox_2_assembled.stl">⬇ Download Assembled HexBox_2 STL (<code>HexBox_2_assembled.stl</code>)</a></p>
 
 **Part: HexBox_2 Body**
 
-.. stl:: ../_stl/boxes/1835/HexBox_2_body.stl?v=beb2605a
+.. stl:: ../_stl/boxes/1835/HexBox_2_body.stl?v=b74bfbc1
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_2_body.stl?v=beb2605a" download="HexBox_2_body.stl">⬇ Download HexBox_2 Body STL (<code>HexBox_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_2_body.stl?v=b74bfbc1" download="HexBox_2_body.stl">⬇ Download HexBox_2 Body STL (<code>HexBox_2_body.stl</code>)</a></p>
 
 **Part: HexBox_2 Lid**
 
@@ -370,25 +370,25 @@ HexBox_3
 - **Pieces / Contents**: 34x Brown Track Hex Tiles, 4x Grey Track Hex Tiles
 - **Stackable Mode**: ``StackableMode.PYRAMIDS``
 - **Stacking Order Key**: bottom ``pyramids=3``, top ``flat (top of stack)``
-- **Compartments (1)**: ``HexGrid`` (48 elements)
+- **Compartments (1)**: ``HexGrid`` (30 elements)
 
 **Assembled Box (HexBox_3 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1835/HexBox_3_body.stl?v=0110324c,../_stl/boxes/1835/HexBox_3_lid.stl?v=b9704bdb
+.. stl:: ../_stl/boxes/1835/HexBox_3_body.stl?v=78736fcb,../_stl/boxes/1835/HexBox_3_lid.stl?v=b9704bdb
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_3_body.stl?v=0110324c" data-stl-combine="../_stl/boxes/1835/HexBox_3_body.stl?v=0110324c,../_stl/boxes/1835/HexBox_3_lid.stl?v=b9704bdb" download="HexBox_3_assembled.stl">⬇ Download Assembled HexBox_3 STL (<code>HexBox_3_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_3_body.stl?v=78736fcb" data-stl-combine="../_stl/boxes/1835/HexBox_3_body.stl?v=78736fcb,../_stl/boxes/1835/HexBox_3_lid.stl?v=b9704bdb" download="HexBox_3_assembled.stl">⬇ Download Assembled HexBox_3 STL (<code>HexBox_3_assembled.stl</code>)</a></p>
 
 **Part: HexBox_3 Body**
 
-.. stl:: ../_stl/boxes/1835/HexBox_3_body.stl?v=0110324c
+.. stl:: ../_stl/boxes/1835/HexBox_3_body.stl?v=78736fcb
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1835/HexBox_3_body.stl?v=0110324c" download="HexBox_3_body.stl">⬇ Download HexBox_3 Body STL (<code>HexBox_3_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1835/HexBox_3_body.stl?v=78736fcb" download="HexBox_3_body.stl">⬇ Download HexBox_3 Body STL (<code>HexBox_3_body.stl</code>)</a></p>
 
 **Part: HexBox_3 Lid**
 

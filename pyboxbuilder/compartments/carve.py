@@ -522,7 +522,10 @@ def build_contents(
             )
         )
         if placement.elements:
-            from pyboxbuilder.compartments.element import build_element_pack_pull_outs
+            from pyboxbuilder.compartments.element import (
+                build_element_pack_pull_outs,
+                build_element_pack_push_holes,
+            )
             if len(placements) == 1:
                 pull_out_canvas = (
                     max(placement.size[0], interior.width - (placement.position[0] - interior.origin_x)),
@@ -535,6 +538,13 @@ def build_contents(
             )
             if pull_outs is not None:
                 scoops.append(_place(pull_outs, placement, interior))
+            push_holes = build_element_pack_push_holes(
+                placement.elements,
+                placement.depth,
+                floor_z=compartment_floor_z(placement, interior),
+            )
+            if push_holes is not None:
+                scoops.append(_place(push_holes, placement, interior))
         cut = getattr(builder, "cut", None)
         if cut is not None and not suppress_scoops:
             if cut.side is not None:
