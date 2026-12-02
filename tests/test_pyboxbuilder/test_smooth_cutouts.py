@@ -139,3 +139,66 @@ class SmoothFingerCutoutTests(unittest.TestCase):
                 vols[False] - 50.0,
                 f"{box_type.name} MoneyBox with cut=FingerCut.SCOOP must remove wall material for finger access",
             )
+
+    def test_default_scoop_side_prefers_exterior_over_internal_divider(self) -> None:
+        """Adjacent compartments never default to scooping through a shared internal divider."""
+        from pyboxbuilder.box.interior import Interior
+        from pyboxbuilder.compartments.carve import _divider_top_fillets, default_scoop_side
+        from pyboxbuilder.compartments.layout import CompartmentPlacement
+        from pyboxbuilder.enums import ScoopSide
+
+        # Side-by-side share compartments (like 1835/SharesBox_1) with a ~2mm interior margin.
+        interior = Interior(
+            width=133.1,
+            length=47.5,
+            height=4.55,
+            origin_x=2.45,
+            origin_y=2.45,
+            origin_z=2.0,
+            wall_thickness=1.5,
+        )
+        left_p = CompartmentPlacement(
+            label="Left",
+            position=(4.48, 4.47),
+            size=(63.5, 43.5),
+            depth=4.55,
+        )
+        right_p = CompartmentPlacement(
+            label="Right",
+            position=(70.02, 4.47),
+            size=(63.5, 43.5),
+            depth=4.55,
+        )
+        placements = [left_p, right_p]
+
+        self.assertEqual(default_scoop_side(left_p, interior, placements), ScoopSide.LEFT)
+        self.assertEqual(default_scoop_side(right_p, interior, placements), ScoopSide.RIGHT)
+        # Fallback without sibling placements still distinguishes left vs right via interior gaps.
+        self.assertEqual(default_scoop_side(left_p, interior), ScoopSide.LEFT)
+        self.assertEqual(default_scoop_side(right_p, interior), ScoopSide.RIGHT)
+
+        # Divider fillets are emitted on both sides of the shared center divider (2 strips).
+        fillets = _divider_top_fillets(placements, interior)
+        self.assertEqual(len(fillets), 2)
+        self.assertEqual(_divider_top_fillets([left_p], interior), [])
+
+        # Three compartments in a row: middle compartment has neighbors on LEFT & RIGHT,
+        # so it must choose an exterior FRONT wall rather than cutting either divider.
+        mid_interior = Interior(
+            width=195.0,
+            length=45.0,
+            height=10.0,
+            origin_x=2.0,
+            origin_y=2.0,
+            origin_z=2.0,
+            wall_thickness=2.0,
+        )
+        c0 = CompartmentPlacement(label="C0", position=(2.0, 2.0), size=(63.0, 45.0), depth=10.0)
+        c1 = CompartmentPlacement(label="C1", position=(67.0, 2.0), size=(63.0, 45.0), depth=10.0)
+        c2 = CompartmentPlacement(label="C2", position=(132.0, 2.0), size=(63.0, 45.0), depth=10.0)
+        row = [c0, c1, c2]
+        self.assertEqual(default_scoop_side(c0, mid_interior, row), ScoopSide.LEFT)
+        self.assertEqual(default_scoop_side(c1, mid_interior, row), ScoopSide.FRONT)
+        self.assertEqual(default_scoop_side(c2, mid_interior, row), ScoopSide.RIGHT)
+        # 2 internal dividers => 4 fillet strips (2 per divider).
+        self.assertEqual(len(_divider_top_fillets(row, mid_interior)), 4)
