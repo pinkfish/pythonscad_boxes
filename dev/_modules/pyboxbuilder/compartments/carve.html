@@ -648,23 +648,194 @@
 
 <div class="viewcode-block" id="default_scoop_side">
 <a class="viewcode-back" href="../../../_autosummary/pyboxbuilder.compartments.carve.default_scoop_side.html#pyboxbuilder.compartments.carve.default_scoop_side">[docs]</a>
-<span class="k">def</span><span class="w"> </span><span class="nf">default_scoop_side</span><span class="p">(</span><span class="n">placement</span><span class="p">:</span> <span class="n">CompartmentPlacement</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScoopSide</span><span class="p">:</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">default_scoop_side</span><span class="p">(</span>
+    <span class="n">placement</span><span class="p">:</span> <span class="n">CompartmentPlacement</span><span class="p">,</span>
+    <span class="n">interior</span><span class="p">:</span> <span class="n">Interior</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">placements</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">CompartmentPlacement</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScoopSide</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""Which wall a scoop goes in when the compartment does not say.</span>
 
-<span class="sd">    The **shorter** wall. A card stack is lifted out across its narrow</span>
+<span class="sd">    The **shorter** exterior wall. A card stack is lifted out across its narrow</span>
 <span class="sd">    dimension, so the cut belongs in the short face; put it in the long one and</span>
 <span class="sd">    you are reaching along the whole width of the box to get at the cards.</span>
 
+<span class="sd">    When ``placements`` or ``interior`` is provided, prefers an exterior wall</span>
+<span class="sd">    (one with no neighbouring compartment behind it) so an internal divider wall</span>
+<span class="sd">    between adjacent compartments is never blown through when an exterior wall</span>
+<span class="sd">    is available.</span>
+
 <span class="sd">    Args:</span>
 <span class="sd">        placement: The compartment the scoop belongs to.</span>
+<span class="sd">        interior: Optional enclosing interior used to prefer exterior walls.</span>
+<span class="sd">        placements: Optional sibling placements used to detect internal dividers.</span>
 
 <span class="sd">    Returns:</span>
-<span class="sd">        `LEFT` when the footprint is wider than it is long, else `FRONT`.</span>
+<span class="sd">        Preferred :class:`ScoopSide` facing an exterior wall when possible.</span>
 
 <span class="sd">    """</span>
     <span class="n">width</span><span class="p">,</span> <span class="n">length</span> <span class="o">=</span> <span class="n">placement</span><span class="o">.</span><span class="n">size</span>
-    <span class="k">return</span> <span class="n">ScoopSide</span><span class="o">.</span><span class="n">LEFT</span> <span class="k">if</span> <span class="n">width</span> <span class="o">&gt;</span> <span class="n">length</span> <span class="k">else</span> <span class="n">ScoopSide</span><span class="o">.</span><span class="n">FRONT</span></div>
+    <span class="n">preferred</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="p">(</span><span class="n">ScoopSide</span><span class="o">.</span><span class="n">LEFT</span><span class="p">,</span> <span class="n">ScoopSide</span><span class="o">.</span><span class="n">RIGHT</span><span class="p">,</span> <span class="n">ScoopSide</span><span class="o">.</span><span class="n">FRONT</span><span class="p">,</span> <span class="n">ScoopSide</span><span class="o">.</span><span class="n">BACK</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">width</span> <span class="o">&gt;</span> <span class="n">length</span>
+        <span class="k">else</span> <span class="p">(</span><span class="n">ScoopSide</span><span class="o">.</span><span class="n">FRONT</span><span class="p">,</span> <span class="n">ScoopSide</span><span class="o">.</span><span class="n">BACK</span><span class="p">,</span> <span class="n">ScoopSide</span><span class="o">.</span><span class="n">LEFT</span><span class="p">,</span> <span class="n">ScoopSide</span><span class="o">.</span><span class="n">RIGHT</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="k">if</span> <span class="n">interior</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">placements</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">preferred</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
 
+    <span class="n">x0</span><span class="p">,</span> <span class="n">y0</span> <span class="o">=</span> <span class="n">placement</span><span class="o">.</span><span class="n">position</span>
+    <span class="n">x1</span><span class="p">,</span> <span class="n">y1</span> <span class="o">=</span> <span class="n">x0</span> <span class="o">+</span> <span class="n">width</span><span class="p">,</span> <span class="n">y0</span> <span class="o">+</span> <span class="n">length</span>
+
+    <span class="k">if</span> <span class="n">placements</span><span class="p">:</span>
+        <span class="k">def</span><span class="w"> </span><span class="nf">_has_neighbor</span><span class="p">(</span><span class="n">side</span><span class="p">:</span> <span class="n">ScoopSide</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+            <span class="k">for</span> <span class="n">other</span> <span class="ow">in</span> <span class="n">placements</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">other</span> <span class="ow">is</span> <span class="n">placement</span><span class="p">:</span>
+                    <span class="k">continue</span>
+                <span class="n">ox0</span><span class="p">,</span> <span class="n">oy0</span> <span class="o">=</span> <span class="n">other</span><span class="o">.</span><span class="n">position</span>
+                <span class="n">ox1</span><span class="p">,</span> <span class="n">oy1</span> <span class="o">=</span> <span class="n">ox0</span> <span class="o">+</span> <span class="n">other</span><span class="o">.</span><span class="n">size</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">oy0</span> <span class="o">+</span> <span class="n">other</span><span class="o">.</span><span class="n">size</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
+                <span class="n">y_overlap</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">y1</span><span class="p">,</span> <span class="n">oy1</span><span class="p">)</span> <span class="o">-</span> <span class="nb">max</span><span class="p">(</span><span class="n">y0</span><span class="p">,</span> <span class="n">oy0</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mf">0.5</span>
+                <span class="n">x_overlap</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">x1</span><span class="p">,</span> <span class="n">ox1</span><span class="p">)</span> <span class="o">-</span> <span class="nb">max</span><span class="p">(</span><span class="n">x0</span><span class="p">,</span> <span class="n">ox0</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mf">0.5</span>
+                <span class="k">if</span> <span class="n">side</span> <span class="ow">is</span> <span class="n">ScoopSide</span><span class="o">.</span><span class="n">LEFT</span> <span class="ow">and</span> <span class="n">y_overlap</span> <span class="ow">and</span> <span class="n">ox1</span> <span class="o">&lt;=</span> <span class="n">x0</span> <span class="o">+</span> <span class="mf">0.1</span><span class="p">:</span>
+                    <span class="k">return</span> <span class="kc">True</span>
+                <span class="k">if</span> <span class="n">side</span> <span class="ow">is</span> <span class="n">ScoopSide</span><span class="o">.</span><span class="n">RIGHT</span> <span class="ow">and</span> <span class="n">y_overlap</span> <span class="ow">and</span> <span class="n">ox0</span> <span class="o">&gt;=</span> <span class="n">x1</span> <span class="o">-</span> <span class="mf">0.1</span><span class="p">:</span>
+                    <span class="k">return</span> <span class="kc">True</span>
+                <span class="k">if</span> <span class="n">side</span> <span class="ow">is</span> <span class="n">ScoopSide</span><span class="o">.</span><span class="n">FRONT</span> <span class="ow">and</span> <span class="n">x_overlap</span> <span class="ow">and</span> <span class="n">oy1</span> <span class="o">&lt;=</span> <span class="n">y0</span> <span class="o">+</span> <span class="mf">0.1</span><span class="p">:</span>
+                    <span class="k">return</span> <span class="kc">True</span>
+                <span class="k">if</span> <span class="n">side</span> <span class="ow">is</span> <span class="n">ScoopSide</span><span class="o">.</span><span class="n">BACK</span> <span class="ow">and</span> <span class="n">x_overlap</span> <span class="ow">and</span> <span class="n">oy0</span> <span class="o">&gt;=</span> <span class="n">y1</span> <span class="o">-</span> <span class="mf">0.1</span><span class="p">:</span>
+                    <span class="k">return</span> <span class="kc">True</span>
+            <span class="k">return</span> <span class="kc">False</span>
+
+        <span class="k">for</span> <span class="n">side</span> <span class="ow">in</span> <span class="n">preferred</span><span class="p">:</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="n">_has_neighbor</span><span class="p">(</span><span class="n">side</span><span class="p">):</span>
+                <span class="k">return</span> <span class="n">side</span>
+        <span class="k">return</span> <span class="n">preferred</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+
+    <span class="k">assert</span> <span class="n">interior</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
+    <span class="n">left_gap</span> <span class="o">=</span> <span class="n">x0</span> <span class="o">-</span> <span class="n">interior</span><span class="o">.</span><span class="n">origin_x</span>
+    <span class="n">right_gap</span> <span class="o">=</span> <span class="p">(</span><span class="n">interior</span><span class="o">.</span><span class="n">origin_x</span> <span class="o">+</span> <span class="n">interior</span><span class="o">.</span><span class="n">width</span><span class="p">)</span> <span class="o">-</span> <span class="n">x1</span>
+    <span class="n">front_gap</span> <span class="o">=</span> <span class="n">y0</span> <span class="o">-</span> <span class="n">interior</span><span class="o">.</span><span class="n">origin_y</span>
+    <span class="n">back_gap</span> <span class="o">=</span> <span class="p">(</span><span class="n">interior</span><span class="o">.</span><span class="n">origin_y</span> <span class="o">+</span> <span class="n">interior</span><span class="o">.</span><span class="n">length</span><span class="p">)</span> <span class="o">-</span> <span class="n">y1</span>
+    <span class="n">exterior</span> <span class="o">=</span> <span class="p">{</span>
+        <span class="n">ScoopSide</span><span class="o">.</span><span class="n">LEFT</span><span class="p">:</span> <span class="n">left_gap</span> <span class="o">&lt;=</span> <span class="n">right_gap</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">,</span>
+        <span class="n">ScoopSide</span><span class="o">.</span><span class="n">RIGHT</span><span class="p">:</span> <span class="n">right_gap</span> <span class="o">&lt;=</span> <span class="n">left_gap</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">,</span>
+        <span class="n">ScoopSide</span><span class="o">.</span><span class="n">FRONT</span><span class="p">:</span> <span class="n">front_gap</span> <span class="o">&lt;=</span> <span class="n">back_gap</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">,</span>
+        <span class="n">ScoopSide</span><span class="o">.</span><span class="n">BACK</span><span class="p">:</span> <span class="n">back_gap</span> <span class="o">&lt;=</span> <span class="n">front_gap</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">,</span>
+    <span class="p">}</span>
+    <span class="k">for</span> <span class="n">side</span> <span class="ow">in</span> <span class="n">preferred</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">exterior</span><span class="p">[</span><span class="n">side</span><span class="p">]:</span>
+            <span class="k">return</span> <span class="n">side</span>
+    <span class="k">return</span> <span class="n">preferred</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_divider_top_fillets</span><span class="p">(</span>
+    <span class="n">placements</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">CompartmentPlacement</span><span class="p">],</span>
+    <span class="n">interior</span><span class="p">:</span> <span class="n">Interior</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">Bosl2Solid</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Build smooth concave top-edge fillets along internal divider walls.</span>
+
+<span class="sd">    When multiple rectangular compartments share a box, the internal divider</span>
+<span class="sd">    walls between them would otherwise have sharp 90° top corners. Flaring the</span>
+<span class="sd">    top edge of each compartment outward by ``r ≈ divider_gap / 2`` along every</span>
+<span class="sd">    edge shared with a neighbouring compartment rounds the top of every divider</span>
+<span class="sd">    into a smooth half-round arch flowing cleanly between adjacent compartments.</span>
+<span class="sd">    """</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">placements</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">:</span>
+        <span class="k">return</span> <span class="p">[]</span>
+
+    <span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+
+    <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path2D</span><span class="p">,</span> <span class="n">polygon</span>
+
+    <span class="n">wt</span> <span class="o">=</span> <span class="n">interior</span><span class="o">.</span><span class="n">wall_thickness</span> <span class="k">if</span> <span class="n">interior</span><span class="o">.</span><span class="n">wall_thickness</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="mf">2.0</span>
+    <span class="n">max_divider_gap</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">wt</span> <span class="o">*</span> <span class="mf">4.0</span><span class="p">,</span> <span class="mf">12.0</span><span class="p">)</span>
+    <span class="n">z_top</span> <span class="o">=</span> <span class="n">interior</span><span class="o">.</span><span class="n">origin_z</span> <span class="o">+</span> <span class="n">interior</span><span class="o">.</span><span class="n">height</span>
+    <span class="n">fillets</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Bosl2Solid</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">arc_steps</span> <span class="o">=</span> <span class="mi">8</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_cove_pts</span><span class="p">(</span><span class="n">r</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]]:</span>
+        <span class="n">pts</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[(</span><span class="o">-</span><span class="mf">0.05</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">),</span> <span class="p">(</span><span class="n">r</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">),</span> <span class="p">(</span><span class="n">r</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)]</span>
+        <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">arc_steps</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+            <span class="n">theta</span> <span class="o">=</span> <span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">pi</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="n">k</span> <span class="o">/</span> <span class="n">arc_steps</span><span class="p">)</span>
+            <span class="n">u</span> <span class="o">=</span> <span class="n">r</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">math</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">theta</span><span class="p">))</span>
+            <span class="n">v</span> <span class="o">=</span> <span class="o">-</span><span class="n">r</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">math</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">theta</span><span class="p">))</span>
+            <span class="n">pts</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">u</span><span class="p">,</span> <span class="n">v</span><span class="p">))</span>
+        <span class="n">pts</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="o">-</span><span class="mf">0.05</span><span class="p">,</span> <span class="o">-</span><span class="n">r</span><span class="p">))</span>
+        <span class="k">return</span> <span class="n">pts</span>
+
+    <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">placements</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">p</span><span class="o">.</span><span class="n">elements</span> <span class="ow">or</span> <span class="n">p</span><span class="o">.</span><span class="n">shape_file</span><span class="p">:</span>
+            <span class="k">continue</span>
+        <span class="n">w</span><span class="p">,</span> <span class="n">l</span> <span class="o">=</span> <span class="n">p</span><span class="o">.</span><span class="n">size</span>
+        <span class="n">x0</span><span class="p">,</span> <span class="n">y0</span> <span class="o">=</span> <span class="n">p</span><span class="o">.</span><span class="n">position</span>
+        <span class="n">x1</span><span class="p">,</span> <span class="n">y1</span> <span class="o">=</span> <span class="n">x0</span> <span class="o">+</span> <span class="n">w</span><span class="p">,</span> <span class="n">y0</span> <span class="o">+</span> <span class="n">l</span>
+
+        <span class="n">right_gap</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="n">left_gap</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="n">back_gap</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="n">front_gap</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="k">for</span> <span class="n">other</span> <span class="ow">in</span> <span class="n">placements</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">other</span> <span class="ow">is</span> <span class="n">p</span><span class="p">:</span>
+                <span class="k">continue</span>
+            <span class="n">ox0</span><span class="p">,</span> <span class="n">oy0</span> <span class="o">=</span> <span class="n">other</span><span class="o">.</span><span class="n">position</span>
+            <span class="n">ox1</span><span class="p">,</span> <span class="n">oy1</span> <span class="o">=</span> <span class="n">ox0</span> <span class="o">+</span> <span class="n">other</span><span class="o">.</span><span class="n">size</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">oy0</span> <span class="o">+</span> <span class="n">other</span><span class="o">.</span><span class="n">size</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
+            <span class="k">if</span> <span class="nb">min</span><span class="p">(</span><span class="n">y1</span><span class="p">,</span> <span class="n">oy1</span><span class="p">)</span> <span class="o">-</span> <span class="nb">max</span><span class="p">(</span><span class="n">y0</span><span class="p">,</span> <span class="n">oy0</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mf">0.5</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">ox0</span> <span class="o">&gt;=</span> <span class="n">x1</span> <span class="o">-</span> <span class="mf">0.1</span><span class="p">:</span>
+                    <span class="n">g</span> <span class="o">=</span> <span class="n">ox0</span> <span class="o">-</span> <span class="n">x1</span>
+                    <span class="k">if</span> <span class="mf">0.4</span> <span class="o">&lt;=</span> <span class="n">g</span> <span class="o">&lt;=</span> <span class="n">max_divider_gap</span> <span class="ow">and</span> <span class="p">(</span><span class="n">right_gap</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">g</span> <span class="o">&lt;</span> <span class="n">right_gap</span><span class="p">):</span>
+                        <span class="n">right_gap</span> <span class="o">=</span> <span class="n">g</span>
+                <span class="k">elif</span> <span class="n">ox1</span> <span class="o">&lt;=</span> <span class="n">x0</span> <span class="o">+</span> <span class="mf">0.1</span><span class="p">:</span>
+                    <span class="n">g</span> <span class="o">=</span> <span class="n">x0</span> <span class="o">-</span> <span class="n">ox1</span>
+                    <span class="k">if</span> <span class="mf">0.4</span> <span class="o">&lt;=</span> <span class="n">g</span> <span class="o">&lt;=</span> <span class="n">max_divider_gap</span> <span class="ow">and</span> <span class="p">(</span><span class="n">left_gap</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">g</span> <span class="o">&lt;</span> <span class="n">left_gap</span><span class="p">):</span>
+                        <span class="n">left_gap</span> <span class="o">=</span> <span class="n">g</span>
+            <span class="k">if</span> <span class="nb">min</span><span class="p">(</span><span class="n">x1</span><span class="p">,</span> <span class="n">ox1</span><span class="p">)</span> <span class="o">-</span> <span class="nb">max</span><span class="p">(</span><span class="n">x0</span><span class="p">,</span> <span class="n">ox0</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mf">0.5</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">oy0</span> <span class="o">&gt;=</span> <span class="n">y1</span> <span class="o">-</span> <span class="mf">0.1</span><span class="p">:</span>
+                    <span class="n">g</span> <span class="o">=</span> <span class="n">oy0</span> <span class="o">-</span> <span class="n">y1</span>
+                    <span class="k">if</span> <span class="mf">0.4</span> <span class="o">&lt;=</span> <span class="n">g</span> <span class="o">&lt;=</span> <span class="n">max_divider_gap</span> <span class="ow">and</span> <span class="p">(</span><span class="n">back_gap</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">g</span> <span class="o">&lt;</span> <span class="n">back_gap</span><span class="p">):</span>
+                        <span class="n">back_gap</span> <span class="o">=</span> <span class="n">g</span>
+                <span class="k">elif</span> <span class="n">oy1</span> <span class="o">&lt;=</span> <span class="n">y0</span> <span class="o">+</span> <span class="mf">0.1</span><span class="p">:</span>
+                    <span class="n">g</span> <span class="o">=</span> <span class="n">y0</span> <span class="o">-</span> <span class="n">oy1</span>
+                    <span class="k">if</span> <span class="mf">0.4</span> <span class="o">&lt;=</span> <span class="n">g</span> <span class="o">&lt;=</span> <span class="n">max_divider_gap</span> <span class="ow">and</span> <span class="p">(</span><span class="n">front_gap</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">g</span> <span class="o">&lt;</span> <span class="n">front_gap</span><span class="p">):</span>
+                        <span class="n">front_gap</span> <span class="o">=</span> <span class="n">g</span>
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">_radius</span><span class="p">(</span><span class="n">gap</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n">depth</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="n">p</span><span class="o">.</span><span class="n">depth</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">gap</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="k">return</span> <span class="mf">0.0</span>
+            <span class="k">return</span> <span class="nb">min</span><span class="p">(</span><span class="n">gap</span> <span class="o">*</span> <span class="mf">0.49</span><span class="p">,</span> <span class="n">depth</span> <span class="o">*</span> <span class="mf">0.45</span><span class="p">,</span> <span class="mf">2.5</span><span class="p">)</span>
+
+        <span class="n">r_right</span> <span class="o">=</span> <span class="n">_radius</span><span class="p">(</span><span class="n">right_gap</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">r_right</span> <span class="o">&gt;=</span> <span class="mf">0.3</span><span class="p">:</span>
+            <span class="n">cove</span> <span class="o">=</span> <span class="n">polygon</span><span class="p">(</span><span class="n">Path2D</span><span class="p">(</span><span class="n">_cove_pts</span><span class="p">(</span><span class="n">r_right</span><span class="p">)))</span>
+            <span class="n">fillets</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+                <span class="n">cove</span><span class="o">.</span><span class="n">linear_extrude</span><span class="p">(</span><span class="n">height</span><span class="o">=</span><span class="n">l</span><span class="p">)</span>
+                <span class="o">.</span><span class="n">rotate</span><span class="p">([</span><span class="mf">90.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">])</span>
+                <span class="o">.</span><span class="n">translate</span><span class="p">([</span><span class="n">x1</span><span class="p">,</span> <span class="n">y1</span><span class="p">,</span> <span class="n">z_top</span><span class="p">])</span>
+            <span class="p">)</span>
+        <span class="n">r_left</span> <span class="o">=</span> <span class="n">_radius</span><span class="p">(</span><span class="n">left_gap</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">r_left</span> <span class="o">&gt;=</span> <span class="mf">0.3</span><span class="p">:</span>
+            <span class="n">cove</span> <span class="o">=</span> <span class="n">polygon</span><span class="p">(</span><span class="n">Path2D</span><span class="p">(</span><span class="n">_cove_pts</span><span class="p">(</span><span class="n">r_left</span><span class="p">)))</span>
+            <span class="n">fillets</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+                <span class="n">cove</span><span class="o">.</span><span class="n">linear_extrude</span><span class="p">(</span><span class="n">height</span><span class="o">=</span><span class="n">l</span><span class="p">)</span>
+                <span class="o">.</span><span class="n">rotate</span><span class="p">([</span><span class="mf">90.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">180.0</span><span class="p">])</span>
+                <span class="o">.</span><span class="n">translate</span><span class="p">([</span><span class="n">x0</span><span class="p">,</span> <span class="n">y0</span><span class="p">,</span> <span class="n">z_top</span><span class="p">])</span>
+            <span class="p">)</span>
+        <span class="n">r_back</span> <span class="o">=</span> <span class="n">_radius</span><span class="p">(</span><span class="n">back_gap</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">r_back</span> <span class="o">&gt;=</span> <span class="mf">0.3</span><span class="p">:</span>
+            <span class="n">cove</span> <span class="o">=</span> <span class="n">polygon</span><span class="p">(</span><span class="n">Path2D</span><span class="p">(</span><span class="n">_cove_pts</span><span class="p">(</span><span class="n">r_back</span><span class="p">)))</span>
+            <span class="n">fillets</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+                <span class="n">cove</span><span class="o">.</span><span class="n">linear_extrude</span><span class="p">(</span><span class="n">height</span><span class="o">=</span><span class="n">w</span><span class="p">)</span>
+                <span class="o">.</span><span class="n">rotate</span><span class="p">([</span><span class="mf">90.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">90.0</span><span class="p">])</span>
+                <span class="o">.</span><span class="n">translate</span><span class="p">([</span><span class="n">x0</span><span class="p">,</span> <span class="n">y1</span><span class="p">,</span> <span class="n">z_top</span><span class="p">])</span>
+            <span class="p">)</span>
+        <span class="n">r_front</span> <span class="o">=</span> <span class="n">_radius</span><span class="p">(</span><span class="n">front_gap</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">r_front</span> <span class="o">&gt;=</span> <span class="mf">0.3</span><span class="p">:</span>
+            <span class="n">cove</span> <span class="o">=</span> <span class="n">polygon</span><span class="p">(</span><span class="n">Path2D</span><span class="p">(</span><span class="n">_cove_pts</span><span class="p">(</span><span class="n">r_front</span><span class="p">)))</span>
+            <span class="n">fillets</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+                <span class="n">cove</span><span class="o">.</span><span class="n">linear_extrude</span><span class="p">(</span><span class="n">height</span><span class="o">=</span><span class="n">w</span><span class="p">)</span>
+                <span class="o">.</span><span class="n">rotate</span><span class="p">([</span><span class="mf">90.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">270.0</span><span class="p">])</span>
+                <span class="o">.</span><span class="n">translate</span><span class="p">([</span><span class="n">x1</span><span class="p">,</span> <span class="n">y0</span><span class="p">,</span> <span class="n">z_top</span><span class="p">])</span>
+            <span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">fillets</span>
 
 
 <div class="viewcode-block" id="build_compartment_scoop">
@@ -926,7 +1097,7 @@
                 <span class="c1"># dovetail rail.</span>
                 <span class="n">side</span> <span class="o">=</span> <span class="n">default_side</span>
             <span class="k">else</span><span class="p">:</span>
-                <span class="n">side</span> <span class="o">=</span> <span class="n">default_scoop_side</span><span class="p">(</span><span class="n">placement</span><span class="p">)</span>
+                <span class="n">side</span> <span class="o">=</span> <span class="n">default_scoop_side</span><span class="p">(</span><span class="n">placement</span><span class="p">,</span> <span class="n">interior</span><span class="p">,</span> <span class="n">placements</span><span class="p">)</span>
             <span class="n">side_top</span> <span class="o">=</span> <span class="p">(</span><span class="n">wall_tops</span> <span class="ow">or</span> <span class="p">{})</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">side</span><span class="p">,</span> <span class="n">top_z</span><span class="p">)</span>
             <span class="n">scoops</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
                 <span class="n">build_compartment_scoop</span><span class="p">(</span>
@@ -952,6 +1123,7 @@
                     <span class="p">)</span>
                 <span class="p">)</span>
 
+    <span class="n">wells</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">_divider_top_fillets</span><span class="p">(</span><span class="n">placements</span><span class="p">,</span> <span class="n">interior</span><span class="p">))</span>
     <span class="n">contents</span> <span class="o">=</span> <span class="n">union_all</span><span class="p">(</span><span class="n">wells</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">contents</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">clip</span><span class="p">:</span>
         <span class="n">contents</span> <span class="o">=</span> <span class="n">contents</span> <span class="o">&amp;</span> <span class="n">interior_column</span><span class="p">(</span><span class="n">interior</span><span class="p">)</span>
