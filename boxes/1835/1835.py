@@ -67,10 +67,10 @@ money_box_height_1 = floor_thickness + lid_thickness + money_one_thickness + 0.5
 money_box_height_2 = money_box_height_1 - 1.0                          # 8.5mm
 middle_box_height = usable_height - money_box_height_1 - money_box_height_2       # 17.0mm
 
-# Row 2: 4x HexBox (stacked to 35.0mm)
+# Row 2: 3x HexBox (stacked to 35.0mm: Yellow 12.5mm + Green 11.5mm + Brown & Grey 11.0mm)
 hex_box_width = box_width - 1.0                                        # 215.0mm
 hex_box_length = tile_radius * 6.0 + wall_thickness * 2.0              # ~142.564mm
-hex_box_height = usable_height / 4.0                                   # 8.75mm
+hex_box_heights = (12.5, 11.5, 11.0)                                   # sum = 35.0mm
 
 # Row 3: 4x SharesBox (stacked to 35.0mm) + FirstPlayerBox (24.0mm) + auto Spacer (11.0mm)
 shares_box_width = share_length * 2.0 + 3.0 * 2.0                      # 138.0mm
@@ -185,7 +185,6 @@ for idx, (m_h, denom_label) in enumerate(
 middle_inner_h = middle_box_height - floor_thickness - lid_thickness  # 13.0mm
 hex_inner_w = hex_box_width - wall_thickness * 2.0                    # 211.0mm
 hex_inner_l = hex_box_length - wall_thickness * 2.0                   # ~138.564mm
-hex_inner_h = hex_box_height - floor_thickness - lid_thickness        # 4.75mm
 first_player_inner_h = first_player_box_height - floor_thickness - lid_thickness  # 20.0mm
 
 
@@ -337,14 +336,20 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
     return tuple(elems)
 
 
-def _hex_box_elements() -> tuple[CompartmentElement, ...]:
-    """HexBox: 3x5 pointy-top hexagonal tile grid with circular edge finger bites."""
+def _hex_box_elements(
+    inner_h: float,
+    col_labels: tuple[str, str, str, str, str] | None = None,
+) -> tuple[CompartmentElement, ...]:
+    """HexBox: 3x5 pointy-top hexagonal tile grid with smooth edge finger bites and optional floor labels."""
     elems: list[CompartmentElement] = []
     tw = 39.9  # tiny clearance inside 6 * tile_radius
     p2p = tw / math.cos(math.radians(30.0))  # ~46.073mm
     x_margin = (hex_inner_w - 5.0 * tw) / 2.0
     y_margin = (hex_inner_l - 3.0 * p2p) / 2.0
     bite_d = 10.0
+    bite_round = round(min((bite_d / 2.0) * 0.9, inner_h * 0.45), 2)
+    cut_overshoot = 2.0
+    label_depth = 0.4
     for row in range(3):
         cy = y_margin + p2p / 2.0 + row * p2p
         for col in range(5):
@@ -355,12 +360,30 @@ def _hex_box_elements() -> tuple[CompartmentElement, ...]:
                     size=(tw, tw),
                     rotation=30.0,
                     offset=(cx - tw / 2.0, cy - p2p / 2.0),
-                    depth=hex_inner_h,
+                    depth=inner_h + cut_overshoot,
+                    z_offset=0.0,
                     pull_out=False,
                     label=f"Hex_{row}_{col}",
                 )
             )
-        # Circular finger bites straddling each vertical hex edge
+            if col_labels is not None:
+                lbl = col_labels[col]
+                lbl_w = 22.0
+                lbl_h = 7.0
+                elems.append(
+                    CompartmentElement(
+                        shape=ElementShape.TEXT,
+                        shape_file=lbl,
+                        size=(lbl_w, lbl_h),
+                        offset=(cx - lbl_w / 2.0, cy - lbl_h / 2.0),
+                        depth=label_depth,
+                        z_offset=0.0,
+                        color="#ffffff",
+                        pull_out=False,
+                        label=f"HexLabel_{row}_{col}",
+                    )
+                )
+        # Smooth bottom-rounded finger bites straddling each vertical hex edge
         for k in range(6):
             bx = x_margin + k * tw
             elems.append(
@@ -368,7 +391,9 @@ def _hex_box_elements() -> tuple[CompartmentElement, ...]:
                     shape=ElementShape.CIRCLE,
                     size=(bite_d, bite_d),
                     offset=(bx - bite_d / 2.0, cy - bite_d / 2.0),
-                    depth=hex_inner_h,
+                    depth=inner_h + cut_overshoot,
+                    z_offset=0.0,
+                    bottom_rounding=bite_round,
                     pull_out=False,
                     label=f"HexBite_{row}_{k}",
                 )
@@ -440,18 +465,50 @@ middle_box.compartment(
     },
 )
 
-# ── 3. Track Hex Tile Boxes (4 tiers stacked, inset lid) ──────────
-hex_tiers = [
-    ("Yellow Track", "#d4a017", "#b45309", "#1f2937", "#facc15", "Yellow Track Hex Tiles", 53),
-    ("Green Track", "#2e7d32", "#15803d", "#143322", "#4ade80", "Green Track Hex Tiles", 46),
-    ("Brown Track", "#8d5524", "#78350f", "#2c1810", "#d97706", "Brown Track Hex Tiles", 34),
-    ("Grey Track", "#64748b", "#475569", "#1e293b", "#cbd5e1", "Grey Track Hex Tiles", 4),
+# ── 3. Track Hex Tile Boxes (3 deeper tiers stacked to 35.0mm, inset lid) ──
+# Yellow (53 tiles) gets its own deepest tray, Green (46 tiles) gets its own tray,
+# and Brown (34 tiles) + Grey (4 tiles) share the 3rd tray with dedicated labeled spots
+# (12 Brown wells in cols 0..3 + 3 Grey wells in col 4).
+hex_tiers: list[
+    tuple[str, float, str, str, str, str, dict[str, int], tuple[str, str, str, str, str]]
+] = [
+    (
+        "Yellow Track",
+        hex_box_heights[0],
+        "#d4a017",
+        "#b45309",
+        "#1f2937",
+        "#facc15",
+        {"Yellow Track Hex Tiles": 53},
+        ("Yellow", "Yellow", "Yellow", "Yellow", "Yellow"),
+    ),
+    (
+        "Green Track",
+        hex_box_heights[1],
+        "#2e7d32",
+        "#15803d",
+        "#143322",
+        "#4ade80",
+        {"Green Track Hex Tiles": 46},
+        ("Green", "Green", "Green", "Green", "Green"),
+    ),
+    (
+        "Brown & Grey",
+        hex_box_heights[2],
+        "#8d5524",
+        "#78350f",
+        "#2c1810",
+        "#cbd5e1",
+        {"Brown Track Hex Tiles": 34, "Grey Track Hex Tiles": 4},
+        ("Brown", "Brown", "Brown", "Brown", "Grey"),
+    ),
 ]
-for tier, (tier_label, box_col, frame_col, bg_col, icon_col, tile_comp, tile_qty) in enumerate(hex_tiers):
+for tier, (tier_label, tier_h, box_col, frame_col, bg_col, icon_col, tier_allocs, col_labels) in enumerate(hex_tiers):
+    tier_inner_h = tier_h - floor_thickness - lid_thickness
     h_box = project.box(
         BoxType.INSET,
         f"HexBox_{tier + 1}",
-        size=(hex_box_width, hex_box_length, hex_box_height),
+        size=(hex_box_width, hex_box_length, tier_h),
         color=Color(box_col),
         lid=_lid(
             tier_label,
@@ -465,9 +522,8 @@ for tier, (tier_label, box_col, frame_col, bg_col, icon_col, tile_comp, tile_qty
     )
     h_box.compartment(
         "HexGrid",
-        elements=_hex_box_elements(),
-        component=tile_comp,
-        count=tile_qty,
+        elements=_hex_box_elements(tier_inner_h, col_labels=col_labels),
+        allocates=tier_allocs,
     )
 
 # ── 4. Railroad Company Shares (4 tiers stacked, slipover lid) ────
@@ -526,7 +582,7 @@ p_box.compartment(
     count=1,
 )
 
-project.stack_order("HexBox_1", "HexBox_2", "HexBox_3", "HexBox_4")
+project.stack_order("HexBox_1", "HexBox_2", "HexBox_3")
 
 # ── Export ────────────────────────────────────────────────────────
 if __name__ == "__main__":
