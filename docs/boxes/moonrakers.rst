@@ -6,6 +6,7 @@ Moonrakers (moonrakers)
 Moonrakers board game organizer.
 
 - **Source Script**: ``boxes/moonrakers/moonrakers.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/270239/moonrakers <https://boardgamegeek.com/boardgame/270239/moonrakers>`_
 - **Game Box Dimensions**: ``213 × 303 × 93 mm`` (usable height ``69 mm`` with ``24 mm`` board storage)
 - **Boxes**: 11 sub-box(es), 2 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

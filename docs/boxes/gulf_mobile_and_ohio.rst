@@ -6,6 +6,7 @@ GulfMobileAndOhio (gulf_mobile_and_ohio)
 Gulf, Mobile & Ohio board game organizer.
 
 - **Source Script**: ``boxes/gulf_mobile_and_ohio/gulf_mobile_and_ohio.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/36424/gulf-mobile-ohio <https://boardgamegeek.com/boardgame/36424/gulf-mobile-ohio>`_
 - **Game Box Dimensions**: ``217 × 307 × 39 mm`` (usable height ``29.5 mm`` with ``9.5 mm`` board storage)
 - **Boxes**: 10 sub-box(es), 1 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

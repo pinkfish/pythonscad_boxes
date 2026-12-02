@@ -6,6 +6,7 @@ RailroadTiles (railroad_tiles)
 Railroad Tiles board game organizer.
 
 - **Source Script**: ``boxes/railroad_tiles/railroad_tiles.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/418062/railroad-tiles <https://boardgamegeek.com/boardgame/418062/railroad-tiles>`_
 - **Game Box Dimensions**: ``230 × 230 × 63 mm`` (usable height ``60.5 mm`` with ``2.5 mm`` board storage)
 - **Boxes**: 15 sub-box(es), 4 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

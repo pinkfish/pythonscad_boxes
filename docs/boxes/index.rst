@@ -22,7 +22,7 @@ Each page provides interactive 3-D STL viewers and downloadable STL meshes for:
      - Box Types Used
    * - :doc:`EighteenThirtyFive (1835) <1835>`
      - ``216 × 298 × 50 mm``
-     - 12
+     - 11
      - 1
      - :ref:`BoxType.SLIPOVER <box-type-slipover>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.INSET <box-type-inset>`, :ref:`BoxType.NO_LID <box-type-no-lid>`
    * - :doc:`1899Daihan (1899_daihan) <1899_daihan>`

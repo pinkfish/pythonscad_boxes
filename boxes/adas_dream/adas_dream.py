@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Ada's Dream board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/413469/adas-dream
 Ports boxes/adas_dream/adas_dream.scad to the pyboxbuilder Project API.
 Organizes all 26 boxes/trays: 4 player boxes, scoring & visitor boxes, money,
 partner/tier/other/assignment cards, gears/cogs, dice, first-player token,

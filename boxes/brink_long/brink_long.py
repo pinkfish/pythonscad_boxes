@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Brink: Long Box Variant organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/415078/brink
 Ports examples/brink_long.scad to the pyboxbuilder Project API.
 Organizes all Brink components (2-5 players) using elongated longitudinal
 player trays:

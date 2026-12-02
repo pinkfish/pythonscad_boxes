@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Magical Athlete board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/374635/magical-athlete
 Ports examples/magical_athlete.scad to the pyboxbuilder Project API.
 Organizes athlete character cards, dice, race pieces/standees,
 gold/silver award medals, and the Big Baby miniature with automated spacers.

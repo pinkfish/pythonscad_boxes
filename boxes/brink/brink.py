@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Brink board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/415078/brink
 Ports examples/brink.scad to the pyboxbuilder Project API.
 Organizes all Brink components (2-5 players):
 - 5 Player boxes (upgrade board, Class I/II/III ships with floor inlays,

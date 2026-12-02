@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Canvas board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/290236/canvas
 Ports boxes/canvas/canvas.scad to the pyboxbuilder Project API.
 Organizes:
 - 2 independent Art Card boxes (ArtCardsBox_Left, ArtCardsBox_Right — 73 x 124 x 30mm)

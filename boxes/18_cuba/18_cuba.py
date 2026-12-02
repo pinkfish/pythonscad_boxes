@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """18Cuba board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/355736/18cuba
 Ports examples/18cuba.scad to the pyboxbuilder Project API.
 Organizes train cards, company stock share certificates, money slipovers,
 hex track tiles, and tokens with automated spacers.

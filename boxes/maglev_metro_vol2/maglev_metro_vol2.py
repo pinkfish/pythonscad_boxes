@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Maglev Metro: Volume 2 expansion organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgameexpansion/437651/maglev-maps-volume-2
 Ports boxes/maglev_metro_vol2/maglev_metro_vol2.scad to the pyboxbuilder Project API.
 Organizes all 18 boxes/trays: expansion cards, upgrade tiles, extra loop/outback
 tiles, summon tiles, outback & ghost station hexes, metro tokens, 3 robot boxes,

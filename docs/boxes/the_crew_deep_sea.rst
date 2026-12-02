@@ -6,6 +6,7 @@ TheCrewDeepSea (the_crew_deep_sea)
 The Crew: Mission Deep Sea — box insert.
 
 - **Source Script**: ``boxes/the_crew_deep_sea/the_crew_deep_sea.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/325549/the-crew-mission-deep-sea <https://boardgamegeek.com/boardgame/325549/the-crew-mission-deep-sea>`_
 - **Game Box Dimensions**: ``172 × 122 × 26 mm``
 - **Boxes**: 4 sub-box(es), 2 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

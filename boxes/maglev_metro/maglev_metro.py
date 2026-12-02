@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Maglev Metro board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/301257/maglev-metro
 Ports boxes/maglev_metro/maglev_metro.scad to the pyboxbuilder Project API.
 Organizes all 25 boxes/trays: 4 card boxes, 3 robot boxes, 2 commuter boxes,
 2 small commuter boxes, start token box, 4 player boxes, 6 factory station

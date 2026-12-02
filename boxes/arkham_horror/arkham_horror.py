@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Arkham Horror LCG insert.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game
 Ports examples/arkham_horror_tcg.scad to the pyboxbuilder Project API.
 Organizes player investigator decks, campaign scenario encounter decks,
 tokens, and accessories in modular card and token trays with automated spacers.

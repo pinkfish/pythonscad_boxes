@@ -6,6 +6,7 @@ Nippon (nippon)
 Nippon board game organizer.
 
 - **Source Script**: ``boxes/nippon/nippon.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/154809/nippon <https://boardgamegeek.com/boardgame/154809/nippon>`_
 - **Game Box Dimensions**: ``303 × 380 × 70 mm`` (usable height ``37.8 mm`` with ``32.2 mm`` board storage)
 - **Boxes**: 27 sub-box(es), 1 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

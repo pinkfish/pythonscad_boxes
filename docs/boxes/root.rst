@@ -6,6 +6,7 @@ Root (root)
 Root board game insert — pyboxbuilder port of `examples/root.scad`.
 
 - **Source Script**: ``boxes/root/root.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/237182/root <https://boardgamegeek.com/boardgame/237182/root>`_
 - **Game Box Dimensions**: ``214 × 278 × 67 mm`` (usable height ``39 mm`` with ``28 mm`` board storage)
 - **Boxes**: 21 sub-box(es), 6 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`
@@ -221,33 +222,18 @@ All **344** pieces across **37** component types accounted for:
    * - 6
      - Faction Boards
      - Map & Faction Boards (Folded map board, faction boards, and rulebooks in bottom bay)
-   * - 2
-     - Vagabond Meeples
-     - VagabondBox (1), VagabondBox2 (1)
-   * - 2
-     - Vagabond Score Markers
-     - VagabondBox (1), VagabondBox2 (1)
+   * - 24
+     - Vagabond Starting & Craftable Items
+     - ItemsBoxBottom (12), ItemsBoxMiddle (12)
    * - 12
-     - Vagabond Relationship Markers
-     - VagabondBox (6), VagabondBox2 (6)
-   * - 15
-     - Riverfolk Warriors
-     - RiverfolkBoxBottom
-   * - 9
-     - Riverfolk Trade Posts
-     - RiverfolkBoxTop
-   * - 3
-     - Riverfolk Glass Gems
-     - RiverfolkBoxTop
-   * - 1
-     - Riverfolk Score Marker
-     - RiverfolkBoxTop
-   * - 54
-     - Shared Deck Cards
-     - BaseCardBox
-   * - 6
-     - Faction Overview Cards
-     - OverviewCardBox
+     - Ruin Items
+     - ItemsBoxBottom (8), ItemsBoxMiddle (4)
+   * - 12
+     - Winter Clearing Markers
+     - ItemsBoxWinter
+   * - 8
+     - Extra Scenario Tokens
+     - ItemsBoxExtras
    * - 10
      - Woodland Alliance Warriors
      - AllianceBoxBottom
@@ -260,6 +246,21 @@ All **344** pieces across **37** component types accounted for:
    * - 1
      - Woodland Alliance Score Marker
      - AllianceBoxTop
+   * - 2
+     - Vagabond Meeples
+     - VagabondBox (1), VagabondBox2 (1)
+   * - 2
+     - Vagabond Score Markers
+     - VagabondBox (1), VagabondBox2 (1)
+   * - 12
+     - Vagabond Relationship Markers
+     - VagabondBox (6), VagabondBox2 (6)
+   * - 54
+     - Shared Deck Cards
+     - BaseCardBox
+   * - 6
+     - Faction Overview Cards
+     - OverviewCardBox
    * - 25
      - Lizard Cult Warriors
      - LizardBoxBottom
@@ -275,6 +276,18 @@ All **344** pieces across **37** component types accounted for:
    * - 1
      - Lizard Cult Score Marker
      - LizardBoxTop
+   * - 15
+     - Riverfolk Warriors
+     - RiverfolkBoxBottom
+   * - 9
+     - Riverfolk Trade Posts
+     - RiverfolkBoxTop
+   * - 3
+     - Riverfolk Glass Gems
+     - RiverfolkBoxTop
+   * - 1
+     - Riverfolk Score Marker
+     - RiverfolkBoxTop
    * - 6
      - Eyrie Leader & Vizier Cards
      - ErieCardBox
@@ -287,18 +300,12 @@ All **344** pieces across **37** component types accounted for:
    * - 1
      - Eyrie Score Marker
      - ErieBoxTop
-   * - 24
-     - Vagabond Starting & Craftable Items
-     - ItemsBoxBottom (12), ItemsBoxMiddle (12)
-   * - 12
-     - Ruin Items
-     - ItemsBoxBottom (8), ItemsBoxMiddle (4)
-   * - 12
-     - Winter Clearing Markers
-     - ItemsBoxWinter
-   * - 8
-     - Extra Scenario Tokens
-     - ItemsBoxExtras
+   * - 21
+     - Vagabond Quest & Character Cards
+     - VagabondCardBox
+   * - 2
+     - Combat Dice
+     - DiceBox
    * - 25
      - Marquise Warriors
      - MarquisBoxBottom
@@ -320,12 +327,6 @@ All **344** pieces across **37** component types accounted for:
    * - 1
      - Marquise Score Marker
      - MarquisBoxTop
-   * - 21
-     - Vagabond Quest & Character Cards
-     - VagabondCardBox
-   * - 2
-     - Combat Dice
-     - DiceBox
 
 Individual Boxes & Parts
 ------------------------

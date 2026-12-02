@@ -6,6 +6,7 @@ RailwayBoom (railway_boom)
 Railway Boom board game organizer.
 
 - **Source Script**: ``boxes/railway_boom/railway_boom.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/448159/railway-boom <https://boardgamegeek.com/boardgame/448159/railway-boom>`_
 - **Game Box Dimensions**: ``209 × 300 × 46 mm`` (usable height ``36 mm`` with ``10 mm`` board storage)
 - **Boxes**: 21 sub-box(es)
 - **Box Types Used**: :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`, :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.SLIPOVER <box-type-slipover>`

@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Irish Gauge board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/161882/irish-gauge
 Ports examples/irish_gauge.scad to the pyboxbuilder Project API.
 Organizes 5 railway companies (Belfast, Cork, Midland, Waterford, Great Southern)
 with trains & share cards, banknotes, and dividend cubes with automated spacers.

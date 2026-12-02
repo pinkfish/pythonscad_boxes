@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Russian Railroads board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/148228/russian-railroads
 Ports examples/russian_railroads.scad to the pyboxbuilder Project API.
 Organizes player wooden workers, track markers, train tiles, engineer tiles,
 cards, and ruble tokens with automated spacers.

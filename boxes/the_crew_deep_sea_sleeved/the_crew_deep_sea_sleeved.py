@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """The Crew: Mission Deep Sea — box insert for sleeved cards.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/325549/the-crew-mission-deep-sea
 A variant of :file:`boxes/the_crew_deep_sea/the_crew_deep_sea.py` for sleeved
 cards. The large cards take Gamegenic "Standard American" sleeves (59 x 91 mm)
 and the small cards Gamegenic "Mini European" sleeves (46 x 71 mm); both are

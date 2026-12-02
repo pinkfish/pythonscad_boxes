@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Moonrakers board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/270239/moonrakers
 Ports examples/moonrakers.scad to the pyboxbuilder Project API.
 Organizes command cards (Thrusters, Damage, Reactor, Shield, Miss),
 contracts, crew, ship parts, objectives, and dice with automated spacers.

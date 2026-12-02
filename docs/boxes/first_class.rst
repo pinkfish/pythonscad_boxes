@@ -6,6 +6,7 @@ FirstClass (first_class)
 First Class: All Aboard the Orient Express organizer.
 
 - **Source Script**: ``boxes/first_class/first_class.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/206941/first-class-all-aboard-orient-express <https://boardgamegeek.com/boardgame/206941/first-class-all-aboard-orient-express>`_
 - **Game Box Dimensions**: ``217 × 307 × 70 mm`` (usable height ``64.5 mm`` with ``5.5 mm`` board storage)
 - **Boxes**: 21 sub-box(es), 2 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

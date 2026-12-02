@@ -6,6 +6,7 @@
 18Cuba board game organizer.
 
 - **Source Script**: ``boxes/18_cuba/18_cuba.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/355736/18cuba <https://boardgamegeek.com/boardgame/355736/18cuba>`_
 - **Game Box Dimensions**: ``225 × 314 × 68 mm`` (usable height ``22 mm`` with ``46 mm`` board storage)
 - **Boxes**: 8 sub-box(es)
 - **Box Types Used**: :ref:`BoxType.SLIPOVER <box-type-slipover>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

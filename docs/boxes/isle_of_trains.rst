@@ -6,6 +6,7 @@ IsleOfTrains (isle_of_trains)
 Isle of Trains: All Aboard board game organizer.
 
 - **Source Script**: ``boxes/isle_of_trains/isle_of_trains.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/355224/isle-trains-all-aboard <https://boardgamegeek.com/boardgame/355224/isle-trains-all-aboard>`_
 - **Game Box Dimensions**: ``130 × 180 × 38 mm``
 - **Boxes**: 5 sub-box(es)
 - **Box Types Used**: :ref:`BoxType.CAP <box-type-cap>`

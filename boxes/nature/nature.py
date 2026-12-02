@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Nature board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/330152/nature
 Ports examples/nature.scad to the pyboxbuilder Project API.
 Organizes nature and hunter cards, player population dials, wooden leopard token,
 and grass/meat food resources with automated spacers.

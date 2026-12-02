@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Cascadero board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/401216/cascadero
 Ports examples/cascadero.scad to the pyboxbuilder Project API.
 Organizes player wooden envoys, heralds, farmers, and royal seal tokens
 with automated spacers.

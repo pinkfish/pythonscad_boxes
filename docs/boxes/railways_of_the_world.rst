@@ -6,6 +6,7 @@ Railways of the World (railways_of_the_world)
 Railways of the World board game insert.
 
 - **Source Script**: ``boxes/railways_of_the_world/railways_of_the_world.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/39294/railways-of-the-world <https://boardgamegeek.com/boardgame/39294/railways-of-the-world>`_
 - **Game Box Dimensions**: ``310 × 385 × 100 mm`` (usable height ``78 mm`` with ``22 mm`` board storage)
 - **Boxes**: 25 sub-box(es), 6 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

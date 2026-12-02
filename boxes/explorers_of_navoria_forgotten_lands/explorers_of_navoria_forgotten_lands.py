@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Explorers of Navoria: Forgotten Lands expansion organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/411026/explorers-of-navoria-forgotten-lands
 Ports examples/explorers_of_navoria_forgotten_lands.scad to the pyboxbuilder Project API.
 Organizes 5th player (White) pieces, faction skill boards, exploration tiles,
 and expansion cards with automated spacers.

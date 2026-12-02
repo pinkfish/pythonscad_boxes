@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Dominion Big Box organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/36218/dominion
 Ports examples/dominion.scad to the pyboxbuilder Project API.
 Organizes base game kingdom cards, money and victory supply decks,
 Alchemy/Prosperity expansion decks, mats, and tokens.

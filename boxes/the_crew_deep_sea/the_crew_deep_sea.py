@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """The Crew: Mission Deep Sea — box insert.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/325549/the-crew-mission-deep-sea
 A two-layer insert for the shallow card-game box. The main card box (the 45
 large playing and reminder cards) is the full height of the box, so it fills a
 whole corner by itself. Beside it, the 96 small task cards sit in two sliding

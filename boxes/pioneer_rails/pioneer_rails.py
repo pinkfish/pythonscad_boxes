@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Pioneer Rails board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/362164/pioneer-rails
 Ports examples/pioneer_rails.scad to the pyboxbuilder Project API.
 Organizes card decks (Goals, Playing, Forest, Company Owner), pencils,
 erasers, and the poker chip dealer token with automated spacers.

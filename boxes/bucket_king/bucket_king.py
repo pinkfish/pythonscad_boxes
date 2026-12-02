@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Bucket King 3D board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/3201/bucket-king
 Ports examples/bucket_king.scad to the pyboxbuilder Project API.
 Organizes:
 - 1 CardBox (single full-width well for 68 x 92mm cards with left finger scoop)

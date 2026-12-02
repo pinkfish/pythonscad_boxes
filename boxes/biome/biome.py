@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Biome board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/382549/biome
 Ports boxes/biome/biome.scad to the pyboxbuilder Project API.
 Organizes 4 player boxes, 8 wooden resource boxes (mouse, sun, fish, leaf,
 spider, berry, chicks, rabbits), nest boards tray, climate spinner holder,
