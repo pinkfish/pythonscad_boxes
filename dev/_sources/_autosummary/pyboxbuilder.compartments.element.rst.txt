@@ -31,6 +31,7 @@ pyboxbuilder.compartments.element
       build_element_pack
       build_element_pack_inserts
       build_element_pack_pull_outs
+      build_element_pack_push_holes
       build_pull_out
       centered
       centered_in_box

@@ -625,6 +625,23 @@
 <span class="sd">    grab-shelf cutouts)."""</span>
     <span class="n">component</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
 <span class="w">    </span><span class="sd">"""Optional declared inventory component name allocated by this element well."""</span>
+    <span class="n">push_block_height</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0</span>
+<span class="w">    </span><span class="sd">"""Height of a raised central pillar protruding from the well floor (FR-041).</span>
+
+<span class="sd">    When positive, a small rounded post is left standing in the center of the</span>
+<span class="sd">    well so pushing down on one edge of a seated hex tile rocks it up for easy</span>
+<span class="sd">    removal.</span>
+<span class="sd">    """</span>
+    <span class="n">push_block_width</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">10.0</span>
+<span class="w">    </span><span class="sd">"""Diameter/width of the raised central pillar in mm (FR-041)."""</span>
+    <span class="n">push_hole_diameter</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0</span>
+<span class="w">    </span><span class="sd">"""Diameter of a through-floor push-out hole beneath this well in mm (FR-042)."""</span>
+    <span class="n">push_hole_offset</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<span class="w">    </span><span class="sd">"""Optional ``(dx, dy)`` offset of the push-out hole from the element center.</span>
+
+<span class="sd">    When ``None`` and ``push_block_height &gt; 0``, the hole is automatically offset</span>
+<span class="sd">    clear of the central pillar so they never collide.</span>
+<span class="sd">    """</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">__post_init__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">        </span><span class="sd">"""Validate the element's shape and size."""</span>
@@ -1733,6 +1750,17 @@
                 <span class="n">at</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="n">w</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="n">l</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="n">depth</span> <span class="o">/</span> <span class="mi">2</span><span class="p">),</span>
             <span class="p">)</span>
 
+    <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">push_block_height</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">element</span><span class="o">.</span><span class="n">color</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">pb_h</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">element</span><span class="o">.</span><span class="n">push_block_height</span><span class="p">,</span> <span class="n">depth</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">)</span>
+        <span class="n">pb_r</span> <span class="o">=</span> <span class="n">element</span><span class="o">.</span><span class="n">push_block_width</span> <span class="o">/</span> <span class="mf">2.0</span>
+        <span class="n">pillar</span> <span class="o">=</span> <span class="n">cylinder</span><span class="p">(</span>
+            <span class="n">height</span><span class="o">=</span><span class="n">pb_h</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">,</span>
+            <span class="n">radius</span><span class="o">=</span><span class="n">pb_r</span><span class="p">,</span>
+            <span class="n">rounding2</span><span class="o">=</span><span class="nb">min</span><span class="p">(</span><span class="n">pb_h</span> <span class="o">*</span> <span class="mf">0.4</span><span class="p">,</span> <span class="mf">0.45</span><span class="p">),</span>
+            <span class="o">**</span><span class="n">precision_kwargs</span><span class="p">(),</span>
+        <span class="p">)</span><span class="o">.</span><span class="n">translate</span><span class="p">([</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="o">-</span><span class="n">depth</span> <span class="o">/</span> <span class="mf">2.0</span> <span class="o">+</span> <span class="p">(</span><span class="n">pb_h</span> <span class="o">-</span> <span class="mf">0.5</span><span class="p">)</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">])</span>
+        <span class="n">solid</span> <span class="o">=</span> <span class="n">solid</span> <span class="o">-</span> <span class="n">pillar</span>
+
     <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">rotation</span><span class="p">:</span>
         <span class="n">solid</span> <span class="o">=</span> <span class="n">solid</span><span class="o">.</span><span class="n">rotate</span><span class="p">([</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">element</span><span class="o">.</span><span class="n">rotation</span><span class="p">])</span>
 
@@ -2510,6 +2538,77 @@
         <span class="k">if</span> <span class="n">solid</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
             <span class="n">inserts</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">solid</span><span class="p">,</span> <span class="n">Color</span><span class="p">(</span><span class="n">element</span><span class="o">.</span><span class="n">color</span><span class="p">)))</span>
     <span class="k">return</span> <span class="n">inserts</span></div>
+
+
+
+<div class="viewcode-block" id="build_element_pack_push_holes">
+<a class="viewcode-back" href="../../../_autosummary/pyboxbuilder.compartments.element.build_element_pack_push_holes.html#pyboxbuilder.compartments.element.build_element_pack_push_holes">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">build_element_pack_push_holes</span><span class="p">(</span>
+    <span class="n">elements</span><span class="p">:</span> <span class="n">Iterable</span><span class="p">[</span><span class="n">CompartmentElement</span><span class="p">],</span>
+    <span class="n">default_depth</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">floor_z</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">2.0</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Bosl2Solid</span> <span class="o">|</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Build through-floor push-out holes for elements with ``push_hole_diameter &gt; 0`` (FR-042).</span>
+
+<span class="sd">    Each hole punches cleanly through the box base (down past ``-floor_z``) with</span>
+<span class="sd">    a gentle 0.5mm entrance chamfer on both the underside of the box and the</span>
+<span class="sd">    well floor so a fingertip glides in smoothly. When an element also has a</span>
+<span class="sd">    central ``push_block_height &gt; 0`` and no explicit ``push_hole_offset``, the</span>
+<span class="sd">    hole is automatically offset clear of the pillar.</span>
+<span class="sd">    """</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">pybosl2</span><span class="w"> </span><span class="kn">import</span> <span class="n">cylinder</span>
+
+    <span class="n">holes</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Bosl2Solid</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">element</span> <span class="ow">in</span> <span class="n">elements</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">color</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">element</span><span class="o">.</span><span class="n">push_hole_diameter</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">continue</span>
+        <span class="k">assert</span> <span class="n">element</span><span class="o">.</span><span class="n">size</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
+        <span class="n">r_hole</span> <span class="o">=</span> <span class="n">element</span><span class="o">.</span><span class="n">push_hole_diameter</span> <span class="o">/</span> <span class="mf">2.0</span>
+        <span class="n">depth</span> <span class="o">=</span> <span class="n">element</span><span class="o">.</span><span class="n">depth</span> <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">depth</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">default_depth</span>
+        <span class="n">actual_z_offset</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="n">element</span><span class="o">.</span><span class="n">z_offset</span> <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">z_offset</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="p">(</span><span class="n">default_depth</span> <span class="o">-</span> <span class="n">depth</span><span class="p">)</span>
+        <span class="p">)</span>
+        <span class="n">fw</span><span class="p">,</span> <span class="n">fl</span> <span class="o">=</span> <span class="n">element</span><span class="o">.</span><span class="n">footprint</span>
+        <span class="n">cx</span> <span class="o">=</span> <span class="n">element</span><span class="o">.</span><span class="n">offset</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">fw</span> <span class="o">/</span> <span class="mf">2.0</span>
+        <span class="n">cy</span> <span class="o">=</span> <span class="n">element</span><span class="o">.</span><span class="n">offset</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="n">fl</span> <span class="o">/</span> <span class="mf">2.0</span>
+
+        <span class="k">if</span> <span class="n">element</span><span class="o">.</span><span class="n">push_hole_offset</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">dx</span><span class="p">,</span> <span class="n">dy</span> <span class="o">=</span> <span class="n">element</span><span class="o">.</span><span class="n">push_hole_offset</span>
+        <span class="k">elif</span> <span class="n">element</span><span class="o">.</span><span class="n">push_block_height</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="c1"># Offset clear of the central pillar while staying comfortably inside the well.</span>
+            <span class="n">r_pillar</span> <span class="o">=</span> <span class="n">element</span><span class="o">.</span><span class="n">push_block_width</span> <span class="o">/</span> <span class="mf">2.0</span>
+            <span class="n">min_clear</span> <span class="o">=</span> <span class="n">r_pillar</span> <span class="o">+</span> <span class="n">r_hole</span> <span class="o">+</span> <span class="mf">1.5</span>
+            <span class="n">max_span</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">element</span><span class="o">.</span><span class="n">size</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">element</span><span class="o">.</span><span class="n">size</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span> <span class="o">/</span> <span class="mf">2.0</span> <span class="o">-</span> <span class="n">r_hole</span> <span class="o">-</span> <span class="mf">1.5</span>
+            <span class="n">off</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">min_clear</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">max_span</span><span class="p">))</span>
+            <span class="n">dx</span><span class="p">,</span> <span class="n">dy</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="o">-</span><span class="n">off</span><span class="p">)</span> <span class="k">if</span> <span class="n">fl</span> <span class="o">&gt;=</span> <span class="n">fw</span> <span class="k">else</span> <span class="p">(</span><span class="o">-</span><span class="n">off</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">dx</span><span class="p">,</span> <span class="n">dy</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span>
+
+        <span class="n">z_bot</span> <span class="o">=</span> <span class="o">-</span><span class="n">floor_z</span> <span class="o">-</span> <span class="mf">1.0</span>
+        <span class="n">z_top</span> <span class="o">=</span> <span class="n">actual_z_offset</span> <span class="o">+</span> <span class="mf">1.0</span>
+        <span class="n">cyl_h</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">z_top</span> <span class="o">-</span> <span class="n">z_bot</span><span class="p">)</span>
+        <span class="n">hole</span> <span class="o">=</span> <span class="n">cylinder</span><span class="p">(</span>
+            <span class="n">height</span><span class="o">=</span><span class="n">cyl_h</span><span class="p">,</span> <span class="n">radius</span><span class="o">=</span><span class="n">r_hole</span><span class="p">,</span> <span class="o">**</span><span class="n">precision_kwargs</span><span class="p">()</span>
+        <span class="p">)</span><span class="o">.</span><span class="n">translate</span><span class="p">([</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="p">(</span><span class="n">z_bot</span> <span class="o">+</span> <span class="n">z_top</span><span class="p">)</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">])</span>
+
+        <span class="c1"># Gentle 0.5mm chamfers on the underside of the base and the well floor.</span>
+        <span class="n">ch</span> <span class="o">=</span> <span class="mf">0.5</span>
+        <span class="n">bot_flare</span> <span class="o">=</span> <span class="n">cylinder</span><span class="p">(</span>
+            <span class="n">height</span><span class="o">=</span><span class="n">ch</span> <span class="o">+</span> <span class="mf">0.2</span><span class="p">,</span>
+            <span class="n">radius1</span><span class="o">=</span><span class="n">r_hole</span> <span class="o">+</span> <span class="n">ch</span><span class="p">,</span>
+            <span class="n">radius2</span><span class="o">=</span><span class="n">r_hole</span><span class="p">,</span>
+            <span class="o">**</span><span class="n">precision_kwargs</span><span class="p">(),</span>
+        <span class="p">)</span><span class="o">.</span><span class="n">translate</span><span class="p">([</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="o">-</span><span class="n">floor_z</span> <span class="o">+</span> <span class="p">(</span><span class="n">ch</span> <span class="o">-</span> <span class="mf">0.2</span><span class="p">)</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">])</span>
+        <span class="n">top_flare</span> <span class="o">=</span> <span class="n">cylinder</span><span class="p">(</span>
+            <span class="n">height</span><span class="o">=</span><span class="n">ch</span> <span class="o">+</span> <span class="mf">0.2</span><span class="p">,</span>
+            <span class="n">radius1</span><span class="o">=</span><span class="n">r_hole</span><span class="p">,</span>
+            <span class="n">radius2</span><span class="o">=</span><span class="n">r_hole</span> <span class="o">+</span> <span class="n">ch</span><span class="p">,</span>
+            <span class="o">**</span><span class="n">precision_kwargs</span><span class="p">(),</span>
+        <span class="p">)</span><span class="o">.</span><span class="n">translate</span><span class="p">([</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">actual_z_offset</span> <span class="o">-</span> <span class="p">(</span><span class="n">ch</span> <span class="o">-</span> <span class="mf">0.2</span><span class="p">)</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">])</span>
+        <span class="n">holes</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">hole</span> <span class="o">|</span> <span class="n">bot_flare</span> <span class="o">|</span> <span class="n">top_flare</span><span class="p">)</span><span class="o">.</span><span class="n">translate</span><span class="p">([</span><span class="n">cx</span> <span class="o">+</span> <span class="n">dx</span><span class="p">,</span> <span class="n">cy</span> <span class="o">+</span> <span class="n">dy</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">]))</span>
+
+    <span class="k">return</span> <span class="n">union_all</span><span class="p">(</span><span class="n">holes</span><span class="p">)</span></div>
 
 
 
