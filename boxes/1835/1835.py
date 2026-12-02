@@ -31,6 +31,7 @@ from pyboxbuilder import (
     PatternBuilder,
     PatternType,
     Project,
+    finger_bite,
     run,
 )
 
@@ -271,13 +272,12 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
         )
     )
     elems.append(
-        CompartmentElement(
-            shape=ElementShape.CIRCLE,
-            size=(20.0, 20.0),
-            offset=(41.0 - 10.0, cards_y + trains_l / 2.0 - 10.0),
-            depth=middle_inner_h + cut_overshoot,
+        finger_bite(
+            (41.0, cards_y + trains_l / 2.0),
+            diameter=28.0,
+            depth=middle_inner_h,
             z_offset=0.0,
-            pull_out=False,
+            spherical=True,
             label="TrainsBite",
         )
     )
@@ -310,13 +310,12 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
         )
     )
     elems.append(
-        CompartmentElement(
-            shape=ElementShape.CIRCLE,
-            size=(20.0, 20.0),
-            offset=(124.0 + share_length - 10.0, cards_y + share_width / 2.0 - 10.0),
-            depth=priv_depth + cut_overshoot,
+        finger_bite(
+            (124.0 + share_length, cards_y + share_width / 2.0),
+            diameter=24.0,
+            depth=priv_depth,
             z_offset=priv_z,
-            pull_out=False,
+            spherical=True,
             label="PrivateBite",
         )
     )
