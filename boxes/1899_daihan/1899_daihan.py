@@ -31,6 +31,8 @@ from pyboxbuilder import (
     PatternBuilder,
     PatternType,
     Project,
+    ScoopSide,
+    finger_bite,
     run,
 )
 
@@ -212,43 +214,71 @@ def _hex_box_elements() -> tuple[CompartmentElement, ...]:
     return tuple(elems)
 
 
-def _company_marker_elements() -> tuple[CompartmentElement, ...]:
-    """CompanyMarkerBox: 2x8 circular disc wells (d=14mm) with alternating stepped depths & bites."""
-    # Fits comfortably inside slipover interior (~138.1 x 33.6mm for wall_thickness=3.0)
+company_inner_w = company_marker_box_width - wall_thickness * 2.0 - 2.4  # ~139.16mm
+company_inner_l = company_marker_box_length - wall_thickness * 2.0 + 0.6  # 37.6mm
+company_col_pitch = 16.8
+
+
+def _company_marker_elements(company_start: int = 1) -> tuple[CompartmentElement, ...]:
+    """CompanyMarkerBox: 2x8 circular disc wells (d=14mm) with smooth scoops & markings.
+
+    Each pair of columns holds one railroad company's 7 charter/station discs
+    (2+2 in the first column, 2+1 in the second column). Flush white floor
+    labels mark ``2x`` / ``1x`` disc counts per well and ``C1``..``C8`` company
+    groups along the center spine.
+    """
     elems: list[CompartmentElement] = []
     r = disc_diameter / 2.0  # 7.0mm
-    pitch = 16.8
-    bite_d = 10.0
+    pitch = company_col_pitch
+    x0 = (company_inner_w - 7.0 * pitch) / 2.0
     deep_d = disc_thickness * 2.0 + 1.0    # 11.0mm (2-disc stack)
     shallow_d = disc_thickness + 1.0       # 6.0mm (1-disc stack on odd columns of row 1)
+    cut_overshoot = 2.0
+    label_depth = 0.4
+    deck_label_z = company_inner_h - label_depth
+
+    cy0 = 7.5   # Row 0 (front, flush against front wall finger scoop)
+    cy1 = 30.0  # Row 1 (back, flush against back wall finger scoop)
     for i in range(8):
-        cx = 2.0 + r + pitch * i
-        # Row 0 (front, 2-disc depth, front finger bite at 270 deg)
-        cy0 = 8.0
+        cx = x0 + pitch * i
+        z0 = company_inner_h - deep_d
+        # Row 0 (front, 2-disc deep well + smooth spherical entrance dish + "2x" floor label)
         elems.append(
             CompartmentElement(
                 shape=ElementShape.CIRCLE,
                 size=(disc_diameter, disc_diameter),
                 offset=(cx - r, cy0 - r),
-                depth=deep_d,
-                z_offset=company_inner_h - deep_d,
+                depth=deep_d + cut_overshoot,
+                z_offset=z0,
                 pull_out=False,
                 label=f"CompanyDisc_0_{i}",
             )
         )
         elems.append(
-            CompartmentElement(
-                shape=ElementShape.CIRCLE,
-                size=(bite_d, bite_d),
-                offset=(cx - bite_d / 2.0, 0.0),
+            finger_bite(
+                (cx, 6.0),
+                diameter=12.0,
                 depth=deep_d,
-                z_offset=company_inner_h - deep_d,
-                pull_out=False,
+                z_offset=z0,
+                spherical=True,
                 label=f"CompanyBite_0_{i}",
             )
         )
-        # Row 1 (back, alternating stepped depth matching (i % 2) * disc_thickness, back bite at 90 deg)
-        cy1 = 25.0
+        elems.append(
+            CompartmentElement(
+                shape=ElementShape.TEXT,
+                shape_file="2x",
+                size=(8.0, 5.5),
+                offset=(cx - 4.0, cy0 - 2.75),
+                depth=label_depth,
+                z_offset=z0,
+                color="#ffffff",
+                pull_out=False,
+                label=f"CompanyCount_0_{i}",
+            )
+        )
+
+        # Row 1 (back, alternating 2-disc / 1-disc well + smooth spherical dish + count label)
         d1 = shallow_d if (i % 2 == 1) else deep_d
         z1 = company_inner_h - d1
         elems.append(
@@ -256,21 +286,51 @@ def _company_marker_elements() -> tuple[CompartmentElement, ...]:
                 shape=ElementShape.CIRCLE,
                 size=(disc_diameter, disc_diameter),
                 offset=(cx - r, cy1 - r),
-                depth=d1,
+                depth=d1 + cut_overshoot,
                 z_offset=z1,
                 pull_out=False,
                 label=f"CompanyDisc_1_{i}",
             )
         )
         elems.append(
-            CompartmentElement(
-                shape=ElementShape.CIRCLE,
-                size=(bite_d, bite_d),
-                offset=(cx - bite_d / 2.0, 23.0),
+            finger_bite(
+                (cx, 31.5),
+                diameter=12.0,
                 depth=d1,
                 z_offset=z1,
-                pull_out=False,
+                spherical=True,
                 label=f"CompanyBite_1_{i}",
+            )
+        )
+        elems.append(
+            CompartmentElement(
+                shape=ElementShape.TEXT,
+                shape_file="1x" if (i % 2 == 1) else "2x",
+                size=(8.0, 5.5),
+                offset=(cx - 4.0, cy1 - 2.75),
+                depth=label_depth,
+                z_offset=z1,
+                color="#ffffff",
+                pull_out=False,
+                label=f"CompanyCount_1_{i}",
+            )
+        )
+
+    # Company group labels (C1..C4 on Box 1, C5..C8 on Box 2) along the wide 8.5mm center spine
+    spine_y = (cy0 + cy1) / 2.0
+    for grp in range(4):
+        grp_cx = x0 + (grp * 2 + 0.5) * pitch
+        elems.append(
+            CompartmentElement(
+                shape=ElementShape.TEXT,
+                shape_file=f"C{company_start + grp}",
+                size=(12.0, 5.2),
+                offset=(grp_cx - 6.0, spine_y - 2.6),
+                depth=label_depth,
+                z_offset=deck_label_z,
+                color="#ffffff",
+                pull_out=False,
+                label=f"CompanyGroup_{company_start + grp}",
             )
         )
     return tuple(elems)
@@ -335,23 +395,43 @@ for slot in range(5):
     )
 
 # ── 3. Company Markers, Private Cards & Extra Bits ────────────────
-for i in range(2):
+for i, (comp_start, lid_title) in enumerate([(1, "Companies 1-4"), (5, "Companies 5-8")]):
     c_box = project.box(
         BoxType.SLIPOVER,
         f"CompanyMarkerBox_{i + 1}",
         size=(company_marker_box_width, company_marker_box_length, company_marker_box_height),
         lid=_lid(
-            "Company",
+            lid_title,
             logo=str(ASSETS / "locomotive.svg"),
             logo_size_mm=14.0,
         ),
     )
     c_box.compartment(
         "Tokens",
-        elements=_company_marker_elements(),
+        elements=_company_marker_elements(company_start=comp_start),
         component="Company Charter Discs",
         count=28,
     )
+    # Smooth rolled-mouth wall finger scoops aligned with every company column
+    # so fingers reach straight in from the front/back edges to lift discs out.
+    deep_d = disc_thickness * 2.0 + 1.0
+    shallow_d = disc_thickness + 1.0
+    for col in range(8):
+        col_offset = (col - 3.5) * company_col_pitch
+        c_box.finger_hole(
+            ScoopSide.FRONT,
+            width=12.0,
+            depth=deep_d,
+            offset=col_offset,
+            mouth_flare=1.5,
+        )
+        c_box.finger_hole(
+            ScoopSide.BACK,
+            width=12.0,
+            depth=shallow_d if (col % 2 == 1) else deep_d,
+            offset=col_offset,
+            mouth_flare=1.5,
+        )
 
 project.box(
     BoxType.SLIDING,
