@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/arkham_horror/CorePlayerCards_body.stl?v=6aa804e1,../_stl/boxes/arkham_horror/CorePlayerCards_lid.stl?v=8276c186,../_stl/boxes/arkham_horror/CoreScenarioCards_body.stl?v=5982e36c,../_stl/boxes/arkham_horror/CoreScenarioCards_lid.stl?v=9d9f6925,../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=5fd7d456,../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_lid.stl?v=b5b25a57,../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=e396a804,../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_lid.stl?v=bd2b314f,../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=e40000ae,../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_lid.stl?v=f5a22539,../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=eab2bb5d,../_stl/boxes/arkham_horror/AccessoryTray_lid.stl?v=b400fd62,../_stl/boxes/arkham_horror/spacer_1.stl?v=04f697a4,../_stl/boxes/arkham_horror/spacer_2.stl?v=eb5a529f
+.. stl:: ../_stl/boxes/arkham_horror/CorePlayerCards_body.stl?v=6aa804e1,../_stl/boxes/arkham_horror/CorePlayerCards_lid.stl?v=8276c186,../_stl/boxes/arkham_horror/CoreScenarioCards_body.stl?v=5982e36c,../_stl/boxes/arkham_horror/CoreScenarioCards_lid.stl?v=9d9f6925,../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=19826606,../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_lid.stl?v=b5b25a57,../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=4fade85e,../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_lid.stl?v=bd2b314f,../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=08735860,../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_lid.stl?v=f5a22539,../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=8e526452,../_stl/boxes/arkham_horror/AccessoryTray_lid.stl?v=b400fd62,../_stl/boxes/arkham_horror/spacer_1.stl?v=04f697a4,../_stl/boxes/arkham_horror/spacer_2.stl?v=eb5a529f
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/arkham_horror/CorePlayerCards_body.stl?v=6aa804e1" data-stl-combine="../_stl/boxes/arkham_horror/CorePlayerCards_body.stl?v=6aa804e1,../_stl/boxes/arkham_horror/CorePlayerCards_lid.stl?v=8276c186,../_stl/boxes/arkham_horror/CoreScenarioCards_body.stl?v=5982e36c,../_stl/boxes/arkham_horror/CoreScenarioCards_lid.stl?v=9d9f6925,../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=5fd7d456,../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_lid.stl?v=b5b25a57,../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=e396a804,../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_lid.stl?v=bd2b314f,../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=e40000ae,../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_lid.stl?v=f5a22539,../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=eab2bb5d,../_stl/boxes/arkham_horror/AccessoryTray_lid.stl?v=b400fd62,../_stl/boxes/arkham_horror/spacer_1.stl?v=04f697a4,../_stl/boxes/arkham_horror/spacer_2.stl?v=eb5a529f" download="ArkhamHorrorLCG_full_packing.stl">⬇ Download Full Box Packing STL (<code>ArkhamHorrorLCG_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/arkham_horror/CorePlayerCards_body.stl?v=6aa804e1" data-stl-combine="../_stl/boxes/arkham_horror/CorePlayerCards_body.stl?v=6aa804e1,../_stl/boxes/arkham_horror/CorePlayerCards_lid.stl?v=8276c186,../_stl/boxes/arkham_horror/CoreScenarioCards_body.stl?v=5982e36c,../_stl/boxes/arkham_horror/CoreScenarioCards_lid.stl?v=9d9f6925,../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=19826606,../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_lid.stl?v=b5b25a57,../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=4fade85e,../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_lid.stl?v=bd2b314f,../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=08735860,../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_lid.stl?v=f5a22539,../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=8e526452,../_stl/boxes/arkham_horror/AccessoryTray_lid.stl?v=b400fd62,../_stl/boxes/arkham_horror/spacer_1.stl?v=04f697a4,../_stl/boxes/arkham_horror/spacer_2.stl?v=eb5a529f" download="ArkhamHorrorLCG_full_packing.stl">⬇ Download Full Box Packing STL (<code>ArkhamHorrorLCG_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -218,21 +218,21 @@ TokenTray1_ChaosTokens
 
 **Assembled Box (TokenTray1_ChaosTokens — Body + Lid)**
 
-.. stl:: ../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=5fd7d456,../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_lid.stl?v=b5b25a57
+.. stl:: ../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=19826606,../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_lid.stl?v=b5b25a57
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=5fd7d456" data-stl-combine="../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=5fd7d456,../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_lid.stl?v=b5b25a57" download="TokenTray1_ChaosTokens_assembled.stl">⬇ Download Assembled TokenTray1_ChaosTokens STL (<code>TokenTray1_ChaosTokens_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=19826606" data-stl-combine="../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=19826606,../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_lid.stl?v=b5b25a57" download="TokenTray1_ChaosTokens_assembled.stl">⬇ Download Assembled TokenTray1_ChaosTokens STL (<code>TokenTray1_ChaosTokens_assembled.stl</code>)</a></p>
 
 **Part: TokenTray1_ChaosTokens Body**
 
-.. stl:: ../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=5fd7d456
+.. stl:: ../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=19826606
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=5fd7d456" download="TokenTray1_ChaosTokens_body.stl">⬇ Download TokenTray1_ChaosTokens Body STL (<code>TokenTray1_ChaosTokens_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/arkham_horror/TokenTray1_ChaosTokens_body.stl?v=19826606" download="TokenTray1_ChaosTokens_body.stl">⬇ Download TokenTray1_ChaosTokens Body STL (<code>TokenTray1_ChaosTokens_body.stl</code>)</a></p>
 
 **Part: TokenTray1_ChaosTokens Lid**
 
@@ -256,21 +256,21 @@ TokenTray2_DamageAndHorror
 
 **Assembled Box (TokenTray2_DamageAndHorror — Body + Lid)**
 
-.. stl:: ../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=e396a804,../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_lid.stl?v=bd2b314f
+.. stl:: ../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=4fade85e,../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_lid.stl?v=bd2b314f
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=e396a804" data-stl-combine="../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=e396a804,../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_lid.stl?v=bd2b314f" download="TokenTray2_DamageAndHorror_assembled.stl">⬇ Download Assembled TokenTray2_DamageAndHorror STL (<code>TokenTray2_DamageAndHorror_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=4fade85e" data-stl-combine="../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=4fade85e,../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_lid.stl?v=bd2b314f" download="TokenTray2_DamageAndHorror_assembled.stl">⬇ Download Assembled TokenTray2_DamageAndHorror STL (<code>TokenTray2_DamageAndHorror_assembled.stl</code>)</a></p>
 
 **Part: TokenTray2_DamageAndHorror Body**
 
-.. stl:: ../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=e396a804
+.. stl:: ../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=4fade85e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=e396a804" download="TokenTray2_DamageAndHorror_body.stl">⬇ Download TokenTray2_DamageAndHorror Body STL (<code>TokenTray2_DamageAndHorror_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/arkham_horror/TokenTray2_DamageAndHorror_body.stl?v=4fade85e" download="TokenTray2_DamageAndHorror_body.stl">⬇ Download TokenTray2_DamageAndHorror Body STL (<code>TokenTray2_DamageAndHorror_body.stl</code>)</a></p>
 
 **Part: TokenTray2_DamageAndHorror Lid**
 
@@ -294,21 +294,21 @@ TokenTray3_CluesAndResources
 
 **Assembled Box (TokenTray3_CluesAndResources — Body + Lid)**
 
-.. stl:: ../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=e40000ae,../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_lid.stl?v=f5a22539
+.. stl:: ../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=08735860,../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_lid.stl?v=f5a22539
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=e40000ae" data-stl-combine="../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=e40000ae,../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_lid.stl?v=f5a22539" download="TokenTray3_CluesAndResources_assembled.stl">⬇ Download Assembled TokenTray3_CluesAndResources STL (<code>TokenTray3_CluesAndResources_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=08735860" data-stl-combine="../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=08735860,../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_lid.stl?v=f5a22539" download="TokenTray3_CluesAndResources_assembled.stl">⬇ Download Assembled TokenTray3_CluesAndResources STL (<code>TokenTray3_CluesAndResources_assembled.stl</code>)</a></p>
 
 **Part: TokenTray3_CluesAndResources Body**
 
-.. stl:: ../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=e40000ae
+.. stl:: ../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=08735860
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=e40000ae" download="TokenTray3_CluesAndResources_body.stl">⬇ Download TokenTray3_CluesAndResources Body STL (<code>TokenTray3_CluesAndResources_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/arkham_horror/TokenTray3_CluesAndResources_body.stl?v=08735860" download="TokenTray3_CluesAndResources_body.stl">⬇ Download TokenTray3_CluesAndResources Body STL (<code>TokenTray3_CluesAndResources_body.stl</code>)</a></p>
 
 **Part: TokenTray3_CluesAndResources Lid**
 
@@ -332,21 +332,21 @@ AccessoryTray
 
 **Assembled Box (AccessoryTray — Body + Lid)**
 
-.. stl:: ../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=eab2bb5d,../_stl/boxes/arkham_horror/AccessoryTray_lid.stl?v=b400fd62
+.. stl:: ../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=8e526452,../_stl/boxes/arkham_horror/AccessoryTray_lid.stl?v=b400fd62
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=eab2bb5d" data-stl-combine="../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=eab2bb5d,../_stl/boxes/arkham_horror/AccessoryTray_lid.stl?v=b400fd62" download="AccessoryTray_assembled.stl">⬇ Download Assembled AccessoryTray STL (<code>AccessoryTray_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=8e526452" data-stl-combine="../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=8e526452,../_stl/boxes/arkham_horror/AccessoryTray_lid.stl?v=b400fd62" download="AccessoryTray_assembled.stl">⬇ Download Assembled AccessoryTray STL (<code>AccessoryTray_assembled.stl</code>)</a></p>
 
 **Part: AccessoryTray Body**
 
-.. stl:: ../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=eab2bb5d
+.. stl:: ../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=8e526452
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=eab2bb5d" download="AccessoryTray_body.stl">⬇ Download AccessoryTray Body STL (<code>AccessoryTray_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/arkham_horror/AccessoryTray_body.stl?v=8e526452" download="AccessoryTray_body.stl">⬇ Download AccessoryTray Body STL (<code>AccessoryTray_body.stl</code>)</a></p>
 
 **Part: AccessoryTray Lid**
 

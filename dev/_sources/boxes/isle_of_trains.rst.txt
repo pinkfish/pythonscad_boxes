@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379,../_stl/boxes/isle_of_trains/DestinationBox_lid.stl?v=9672bc82,../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=3d881fb7,../_stl/boxes/isle_of_trains/VictoryBox_lid.stl?v=a432cd0d,../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=25abfd2e,../_stl/boxes/isle_of_trains/MiddleBox_lid.stl?v=0067a000,../_stl/boxes/isle_of_trains/CardBox_body.stl?v=35923fb0,../_stl/boxes/isle_of_trains/CardBox_lid.stl?v=43565e33,../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=2a3da328,../_stl/boxes/isle_of_trains/TicketBox_lid.stl?v=363c8202
+.. stl:: ../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379,../_stl/boxes/isle_of_trains/DestinationBox_lid.stl?v=9672bc82,../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=3d881fb7,../_stl/boxes/isle_of_trains/VictoryBox_lid.stl?v=a432cd0d,../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=fd519f79,../_stl/boxes/isle_of_trains/MiddleBox_lid.stl?v=0067a000,../_stl/boxes/isle_of_trains/CardBox_body.stl?v=6228fb75,../_stl/boxes/isle_of_trains/CardBox_lid.stl?v=43565e33,../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=2a3da328,../_stl/boxes/isle_of_trains/TicketBox_lid.stl?v=363c8202
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379" data-stl-combine="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379,../_stl/boxes/isle_of_trains/DestinationBox_lid.stl?v=9672bc82,../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=3d881fb7,../_stl/boxes/isle_of_trains/VictoryBox_lid.stl?v=a432cd0d,../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=25abfd2e,../_stl/boxes/isle_of_trains/MiddleBox_lid.stl?v=0067a000,../_stl/boxes/isle_of_trains/CardBox_body.stl?v=35923fb0,../_stl/boxes/isle_of_trains/CardBox_lid.stl?v=43565e33,../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=2a3da328,../_stl/boxes/isle_of_trains/TicketBox_lid.stl?v=363c8202" download="IsleOfTrains_full_packing.stl">⬇ Download Full Box Packing STL (<code>IsleOfTrains_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379" data-stl-combine="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379,../_stl/boxes/isle_of_trains/DestinationBox_lid.stl?v=9672bc82,../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=3d881fb7,../_stl/boxes/isle_of_trains/VictoryBox_lid.stl?v=a432cd0d,../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=fd519f79,../_stl/boxes/isle_of_trains/MiddleBox_lid.stl?v=0067a000,../_stl/boxes/isle_of_trains/CardBox_body.stl?v=6228fb75,../_stl/boxes/isle_of_trains/CardBox_lid.stl?v=43565e33,../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=2a3da328,../_stl/boxes/isle_of_trains/TicketBox_lid.stl?v=363c8202" download="IsleOfTrains_full_packing.stl">⬇ Download Full Box Packing STL (<code>IsleOfTrains_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -209,21 +209,21 @@ MiddleBox
 
 **Assembled Box (MiddleBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=25abfd2e,../_stl/boxes/isle_of_trains/MiddleBox_lid.stl?v=0067a000
+.. stl:: ../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=fd519f79,../_stl/boxes/isle_of_trains/MiddleBox_lid.stl?v=0067a000
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=25abfd2e" data-stl-combine="../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=25abfd2e,../_stl/boxes/isle_of_trains/MiddleBox_lid.stl?v=0067a000" download="MiddleBox_assembled.stl">⬇ Download Assembled MiddleBox STL (<code>MiddleBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=fd519f79" data-stl-combine="../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=fd519f79,../_stl/boxes/isle_of_trains/MiddleBox_lid.stl?v=0067a000" download="MiddleBox_assembled.stl">⬇ Download Assembled MiddleBox STL (<code>MiddleBox_assembled.stl</code>)</a></p>
 
 **Part: MiddleBox Body**
 
-.. stl:: ../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=25abfd2e
+.. stl:: ../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=fd519f79
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=25abfd2e" download="MiddleBox_body.stl">⬇ Download MiddleBox Body STL (<code>MiddleBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=fd519f79" download="MiddleBox_body.stl">⬇ Download MiddleBox Body STL (<code>MiddleBox_body.stl</code>)</a></p>
 
 **Part: MiddleBox Lid**
 
@@ -247,21 +247,21 @@ CardBox
 
 **Assembled Box (CardBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/isle_of_trains/CardBox_body.stl?v=35923fb0,../_stl/boxes/isle_of_trains/CardBox_lid.stl?v=43565e33
+.. stl:: ../_stl/boxes/isle_of_trains/CardBox_body.stl?v=6228fb75,../_stl/boxes/isle_of_trains/CardBox_lid.stl?v=43565e33
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/isle_of_trains/CardBox_body.stl?v=35923fb0" data-stl-combine="../_stl/boxes/isle_of_trains/CardBox_body.stl?v=35923fb0,../_stl/boxes/isle_of_trains/CardBox_lid.stl?v=43565e33" download="CardBox_assembled.stl">⬇ Download Assembled CardBox STL (<code>CardBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/isle_of_trains/CardBox_body.stl?v=6228fb75" data-stl-combine="../_stl/boxes/isle_of_trains/CardBox_body.stl?v=6228fb75,../_stl/boxes/isle_of_trains/CardBox_lid.stl?v=43565e33" download="CardBox_assembled.stl">⬇ Download Assembled CardBox STL (<code>CardBox_assembled.stl</code>)</a></p>
 
 **Part: CardBox Body**
 
-.. stl:: ../_stl/boxes/isle_of_trains/CardBox_body.stl?v=35923fb0
+.. stl:: ../_stl/boxes/isle_of_trains/CardBox_body.stl?v=6228fb75
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/isle_of_trains/CardBox_body.stl?v=35923fb0" download="CardBox_body.stl">⬇ Download CardBox Body STL (<code>CardBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/isle_of_trains/CardBox_body.stl?v=6228fb75" download="CardBox_body.stl">⬇ Download CardBox Body STL (<code>CardBox_body.stl</code>)</a></p>
 
 **Part: CardBox Lid**
 
