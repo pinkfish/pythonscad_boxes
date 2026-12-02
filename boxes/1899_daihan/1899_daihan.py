@@ -186,7 +186,7 @@ company_inner_h = company_marker_box_height - floor_thickness - lid_thickness  #
 
 
 def _hex_box_elements() -> tuple[CompartmentElement, ...]:
-    """HexBox: 3x3 spaced flat-top hex grid with central push pillars and base push-out holes."""
+    """HexBox: 3x3 flat-top hex grid with central push pillars and shared 18mm base push-out holes."""
     elems: list[CompartmentElement] = []
     tw = 39.0  # 38.1mm 18xx hex tile + 0.9mm slip clearance
     p2p = tw / math.cos(math.radians(30.0))  # ~45.033mm
@@ -208,9 +208,36 @@ def _hex_box_elements() -> tuple[CompartmentElement, ...]:
                     pull_out=False,
                     push_block_height=1.2,
                     push_block_width=10.0,
-                    push_hole_diameter=11.0,
-                    push_hole_offset=(-12.0, 0.0),
                     label=f"Hex_{row}_{col}",
+                )
+            )
+        # Remove the flat wall between adjacent hexes in each column and place a
+        # larger 18mm through-floor push-out hole in the base spanning both hexes.
+        flat_edge = tw / math.sqrt(3.0)
+        hole_d = 18.0
+        for row in range(2):
+            by = y_margin + (row + 1) * tw + (row + 0.5) * row_gap
+            elems.append(
+                CompartmentElement(
+                    shape=ElementShape.RECT,
+                    size=(flat_edge, row_gap + 0.4),
+                    offset=(cx - flat_edge / 2.0, by - (row_gap + 0.4) / 2.0),
+                    depth=hex_inner_h,
+                    pull_out=False,
+                    label=f"HexGap_{col}_{row}",
+                )
+            )
+            elems.append(
+                CompartmentElement(
+                    shape=ElementShape.CIRCLE,
+                    size=(hole_d, hole_d),
+                    offset=(cx - hole_d / 2.0, by - hole_d / 2.0),
+                    depth=hex_inner_h,
+                    bottom_rounding=0.0,
+                    pull_out=False,
+                    push_hole_diameter=hole_d,
+                    push_hole_offset=(0.0, 0.0),
+                    label=f"HexPush_{col}_{row}",
                 )
             )
     return tuple(elems)
