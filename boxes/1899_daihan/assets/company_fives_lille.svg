@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Fives Lille: 6-pointed star frame with Phi (Φ) center (strictly non-overlapping) -->
+  <path fill="#000000" fill-rule="evenodd" d="
+    M 50,4 L 63,27 L 90,27 L 76,50 L 90,73 L 63,73 L 50,96 L 37,73 L 10,73 L 24,50 L 10,27 L 37,27 Z
+    M 50,24 L 27,37 L 27,63 L 50,76 L 73,63 L 73,37 Z
+  "/>
+  <!-- Phi ring -->
+  <path fill="#000000" fill-rule="evenodd" d="
+    M 50,32 A 18,18 0 1,1 49.99,32 Z
+    M 50,40 A 10,10 0 1,0 50.01,40 Z
+  "/>
+  <!-- Inner vertical bar strictly inside the Phi hole (zero overlap with ring) -->
+  <polygon fill="#000000" points="47,40.5 53,40.5 53,59.5 47,59.5"/>
+</svg>

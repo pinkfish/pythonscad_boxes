@@ -2,9 +2,14 @@
 # SPDX-License-Identifier: Apache-2.0
 """1899: Daihan board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/428264/1899-daihan
+Rulebook: https://boardgamegeek.com/filepage/290153/1899-daihan-rulebook
+
 Ports examples/1899daihan.scad to the pyboxbuilder Project API.
-Organizes 18xx track hex tiles, corporate share certificates, paper money,
-company charter markers, train cards, and private companies with automatic spacers.
+Organizes 144 track hex tiles (64 Yellow, 48 Green, 32 Brown), 72 corporate
+share certificates, 276 paper banknotes, 56 corporation tokens across 8 Korean
+Empire railroad companies (Daihan, Gyeongbu, Pyeongyang, Buha, Honam, Yeongnam,
+Fives Lille, Russia), 28 train cards, 7 private companies, and 31 extra tokens.
 """
 
 import math
@@ -113,12 +118,11 @@ project = Project(
     sdf_res=6,
 )
 
-# ── Game Component Inventory (with physical specs) ────────────────
+# ── Game Component Inventory (verified against 1899 DAIHAN Rulebook pp. 3-5, 19) ──
 for _tile_name, _tile_qty in [
-    ("Yellow Track Hex Tiles", 42),
-    ("Green Track Hex Tiles", 36),
-    ("Brown Track Hex Tiles", 24),
-    ("Grey Track Hex Tiles", 6),
+    ("Yellow Track Hex Tiles", 64),
+    ("Green Track Hex Tiles", 48),
+    ("Brown Track Hex Tiles", 32),
 ]:
     project.define_tile(_tile_name, _tile_qty, size=(tile_width, tile_width, tile_thickness), bulk=True)
 project.define_cards(
@@ -127,20 +131,25 @@ project.define_cards(
     size=(small_card_width, small_card_length),
     thickness=single_card_thickness,
 )
-project.define_piece("Paper Banknotes", 150, size=(money_width, money_length), bulk=True)
-project.define_piece("Company Charter Discs", 56, diameter=disc_diameter, thickness=disc_thickness, bulk=True)
-project.define_cards("Private Company Cards", 8, size=(card_width, card_length), thickness=single_card_thickness)
-project.define_piece("Priority Deal & Extra Markers", 6, bulk=True)
-project.define_cards("Train Cards", 26, size=(small_card_width, small_card_length), thickness=single_card_thickness)
-project.component("Game Board & Stock Market", 1, kind="board")
+project.define_piece("Paper Banknotes", 276, size=(money_width, money_length), bulk=True)
+project.define_piece("Corporation Tokens", 56, diameter=disc_diameter, thickness=disc_thickness, bulk=True)
+project.define_cards("Private Company Cards", 7, size=(card_width, card_length), thickness=single_card_thickness)
+project.define_piece("Product Hub Tokens", 12, bulk=True)
+project.define_piece("Executive Car Tokens", 12, bulk=True)
+project.define_piece("Product Source Tokens", 4, bulk=True)
+project.define_piece("Priority Deal, Round & Gyeongin Markers", 3, bulk=True)
+project.define_cards("Train Cards", 28, size=(small_card_width, small_card_length), thickness=single_card_thickness)
+project.component("Game Board", 1, kind="board")
+project.component("Revenue Board", 1, kind="board")
+project.component("Corporation Charters", 8, kind="board")
 
 project.board(
-    "Game Board & Stock Market",
+    "Game Board, Revenue Board & Charters",
     size=(box_width, box_length, board_thickness),
     position=(0.0, 0.0, usable_height),
-    count=1,
-    notes="Mounted map board and stock market atop insert",
-    component="Game Board & Stock Market",
+    count=10,
+    notes="Mounted map board, revenue board, and 8 corporation charters atop insert",
+    allocates={"Game Board": 1, "Revenue Board": 1, "Corporation Charters": 8},
 )
 
 HEX_PATTERN = PatternBuilder(PatternType.TUMBLING_BLOCKS)
@@ -218,13 +227,28 @@ company_inner_l = company_marker_box_length - wall_thickness * 2.0 + 0.6  # 37.6
 company_col_pitch = 16.8
 
 
-def _company_marker_elements(company_start: int = 1) -> tuple[CompartmentElement, ...]:
-    """CompanyMarkerBox: 2x8 circular disc wells (d=14mm) with smooth scoops & markings.
+# Official 8 major railroad corporations from 1899: Daihan rulebook (pp. 3-4)
+_COMPANY_LOGOS: tuple[tuple[str, str], ...] = (
+    ("Daihan", str(ASSETS / "company_daihan.svg")),
+    ("Gyeongbu", str(ASSETS / "company_gyeongbu.svg")),
+    ("Pyeongyang", str(ASSETS / "company_pyeongyang.svg")),
+    ("Buha", str(ASSETS / "company_buha.svg")),
+    ("Honam", str(ASSETS / "company_honam.svg")),
+    ("Yeongnam", str(ASSETS / "company_yeongnam.svg")),
+    ("FivesLille", str(ASSETS / "company_fives_lille.svg")),
+    ("Russia", str(ASSETS / "company_russia.svg")),
+)
 
-    Each pair of columns holds one railroad company's 7 charter/station discs
+
+def _company_marker_elements(
+    companies: tuple[tuple[str, str], ...],
+) -> tuple[CompartmentElement, ...]:
+    """CompanyMarkerBox: 2x8 circular disc wells (d=14mm) with smooth scoops & company SVG logos.
+
+    Each pair of columns holds one railroad company's 7 corporation tokens
     (2+2 in the first column, 2+1 in the second column). Flush white floor
-    labels mark ``2x`` / ``1x`` disc counts per well and ``C1``..``C8`` company
-    groups along the center spine.
+    labels mark ``2x`` / ``1x`` disc counts per well and each company's official
+    SVG emblem is inlaid along the center spine between the front and back rows.
     """
     elems: list[CompartmentElement] = []
     r = disc_diameter / 2.0  # 7.0mm
@@ -322,45 +346,45 @@ def _company_marker_elements(company_start: int = 1) -> tuple[CompartmentElement
             )
         )
 
-    # Company group labels (C1..C4 on Box 1, C5..C8 on Box 2) along the wide 8.5mm center spine
+    # Official company SVG logos along the wide 8.6mm center spine
     spine_y = (cy0 + cy1) / 2.0
-    for grp in range(4):
+    logo_size = 7.6
+    for grp, (comp_name, logo_path) in enumerate(companies):
         grp_cx = x0 + (grp * 2 + 0.5) * pitch
         elems.append(
             CompartmentElement(
-                shape=ElementShape.TEXT,
-                shape_file=f"C{company_start + grp}",
-                size=(12.0, 5.2),
-                offset=(grp_cx - 6.0, spine_y - 2.6),
+                shape=ElementShape.SVG,
+                shape_file=logo_path,
+                size=(logo_size, logo_size),
+                offset=(grp_cx - logo_size / 2.0, spine_y - logo_size / 2.0),
                 depth=label_depth,
                 z_offset=deck_label_z,
                 color="#ffffff",
                 pull_out=False,
-                label=f"CompanyGroup_{company_start + grp}",
+                label=f"CompanyLogo_{comp_name}",
             )
         )
     return tuple(elems)
 
 
-# ── 1. Hex Tile Boxes ─────────────────────────────────────────────
-_hex_tile_tiers = [
-    ("Yellow Track Hex Tiles", 42),
-    ("Green Track Hex Tiles", 36),
-    ("Brown Track Hex Tiles", 24),
-    ("Grey Track Hex Tiles", 6),
+# ── 1. Hex Tile Boxes (144 official tiles: 64 Yellow, 48 Green, 32 Brown) ──
+_hex_tile_tiers: list[tuple[str, dict[str, int]]] = [
+    ("Yellow Track", {"Yellow Track Hex Tiles": 36}),
+    ("Yellow & Green", {"Yellow Track Hex Tiles": 28, "Green Track Hex Tiles": 8}),
+    ("Green Track", {"Green Track Hex Tiles": 36}),
+    ("Green & Brown", {"Green Track Hex Tiles": 4, "Brown Track Hex Tiles": 32}),
 ]
-for box_num, (tile_comp, tile_qty) in enumerate(_hex_tile_tiers, start=1):
+for box_num, (lid_label, tile_allocs) in enumerate(_hex_tile_tiers, start=1):
     box = project.box(
         BoxType.CAP,
         f"HexBox_{box_num}",
         size=(hex_box_width, hex_box_length, hex_box_height),
-        lid=_lid("1899 Daihan", "darkgreen"),
+        lid=_lid(lid_label, "darkgreen"),
     )
     box.compartment(
         "Tiles",
         elements=_hex_box_elements(),
-        component=tile_comp,
-        count=tile_qty,
+        allocates=tile_allocs,
     )
 
 # ── 2. Share & Money Boxes ────────────────────────────────────────
@@ -391,17 +415,22 @@ m_box = project.box(
         logo_size_mm=16.0,
     ),
 )
-for slot in range(5):
+_money_counts = (60, 60, 56, 50, 50)  # 276 banknotes across 1, 5, 20, 100, 500
+for slot, bill_qty in enumerate(_money_counts):
     m_box.compartment(
         f"Denom_{slot + 1}",
         length_ratio=0.2,
         cut=FingerCut.SCOOP,
         component="Paper Banknotes",
-        count=30,
+        count=bill_qty,
     )
 
 # ── 3. Company Markers, Private Cards & Extra Bits ────────────────
-for i, (comp_start, lid_title) in enumerate([(1, "Companies 1-4"), (5, "Companies 5-8")]):
+_company_box_groups = [
+    (_COMPANY_LOGOS[:4], "Daihan · GB · PY · BH"),
+    (_COMPANY_LOGOS[4:], "Honam · YN · FL · RU"),
+]
+for i, (group_companies, lid_title) in enumerate(_company_box_groups):
     c_box = project.box(
         BoxType.SLIPOVER,
         f"CompanyMarkerBox_{i + 1}",
@@ -414,8 +443,8 @@ for i, (comp_start, lid_title) in enumerate([(1, "Companies 1-4"), (5, "Companie
     )
     c_box.compartment(
         "Tokens",
-        elements=_company_marker_elements(company_start=comp_start),
-        component="Company Charter Discs",
+        elements=_company_marker_elements(group_companies),
+        component="Corporation Tokens",
         count=28,
     )
     # Smooth rolled-mouth wall finger scoops aligned with every company column
@@ -449,7 +478,7 @@ project.box(
     "Cards",
     cut=FingerCut.SCOOP,
     component="Private Company Cards",
-    count=8,
+    count=7,
 )
 
 project.box(
@@ -460,8 +489,12 @@ project.box(
 ).compartment(
     "Tokens",
     cut=FingerCut.SCOOP,
-    component="Priority Deal & Extra Markers",
-    count=6,
+    allocates={
+        "Product Hub Tokens": 12,
+        "Executive Car Tokens": 12,
+        "Product Source Tokens": 4,
+        "Priority Deal, Round & Gyeongin Markers": 3,
+    },
 )
 
 # ── 4. Train Card Box ─────────────────────────────────────────────
@@ -481,7 +514,7 @@ project.box(
     depth=min(train_card_box_height, usable_height) - lid_thickness,
     cut=FingerCut.SCOOP,
     component="Train Cards",
-    count=26,
+    count=28,
 )
 
 # ── Export ────────────────────────────────────────────────────────

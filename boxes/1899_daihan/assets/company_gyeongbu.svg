@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Gyeongbu Railway: stylized Hanja 余 inside circle (strictly non-overlapping polygons) -->
+  <path fill="#000000" fill-rule="evenodd" d="
+    M 50,4 A 46,46 0 1,1 49.99,4 Z
+    M 50,13 A 37,37 0 1,0 50.01,13 Z
+  "/>
+  <!-- Roof chevron -->
+  <polygon fill="#000000" points="50,18 82,42 74,48 50,29 26,48 18,42"/>
+  <!-- Single non-overlapping cross: upper bar + lower bar + center stem -->
+  <polygon fill="#000000" points="
+    32,45 68,45 68,52 54,52 54,57 76,57 76,65 54,65 54,82 46,82
+    46,65 24,65 24,57 46,57 46,52 32,52
+  "/>
+  <!-- Left and right feet (clear of bars) -->
+  <polygon fill="#000000" points="35,68 42,71 32,82 25,78"/>
+  <polygon fill="#000000" points="65,68 58,71 68,82 75,78"/>
+</svg>
