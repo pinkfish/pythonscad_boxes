@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=5ff5e2c9,../_stl/boxes/kenmore_gold/SquareTileBox_lid.stl?v=d1f19679,../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=b86fc5a4,../_stl/boxes/kenmore_gold/StartCaveBox_lid.stl?v=495f1b03,../_stl/boxes/kenmore_gold/LootBox_body.stl?v=e91e584a,../_stl/boxes/kenmore_gold/LootBox_lid.stl?v=8e6eb5f3
+.. stl:: ../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=782ac8ca,../_stl/boxes/kenmore_gold/SquareTileBox_lid.stl?v=d1f19679,../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=546aa1c3,../_stl/boxes/kenmore_gold/StartCaveBox_lid.stl?v=495f1b03,../_stl/boxes/kenmore_gold/LootBox_body.stl?v=ab737d07,../_stl/boxes/kenmore_gold/LootBox_lid.stl?v=8e6eb5f3
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=5ff5e2c9" data-stl-combine="../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=5ff5e2c9,../_stl/boxes/kenmore_gold/SquareTileBox_lid.stl?v=d1f19679,../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=b86fc5a4,../_stl/boxes/kenmore_gold/StartCaveBox_lid.stl?v=495f1b03,../_stl/boxes/kenmore_gold/LootBox_body.stl?v=e91e584a,../_stl/boxes/kenmore_gold/LootBox_lid.stl?v=8e6eb5f3" download="KenmoreGold_full_packing.stl">⬇ Download Full Box Packing STL (<code>KenmoreGold_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=782ac8ca" data-stl-combine="../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=782ac8ca,../_stl/boxes/kenmore_gold/SquareTileBox_lid.stl?v=d1f19679,../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=546aa1c3,../_stl/boxes/kenmore_gold/StartCaveBox_lid.stl?v=495f1b03,../_stl/boxes/kenmore_gold/LootBox_body.stl?v=ab737d07,../_stl/boxes/kenmore_gold/LootBox_lid.stl?v=8e6eb5f3" download="KenmoreGold_full_packing.stl">⬇ Download Full Box Packing STL (<code>KenmoreGold_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -99,21 +99,21 @@ SquareTileBox
 
 **Assembled Box (SquareTileBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=5ff5e2c9,../_stl/boxes/kenmore_gold/SquareTileBox_lid.stl?v=d1f19679
+.. stl:: ../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=782ac8ca,../_stl/boxes/kenmore_gold/SquareTileBox_lid.stl?v=d1f19679
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=5ff5e2c9" data-stl-combine="../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=5ff5e2c9,../_stl/boxes/kenmore_gold/SquareTileBox_lid.stl?v=d1f19679" download="SquareTileBox_assembled.stl">⬇ Download Assembled SquareTileBox STL (<code>SquareTileBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=782ac8ca" data-stl-combine="../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=782ac8ca,../_stl/boxes/kenmore_gold/SquareTileBox_lid.stl?v=d1f19679" download="SquareTileBox_assembled.stl">⬇ Download Assembled SquareTileBox STL (<code>SquareTileBox_assembled.stl</code>)</a></p>
 
 **Part: SquareTileBox Body**
 
-.. stl:: ../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=5ff5e2c9
+.. stl:: ../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=782ac8ca
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=5ff5e2c9" download="SquareTileBox_body.stl">⬇ Download SquareTileBox Body STL (<code>SquareTileBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/kenmore_gold/SquareTileBox_body.stl?v=782ac8ca" download="SquareTileBox_body.stl">⬇ Download SquareTileBox Body STL (<code>SquareTileBox_body.stl</code>)</a></p>
 
 **Part: SquareTileBox Lid**
 
@@ -137,21 +137,21 @@ StartCaveBox
 
 **Assembled Box (StartCaveBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=b86fc5a4,../_stl/boxes/kenmore_gold/StartCaveBox_lid.stl?v=495f1b03
+.. stl:: ../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=546aa1c3,../_stl/boxes/kenmore_gold/StartCaveBox_lid.stl?v=495f1b03
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=b86fc5a4" data-stl-combine="../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=b86fc5a4,../_stl/boxes/kenmore_gold/StartCaveBox_lid.stl?v=495f1b03" download="StartCaveBox_assembled.stl">⬇ Download Assembled StartCaveBox STL (<code>StartCaveBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=546aa1c3" data-stl-combine="../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=546aa1c3,../_stl/boxes/kenmore_gold/StartCaveBox_lid.stl?v=495f1b03" download="StartCaveBox_assembled.stl">⬇ Download Assembled StartCaveBox STL (<code>StartCaveBox_assembled.stl</code>)</a></p>
 
 **Part: StartCaveBox Body**
 
-.. stl:: ../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=b86fc5a4
+.. stl:: ../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=546aa1c3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=b86fc5a4" download="StartCaveBox_body.stl">⬇ Download StartCaveBox Body STL (<code>StartCaveBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/kenmore_gold/StartCaveBox_body.stl?v=546aa1c3" download="StartCaveBox_body.stl">⬇ Download StartCaveBox Body STL (<code>StartCaveBox_body.stl</code>)</a></p>
 
 **Part: StartCaveBox Lid**
 
@@ -175,21 +175,21 @@ LootBox
 
 **Assembled Box (LootBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/kenmore_gold/LootBox_body.stl?v=e91e584a,../_stl/boxes/kenmore_gold/LootBox_lid.stl?v=8e6eb5f3
+.. stl:: ../_stl/boxes/kenmore_gold/LootBox_body.stl?v=ab737d07,../_stl/boxes/kenmore_gold/LootBox_lid.stl?v=8e6eb5f3
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/kenmore_gold/LootBox_body.stl?v=e91e584a" data-stl-combine="../_stl/boxes/kenmore_gold/LootBox_body.stl?v=e91e584a,../_stl/boxes/kenmore_gold/LootBox_lid.stl?v=8e6eb5f3" download="LootBox_assembled.stl">⬇ Download Assembled LootBox STL (<code>LootBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/kenmore_gold/LootBox_body.stl?v=ab737d07" data-stl-combine="../_stl/boxes/kenmore_gold/LootBox_body.stl?v=ab737d07,../_stl/boxes/kenmore_gold/LootBox_lid.stl?v=8e6eb5f3" download="LootBox_assembled.stl">⬇ Download Assembled LootBox STL (<code>LootBox_assembled.stl</code>)</a></p>
 
 **Part: LootBox Body**
 
-.. stl:: ../_stl/boxes/kenmore_gold/LootBox_body.stl?v=e91e584a
+.. stl:: ../_stl/boxes/kenmore_gold/LootBox_body.stl?v=ab737d07
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/kenmore_gold/LootBox_body.stl?v=e91e584a" download="LootBox_body.stl">⬇ Download LootBox Body STL (<code>LootBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/kenmore_gold/LootBox_body.stl?v=ab737d07" download="LootBox_body.stl">⬇ Download LootBox Body STL (<code>LootBox_body.stl</code>)</a></p>
 
 **Part: LootBox Lid**
 

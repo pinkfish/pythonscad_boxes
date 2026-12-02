@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/modern_art/CardBox_body.stl?v=6873938b,../_stl/boxes/modern_art/CardBox_lid.stl?v=c5c4b94e,../_stl/boxes/modern_art/TokensBox_body.stl?v=c5fc8fff,../_stl/boxes/modern_art/TokensBox_lid.stl?v=16c5922a
+.. stl:: ../_stl/boxes/modern_art/CardBox_body.stl?v=f07c114a,../_stl/boxes/modern_art/CardBox_lid.stl?v=c5c4b94e,../_stl/boxes/modern_art/TokensBox_body.stl?v=c5fc8fff,../_stl/boxes/modern_art/TokensBox_lid.stl?v=16c5922a
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/modern_art/CardBox_body.stl?v=6873938b" data-stl-combine="../_stl/boxes/modern_art/CardBox_body.stl?v=6873938b,../_stl/boxes/modern_art/CardBox_lid.stl?v=c5c4b94e,../_stl/boxes/modern_art/TokensBox_body.stl?v=c5fc8fff,../_stl/boxes/modern_art/TokensBox_lid.stl?v=16c5922a" download="ModernArt_full_packing.stl">⬇ Download Full Box Packing STL (<code>ModernArt_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/modern_art/CardBox_body.stl?v=f07c114a" data-stl-combine="../_stl/boxes/modern_art/CardBox_body.stl?v=f07c114a,../_stl/boxes/modern_art/CardBox_lid.stl?v=c5c4b94e,../_stl/boxes/modern_art/TokensBox_body.stl?v=c5fc8fff,../_stl/boxes/modern_art/TokensBox_lid.stl?v=16c5922a" download="ModernArt_full_packing.stl">⬇ Download Full Box Packing STL (<code>ModernArt_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -109,21 +109,21 @@ CardBox
 
 **Assembled Box (CardBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/modern_art/CardBox_body.stl?v=6873938b,../_stl/boxes/modern_art/CardBox_lid.stl?v=c5c4b94e
+.. stl:: ../_stl/boxes/modern_art/CardBox_body.stl?v=f07c114a,../_stl/boxes/modern_art/CardBox_lid.stl?v=c5c4b94e
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/modern_art/CardBox_body.stl?v=6873938b" data-stl-combine="../_stl/boxes/modern_art/CardBox_body.stl?v=6873938b,../_stl/boxes/modern_art/CardBox_lid.stl?v=c5c4b94e" download="CardBox_assembled.stl">⬇ Download Assembled CardBox STL (<code>CardBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/modern_art/CardBox_body.stl?v=f07c114a" data-stl-combine="../_stl/boxes/modern_art/CardBox_body.stl?v=f07c114a,../_stl/boxes/modern_art/CardBox_lid.stl?v=c5c4b94e" download="CardBox_assembled.stl">⬇ Download Assembled CardBox STL (<code>CardBox_assembled.stl</code>)</a></p>
 
 **Part: CardBox Body**
 
-.. stl:: ../_stl/boxes/modern_art/CardBox_body.stl?v=6873938b
+.. stl:: ../_stl/boxes/modern_art/CardBox_body.stl?v=f07c114a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/modern_art/CardBox_body.stl?v=6873938b" download="CardBox_body.stl">⬇ Download CardBox Body STL (<code>CardBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/modern_art/CardBox_body.stl?v=f07c114a" download="CardBox_body.stl">⬇ Download CardBox Body STL (<code>CardBox_body.stl</code>)</a></p>
 
 **Part: CardBox Lid**
 

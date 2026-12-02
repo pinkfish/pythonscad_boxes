@@ -452,7 +452,6 @@ class GeometryPipeline:
 
         if resolved.compartments is not None and body is not None:
             from pyboxbuilder.box.features import hinge_intrusion, magnetic_hinge_catch
-            from pyboxbuilder.box.types.cap import CapBox
             from pyboxbuilder.box.types.cap_path import CapPathBox
             from pyboxbuilder.box.types.clamshell import ClamshellBox
             from pyboxbuilder.box.types.dice_tray import DiceTrayBox
@@ -462,7 +461,6 @@ class GeometryPipeline:
             from pyboxbuilder.box.types.sleeve_drawer import SleeveDrawerBox
             from pyboxbuilder.box.types.sliding_catch import SlidingCatchBox
             from pyboxbuilder.box.types.sliding_hinge import SlidingHingeBox
-            from pyboxbuilder.box.types.slipover import SlipoverBox
             from pyboxbuilder.box.types.slipover_path import SlipoverPathBox
             from pyboxbuilder.compartments.carve import build_contents, build_inserts
 
@@ -479,10 +477,8 @@ class GeometryPipeline:
             if isinstance(
                 box,
                 (
-                    CapBox,
                     CapPathBox,
                     DiceTrayBox,
-                    SlipoverBox,
                     SlipoverPathBox,
                     SlidingCatchBox,
                     SleeveDrawerBox,

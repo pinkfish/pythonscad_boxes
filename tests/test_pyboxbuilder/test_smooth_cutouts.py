@@ -7,7 +7,7 @@ import importlib.util
 import unittest
 from pathlib import Path
 
-from pyboxbuilder import CompartmentElement, ElementShape, finger_bite
+from pyboxbuilder import BoxType, CompartmentElement, ElementShape, FingerCut, Project, finger_bite
 from pyboxbuilder.compartments.element import (
     build_element,
     effective_bottom_rounding,
@@ -101,3 +101,41 @@ class SmoothFingerCutoutTests(unittest.TestCase):
             [],
             f"Found unrounded sharp cylindrical finger bites violating FR-108: {sharp_violations[:10]}",
         )
+
+    def test_cap_and_slipover_money_boxes_honor_wall_only_scoops(self) -> None:
+        """CapBox and SlipoverBox compartments with cut=FingerCut.SCOOP must carve wall dips, not floor holes."""
+        import openscad
+
+        def _mesh_vol(solid: object) -> float:
+            raw = solid.to_csg().shape if hasattr(solid, "to_csg") else getattr(solid, "shape", solid)
+            verts, faces = openscad.mesh(raw)
+            vol = 0.0
+            for f in faces:
+                p0 = verts[f[0]]
+                for k in range(1, len(f) - 1):
+                    p1, p2 = verts[f[k]], verts[f[k + 1]]
+                    vol += (
+                        p0[0] * (p1[1] * p2[2] - p1[2] * p2[1])
+                        + p0[1] * (p1[2] * p2[0] - p1[0] * p2[2])
+                        + p0[2] * (p1[0] * p2[1] - p1[1] * p2[0])
+                    ) / 6.0
+            return abs(vol)
+
+        for box_type in (BoxType.CAP, BoxType.SLIPOVER):
+            vols: dict[bool, float] = {}
+            for with_scoop in (False, True):
+                proj = Project("MoneyTest", wall_thickness=2.0, floor_thickness=2.0, lid_thickness=2.0)
+                b = proj.box(box_type, "MoneyBox", size=(120.0, 80.0, 14.0))
+                for i in range(2):
+                    b.compartment(
+                        f"Denom_{i}",
+                        width_ratio=0.5,
+                        cut=FingerCut.SCOOP if with_scoop else None,
+                    )
+                body_piece = next(p for p in proj.build().pieces if p.kind == "body")
+                vols[with_scoop] = _mesh_vol(body_piece._build())
+            self.assertLess(
+                vols[True],
+                vols[False] - 50.0,
+                f"{box_type.name} MoneyBox with cut=FingerCut.SCOOP must remove wall material for finger access",
+            )

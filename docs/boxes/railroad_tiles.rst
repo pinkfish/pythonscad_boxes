@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b6a4698f,../_stl/boxes/railroad_tiles/Tokens_1_Tier1_lid.stl?v=85990dad,../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=814111e3,../_stl/boxes/railroad_tiles/Tokens_1_Tier2_lid.stl?v=19fb8ce7,../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=777c5a27,../_stl/boxes/railroad_tiles/Tokens_2_Tier1_lid.stl?v=e88f56cc,../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=4472d5d7,../_stl/boxes/railroad_tiles/Tokens_2_Tier2_lid.stl?v=5601bb2b,../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=cfced14d,../_stl/boxes/railroad_tiles/Tokens_3_Tier1_lid.stl?v=e1bbfc7b,../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=951f78bf,../_stl/boxes/railroad_tiles/Tokens_3_Tier2_lid.stl?v=d709e016,../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=382ab3da,../_stl/boxes/railroad_tiles/Tokens_4_Tier1_lid.stl?v=b7a092fe,../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=138d80c3,../_stl/boxes/railroad_tiles/Tokens_4_Tier2_lid.stl?v=e1d45b40,../_stl/boxes/railroad_tiles/PlayerMarkersBox_body.stl?v=4f1e1fc0,../_stl/boxes/railroad_tiles/PlayerMarkersBox_lid.stl?v=e0c0ee45,../_stl/boxes/railroad_tiles/StartingClocksBox_body.stl?v=c3775eb1,../_stl/boxes/railroad_tiles/StartingClocksBox_lid.stl?v=6b7c7049,../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=0004cbaa,../_stl/boxes/railroad_tiles/ObjectiveBox_1_lid.stl?v=b065d2d5,../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=79fa9a6c,../_stl/boxes/railroad_tiles/ObjectiveBox_2_lid.stl?v=0e8e98f2,../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=136e2315,../_stl/boxes/railroad_tiles/ObjectiveBox_3_lid.stl?v=cd10aea0,../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=9fd70437,../_stl/boxes/railroad_tiles/ObjectiveBox_4_lid.stl?v=7c1c65f1,../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=f477ab9d,../_stl/boxes/railroad_tiles/ObjectiveBox_5_lid.stl?v=019c7e83,../_stl/boxes/railroad_tiles/spacer_1.stl?v=0ae1268a,../_stl/boxes/railroad_tiles/spacer_2.stl?v=2a4d73a5,../_stl/boxes/railroad_tiles/spacer_3.stl?v=b7358979,../_stl/boxes/railroad_tiles/spacer_4.stl?v=a57c9e27
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b9073da1,../_stl/boxes/railroad_tiles/Tokens_1_Tier1_lid.stl?v=85990dad,../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=b073ed1d,../_stl/boxes/railroad_tiles/Tokens_1_Tier2_lid.stl?v=19fb8ce7,../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=14b10765,../_stl/boxes/railroad_tiles/Tokens_2_Tier1_lid.stl?v=e88f56cc,../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=6c0cec61,../_stl/boxes/railroad_tiles/Tokens_2_Tier2_lid.stl?v=5601bb2b,../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=315c627e,../_stl/boxes/railroad_tiles/Tokens_3_Tier1_lid.stl?v=e1bbfc7b,../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=9b72356a,../_stl/boxes/railroad_tiles/Tokens_3_Tier2_lid.stl?v=d709e016,../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=6787aea7,../_stl/boxes/railroad_tiles/Tokens_4_Tier1_lid.stl?v=b7a092fe,../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=d7a078e3,../_stl/boxes/railroad_tiles/Tokens_4_Tier2_lid.stl?v=e1d45b40,../_stl/boxes/railroad_tiles/PlayerMarkersBox_body.stl?v=4f1e1fc0,../_stl/boxes/railroad_tiles/PlayerMarkersBox_lid.stl?v=e0c0ee45,../_stl/boxes/railroad_tiles/StartingClocksBox_body.stl?v=c3775eb1,../_stl/boxes/railroad_tiles/StartingClocksBox_lid.stl?v=6b7c7049,../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=23d05215,../_stl/boxes/railroad_tiles/ObjectiveBox_1_lid.stl?v=b065d2d5,../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=15d9c65c,../_stl/boxes/railroad_tiles/ObjectiveBox_2_lid.stl?v=0e8e98f2,../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=65da31c1,../_stl/boxes/railroad_tiles/ObjectiveBox_3_lid.stl?v=cd10aea0,../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=1ec49fd1,../_stl/boxes/railroad_tiles/ObjectiveBox_4_lid.stl?v=7c1c65f1,../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=a4ff268a,../_stl/boxes/railroad_tiles/ObjectiveBox_5_lid.stl?v=019c7e83,../_stl/boxes/railroad_tiles/spacer_1.stl?v=0ae1268a,../_stl/boxes/railroad_tiles/spacer_2.stl?v=2a4d73a5,../_stl/boxes/railroad_tiles/spacer_3.stl?v=b7358979,../_stl/boxes/railroad_tiles/spacer_4.stl?v=a57c9e27
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b6a4698f" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b6a4698f,../_stl/boxes/railroad_tiles/Tokens_1_Tier1_lid.stl?v=85990dad,../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=814111e3,../_stl/boxes/railroad_tiles/Tokens_1_Tier2_lid.stl?v=19fb8ce7,../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=777c5a27,../_stl/boxes/railroad_tiles/Tokens_2_Tier1_lid.stl?v=e88f56cc,../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=4472d5d7,../_stl/boxes/railroad_tiles/Tokens_2_Tier2_lid.stl?v=5601bb2b,../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=cfced14d,../_stl/boxes/railroad_tiles/Tokens_3_Tier1_lid.stl?v=e1bbfc7b,../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=951f78bf,../_stl/boxes/railroad_tiles/Tokens_3_Tier2_lid.stl?v=d709e016,../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=382ab3da,../_stl/boxes/railroad_tiles/Tokens_4_Tier1_lid.stl?v=b7a092fe,../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=138d80c3,../_stl/boxes/railroad_tiles/Tokens_4_Tier2_lid.stl?v=e1d45b40,../_stl/boxes/railroad_tiles/PlayerMarkersBox_body.stl?v=4f1e1fc0,../_stl/boxes/railroad_tiles/PlayerMarkersBox_lid.stl?v=e0c0ee45,../_stl/boxes/railroad_tiles/StartingClocksBox_body.stl?v=c3775eb1,../_stl/boxes/railroad_tiles/StartingClocksBox_lid.stl?v=6b7c7049,../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=0004cbaa,../_stl/boxes/railroad_tiles/ObjectiveBox_1_lid.stl?v=b065d2d5,../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=79fa9a6c,../_stl/boxes/railroad_tiles/ObjectiveBox_2_lid.stl?v=0e8e98f2,../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=136e2315,../_stl/boxes/railroad_tiles/ObjectiveBox_3_lid.stl?v=cd10aea0,../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=9fd70437,../_stl/boxes/railroad_tiles/ObjectiveBox_4_lid.stl?v=7c1c65f1,../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=f477ab9d,../_stl/boxes/railroad_tiles/ObjectiveBox_5_lid.stl?v=019c7e83,../_stl/boxes/railroad_tiles/spacer_1.stl?v=0ae1268a,../_stl/boxes/railroad_tiles/spacer_2.stl?v=2a4d73a5,../_stl/boxes/railroad_tiles/spacer_3.stl?v=b7358979,../_stl/boxes/railroad_tiles/spacer_4.stl?v=a57c9e27" download="RailroadTiles_full_packing.stl">⬇ Download Full Box Packing STL (<code>RailroadTiles_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b9073da1" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b9073da1,../_stl/boxes/railroad_tiles/Tokens_1_Tier1_lid.stl?v=85990dad,../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=b073ed1d,../_stl/boxes/railroad_tiles/Tokens_1_Tier2_lid.stl?v=19fb8ce7,../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=14b10765,../_stl/boxes/railroad_tiles/Tokens_2_Tier1_lid.stl?v=e88f56cc,../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=6c0cec61,../_stl/boxes/railroad_tiles/Tokens_2_Tier2_lid.stl?v=5601bb2b,../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=315c627e,../_stl/boxes/railroad_tiles/Tokens_3_Tier1_lid.stl?v=e1bbfc7b,../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=9b72356a,../_stl/boxes/railroad_tiles/Tokens_3_Tier2_lid.stl?v=d709e016,../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=6787aea7,../_stl/boxes/railroad_tiles/Tokens_4_Tier1_lid.stl?v=b7a092fe,../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=d7a078e3,../_stl/boxes/railroad_tiles/Tokens_4_Tier2_lid.stl?v=e1d45b40,../_stl/boxes/railroad_tiles/PlayerMarkersBox_body.stl?v=4f1e1fc0,../_stl/boxes/railroad_tiles/PlayerMarkersBox_lid.stl?v=e0c0ee45,../_stl/boxes/railroad_tiles/StartingClocksBox_body.stl?v=c3775eb1,../_stl/boxes/railroad_tiles/StartingClocksBox_lid.stl?v=6b7c7049,../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=23d05215,../_stl/boxes/railroad_tiles/ObjectiveBox_1_lid.stl?v=b065d2d5,../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=15d9c65c,../_stl/boxes/railroad_tiles/ObjectiveBox_2_lid.stl?v=0e8e98f2,../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=65da31c1,../_stl/boxes/railroad_tiles/ObjectiveBox_3_lid.stl?v=cd10aea0,../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=1ec49fd1,../_stl/boxes/railroad_tiles/ObjectiveBox_4_lid.stl?v=7c1c65f1,../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=a4ff268a,../_stl/boxes/railroad_tiles/ObjectiveBox_5_lid.stl?v=019c7e83,../_stl/boxes/railroad_tiles/spacer_1.stl?v=0ae1268a,../_stl/boxes/railroad_tiles/spacer_2.stl?v=2a4d73a5,../_stl/boxes/railroad_tiles/spacer_3.stl?v=b7358979,../_stl/boxes/railroad_tiles/spacer_4.stl?v=a57c9e27" download="RailroadTiles_full_packing.stl">⬇ Download Full Box Packing STL (<code>RailroadTiles_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -194,21 +194,21 @@ Tokens_1_Tier1
 
 **Assembled Box (Tokens_1_Tier1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b6a4698f,../_stl/boxes/railroad_tiles/Tokens_1_Tier1_lid.stl?v=85990dad
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b9073da1,../_stl/boxes/railroad_tiles/Tokens_1_Tier1_lid.stl?v=85990dad
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b6a4698f" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b6a4698f,../_stl/boxes/railroad_tiles/Tokens_1_Tier1_lid.stl?v=85990dad" download="Tokens_1_Tier1_assembled.stl">⬇ Download Assembled Tokens_1_Tier1 STL (<code>Tokens_1_Tier1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b9073da1" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b9073da1,../_stl/boxes/railroad_tiles/Tokens_1_Tier1_lid.stl?v=85990dad" download="Tokens_1_Tier1_assembled.stl">⬇ Download Assembled Tokens_1_Tier1 STL (<code>Tokens_1_Tier1_assembled.stl</code>)</a></p>
 
 **Part: Tokens_1_Tier1 Body**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b6a4698f
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b9073da1
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b6a4698f" download="Tokens_1_Tier1_body.stl">⬇ Download Tokens_1_Tier1 Body STL (<code>Tokens_1_Tier1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_1_Tier1_body.stl?v=b9073da1" download="Tokens_1_Tier1_body.stl">⬇ Download Tokens_1_Tier1 Body STL (<code>Tokens_1_Tier1_body.stl</code>)</a></p>
 
 **Part: Tokens_1_Tier1 Lid**
 
@@ -232,21 +232,21 @@ Tokens_1_Tier2
 
 **Assembled Box (Tokens_1_Tier2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=814111e3,../_stl/boxes/railroad_tiles/Tokens_1_Tier2_lid.stl?v=19fb8ce7
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=b073ed1d,../_stl/boxes/railroad_tiles/Tokens_1_Tier2_lid.stl?v=19fb8ce7
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=814111e3" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=814111e3,../_stl/boxes/railroad_tiles/Tokens_1_Tier2_lid.stl?v=19fb8ce7" download="Tokens_1_Tier2_assembled.stl">⬇ Download Assembled Tokens_1_Tier2 STL (<code>Tokens_1_Tier2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=b073ed1d" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=b073ed1d,../_stl/boxes/railroad_tiles/Tokens_1_Tier2_lid.stl?v=19fb8ce7" download="Tokens_1_Tier2_assembled.stl">⬇ Download Assembled Tokens_1_Tier2 STL (<code>Tokens_1_Tier2_assembled.stl</code>)</a></p>
 
 **Part: Tokens_1_Tier2 Body**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=814111e3
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=b073ed1d
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=814111e3" download="Tokens_1_Tier2_body.stl">⬇ Download Tokens_1_Tier2 Body STL (<code>Tokens_1_Tier2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_1_Tier2_body.stl?v=b073ed1d" download="Tokens_1_Tier2_body.stl">⬇ Download Tokens_1_Tier2 Body STL (<code>Tokens_1_Tier2_body.stl</code>)</a></p>
 
 **Part: Tokens_1_Tier2 Lid**
 
@@ -270,21 +270,21 @@ Tokens_2_Tier1
 
 **Assembled Box (Tokens_2_Tier1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=777c5a27,../_stl/boxes/railroad_tiles/Tokens_2_Tier1_lid.stl?v=e88f56cc
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=14b10765,../_stl/boxes/railroad_tiles/Tokens_2_Tier1_lid.stl?v=e88f56cc
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=777c5a27" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=777c5a27,../_stl/boxes/railroad_tiles/Tokens_2_Tier1_lid.stl?v=e88f56cc" download="Tokens_2_Tier1_assembled.stl">⬇ Download Assembled Tokens_2_Tier1 STL (<code>Tokens_2_Tier1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=14b10765" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=14b10765,../_stl/boxes/railroad_tiles/Tokens_2_Tier1_lid.stl?v=e88f56cc" download="Tokens_2_Tier1_assembled.stl">⬇ Download Assembled Tokens_2_Tier1 STL (<code>Tokens_2_Tier1_assembled.stl</code>)</a></p>
 
 **Part: Tokens_2_Tier1 Body**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=777c5a27
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=14b10765
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=777c5a27" download="Tokens_2_Tier1_body.stl">⬇ Download Tokens_2_Tier1 Body STL (<code>Tokens_2_Tier1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_2_Tier1_body.stl?v=14b10765" download="Tokens_2_Tier1_body.stl">⬇ Download Tokens_2_Tier1 Body STL (<code>Tokens_2_Tier1_body.stl</code>)</a></p>
 
 **Part: Tokens_2_Tier1 Lid**
 
@@ -308,21 +308,21 @@ Tokens_2_Tier2
 
 **Assembled Box (Tokens_2_Tier2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=4472d5d7,../_stl/boxes/railroad_tiles/Tokens_2_Tier2_lid.stl?v=5601bb2b
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=6c0cec61,../_stl/boxes/railroad_tiles/Tokens_2_Tier2_lid.stl?v=5601bb2b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=4472d5d7" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=4472d5d7,../_stl/boxes/railroad_tiles/Tokens_2_Tier2_lid.stl?v=5601bb2b" download="Tokens_2_Tier2_assembled.stl">⬇ Download Assembled Tokens_2_Tier2 STL (<code>Tokens_2_Tier2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=6c0cec61" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=6c0cec61,../_stl/boxes/railroad_tiles/Tokens_2_Tier2_lid.stl?v=5601bb2b" download="Tokens_2_Tier2_assembled.stl">⬇ Download Assembled Tokens_2_Tier2 STL (<code>Tokens_2_Tier2_assembled.stl</code>)</a></p>
 
 **Part: Tokens_2_Tier2 Body**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=4472d5d7
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=6c0cec61
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=4472d5d7" download="Tokens_2_Tier2_body.stl">⬇ Download Tokens_2_Tier2 Body STL (<code>Tokens_2_Tier2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_2_Tier2_body.stl?v=6c0cec61" download="Tokens_2_Tier2_body.stl">⬇ Download Tokens_2_Tier2 Body STL (<code>Tokens_2_Tier2_body.stl</code>)</a></p>
 
 **Part: Tokens_2_Tier2 Lid**
 
@@ -346,21 +346,21 @@ Tokens_3_Tier1
 
 **Assembled Box (Tokens_3_Tier1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=cfced14d,../_stl/boxes/railroad_tiles/Tokens_3_Tier1_lid.stl?v=e1bbfc7b
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=315c627e,../_stl/boxes/railroad_tiles/Tokens_3_Tier1_lid.stl?v=e1bbfc7b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=cfced14d" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=cfced14d,../_stl/boxes/railroad_tiles/Tokens_3_Tier1_lid.stl?v=e1bbfc7b" download="Tokens_3_Tier1_assembled.stl">⬇ Download Assembled Tokens_3_Tier1 STL (<code>Tokens_3_Tier1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=315c627e" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=315c627e,../_stl/boxes/railroad_tiles/Tokens_3_Tier1_lid.stl?v=e1bbfc7b" download="Tokens_3_Tier1_assembled.stl">⬇ Download Assembled Tokens_3_Tier1 STL (<code>Tokens_3_Tier1_assembled.stl</code>)</a></p>
 
 **Part: Tokens_3_Tier1 Body**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=cfced14d
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=315c627e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=cfced14d" download="Tokens_3_Tier1_body.stl">⬇ Download Tokens_3_Tier1 Body STL (<code>Tokens_3_Tier1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_3_Tier1_body.stl?v=315c627e" download="Tokens_3_Tier1_body.stl">⬇ Download Tokens_3_Tier1 Body STL (<code>Tokens_3_Tier1_body.stl</code>)</a></p>
 
 **Part: Tokens_3_Tier1 Lid**
 
@@ -384,21 +384,21 @@ Tokens_3_Tier2
 
 **Assembled Box (Tokens_3_Tier2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=951f78bf,../_stl/boxes/railroad_tiles/Tokens_3_Tier2_lid.stl?v=d709e016
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=9b72356a,../_stl/boxes/railroad_tiles/Tokens_3_Tier2_lid.stl?v=d709e016
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=951f78bf" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=951f78bf,../_stl/boxes/railroad_tiles/Tokens_3_Tier2_lid.stl?v=d709e016" download="Tokens_3_Tier2_assembled.stl">⬇ Download Assembled Tokens_3_Tier2 STL (<code>Tokens_3_Tier2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=9b72356a" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=9b72356a,../_stl/boxes/railroad_tiles/Tokens_3_Tier2_lid.stl?v=d709e016" download="Tokens_3_Tier2_assembled.stl">⬇ Download Assembled Tokens_3_Tier2 STL (<code>Tokens_3_Tier2_assembled.stl</code>)</a></p>
 
 **Part: Tokens_3_Tier2 Body**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=951f78bf
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=9b72356a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=951f78bf" download="Tokens_3_Tier2_body.stl">⬇ Download Tokens_3_Tier2 Body STL (<code>Tokens_3_Tier2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_3_Tier2_body.stl?v=9b72356a" download="Tokens_3_Tier2_body.stl">⬇ Download Tokens_3_Tier2 Body STL (<code>Tokens_3_Tier2_body.stl</code>)</a></p>
 
 **Part: Tokens_3_Tier2 Lid**
 
@@ -422,21 +422,21 @@ Tokens_4_Tier1
 
 **Assembled Box (Tokens_4_Tier1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=382ab3da,../_stl/boxes/railroad_tiles/Tokens_4_Tier1_lid.stl?v=b7a092fe
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=6787aea7,../_stl/boxes/railroad_tiles/Tokens_4_Tier1_lid.stl?v=b7a092fe
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=382ab3da" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=382ab3da,../_stl/boxes/railroad_tiles/Tokens_4_Tier1_lid.stl?v=b7a092fe" download="Tokens_4_Tier1_assembled.stl">⬇ Download Assembled Tokens_4_Tier1 STL (<code>Tokens_4_Tier1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=6787aea7" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=6787aea7,../_stl/boxes/railroad_tiles/Tokens_4_Tier1_lid.stl?v=b7a092fe" download="Tokens_4_Tier1_assembled.stl">⬇ Download Assembled Tokens_4_Tier1 STL (<code>Tokens_4_Tier1_assembled.stl</code>)</a></p>
 
 **Part: Tokens_4_Tier1 Body**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=382ab3da
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=6787aea7
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=382ab3da" download="Tokens_4_Tier1_body.stl">⬇ Download Tokens_4_Tier1 Body STL (<code>Tokens_4_Tier1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_4_Tier1_body.stl?v=6787aea7" download="Tokens_4_Tier1_body.stl">⬇ Download Tokens_4_Tier1 Body STL (<code>Tokens_4_Tier1_body.stl</code>)</a></p>
 
 **Part: Tokens_4_Tier1 Lid**
 
@@ -460,21 +460,21 @@ Tokens_4_Tier2
 
 **Assembled Box (Tokens_4_Tier2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=138d80c3,../_stl/boxes/railroad_tiles/Tokens_4_Tier2_lid.stl?v=e1d45b40
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=d7a078e3,../_stl/boxes/railroad_tiles/Tokens_4_Tier2_lid.stl?v=e1d45b40
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=138d80c3" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=138d80c3,../_stl/boxes/railroad_tiles/Tokens_4_Tier2_lid.stl?v=e1d45b40" download="Tokens_4_Tier2_assembled.stl">⬇ Download Assembled Tokens_4_Tier2 STL (<code>Tokens_4_Tier2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=d7a078e3" data-stl-combine="../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=d7a078e3,../_stl/boxes/railroad_tiles/Tokens_4_Tier2_lid.stl?v=e1d45b40" download="Tokens_4_Tier2_assembled.stl">⬇ Download Assembled Tokens_4_Tier2 STL (<code>Tokens_4_Tier2_assembled.stl</code>)</a></p>
 
 **Part: Tokens_4_Tier2 Body**
 
-.. stl:: ../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=138d80c3
+.. stl:: ../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=d7a078e3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=138d80c3" download="Tokens_4_Tier2_body.stl">⬇ Download Tokens_4_Tier2 Body STL (<code>Tokens_4_Tier2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/Tokens_4_Tier2_body.stl?v=d7a078e3" download="Tokens_4_Tier2_body.stl">⬇ Download Tokens_4_Tier2 Body STL (<code>Tokens_4_Tier2_body.stl</code>)</a></p>
 
 **Part: Tokens_4_Tier2 Lid**
 
@@ -574,21 +574,21 @@ ObjectiveBox_1
 
 **Assembled Box (ObjectiveBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=0004cbaa,../_stl/boxes/railroad_tiles/ObjectiveBox_1_lid.stl?v=b065d2d5
+.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=23d05215,../_stl/boxes/railroad_tiles/ObjectiveBox_1_lid.stl?v=b065d2d5
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=0004cbaa" data-stl-combine="../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=0004cbaa,../_stl/boxes/railroad_tiles/ObjectiveBox_1_lid.stl?v=b065d2d5" download="ObjectiveBox_1_assembled.stl">⬇ Download Assembled ObjectiveBox_1 STL (<code>ObjectiveBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=23d05215" data-stl-combine="../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=23d05215,../_stl/boxes/railroad_tiles/ObjectiveBox_1_lid.stl?v=b065d2d5" download="ObjectiveBox_1_assembled.stl">⬇ Download Assembled ObjectiveBox_1 STL (<code>ObjectiveBox_1_assembled.stl</code>)</a></p>
 
 **Part: ObjectiveBox_1 Body**
 
-.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=0004cbaa
+.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=23d05215
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=0004cbaa" download="ObjectiveBox_1_body.stl">⬇ Download ObjectiveBox_1 Body STL (<code>ObjectiveBox_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_1_body.stl?v=23d05215" download="ObjectiveBox_1_body.stl">⬇ Download ObjectiveBox_1 Body STL (<code>ObjectiveBox_1_body.stl</code>)</a></p>
 
 **Part: ObjectiveBox_1 Lid**
 
@@ -612,21 +612,21 @@ ObjectiveBox_2
 
 **Assembled Box (ObjectiveBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=79fa9a6c,../_stl/boxes/railroad_tiles/ObjectiveBox_2_lid.stl?v=0e8e98f2
+.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=15d9c65c,../_stl/boxes/railroad_tiles/ObjectiveBox_2_lid.stl?v=0e8e98f2
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=79fa9a6c" data-stl-combine="../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=79fa9a6c,../_stl/boxes/railroad_tiles/ObjectiveBox_2_lid.stl?v=0e8e98f2" download="ObjectiveBox_2_assembled.stl">⬇ Download Assembled ObjectiveBox_2 STL (<code>ObjectiveBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=15d9c65c" data-stl-combine="../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=15d9c65c,../_stl/boxes/railroad_tiles/ObjectiveBox_2_lid.stl?v=0e8e98f2" download="ObjectiveBox_2_assembled.stl">⬇ Download Assembled ObjectiveBox_2 STL (<code>ObjectiveBox_2_assembled.stl</code>)</a></p>
 
 **Part: ObjectiveBox_2 Body**
 
-.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=79fa9a6c
+.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=15d9c65c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=79fa9a6c" download="ObjectiveBox_2_body.stl">⬇ Download ObjectiveBox_2 Body STL (<code>ObjectiveBox_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_2_body.stl?v=15d9c65c" download="ObjectiveBox_2_body.stl">⬇ Download ObjectiveBox_2 Body STL (<code>ObjectiveBox_2_body.stl</code>)</a></p>
 
 **Part: ObjectiveBox_2 Lid**
 
@@ -650,21 +650,21 @@ ObjectiveBox_3
 
 **Assembled Box (ObjectiveBox_3 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=136e2315,../_stl/boxes/railroad_tiles/ObjectiveBox_3_lid.stl?v=cd10aea0
+.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=65da31c1,../_stl/boxes/railroad_tiles/ObjectiveBox_3_lid.stl?v=cd10aea0
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=136e2315" data-stl-combine="../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=136e2315,../_stl/boxes/railroad_tiles/ObjectiveBox_3_lid.stl?v=cd10aea0" download="ObjectiveBox_3_assembled.stl">⬇ Download Assembled ObjectiveBox_3 STL (<code>ObjectiveBox_3_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=65da31c1" data-stl-combine="../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=65da31c1,../_stl/boxes/railroad_tiles/ObjectiveBox_3_lid.stl?v=cd10aea0" download="ObjectiveBox_3_assembled.stl">⬇ Download Assembled ObjectiveBox_3 STL (<code>ObjectiveBox_3_assembled.stl</code>)</a></p>
 
 **Part: ObjectiveBox_3 Body**
 
-.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=136e2315
+.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=65da31c1
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=136e2315" download="ObjectiveBox_3_body.stl">⬇ Download ObjectiveBox_3 Body STL (<code>ObjectiveBox_3_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_3_body.stl?v=65da31c1" download="ObjectiveBox_3_body.stl">⬇ Download ObjectiveBox_3 Body STL (<code>ObjectiveBox_3_body.stl</code>)</a></p>
 
 **Part: ObjectiveBox_3 Lid**
 
@@ -688,21 +688,21 @@ ObjectiveBox_4
 
 **Assembled Box (ObjectiveBox_4 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=9fd70437,../_stl/boxes/railroad_tiles/ObjectiveBox_4_lid.stl?v=7c1c65f1
+.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=1ec49fd1,../_stl/boxes/railroad_tiles/ObjectiveBox_4_lid.stl?v=7c1c65f1
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=9fd70437" data-stl-combine="../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=9fd70437,../_stl/boxes/railroad_tiles/ObjectiveBox_4_lid.stl?v=7c1c65f1" download="ObjectiveBox_4_assembled.stl">⬇ Download Assembled ObjectiveBox_4 STL (<code>ObjectiveBox_4_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=1ec49fd1" data-stl-combine="../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=1ec49fd1,../_stl/boxes/railroad_tiles/ObjectiveBox_4_lid.stl?v=7c1c65f1" download="ObjectiveBox_4_assembled.stl">⬇ Download Assembled ObjectiveBox_4 STL (<code>ObjectiveBox_4_assembled.stl</code>)</a></p>
 
 **Part: ObjectiveBox_4 Body**
 
-.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=9fd70437
+.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=1ec49fd1
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=9fd70437" download="ObjectiveBox_4_body.stl">⬇ Download ObjectiveBox_4 Body STL (<code>ObjectiveBox_4_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_4_body.stl?v=1ec49fd1" download="ObjectiveBox_4_body.stl">⬇ Download ObjectiveBox_4 Body STL (<code>ObjectiveBox_4_body.stl</code>)</a></p>
 
 **Part: ObjectiveBox_4 Lid**
 
@@ -726,21 +726,21 @@ ObjectiveBox_5
 
 **Assembled Box (ObjectiveBox_5 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=f477ab9d,../_stl/boxes/railroad_tiles/ObjectiveBox_5_lid.stl?v=019c7e83
+.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=a4ff268a,../_stl/boxes/railroad_tiles/ObjectiveBox_5_lid.stl?v=019c7e83
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=f477ab9d" data-stl-combine="../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=f477ab9d,../_stl/boxes/railroad_tiles/ObjectiveBox_5_lid.stl?v=019c7e83" download="ObjectiveBox_5_assembled.stl">⬇ Download Assembled ObjectiveBox_5 STL (<code>ObjectiveBox_5_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=a4ff268a" data-stl-combine="../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=a4ff268a,../_stl/boxes/railroad_tiles/ObjectiveBox_5_lid.stl?v=019c7e83" download="ObjectiveBox_5_assembled.stl">⬇ Download Assembled ObjectiveBox_5 STL (<code>ObjectiveBox_5_assembled.stl</code>)</a></p>
 
 **Part: ObjectiveBox_5 Body**
 
-.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=f477ab9d
+.. stl:: ../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=a4ff268a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=f477ab9d" download="ObjectiveBox_5_body.stl">⬇ Download ObjectiveBox_5 Body STL (<code>ObjectiveBox_5_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railroad_tiles/ObjectiveBox_5_body.stl?v=a4ff268a" download="ObjectiveBox_5_body.stl">⬇ Download ObjectiveBox_5 Body STL (<code>ObjectiveBox_5_body.stl</code>)</a></p>
 
 **Part: ObjectiveBox_5 Lid**
 
