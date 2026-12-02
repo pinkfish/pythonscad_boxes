@@ -88,6 +88,23 @@ class CompartmentElement:
     grab-shelf cutouts)."""
     component: str | None = None
     """Optional declared inventory component name allocated by this element well."""
+    push_block_height: float = 0.0
+    """Height of a raised central pillar protruding from the well floor (FR-041).
+
+    When positive, a small rounded post is left standing in the center of the
+    well so pushing down on one edge of a seated hex tile rocks it up for easy
+    removal.
+    """
+    push_block_width: float = 10.0
+    """Diameter/width of the raised central pillar in mm (FR-041)."""
+    push_hole_diameter: float = 0.0
+    """Diameter of a through-floor push-out hole beneath this well in mm (FR-042)."""
+    push_hole_offset: tuple[float, float] | None = None
+    """Optional ``(dx, dy)`` offset of the push-out hole from the element center.
+
+    When ``None`` and ``push_block_height > 0``, the hole is automatically offset
+    clear of the central pillar so they never collide.
+    """
 
     def __post_init__(self) -> None:
         """Validate the element's shape and size."""
@@ -1154,6 +1171,17 @@ def build_element(
                 at=(-w / 2, -l / 2, -depth / 2),
             )
 
+    if element.push_block_height > 0 and element.color is None:
+        pb_h = min(element.push_block_height, depth * 0.5)
+        pb_r = element.push_block_width / 2.0
+        pillar = cylinder(
+            height=pb_h + 0.5,
+            radius=pb_r,
+            rounding2=min(pb_h * 0.4, 0.45),
+            **precision_kwargs(),
+        ).translate([0.0, 0.0, -depth / 2.0 + (pb_h - 0.5) / 2.0])
+        solid = solid - pillar
+
     if element.rotation:
         solid = solid.rotate([0.0, 0.0, element.rotation])
 
@@ -1916,6 +1944,74 @@ def build_element_pack_inserts(
         if solid is not None:
             inserts.append((solid, Color(element.color)))
     return inserts
+
+
+def build_element_pack_push_holes(
+    elements: Iterable[CompartmentElement],
+    default_depth: float,
+    *,
+    floor_z: float = 2.0,
+) -> Bosl2Solid | None:
+    """Build through-floor push-out holes for elements with ``push_hole_diameter > 0`` (FR-042).
+
+    Each hole punches cleanly through the box base (down past ``-floor_z``) with
+    a gentle 0.5mm entrance chamfer on both the underside of the box and the
+    well floor so a fingertip glides in smoothly. When an element also has a
+    central ``push_block_height > 0`` and no explicit ``push_hole_offset``, the
+    hole is automatically offset clear of the pillar.
+    """
+    from pybosl2 import cylinder
+
+    holes: list[Bosl2Solid] = []
+    for element in elements:
+        if element.color is not None or element.push_hole_diameter <= 0:
+            continue
+        assert element.size is not None
+        r_hole = element.push_hole_diameter / 2.0
+        depth = element.depth if element.depth is not None else default_depth
+        actual_z_offset = (
+            element.z_offset if element.z_offset is not None else (default_depth - depth)
+        )
+        fw, fl = element.footprint
+        cx = element.offset[0] + fw / 2.0
+        cy = element.offset[1] + fl / 2.0
+
+        if element.push_hole_offset is not None:
+            dx, dy = element.push_hole_offset
+        elif element.push_block_height > 0:
+            # Offset clear of the central pillar while staying comfortably inside the well.
+            r_pillar = element.push_block_width / 2.0
+            min_clear = r_pillar + r_hole + 1.5
+            max_span = min(element.size[0], element.size[1]) / 2.0 - r_hole - 1.5
+            off = min(min_clear, max(0.0, max_span))
+            dx, dy = (0.0, -off) if fl >= fw else (-off, 0.0)
+        else:
+            dx, dy = (0.0, 0.0)
+
+        z_bot = -floor_z - 1.0
+        z_top = actual_z_offset + 1.0
+        cyl_h = max(1.0, z_top - z_bot)
+        hole = cylinder(
+            height=cyl_h, radius=r_hole, **precision_kwargs()
+        ).translate([0.0, 0.0, (z_bot + z_top) / 2.0])
+
+        # Gentle 0.5mm chamfers on the underside of the base and the well floor.
+        ch = 0.5
+        bot_flare = cylinder(
+            height=ch + 0.2,
+            radius1=r_hole + ch,
+            radius2=r_hole,
+            **precision_kwargs(),
+        ).translate([0.0, 0.0, -floor_z + (ch - 0.2) / 2.0])
+        top_flare = cylinder(
+            height=ch + 0.2,
+            radius1=r_hole,
+            radius2=r_hole + ch,
+            **precision_kwargs(),
+        ).translate([0.0, 0.0, actual_z_offset - (ch - 0.2) / 2.0])
+        holes.append((hole | bot_flare | top_flare).translate([cx + dx, cy + dy, 0.0]))
+
+    return union_all(holes)
 
 
 def _neighbor_clearances(

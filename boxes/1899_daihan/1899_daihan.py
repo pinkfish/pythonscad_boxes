@@ -186,37 +186,31 @@ company_inner_h = company_marker_box_height - floor_thickness - lid_thickness  #
 
 
 def _hex_box_elements() -> tuple[CompartmentElement, ...]:
-    """HexBox: 3x3 flat-top hexagonal tile grid (tile_width=40mm) with edge finger bites."""
+    """HexBox: 3x3 spaced flat-top hex grid with central push pillars and base push-out holes."""
     elems: list[CompartmentElement] = []
-    p2p = tile_width / math.cos(math.radians(30.0))  # ~46.188mm
-    x_margin = (hex_inner_w - 3.0 * p2p) / 2.0       # 1.5mm
-    y_margin = (hex_inner_l - 3.0 * tile_width) / 2.0  # 1.5mm
-    bite_d = 10.0
+    tw = 39.0  # 38.1mm 18xx hex tile + 0.9mm slip clearance
+    p2p = tw / math.cos(math.radians(30.0))  # ~45.033mm
+    col_gap = 2.4
+    row_gap = 2.2
+    x_margin = (hex_inner_w - 3.0 * p2p - 2.0 * col_gap) / 2.0
+    y_margin = (hex_inner_l - 3.0 * tw - 2.0 * row_gap) / 2.0
     for col in range(3):
-        cx = x_margin + p2p / 2.0 + col * p2p
+        cx = x_margin + p2p / 2.0 + col * (p2p + col_gap)
         for row in range(3):
-            cy = y_margin + tile_width / 2.0 + row * tile_width
+            cy = y_margin + tw / 2.0 + row * (tw + row_gap)
             elems.append(
                 CompartmentElement(
                     shape=ElementShape.HEXAGON,
-                    size=(tile_width, tile_width),
+                    size=(tw, tw),
                     rotation=0.0,
-                    offset=(cx - p2p / 2.0, cy - tile_width / 2.0),
+                    offset=(cx - p2p / 2.0, cy - tw / 2.0),
                     depth=hex_inner_h,
                     pull_out=False,
+                    push_block_height=1.2,
+                    push_block_width=10.0,
+                    push_hole_diameter=11.0,
+                    push_hole_offset=(-12.0, 0.0),
                     label=f"Hex_{row}_{col}",
-                )
-            )
-        # Circular finger bites at bottom, interior shared, and top flat edges
-        for b_idx, by in enumerate((5.0, y_margin + tile_width, y_margin + tile_width * 2.0, hex_inner_l - 5.0)):
-            elems.append(
-                CompartmentElement(
-                    shape=ElementShape.CIRCLE,
-                    size=(bite_d, bite_d),
-                    offset=(cx - bite_d / 2.0, by - bite_d / 2.0),
-                    depth=hex_inner_h,
-                    pull_out=False,
-                    label=f"HexBite_{col}_{b_idx}",
                 )
             )
     return tuple(elems)
