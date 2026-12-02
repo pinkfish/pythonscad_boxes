@@ -105,22 +105,193 @@ def build_compartment_well(
     return _place(well.translate([width / 2, length / 2, depth / 2]), placement, interior)
 
 
-def default_scoop_side(placement: CompartmentPlacement) -> ScoopSide:
+def default_scoop_side(
+    placement: CompartmentPlacement,
+    interior: Interior | None = None,
+    placements: Sequence[CompartmentPlacement] | None = None,
+) -> ScoopSide:
     """Which wall a scoop goes in when the compartment does not say.
 
-    The **shorter** wall. A card stack is lifted out across its narrow
+    The **shorter** exterior wall. A card stack is lifted out across its narrow
     dimension, so the cut belongs in the short face; put it in the long one and
     you are reaching along the whole width of the box to get at the cards.
 
+    When ``placements`` or ``interior`` is provided, prefers an exterior wall
+    (one with no neighbouring compartment behind it) so an internal divider wall
+    between adjacent compartments is never blown through when an exterior wall
+    is available.
+
     Args:
         placement: The compartment the scoop belongs to.
+        interior: Optional enclosing interior used to prefer exterior walls.
+        placements: Optional sibling placements used to detect internal dividers.
 
     Returns:
-        `LEFT` when the footprint is wider than it is long, else `FRONT`.
+        Preferred :class:`ScoopSide` facing an exterior wall when possible.
 
     """
     width, length = placement.size
-    return ScoopSide.LEFT if width > length else ScoopSide.FRONT
+    preferred = (
+        (ScoopSide.LEFT, ScoopSide.RIGHT, ScoopSide.FRONT, ScoopSide.BACK)
+        if width > length
+        else (ScoopSide.FRONT, ScoopSide.BACK, ScoopSide.LEFT, ScoopSide.RIGHT)
+    )
+    if interior is None and not placements:
+        return preferred[0]
+
+    x0, y0 = placement.position
+    x1, y1 = x0 + width, y0 + length
+
+    if placements:
+        def _has_neighbor(side: ScoopSide) -> bool:
+            for other in placements:
+                if other is placement:
+                    continue
+                ox0, oy0 = other.position
+                ox1, oy1 = ox0 + other.size[0], oy0 + other.size[1]
+                y_overlap = min(y1, oy1) - max(y0, oy0) > 0.5
+                x_overlap = min(x1, ox1) - max(x0, ox0) > 0.5
+                if side is ScoopSide.LEFT and y_overlap and ox1 <= x0 + 0.1:
+                    return True
+                if side is ScoopSide.RIGHT and y_overlap and ox0 >= x1 - 0.1:
+                    return True
+                if side is ScoopSide.FRONT and x_overlap and oy1 <= y0 + 0.1:
+                    return True
+                if side is ScoopSide.BACK and x_overlap and oy0 >= y1 - 0.1:
+                    return True
+            return False
+
+        for side in preferred:
+            if not _has_neighbor(side):
+                return side
+        return preferred[0]
+
+    assert interior is not None
+    left_gap = x0 - interior.origin_x
+    right_gap = (interior.origin_x + interior.width) - x1
+    front_gap = y0 - interior.origin_y
+    back_gap = (interior.origin_y + interior.length) - y1
+    exterior = {
+        ScoopSide.LEFT: left_gap <= right_gap + 0.5,
+        ScoopSide.RIGHT: right_gap <= left_gap + 0.5,
+        ScoopSide.FRONT: front_gap <= back_gap + 0.5,
+        ScoopSide.BACK: back_gap <= front_gap + 0.5,
+    }
+    for side in preferred:
+        if exterior[side]:
+            return side
+    return preferred[0]
+
+
+def _divider_top_fillets(
+    placements: Sequence[CompartmentPlacement],
+    interior: Interior,
+) -> list[Bosl2Solid]:
+    """Build smooth concave top-edge fillets along internal divider walls.
+
+    When multiple rectangular compartments share a box, the internal divider
+    walls between them would otherwise have sharp 90° top corners. Flaring the
+    top edge of each compartment outward by ``r ≈ divider_gap / 2`` along every
+    edge shared with a neighbouring compartment rounds the top of every divider
+    into a smooth half-round arch flowing cleanly between adjacent compartments.
+    """
+    if len(placements) < 2:
+        return []
+
+    import math
+
+    from pybosl2 import Path2D, polygon
+
+    wt = interior.wall_thickness if interior.wall_thickness is not None else 2.0
+    max_divider_gap = max(wt * 4.0, 12.0)
+    z_top = interior.origin_z + interior.height
+    fillets: list[Bosl2Solid] = []
+    arc_steps = 8
+
+    def _cove_pts(r: float) -> list[tuple[float, float]]:
+        pts: list[tuple[float, float]] = [(-0.05, 0.5), (r, 0.5), (r, 0.0)]
+        for k in range(arc_steps + 1):
+            theta = (math.pi / 2.0) * (k / arc_steps)
+            u = r * (1.0 - math.sin(theta))
+            v = -r * (1.0 - math.cos(theta))
+            pts.append((u, v))
+        pts.append((-0.05, -r))
+        return pts
+
+    for p in placements:
+        if p.elements or p.shape_file:
+            continue
+        w, l = p.size
+        x0, y0 = p.position
+        x1, y1 = x0 + w, y0 + l
+
+        right_gap: float | None = None
+        left_gap: float | None = None
+        back_gap: float | None = None
+        front_gap: float | None = None
+        for other in placements:
+            if other is p:
+                continue
+            ox0, oy0 = other.position
+            ox1, oy1 = ox0 + other.size[0], oy0 + other.size[1]
+            if min(y1, oy1) - max(y0, oy0) > 0.5:
+                if ox0 >= x1 - 0.1:
+                    g = ox0 - x1
+                    if 0.4 <= g <= max_divider_gap and (right_gap is None or g < right_gap):
+                        right_gap = g
+                elif ox1 <= x0 + 0.1:
+                    g = x0 - ox1
+                    if 0.4 <= g <= max_divider_gap and (left_gap is None or g < left_gap):
+                        left_gap = g
+            if min(x1, ox1) - max(x0, ox0) > 0.5:
+                if oy0 >= y1 - 0.1:
+                    g = oy0 - y1
+                    if 0.4 <= g <= max_divider_gap and (back_gap is None or g < back_gap):
+                        back_gap = g
+                elif oy1 <= y0 + 0.1:
+                    g = y0 - oy1
+                    if 0.4 <= g <= max_divider_gap and (front_gap is None or g < front_gap):
+                        front_gap = g
+
+        def _radius(gap: float | None, depth: float = p.depth) -> float:
+            if gap is None:
+                return 0.0
+            return min(gap * 0.49, depth * 0.45, 2.5)
+
+        r_right = _radius(right_gap)
+        if r_right >= 0.3:
+            cove = polygon(Path2D(_cove_pts(r_right)))
+            fillets.append(
+                cove.linear_extrude(height=l)
+                .rotate([90.0, 0.0, 0.0])
+                .translate([x1, y1, z_top])
+            )
+        r_left = _radius(left_gap)
+        if r_left >= 0.3:
+            cove = polygon(Path2D(_cove_pts(r_left)))
+            fillets.append(
+                cove.linear_extrude(height=l)
+                .rotate([90.0, 0.0, 180.0])
+                .translate([x0, y0, z_top])
+            )
+        r_back = _radius(back_gap)
+        if r_back >= 0.3:
+            cove = polygon(Path2D(_cove_pts(r_back)))
+            fillets.append(
+                cove.linear_extrude(height=w)
+                .rotate([90.0, 0.0, 90.0])
+                .translate([x0, y1, z_top])
+            )
+        r_front = _radius(front_gap)
+        if r_front >= 0.3:
+            cove = polygon(Path2D(_cove_pts(r_front)))
+            fillets.append(
+                cove.linear_extrude(height=w)
+                .rotate([90.0, 0.0, 270.0])
+                .translate([x1, y0, z_top])
+            )
+
+    return fillets
 
 
 def build_compartment_scoop(
@@ -374,7 +545,7 @@ def build_contents(
                 # dovetail rail.
                 side = default_side
             else:
-                side = default_scoop_side(placement)
+                side = default_scoop_side(placement, interior, placements)
             side_top = (wall_tops or {}).get(side, top_z)
             scoops.append(
                 build_compartment_scoop(
@@ -400,6 +571,7 @@ def build_contents(
                     )
                 )
 
+    wells.extend(_divider_top_fillets(placements, interior))
     contents = union_all(wells)
     if contents is not None and clip:
         contents = contents & interior_column(interior)
