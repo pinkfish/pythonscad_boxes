@@ -32,7 +32,6 @@ from pyboxbuilder import (
     PatternType,
     Project,
     ScoopSide,
-    finger_bite,
     run,
 )
 
@@ -237,12 +236,13 @@ def _company_marker_elements(company_start: int = 1) -> tuple[CompartmentElement
     label_depth = 0.4
     deck_label_z = company_inner_h - label_depth
 
-    cy0 = 7.5   # Row 0 (front, flush against front wall finger scoop)
-    cy1 = 30.0  # Row 1 (back, flush against back wall finger scoop)
+    cy0 = 7.0   # Row 0 (front, tangent to y=0 interior wall)
+    cy1 = 30.6  # Row 1 (back, tangent to y=37.6 interior wall)
+    scoop_w = 12.0
     for i in range(8):
         cx = x0 + pitch * i
         z0 = company_inner_h - deep_d
-        # Row 0 (front, 2-disc deep well + smooth spherical entrance dish + "2x" floor label)
+        # Row 0 (front, 2-disc deep well + open rounded channel straight into front finger_hole)
         elems.append(
             CompartmentElement(
                 shape=ElementShape.CIRCLE,
@@ -255,12 +255,15 @@ def _company_marker_elements(company_start: int = 1) -> tuple[CompartmentElement
             )
         )
         elems.append(
-            finger_bite(
-                (cx, 6.0),
-                diameter=12.0,
-                depth=deep_d,
+            CompartmentElement(
+                shape=ElementShape.ROUNDED_RECT,
+                size=(scoop_w, r),
+                offset=(cx - scoop_w / 2.0, 0.0),
+                corner_radius=0.5,
+                bottom_rounding=3.0,
+                depth=deep_d + cut_overshoot,
                 z_offset=z0,
-                spherical=True,
+                pull_out=False,
                 label=f"CompanyBite_0_{i}",
             )
         )
@@ -278,7 +281,7 @@ def _company_marker_elements(company_start: int = 1) -> tuple[CompartmentElement
             )
         )
 
-        # Row 1 (back, alternating 2-disc / 1-disc well + smooth spherical dish + count label)
+        # Row 1 (back, alternating 2-disc / 1-disc well + open rounded channel straight into back finger_hole)
         d1 = shallow_d if (i % 2 == 1) else deep_d
         z1 = company_inner_h - d1
         elems.append(
@@ -293,12 +296,15 @@ def _company_marker_elements(company_start: int = 1) -> tuple[CompartmentElement
             )
         )
         elems.append(
-            finger_bite(
-                (cx, 31.5),
-                diameter=12.0,
-                depth=d1,
+            CompartmentElement(
+                shape=ElementShape.ROUNDED_RECT,
+                size=(scoop_w, r),
+                offset=(cx - scoop_w / 2.0, cy1),
+                corner_radius=0.5,
+                bottom_rounding=2.0 if (i % 2 == 1) else 3.0,
+                depth=d1 + cut_overshoot,
                 z_offset=z1,
-                spherical=True,
+                pull_out=False,
                 label=f"CompanyBite_1_{i}",
             )
         )
