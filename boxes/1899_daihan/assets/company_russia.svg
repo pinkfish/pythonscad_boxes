@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Russia Railway: stylized Imperial double-headed eagle inside circle -->
+  <path fill="#000000" fill-rule="evenodd" d="
+    M 50,4 A 46,46 0 1,1 49.99,4 Z
+    M 50,13 A 37,37 0 1,0 50.01,13 Z
+  "/>
+  <!-- Eagle silhouette: twin heads, spread wings, tail -->
+  <polygon fill="#000000" points="
+    50,18 54,24 58,20 64,26 56,34 82,28 84,38 68,46 80,54 62,56
+    56,66 64,82 50,76 36,82 44,66 38,56 20,54 32,46 16,38 18,28
+    44,34 36,26 42,20 46,24
+  "/>
+</svg>

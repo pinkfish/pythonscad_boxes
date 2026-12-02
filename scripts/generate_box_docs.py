@@ -365,8 +365,21 @@ def process_game(game_slug: str, *, force: bool = False) -> dict[str, Any]:
     eff_size = proj.effective_game_box_size
     bt_links = ", ".join(box_type_ref(bt) for bt in box_types_used)
 
+    bgg_url: str | None = None
+    rulebook_url: str | None = None
+    for raw_line in docstring.splitlines():
+        stripped = raw_line.strip()
+        if stripped.lower().startswith("boardgamegeek:"):
+            bgg_url = stripped.split(":", 1)[1].strip()
+        elif stripped.lower().startswith("rulebook:"):
+            rulebook_url = stripped.split(":", 1)[1].strip()
+
+    rst_lines.append(f"- **Source Script**: ``boxes/{game_slug}/{game_slug}.py``")
+    if bgg_url:
+        rst_lines.append(f"- **BoardGameGeek**: `{bgg_url} <{bgg_url}>`_")
+    if rulebook_url:
+        rst_lines.append(f"- **Rulebook**: `{rulebook_url} <{rulebook_url}>`_")
     rst_lines.extend([
-        f"- **Source Script**: ``boxes/{game_slug}/{game_slug}.py``",
         f"- **Game Box Dimensions**: ``{fmt_dim(gsize)}``"
         + (
             f" (usable height ``{eff_size[2]:g} mm`` with ``{proj.board_thickness:g} mm`` board storage)"
