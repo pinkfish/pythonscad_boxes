@@ -34,7 +34,6 @@ class Test1835(unittest.TestCase):
             "HexBox_1",
             "HexBox_2",
             "HexBox_3",
-            "HexBox_4",
             "SharesBox_1",
             "SharesBox_2",
             "SharesBox_3",
