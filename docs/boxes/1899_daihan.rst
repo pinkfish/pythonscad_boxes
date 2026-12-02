@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=aee6f00d,../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=eefe79aa,../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=444ff243,../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=66e83969,../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=a76eaa06,../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=6a16fb03,../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=f06cff30,../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=ef3b5fef,../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=6cada348,../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=77bb1605,../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=662673fc,../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=16fd57c9,../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=70d07240,../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=0fb6445a,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=3730bb26,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=ec622730,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=46d4f9d5,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=e5c8f58e,../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=5011cfe5,../_stl/boxes/1899_daihan/PrivateCompanyCards_lid.stl?v=79ee4707,../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=89c75c54,../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=54c5843f,../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=861254aa,../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=43595bb8,../_stl/boxes/1899_daihan/spacer_1.stl?v=bd72c383,../_stl/boxes/1899_daihan/spacer_2.stl?v=97bf6c73
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=aee6f00d,../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=eefe79aa,../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=444ff243,../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=66e83969,../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=a76eaa06,../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=6a16fb03,../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=f06cff30,../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=ef3b5fef,../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=6cada348,../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=77bb1605,../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=662673fc,../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=16fd57c9,../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=70d07240,../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=0fb6445a,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=2463e4a3,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=f6b242af,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=59a9b398,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=dbb2e904,../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=5011cfe5,../_stl/boxes/1899_daihan/PrivateCompanyCards_lid.stl?v=79ee4707,../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=89c75c54,../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=54c5843f,../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=861254aa,../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=43595bb8,../_stl/boxes/1899_daihan/spacer_1.stl?v=bd72c383,../_stl/boxes/1899_daihan/spacer_2.stl?v=97bf6c73
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=aee6f00d" data-stl-combine="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=aee6f00d,../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=eefe79aa,../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=444ff243,../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=66e83969,../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=a76eaa06,../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=6a16fb03,../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=f06cff30,../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=ef3b5fef,../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=6cada348,../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=77bb1605,../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=662673fc,../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=16fd57c9,../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=70d07240,../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=0fb6445a,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=3730bb26,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=ec622730,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=46d4f9d5,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=e5c8f58e,../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=5011cfe5,../_stl/boxes/1899_daihan/PrivateCompanyCards_lid.stl?v=79ee4707,../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=89c75c54,../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=54c5843f,../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=861254aa,../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=43595bb8,../_stl/boxes/1899_daihan/spacer_1.stl?v=bd72c383,../_stl/boxes/1899_daihan/spacer_2.stl?v=97bf6c73" download="1899Daihan_full_packing.stl">⬇ Download Full Box Packing STL (<code>1899Daihan_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=aee6f00d" data-stl-combine="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=aee6f00d,../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=eefe79aa,../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=444ff243,../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=66e83969,../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=a76eaa06,../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=6a16fb03,../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=f06cff30,../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=ef3b5fef,../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=6cada348,../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=77bb1605,../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=662673fc,../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=16fd57c9,../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=70d07240,../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=0fb6445a,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=2463e4a3,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=f6b242af,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=59a9b398,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=dbb2e904,../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=5011cfe5,../_stl/boxes/1899_daihan/PrivateCompanyCards_lid.stl?v=79ee4707,../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=89c75c54,../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=54c5843f,../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=861254aa,../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=43595bb8,../_stl/boxes/1899_daihan/spacer_1.stl?v=bd72c383,../_stl/boxes/1899_daihan/spacer_2.stl?v=97bf6c73" download="1899Daihan_full_packing.stl">⬇ Download Full Box Packing STL (<code>1899Daihan_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -446,34 +446,34 @@ CompanyMarkerBox_1
 - **Outer Dimensions**: ``148.564 × 47 × 18 mm``
 - **Packed Position**: ``(76.4359, 258, 0)``
 - **Pieces / Contents**: 28x Company Charter Discs
-- **Compartments (1)**: ``Tokens`` (32 elements)
+- **Compartments (1)**: ``Tokens`` (52 elements)
 
 **Assembled Box (CompanyMarkerBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=3730bb26,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=ec622730
+.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=2463e4a3,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=f6b242af
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=3730bb26" data-stl-combine="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=3730bb26,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=ec622730" download="CompanyMarkerBox_1_assembled.stl">⬇ Download Assembled CompanyMarkerBox_1 STL (<code>CompanyMarkerBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=2463e4a3" data-stl-combine="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=2463e4a3,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=f6b242af" download="CompanyMarkerBox_1_assembled.stl">⬇ Download Assembled CompanyMarkerBox_1 STL (<code>CompanyMarkerBox_1_assembled.stl</code>)</a></p>
 
 **Part: CompanyMarkerBox_1 Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=3730bb26
+.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=2463e4a3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=3730bb26" download="CompanyMarkerBox_1_body.stl">⬇ Download CompanyMarkerBox_1 Body STL (<code>CompanyMarkerBox_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=2463e4a3" download="CompanyMarkerBox_1_body.stl">⬇ Download CompanyMarkerBox_1 Body STL (<code>CompanyMarkerBox_1_body.stl</code>)</a></p>
 
 **Part: CompanyMarkerBox_1 Lid**
 
-.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=ec622730
+.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=f6b242af
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=ec622730" download="CompanyMarkerBox_1_lid.stl">⬇ Download CompanyMarkerBox_1 Lid STL (<code>CompanyMarkerBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=f6b242af" download="CompanyMarkerBox_1_lid.stl">⬇ Download CompanyMarkerBox_1 Lid STL (<code>CompanyMarkerBox_1_lid.stl</code>)</a></p>
 
 .. _box-1899_daihan-companymarkerbox_2:
 
@@ -484,34 +484,34 @@ CompanyMarkerBox_2
 - **Outer Dimensions**: ``148.564 × 47 × 18 mm``
 - **Packed Position**: ``(76.4359, 258, 18)``
 - **Pieces / Contents**: 28x Company Charter Discs
-- **Compartments (1)**: ``Tokens`` (32 elements)
+- **Compartments (1)**: ``Tokens`` (52 elements)
 
 **Assembled Box (CompanyMarkerBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=46d4f9d5,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=e5c8f58e
+.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=59a9b398,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=dbb2e904
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=46d4f9d5" data-stl-combine="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=46d4f9d5,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=e5c8f58e" download="CompanyMarkerBox_2_assembled.stl">⬇ Download Assembled CompanyMarkerBox_2 STL (<code>CompanyMarkerBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=59a9b398" data-stl-combine="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=59a9b398,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=dbb2e904" download="CompanyMarkerBox_2_assembled.stl">⬇ Download Assembled CompanyMarkerBox_2 STL (<code>CompanyMarkerBox_2_assembled.stl</code>)</a></p>
 
 **Part: CompanyMarkerBox_2 Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=46d4f9d5
+.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=59a9b398
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=46d4f9d5" download="CompanyMarkerBox_2_body.stl">⬇ Download CompanyMarkerBox_2 Body STL (<code>CompanyMarkerBox_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=59a9b398" download="CompanyMarkerBox_2_body.stl">⬇ Download CompanyMarkerBox_2 Body STL (<code>CompanyMarkerBox_2_body.stl</code>)</a></p>
 
 **Part: CompanyMarkerBox_2 Lid**
 
-.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=e5c8f58e
+.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=dbb2e904
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=e5c8f58e" download="CompanyMarkerBox_2_lid.stl">⬇ Download CompanyMarkerBox_2 Lid STL (<code>CompanyMarkerBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=dbb2e904" download="CompanyMarkerBox_2_lid.stl">⬇ Download CompanyMarkerBox_2 Lid STL (<code>CompanyMarkerBox_2_lid.stl</code>)</a></p>
 
 .. _box-1899_daihan-privatecompanycards:
 
