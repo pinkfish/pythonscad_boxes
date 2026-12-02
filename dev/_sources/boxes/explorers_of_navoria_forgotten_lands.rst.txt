@@ -6,6 +6,7 @@ ExplorersOfNavoriaForgottenLands (explorers_of_navoria_forgotten_lands)
 Explorers of Navoria: Forgotten Lands expansion organizer.
 
 - **Source Script**: ``boxes/explorers_of_navoria_forgotten_lands/explorers_of_navoria_forgotten_lands.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/411026/explorers-of-navoria-forgotten-lands <https://boardgamegeek.com/boardgame/411026/explorers-of-navoria-forgotten-lands>`_
 - **Game Box Dimensions**: ``211 × 268 × 50 mm`` (usable height ``46 mm`` with ``4 mm`` board storage)
 - **Boxes**: 7 sub-box(es)
 - **Box Types Used**: :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.SLIDING <box-type-sliding>`

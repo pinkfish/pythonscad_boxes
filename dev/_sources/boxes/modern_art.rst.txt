@@ -6,6 +6,7 @@ ModernArt (modern_art)
 Modern Art board game organizer.
 
 - **Source Script**: ``boxes/modern_art/modern_art.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/118/modern-art <https://boardgamegeek.com/boardgame/118/modern-art>`_
 - **Game Box Dimensions**: ``154 × 208 × 44 mm`` (usable height ``38 mm`` with ``6 mm`` board storage)
 - **Boxes**: 2 sub-box(es)
 - **Box Types Used**: :ref:`BoxType.CAP <box-type-cap>`

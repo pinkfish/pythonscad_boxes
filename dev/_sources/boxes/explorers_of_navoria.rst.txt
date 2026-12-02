@@ -6,6 +6,7 @@ ExplorersOfNavoria (explorers_of_navoria)
 Explorers of Navoria board game organizer.
 
 - **Source Script**: ``boxes/explorers_of_navoria/explorers_of_navoria.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/371932/explorers-of-navoria <https://boardgamegeek.com/boardgame/371932/explorers-of-navoria>`_
 - **Game Box Dimensions**: ``211 × 268 × 68 mm`` (usable height ``56 mm`` with ``12 mm`` board storage)
 - **Boxes**: 14 sub-box(es)
 - **Box Types Used**: :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

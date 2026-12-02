@@ -6,6 +6,7 @@ MagicalAthlete (magical_athlete)
 Magical Athlete board game organizer.
 
 - **Source Script**: ``boxes/magical_athlete/magical_athlete.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/374635/magical-athlete <https://boardgamegeek.com/boardgame/374635/magical-athlete>`_
 - **Game Box Dimensions**: ``184 × 294 × 45 mm`` (usable height ``38 mm`` with ``7 mm`` board storage)
 - **Boxes**: 8 sub-box(es)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.SLIPOVER <box-type-slipover>`

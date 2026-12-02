@@ -6,6 +6,7 @@ IrishGauge (irish_gauge)
 Irish Gauge board game organizer.
 
 - **Source Script**: ``boxes/irish_gauge/irish_gauge.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/161882/irish-gauge <https://boardgamegeek.com/boardgame/161882/irish-gauge>`_
 - **Game Box Dimensions**: ``214 × 302 × 39 mm`` (usable height ``28.5 mm`` with ``10.5 mm`` board storage)
 - **Boxes**: 6 sub-box(es), 3 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

@@ -6,6 +6,7 @@ MaglevMetroVol2 (maglev_metro_vol2)
 Maglev Metro: Volume 2 expansion organizer.
 
 - **Source Script**: ``boxes/maglev_metro_vol2/maglev_metro_vol2.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgameexpansion/437651/maglev-maps-volume-2 <https://boardgamegeek.com/boardgameexpansion/437651/maglev-maps-volume-2>`_
 - **Game Box Dimensions**: ``286 × 286 × 65 mm`` (usable height ``31 mm`` with ``34 mm`` board storage)
 - **Boxes**: 18 sub-box(es), 2 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

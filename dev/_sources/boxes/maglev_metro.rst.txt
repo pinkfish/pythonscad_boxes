@@ -6,6 +6,7 @@ MaglevMetro (maglev_metro)
 Maglev Metro board game organizer.
 
 - **Source Script**: ``boxes/maglev_metro/maglev_metro.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/301257/maglev-metro <https://boardgamegeek.com/boardgame/301257/maglev-metro>`_
 - **Game Box Dimensions**: ``286 × 286 × 65 mm`` (usable height ``47.8 mm`` with ``17.2 mm`` board storage)
 - **Boxes**: 25 sub-box(es)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

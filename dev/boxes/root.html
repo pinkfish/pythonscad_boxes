@@ -2246,6 +2246,7 @@
 <p>Root board game insert — pyboxbuilder port of <cite>examples/root.scad</cite>.</p>
 <ul class="simple">
 <li><p><strong>Source Script</strong>: <code class="docutils literal notranslate"><span class="pre">boxes/root/root.py</span></code></p></li>
+<li><p><strong>BoardGameGeek</strong>: <a class="reference external" href="https://boardgamegeek.com/boardgame/237182/root">https://boardgamegeek.com/boardgame/237182/root</a></p></li>
 <li><p><strong>Game Box Dimensions</strong>: <code class="docutils literal notranslate"><span class="pre">214</span> <span class="pre">×</span> <span class="pre">278</span> <span class="pre">×</span> <span class="pre">67</span> <span class="pre">mm</span></code> (usable height <code class="docutils literal notranslate"><span class="pre">39</span> <span class="pre">mm</span></code> with <code class="docutils literal notranslate"><span class="pre">28</span> <span class="pre">mm</span></code> board storage)</p></li>
 <li><p><strong>Boxes</strong>: 21 sub-box(es), 6 spacer tray(s)</p></li>
 <li><p><strong>Box Types Used</strong>: <a class="reference internal" href="../box_types.html#box-type-sliding"><span class="std std-ref">BoxType.SLIDING</span></a>, <a class="reference internal" href="../box_types.html#box-type-cap"><span class="std std-ref">BoxType.CAP</span></a>, <a class="reference internal" href="../box_types.html#box-type-no-lid"><span class="std std-ref">BoxType.NO_LID</span></a></p></li>
@@ -2481,6 +2482,38 @@ by box type, inspect the matching layout in 3-D, and download ready-to-print ZIP
 <td><p>Faction Boards</p></td>
 <td><p>Map &amp; Faction Boards (Folded map board, faction boards, and rulebooks in bottom bay)</p></td>
 </tr>
+<tr class="row-even"><td><p>24</p></td>
+<td><p>Vagabond Starting &amp; Craftable Items</p></td>
+<td><p>ItemsBoxBottom (12), ItemsBoxMiddle (12)</p></td>
+</tr>
+<tr class="row-odd"><td><p>12</p></td>
+<td><p>Ruin Items</p></td>
+<td><p>ItemsBoxBottom (8), ItemsBoxMiddle (4)</p></td>
+</tr>
+<tr class="row-even"><td><p>12</p></td>
+<td><p>Winter Clearing Markers</p></td>
+<td><p>ItemsBoxWinter</p></td>
+</tr>
+<tr class="row-odd"><td><p>8</p></td>
+<td><p>Extra Scenario Tokens</p></td>
+<td><p>ItemsBoxExtras</p></td>
+</tr>
+<tr class="row-even"><td><p>10</p></td>
+<td><p>Woodland Alliance Warriors</p></td>
+<td><p>AllianceBoxBottom</p></td>
+</tr>
+<tr class="row-odd"><td><p>10</p></td>
+<td><p>Woodland Alliance Sympathy Tokens</p></td>
+<td><p>AllianceBoxTop</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>Woodland Alliance Bases</p></td>
+<td><p>AllianceBoxTop</p></td>
+</tr>
+<tr class="row-odd"><td><p>1</p></td>
+<td><p>Woodland Alliance Score Marker</p></td>
+<td><p>AllianceBoxTop</p></td>
+</tr>
 <tr class="row-even"><td><p>2</p></td>
 <td><p>Vagabond Meeples</p></td>
 <td><p>VagabondBox (1), VagabondBox2 (1)</p></td>
@@ -2493,22 +2526,6 @@ by box type, inspect the matching layout in 3-D, and download ready-to-print ZIP
 <td><p>Vagabond Relationship Markers</p></td>
 <td><p>VagabondBox (6), VagabondBox2 (6)</p></td>
 </tr>
-<tr class="row-odd"><td><p>15</p></td>
-<td><p>Riverfolk Warriors</p></td>
-<td><p>RiverfolkBoxBottom</p></td>
-</tr>
-<tr class="row-even"><td><p>9</p></td>
-<td><p>Riverfolk Trade Posts</p></td>
-<td><p>RiverfolkBoxTop</p></td>
-</tr>
-<tr class="row-odd"><td><p>3</p></td>
-<td><p>Riverfolk Glass Gems</p></td>
-<td><p>RiverfolkBoxTop</p></td>
-</tr>
-<tr class="row-even"><td><p>1</p></td>
-<td><p>Riverfolk Score Marker</p></td>
-<td><p>RiverfolkBoxTop</p></td>
-</tr>
 <tr class="row-odd"><td><p>54</p></td>
 <td><p>Shared Deck Cards</p></td>
 <td><p>BaseCardBox</p></td>
@@ -2516,22 +2533,6 @@ by box type, inspect the matching layout in 3-D, and download ready-to-print ZIP
 <tr class="row-even"><td><p>6</p></td>
 <td><p>Faction Overview Cards</p></td>
 <td><p>OverviewCardBox</p></td>
-</tr>
-<tr class="row-odd"><td><p>10</p></td>
-<td><p>Woodland Alliance Warriors</p></td>
-<td><p>AllianceBoxBottom</p></td>
-</tr>
-<tr class="row-even"><td><p>10</p></td>
-<td><p>Woodland Alliance Sympathy Tokens</p></td>
-<td><p>AllianceBoxTop</p></td>
-</tr>
-<tr class="row-odd"><td><p>3</p></td>
-<td><p>Woodland Alliance Bases</p></td>
-<td><p>AllianceBoxTop</p></td>
-</tr>
-<tr class="row-even"><td><p>1</p></td>
-<td><p>Woodland Alliance Score Marker</p></td>
-<td><p>AllianceBoxTop</p></td>
 </tr>
 <tr class="row-odd"><td><p>25</p></td>
 <td><p>Lizard Cult Warriors</p></td>
@@ -2553,6 +2554,22 @@ by box type, inspect the matching layout in 3-D, and download ready-to-print ZIP
 <td><p>Lizard Cult Score Marker</p></td>
 <td><p>LizardBoxTop</p></td>
 </tr>
+<tr class="row-even"><td><p>15</p></td>
+<td><p>Riverfolk Warriors</p></td>
+<td><p>RiverfolkBoxBottom</p></td>
+</tr>
+<tr class="row-odd"><td><p>9</p></td>
+<td><p>Riverfolk Trade Posts</p></td>
+<td><p>RiverfolkBoxTop</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>Riverfolk Glass Gems</p></td>
+<td><p>RiverfolkBoxTop</p></td>
+</tr>
+<tr class="row-odd"><td><p>1</p></td>
+<td><p>Riverfolk Score Marker</p></td>
+<td><p>RiverfolkBoxTop</p></td>
+</tr>
 <tr class="row-even"><td><p>6</p></td>
 <td><p>Eyrie Leader &amp; Vizier Cards</p></td>
 <td><p>ErieCardBox</p></td>
@@ -2569,21 +2586,13 @@ by box type, inspect the matching layout in 3-D, and download ready-to-print ZIP
 <td><p>Eyrie Score Marker</p></td>
 <td><p>ErieBoxTop</p></td>
 </tr>
-<tr class="row-even"><td><p>24</p></td>
-<td><p>Vagabond Starting &amp; Craftable Items</p></td>
-<td><p>ItemsBoxBottom (12), ItemsBoxMiddle (12)</p></td>
+<tr class="row-even"><td><p>21</p></td>
+<td><p>Vagabond Quest &amp; Character Cards</p></td>
+<td><p>VagabondCardBox</p></td>
 </tr>
-<tr class="row-odd"><td><p>12</p></td>
-<td><p>Ruin Items</p></td>
-<td><p>ItemsBoxBottom (8), ItemsBoxMiddle (4)</p></td>
-</tr>
-<tr class="row-even"><td><p>12</p></td>
-<td><p>Winter Clearing Markers</p></td>
-<td><p>ItemsBoxWinter</p></td>
-</tr>
-<tr class="row-odd"><td><p>8</p></td>
-<td><p>Extra Scenario Tokens</p></td>
-<td><p>ItemsBoxExtras</p></td>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>Combat Dice</p></td>
+<td><p>DiceBox</p></td>
 </tr>
 <tr class="row-even"><td><p>25</p></td>
 <td><p>Marquise Warriors</p></td>
@@ -2612,14 +2621,6 @@ by box type, inspect the matching layout in 3-D, and download ready-to-print ZIP
 <tr class="row-even"><td><p>1</p></td>
 <td><p>Marquise Score Marker</p></td>
 <td><p>MarquisBoxTop</p></td>
-</tr>
-<tr class="row-odd"><td><p>21</p></td>
-<td><p>Vagabond Quest &amp; Character Cards</p></td>
-<td><p>VagabondCardBox</p></td>
-</tr>
-<tr class="row-even"><td><p>2</p></td>
-<td><p>Combat Dice</p></td>
-<td><p>DiceBox</p></td>
 </tr>
 </tbody>
 </table>

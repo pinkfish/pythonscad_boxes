@@ -6,6 +6,7 @@ AdasDream (adas_dream)
 Ada's Dream board game organizer.
 
 - **Source Script**: ``boxes/adas_dream/adas_dream.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/413469/adas-dream <https://boardgamegeek.com/boardgame/413469/adas-dream>`_
 - **Game Box Dimensions**: ``212 × 291 × 90 mm`` (usable height ``59 mm`` with ``31 mm`` board storage)
 - **Boxes**: 26 sub-box(es), 3 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

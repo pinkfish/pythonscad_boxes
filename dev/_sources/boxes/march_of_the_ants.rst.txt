@@ -6,6 +6,7 @@ MarchOfTheAnts (march_of_the_ants)
 March of the Ants board game organizer.
 
 - **Source Script**: ``boxes/march_of_the_ants/march_of_the_ants.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/156496/march-of-the-ants <https://boardgamegeek.com/boardgame/156496/march-of-the-ants>`_
 - **Game Box Dimensions**: ``195 × 275 × 65 mm`` (usable height ``59 mm`` with ``6 mm`` board storage)
 - **Boxes**: 12 sub-box(es)
 - **Box Types Used**: :ref:`BoxType.CAP <box-type-cap>`

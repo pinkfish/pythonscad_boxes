@@ -6,6 +6,7 @@ ArkhamHorrorLCG (arkham_horror)
 Arkham Horror LCG insert.
 
 - **Source Script**: ``boxes/arkham_horror/arkham_horror.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game <https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game>`_
 - **Game Box Dimensions**: ``242 × 283 × 75 mm``
 - **Boxes**: 6 sub-box(es), 2 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

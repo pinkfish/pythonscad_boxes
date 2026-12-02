@@ -6,6 +6,7 @@ Canvas (canvas)
 Canvas board game organizer.
 
 - **Source Script**: ``boxes/canvas/canvas.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/290236/canvas <https://boardgamegeek.com/boardgame/290236/canvas>`_
 - **Game Box Dimensions**: ``200 × 250 × 50 mm``
 - **Boxes**: 9 sub-box(es)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.NO_LID <box-type-no-lid>`, :ref:`BoxType.CAP <box-type-cap>`
