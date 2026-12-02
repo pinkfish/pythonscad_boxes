@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """First Class: All Aboard the Orient Express organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/206941/first-class-all-aboard-orient-express
 Ports boxes/first_class/first_class.scad to the pyboxbuilder Project API.
 Organizes 4 player boxes (meeples, trains, cubes), money box, evidence box,
 8 module/base/mail/evidence card boxes, 3 railroad card boxes (0-1, 2-4, 7-12),

@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """March of the Ants board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/156496/march-of-the-ants
 Ports boxes/march_of_the_ants/march_of_the_ants.scad to the pyboxbuilder Project API.
 Organizes base territory hexes, Minions of the Meadow hexes, base & expansion
 sleeved evolution cards, food/centipede/day-night tokens, predator meeples,

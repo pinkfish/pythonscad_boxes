@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Gulf, Mobile & Ohio board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/36424/gulf-mobile-ohio
 Ports examples/gulf_mobile_and_ohio.scad to the pyboxbuilder Project API.
 Organizes paper money, company railroad cards, track resource cubes,
 and player share discs with automated spacers.

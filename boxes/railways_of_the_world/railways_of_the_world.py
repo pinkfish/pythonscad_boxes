@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Railways of the World board game insert.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/39294/railways-of-the-world
 Ports `examples/railways_of_the_world.scad` to the pyboxbuilder Project API.
 """
 

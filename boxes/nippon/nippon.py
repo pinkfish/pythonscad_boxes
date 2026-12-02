@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Nippon board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/154809/nippon
 Ports boxes/nippon/nippon.scad to the pyboxbuilder Project API.
 Organizes 4 player boxes (ships, trains, track cylinders), 4 player bits boxes
 (machine disks, influence/favour/contract tokens, scoring disks), factory tiles,

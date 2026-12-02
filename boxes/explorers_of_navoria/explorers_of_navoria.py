@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Explorers of Navoria board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/371932/explorers-of-navoria
 Ports boxes/explorers_of_navoria/explorers_of_navoria.scad to the pyboxbuilder
 Project API. Organizes 8 player boxes (4 trading-post boxes + 4 explorer-marker
 boxes for Green, Yellow, Purple, Black), favour tiles box, 3 sliding resource

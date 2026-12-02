@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Emberleaf board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/426513/emberleaf
 Ports boxes/emberleaf/emberleaf.scad to the pyboxbuilder Project API.
 Organizes 5 player animal meeple boxes (black, red, yellow, blue, grey),
 4 material boxes (food, stone, honey, wood), 3 main card boxes (favors,

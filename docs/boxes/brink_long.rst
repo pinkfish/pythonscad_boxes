@@ -6,6 +6,7 @@ BrinkLong (brink_long)
 Brink: Long Box Variant organizer.
 
 - **Source Script**: ``boxes/brink_long/brink_long.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/415078/brink <https://boardgamegeek.com/boardgame/415078/brink>`_
 - **Game Box Dimensions**: ``215 × 307 × 96 mm`` (usable height ``78 mm`` with ``18 mm`` board storage)
 - **Boxes**: 17 sub-box(es), 1 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

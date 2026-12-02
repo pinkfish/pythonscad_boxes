@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Modern Art board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/118/modern-art
 Ports examples/modern_art.scad to the pyboxbuilder Project API.
 Organizes art cards (2 card wells) and auction money/value tokens
 with automated spacers.

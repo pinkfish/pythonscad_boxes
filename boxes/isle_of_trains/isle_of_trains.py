@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Isle of Trains: All Aboard board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/355224/isle-trains-all-aboard
 Ports examples/isle_of_trains.scad to the pyboxbuilder Project API.
 Organizes playing cards, destination tiles, track tiles, ticket tiles,
 victory hex tokens, and wooden train markers with automated spacers.

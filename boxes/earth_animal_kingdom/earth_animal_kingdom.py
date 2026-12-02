@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Earth: Animal Kingdom expansion organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgameexpansion/442298/earth-animal-kingdom
 Ports examples/earth_animal_kingdom.scad to the pyboxbuilder Project API.
 Organizes oversized animal tarot cards, animal tokens, canopies, and sprout cubes
 with automated spacers.

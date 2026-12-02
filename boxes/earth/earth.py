@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Earth (+ Abundance expansion) board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/350184/earth
 Ports boxes/earth/earth.scad to the pyboxbuilder Project API.
 Organizes all 26 boxes/trays: 4 main Earth card boxes + small Earth card box,
 Ecosystem/Fauna/Island/Climate/Solo/Season/Abundance card boxes, Start token

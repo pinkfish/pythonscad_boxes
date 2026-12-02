@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Railway Boom board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/448159/railway-boom
 Ports boxes/railway_boom/railway_boom.scad to the pyboxbuilder Project API.
 Organizes all 21 boxes/trays: 4 player boxes, Station/Objective/Route standard
 card boxes, Carriage/Locomotive/Development (x2) small card boxes, City &

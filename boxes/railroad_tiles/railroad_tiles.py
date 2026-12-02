@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Railroad Tiles board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/418062/railroad-tiles
 Ports examples/railroad_tiles.scad to the pyboxbuilder Project API.
 Organizes square railroad track tiles, objective tiles, player markers,
 and starting clock tiles with automated spacers.

@@ -6,6 +6,7 @@ DominionBigBox (dominion)
 Dominion Big Box organizer.
 
 - **Source Script**: ``boxes/dominion/dominion.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/36218/dominion <https://boardgamegeek.com/boardgame/36218/dominion>`_
 - **Game Box Dimensions**: ``470 × 290 × 90 mm``
 - **Boxes**: 5 sub-box(es), 3 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

@@ -1,6 +1,8 @@
 # SPDX-License-Identifier: Apache-2.0
-"""Root board game insert — pyboxbuilder port of `examples/root.scad`."""
+"""Root board game insert — pyboxbuilder port of `examples/root.scad`.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/237182/root
+"""
 import sys
 from pathlib import Path
 from typing import Any, Literal

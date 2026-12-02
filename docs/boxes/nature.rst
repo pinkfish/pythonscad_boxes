@@ -6,6 +6,7 @@ Nature (nature)
 Nature board game organizer.
 
 - **Source Script**: ``boxes/nature/nature.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/330152/nature <https://boardgamegeek.com/boardgame/330152/nature>`_
 - **Game Box Dimensions**: ``210 × 210 × 75 mm`` (usable height ``68 mm`` with ``7 mm`` board storage)
 - **Boxes**: 9 sub-box(es), 2 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

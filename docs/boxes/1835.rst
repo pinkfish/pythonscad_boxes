@@ -6,6 +6,7 @@ EighteenThirtyFive (1835)
 1835 board game organizer.
 
 - **Source Script**: ``boxes/1835/1835.py``
+- **BoardGameGeek**: `https://boardgamegeek.com/boardgame/1835/1835 <https://boardgamegeek.com/boardgame/1835/1835>`_
 - **Game Box Dimensions**: ``216 × 298 × 50 mm`` (usable height ``35 mm`` with ``15 mm`` board storage)
 - **Boxes**: 11 sub-box(es), 1 spacer tray(s)
 - **Box Types Used**: :ref:`BoxType.SLIPOVER <box-type-slipover>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.INSET <box-type-inset>`, :ref:`BoxType.NO_LID <box-type-no-lid>`

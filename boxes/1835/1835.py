@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """1835 board game organizer.
 
+BoardGameGeek: https://boardgamegeek.com/boardgame/1835/1835
 Ports examples/1835.scad to the pyboxbuilder Project API.
 Organizes Prussian/Bavarian railroad company shares, money denominations,
 hex track tiles, and the priority deal marker with automated spacers.
