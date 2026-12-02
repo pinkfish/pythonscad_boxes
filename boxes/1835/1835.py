@@ -340,7 +340,7 @@ def _hex_box_elements(
     inner_h: float,
     col_labels: tuple[str, str, str, str, str] | None = None,
 ) -> tuple[CompartmentElement, ...]:
-    """HexBox: 3x5 spaced pointy-top hex grid with central push pillars, base push-out holes, and floor labels."""
+    """HexBox: 3x5 pointy-top hex grid with central push pillars, shared 18mm base holes, and floor labels."""
     elems: list[CompartmentElement] = []
     tw = 39.0  # 38.1mm 18xx hex tile + 0.9mm slip clearance
     p2p = tw / math.cos(math.radians(30.0))  # ~45.033mm
@@ -365,8 +365,6 @@ def _hex_box_elements(
                     pull_out=False,
                     push_block_height=1.2,
                     push_block_width=10.0,
-                    push_hole_diameter=11.0,
-                    push_hole_offset=(0.0, -12.0),
                     label=f"Hex_{row}_{col}",
                 )
             )
@@ -387,6 +385,37 @@ def _hex_box_elements(
                         label=f"HexLabel_{row}_{col}",
                     )
                 )
+        # Remove the flat wall between adjacent hexes in each row and place a
+        # larger 18mm through-floor push-out hole in the base spanning both hexes.
+        flat_edge = tw / math.sqrt(3.0)
+        hole_d = 18.0
+        for col in range(4):
+            bx = x_margin + (col + 1) * tw + (col + 0.5) * col_gap
+            elems.append(
+                CompartmentElement(
+                    shape=ElementShape.RECT,
+                    size=(col_gap + 0.4, flat_edge),
+                    offset=(bx - (col_gap + 0.4) / 2.0, cy - flat_edge / 2.0),
+                    depth=inner_h + cut_overshoot,
+                    z_offset=0.0,
+                    pull_out=False,
+                    label=f"HexGap_{row}_{col}",
+                )
+            )
+            elems.append(
+                CompartmentElement(
+                    shape=ElementShape.CIRCLE,
+                    size=(hole_d, hole_d),
+                    offset=(bx - hole_d / 2.0, cy - hole_d / 2.0),
+                    depth=inner_h + cut_overshoot,
+                    z_offset=0.0,
+                    bottom_rounding=0.0,
+                    pull_out=False,
+                    push_hole_diameter=hole_d,
+                    push_hole_offset=(0.0, 0.0),
+                    label=f"HexPush_{row}_{col}",
+                )
+            )
     return tuple(elems)
 
 

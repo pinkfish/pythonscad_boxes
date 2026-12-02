@@ -126,23 +126,20 @@ class HexGridGeometryTests(unittest.TestCase):
             hex_boxes = [b for b in mod.project.boxes if b.label.startswith("HexBox")]
             self.assertGreater(len(hex_boxes), 0, f"{slug} should define HexBox trays")
             for box in hex_boxes:
-                hex_elems = [
-                    el
-                    for comp in box.compartments
-                    for el in comp.elements
-                    if el.shape is ElementShape.HEXAGON
-                ]
+                all_elems = [el for comp in box.compartments for el in comp.elements]
+                hex_elems = [el for el in all_elems if el.shape is ElementShape.HEXAGON]
+                push_elems = [el for el in all_elems if el.push_hole_diameter >= 15.0]
                 self.assertGreater(len(hex_elems), 0, f"{slug}/{box.label} has no hex elements")
+                self.assertGreater(
+                    len(push_elems),
+                    0,
+                    f"{slug}/{box.label} missing shared inter-hex base push-out holes",
+                )
                 for el in hex_elems:
                     self.assertGreater(
                         el.push_block_height,
                         0.0,
                         f"{slug}/{box.label}/{el.label} missing central push pillar",
-                    )
-                    self.assertGreater(
-                        el.push_hole_diameter,
-                        0.0,
-                        f"{slug}/{box.label}/{el.label} missing base push-out hole",
                     )
                 # Verify every pair of hex elements has positive separating space (no merged channels).
                 for i, a in enumerate(hex_elems):
