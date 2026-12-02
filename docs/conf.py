@@ -150,11 +150,13 @@ suppress_warnings = ["ref.python", "misc.highlighting_failure"]
 # The ``pythonscad-example`` blocks emit relative ``_stl/<hash>.stl`` download
 # links to meshes generated at build time; those are assets, not links to
 # verify, so linkcheck must not try to resolve them. pythonscad.org frequently
-# times out from CI runners, so treat it as always valid.
+# times out from CI runners and boardgamegeek.com returns HTTP 403 to automated
+# linkcheck requests, so treat both as always valid.
 linkcheck_ignore = [
     r"_stl/",
     r"_pdf/",
     r"^https?://(www\.)?pythonscad\.org",
+    r"^https?://(www\.)?boardgamegeek\.com",
 ]
 
 # --- nitpicky --------------------------------------------------------------
