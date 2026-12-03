@@ -481,7 +481,13 @@ def finger_hole_scoop(spec: BoxSpec, hole: FingerHoleBuilder) -> Bosl2Solid:
     # instead of a scoop, filleted the whole way round (FR-065). The window's
     # top then needs the same allowance as its bottom, since the fillet grows
     # past both — hence `ends`.
-    walled_over = interior_top < spec.height - 1e-9
+    # When `spec.wall_tops` explicitly declares this wall's physical top (e.g.
+    # SlidingBox's stepped-down open lid-entry wall), there is no wall standing
+    # above `interior_top`, so the cut is an open scoop rolling over that rim.
+    walled_over = (
+        hole.side not in spec.wall_tops
+        and interior_top < spec.height - 1e-9
+    )
     flare = _hole_flare(wt, hole, reach, ends=2 if walled_over else 1)
     # Both ends are set by the outline's height, not by shifting the solid: the
     # cut runs a flare past each end of its outline, so an outline this much

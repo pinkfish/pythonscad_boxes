@@ -190,6 +190,19 @@ class SlidingBox(BoxTypeBase):
 
     def build_body(self, spec: BoxSpec) -> Bosl2Solid:
         """Build the complete box body with dovetail grooves."""
+        if spec.finger_holes:
+            import warnings
+
+            open_side = self.open_end_side(spec)
+            for hole in spec.finger_holes:
+                if hole.side != open_side:
+                    warnings.warn(
+                        f"{spec.label}: finger hole on {hole.side.value} is on a closed/railed "
+                        f"wall of a sliding box; place finger holes on the open lid-entry side "
+                        f"({open_side.value}) instead.",
+                        UserWarning,
+                        stacklevel=2,
+                    )
         body = self._build_shell(spec)
         if spec.dovetail:
             body = self._cut_lid_channel(body, spec)
