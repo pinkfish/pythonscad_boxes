@@ -1168,6 +1168,24 @@ def build_element(
         )
     elif element.shape is ElementShape.SPHERE_SCOOP:
         solid = sphere(radius=base_w / 2, **precision_kwargs())
+    elif element.shape is ElementShape.DISC_CRADLE:
+        # Horizontal cylindrical trough for circular discs/tokens standing on edge:
+        # `w` is the stack width along X, `l` is the disc diameter along Y.
+        r = min(l / 2.0, depth)
+        cradle = (
+            cylinder(height=w, radius=r, **precision_kwargs())
+            .rotate([0.0, 90.0, 0.0])
+            .translate([0.0, 0.0, -depth / 2.0 + r])
+        )
+        clip = cuboid([w + 1.0, l + 1.0, depth])
+        if depth > r:
+            upper_h = depth - r
+            upper = cuboid([w, l, upper_h]).translate(
+                [0.0, 0.0, -depth / 2.0 + r + upper_h / 2.0]
+            )
+            solid = (cradle & clip) | upper
+        else:
+            solid = cradle & clip
     elif element.shape is ElementShape.ROUNDED_RECT:
         solid = cuboid([w, l, depth], rounding=element.corner_radius, edges=vertical_edges(),
                        **precision_kwargs())
