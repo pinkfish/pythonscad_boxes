@@ -203,16 +203,36 @@ class CapSlipoverCatchTests(unittest.TestCase):
         self.assertIsNone(closure_slip.lid)
 
     def test_cap_bump_dimple_never_punches_through_wall(self) -> None:
-        """Dimples must leave a solid backing wall and never pierce the interior."""
-        # Thin 1.5mm wall (0.6mm stepped band) is too thin for a bump detent -> skipped.
+        """Dimples must leave a solid backing wall, warn on punch-through, and never pierce the interior."""
+        import warnings
+
+        # Thin 1.5mm wall (0.6mm stepped band) would punch through and is too thin -> warn & omit.
         thin = replace(SPEC, wall_thickness=1.5, catch_type=CatchType.BUMP)
-        thin_catch = cap_slipover_catch(thin, is_slipover=False)
+        with warnings.catch_warnings(record=True) as caught:
+            warnings.simplefilter("always")
+            thin_catch = cap_slipover_catch(thin, is_slipover=False)
         self.assertIsNone(thin_catch.body)
         self.assertIsNone(thin_catch.lid)
+        self.assertEqual(len(caught), 1)
+        self.assertIn("would punch through", str(caught[0].message))
+        self.assertIn("omitted", str(caught[0].message))
 
-        # Moderate 2.5mm wall (1.1mm stepped band) clamps dimple depth so >= 0.4mm remains.
+        # 2.0mm wall (0.85mm stepped band) would punch through (1.10mm > 0.85mm) -> warn & clamp.
+        clamped = replace(SPEC, wall_thickness=2.0, catch_type=CatchType.BUMP)
+        with warnings.catch_warnings(record=True) as caught_clamped:
+            warnings.simplefilter("always")
+            clamped_catch = cap_slipover_catch(clamped, is_slipover=False)
+        self.assertIsNotNone(clamped_catch.body)
+        self.assertEqual(len(caught_clamped), 1)
+        self.assertIn("would punch through", str(caught_clamped[0].message))
+        self.assertIn("clamped", str(caught_clamped[0].message))
+
+        # Moderate 2.5mm wall (1.1mm stepped band) leaves >= 0.4mm backing with no punch-through warning.
         mod = replace(SPEC, width=97.0, length=33.5, height=14.2, wall_thickness=2.5, catch_type=CatchType.BUMP)
-        mod_catch = cap_slipover_catch(mod, is_slipover=False)
+        with warnings.catch_warnings(record=True) as caught_mod:
+            warnings.simplefilter("always")
+            mod_catch = cap_slipover_catch(mod, is_slipover=False)
+        self.assertEqual(len(caught_mod), 0)
         self.assertIsNotNone(mod_catch.body)
         assert mod_catch.body is not None
         from pyboxbuilder.box.features import cap_metrics
@@ -225,6 +245,20 @@ class CapSlipoverCatchTests(unittest.TestCase):
         dimple_radius = b.height / 2.0
         self.assertGreater(dimple_radius, 0.25)
         self.assertLessEqual(m.inset + dimple_radius, mod.wall_thickness - 0.4 + 1e-6)
+
+    def test_sliding_dimple_punch_through_emits_warning(self) -> None:
+        """Oversized sliding lid catch dimple warns and clamps instead of piercing the outer wall."""
+        import warnings
+
+        from pyboxbuilder.box.features import sliding_catch
+
+        oversized = replace(SPEC, wall_thickness=1.5, catch_type=CatchType.BUMP, catch_radius=2.0)
+        with warnings.catch_warnings(record=True) as caught:
+            warnings.simplefilter("always")
+            closure = sliding_catch(oversized, along_axis="x")
+        self.assertEqual(len(caught), 1)
+        self.assertIn("would punch through", str(caught[0].message))
+        self.assertIsNotNone(closure.body)
 
 
 class HingeCatchTests(unittest.TestCase):
