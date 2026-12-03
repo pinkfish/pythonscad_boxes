@@ -185,8 +185,10 @@ hex_inner_h = hex_box_height - floor_thickness - lid_thickness     # 12.0mm
 company_inner_h = company_marker_box_height - floor_thickness - lid_thickness  # 14.0mm
 
 
-def _hex_box_elements() -> tuple[CompartmentElement, ...]:
-    """HexBox: 3x3 flat-top hex grid with central push pillars and shared 18mm base push-out holes."""
+def _hex_box_elements(
+    cell_labels: dict[tuple[int, int], str] | None = None,
+) -> tuple[CompartmentElement, ...]:
+    """HexBox: 3x3 flat-top hex grid with central pillars, shared 18mm base holes, and optional labels."""
     elems: list[CompartmentElement] = []
     tw = 39.0  # 38.1mm 18xx hex tile + 0.9mm slip clearance
     p2p = tw / math.cos(math.radians(30.0))  # ~45.033mm
@@ -194,6 +196,7 @@ def _hex_box_elements() -> tuple[CompartmentElement, ...]:
     row_gap = 2.2
     x_margin = (hex_inner_w - 3.0 * p2p - 2.0 * col_gap) / 2.0
     y_margin = (hex_inner_l - 3.0 * tw - 2.0 * row_gap) / 2.0
+    label_depth = 0.4
     for col in range(3):
         cx = x_margin + p2p / 2.0 + col * (p2p + col_gap)
         for row in range(3):
@@ -211,6 +214,23 @@ def _hex_box_elements() -> tuple[CompartmentElement, ...]:
                     label=f"Hex_{row}_{col}",
                 )
             )
+            if cell_labels and (row, col) in cell_labels:
+                lbl = cell_labels[(row, col)]
+                lbl_w = 12.0
+                lbl_h = 4.5
+                elems.append(
+                    CompartmentElement(
+                        shape=ElementShape.TEXT,
+                        shape_file=lbl,
+                        size=(lbl_w, lbl_h),
+                        offset=(cx + 11.5 - lbl_w / 2.0, cy - lbl_h / 2.0),
+                        depth=label_depth,
+                        z_offset=0.0,
+                        color="#ffffff",
+                        pull_out=False,
+                        label=f"HexLabel_{row}_{col}",
+                    )
+                )
         # Remove the flat wall between adjacent hexes in each column and place a
         # larger 18mm through-floor push-out hole in the base spanning both hexes.
         flat_edge = tw / math.sqrt(3.0)
@@ -388,14 +408,29 @@ def _company_marker_elements(
     return tuple(elems)
 
 
-# ── 1. Hex Tile Boxes (144 official tiles: 64 Yellow, 48 Green, 32 Brown) ──
-_hex_tile_tiers: list[tuple[str, dict[str, int]]] = [
-    ("Yellow Track", {"Yellow Track Hex Tiles": 36}),
-    ("Yellow & Green", {"Yellow Track Hex Tiles": 28, "Green Track Hex Tiles": 8}),
-    ("Green Track", {"Green Track Hex Tiles": 36}),
-    ("Green & Brown", {"Green Track Hex Tiles": 4, "Brown Track Hex Tiles": 32}),
+# ── 1. Hex Tile Boxes (144 official tiles: 64 Yellow, 48 Green, 32 Brown; 0 Grey) ──
+# 4 trays × 9 wells = 36 wells (4 tiles/well):
+#   HexBox_1: 9 Yellow (36) — single color, no floor labels needed
+#   HexBox_2: 7 Yellow (28) + 2 Green (8) — mixed colors, labeled per well
+#   HexBox_3: 9 Green (36) — single color, no floor labels needed
+#   HexBox_4: 1 Green (4) + 8 Brown (32) — mixed colors, labeled per well
+_hex2_labels: dict[tuple[int, int], str] = {
+    (r, c): ("Green" if (c == 2 and r >= 1) else "Yellow")
+    for c in range(3)
+    for r in range(3)
+}
+_hex4_labels: dict[tuple[int, int], str] = {
+    (r, c): ("Green" if (c == 0 and r == 0) else "Brown")
+    for c in range(3)
+    for r in range(3)
+}
+_hex_tile_tiers: list[tuple[str, dict[str, int], dict[tuple[int, int], str] | None]] = [
+    ("Yellow Track", {"Yellow Track Hex Tiles": 36}, None),
+    ("Yellow & Green", {"Yellow Track Hex Tiles": 28, "Green Track Hex Tiles": 8}, _hex2_labels),
+    ("Green Track", {"Green Track Hex Tiles": 36}, None),
+    ("Green & Brown", {"Green Track Hex Tiles": 4, "Brown Track Hex Tiles": 32}, _hex4_labels),
 ]
-for box_num, (lid_label, tile_allocs) in enumerate(_hex_tile_tiers, start=1):
+for box_num, (lid_label, tile_allocs, cell_labels) in enumerate(_hex_tile_tiers, start=1):
     box = project.box(
         BoxType.CAP,
         f"HexBox_{box_num}",
@@ -404,7 +439,7 @@ for box_num, (lid_label, tile_allocs) in enumerate(_hex_tile_tiers, start=1):
     )
     box.compartment(
         "Tiles",
-        elements=_hex_box_elements(),
+        elements=_hex_box_elements(cell_labels=cell_labels),
         allocates=tile_allocs,
     )
 

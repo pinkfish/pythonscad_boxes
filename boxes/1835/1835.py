@@ -488,7 +488,7 @@ middle_box.compartment(
 # and Brown (34 tiles) + Grey (4 tiles) share the 3rd tray with dedicated labeled spots
 # (12 Brown wells in cols 0..3 + 3 Grey wells in col 4).
 hex_tiers: list[
-    tuple[str, float, str, str, str, str, dict[str, int], tuple[str, str, str, str, str]]
+    tuple[str, float, str, str, str, str, dict[str, int], tuple[str, str, str, str, str] | None]
 ] = [
     (
         "Yellow Track",
@@ -498,7 +498,7 @@ hex_tiers: list[
         "#1f2937",
         "#facc15",
         {"Yellow Track Hex Tiles": 53},
-        ("Yellow", "Yellow", "Yellow", "Yellow", "Yellow"),
+        None,
     ),
     (
         "Green Track",
@@ -508,7 +508,7 @@ hex_tiers: list[
         "#143322",
         "#4ade80",
         {"Green Track Hex Tiles": 46},
-        ("Green", "Green", "Green", "Green", "Green"),
+        None,
     ),
     (
         "Brown & Grey",
