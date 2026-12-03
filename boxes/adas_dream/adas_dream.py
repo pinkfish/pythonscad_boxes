@@ -34,6 +34,7 @@ from pyboxbuilder import (
     PatternBuilder,
     PatternType,
     Project,
+    ScoopSide,
     StackableMode,
     run,
 )
@@ -1089,7 +1090,7 @@ university_length = 32.5
 workshop_bonus_diameter = 33.0
 workshop_bonus_slot_w = 17.0  # workshop_bonus_tile_thickness * 6 + 1
 
-project.box(
+univ_box = project.box(
     BoxType.SLIDING,
     "UniversityBox",
     size=(university_box_width, university_box_length, university_box_height),
@@ -1099,12 +1100,13 @@ project.box(
         score_pad_box_height,
     ),
     lid=_lid("Univ", "darkcyan"),
-).compartment(
+)
+univ_box.compartment(
     "UniversityAndBonus",
     size=(univ_inner_width, univ_inner_length),
     position=(0.0, 0.0),
     elements=(
-        # Left: 6 circular workshop bonus tiles standing on edge (curved floor + side finger bite)
+        # Left: 6 circular workshop bonus tiles standing on edge (curved floor)
         CompartmentElement(
             shape=ElementShape.RECT,
             size=(workshop_bonus_slot_w, workshop_bonus_diameter + 1.0),
@@ -1114,22 +1116,14 @@ project.box(
             pull_out=False,
             label="WorkshopBonusTiles",
         ),
-        CompartmentElement(
-            shape=ElementShape.CIRCLE,
-            size=(14.0, 14.0),
-            offset=(workshop_bonus_slot_w - 7.0, (workshop_bonus_diameter + 1.0) / 2.0 - 7.0),
-            depth=workshop_bonus_diameter + 0.5,
-            pull_out=False,
-            label="WorkshopBonusBite",
-        ),
         # Right: 15 notched university tiles (with r=5mm concave corner cutout)
         CompartmentElement(
             shape=ElementShape.SVG,
             shape_file=str(ASSETS / "university_tile.svg"),
             size=(university_width, university_length),
-            offset=(univ_inner_width - university_width - 1.0, 0.0),
+            offset=(univ_inner_width - university_width, 0.0),
             depth=cardboard_thickness * 16.0 + 1.0,
-            pull_out=True,
+            pull_out=False,
             label="UniversityTiles",
         ),
     ),
@@ -1138,6 +1132,10 @@ project.box(
         "University Tiles": 15,
     },
 )
+# Exterior front-wall finger scoops (keeps both left/right sliding-lid rails intact):
+# left for Workshop Bonus discs, right for University tiles
+univ_box.finger_hole(ScoopSide.FRONT, width=13.0, depth=20.0, offset=-12.0)
+univ_box.finger_hole(ScoopSide.FRONT, width=14.0, depth=26.0, offset=10.25)
 
 project.box(
     BoxType.SLIDING,
