@@ -384,13 +384,14 @@ def _player_box_elements(variant: str) -> tuple[CompartmentElement, ...]:
         )
     )
 
-    # Recessed grab shelves over the token/meeple area (matching SCAD RoundedBoxAllSides)
+    # Recessed grab shelves over the token/meeple area (smooth rounded corners & bottoms)
     elems.append(
         CompartmentElement(
             shape=ElementShape.ROUNDED_RECT,
             size=(research_token_length * 2.0 + 10.0, player_inner_length - 4.0),
             offset=(1.0, 2.0),
             corner_radius=5.0,
+            bottom_rounding=2.5,
             depth=card_h + research_token_thickness / 2.0,
             pull_out=False,
             label="TokenGrabShelf",
@@ -402,13 +403,14 @@ def _player_box_elements(variant: str) -> tuple[CompartmentElement, ...]:
             size=(research_token_length * 2.0 + 10.0, 40.0),
             offset=(1.0, player_inner_length - 42.0),
             corner_radius=5.0,
+            bottom_rounding=3.0,
             depth=card_h + woman_man_player_thickness / 2.0,
             pull_out=False,
             label="MeepleGrabShelf",
         )
     )
 
-    # 4 Research tokens (2x2 lollipop silhouettes: circle d=11.5 + thin stem)
+    # 4 Research tokens (2x2 lollipop silhouettes: circle d=11.5 + thin stem, rounded floors)
     res_depth = card_h + research_token_thickness
     for i in range(2):
         py_c = research_token_diameter / 2.0 + 4.0 + (research_token_diameter + 1.0) * i
@@ -419,6 +421,7 @@ def _player_box_elements(variant: str) -> tuple[CompartmentElement, ...]:
                 size=(research_token_diameter, research_token_diameter),
                 offset=(6.0, py_c - research_token_diameter / 2.0),
                 depth=res_depth,
+                bottom_rounding=1.2,
                 pull_out=False,
                 label=f"ResearchBulb_0_{i}",
             )
@@ -429,6 +432,7 @@ def _player_box_elements(variant: str) -> tuple[CompartmentElement, ...]:
                 size=(research_token_length, research_token_thin),
                 offset=(6.0, py_c - research_token_thin / 2.0),
                 corner_radius=research_token_thin / 2.0,
+                bottom_rounding=1.2,
                 depth=res_depth,
                 pull_out=False,
                 label=f"ResearchStem_0_{i}",
@@ -441,6 +445,7 @@ def _player_box_elements(variant: str) -> tuple[CompartmentElement, ...]:
                 size=(research_token_diameter, research_token_diameter),
                 offset=(27.0 + research_token_length - research_token_diameter, py_c - research_token_diameter / 2.0),
                 depth=res_depth,
+                bottom_rounding=1.2,
                 pull_out=False,
                 label=f"ResearchBulb_1_{i}",
             )
@@ -451,34 +456,38 @@ def _player_box_elements(variant: str) -> tuple[CompartmentElement, ...]:
                 size=(research_token_length, research_token_thin),
                 offset=(27.0, py_c - research_token_thin / 2.0),
                 corner_radius=research_token_thin / 2.0,
+                bottom_rounding=1.2,
                 depth=res_depth,
                 pull_out=False,
                 label=f"ResearchStem_1_{i}",
             )
         )
 
-    # 6 Player disc wells (3x2 grid of CylinderWithIndents, depth = card_h + 2 discs)
+    # 6 Player disc wells (3x2 grid) with generous 3mm inter-column spacing, rounded
+    # floors, and two clean midpoint spherical scoops per column (zero sharp cusps/spikes).
     disc_depth = card_h + player_token_thickness * 2.0
-    bite_d = 18.0  # finger_hole_radius = 9.0mm
+    bite_d = 13.5
+    disc_pys = (10.25, 31.75, 53.25)
     for row_idx, px_c in enumerate(
         (
             player_inner_width - player_token_diameter / 2.0 - 2.0,
-            player_inner_width - player_token_diameter * 1.5 - 3.0,
+            player_inner_width - player_token_diameter / 2.0 - 21.5,
         )
     ):
-        for i in range(3):
-            py_c = player_token_diameter / 2.0 + (player_token_diameter + 5.0) * i + 2.0
+        for i, py_c in enumerate(disc_pys):
             elems.append(
                 CompartmentElement(
                     shape=ElementShape.CIRCLE,
                     size=(player_token_diameter, player_token_diameter),
                     offset=(px_c - player_token_diameter / 2.0, py_c - player_token_diameter / 2.0),
                     depth=disc_depth,
+                    bottom_rounding=2.0,
                     pull_out=False,
                     label=f"PlayerDisc_{row_idx}_{i}",
                 )
             )
-            bite_py = py_c + (player_token_diameter / 2.0 if i < 2 else -player_token_diameter / 2.0)
+        # Smooth spherical finger scoops cleanly centered between adjacent discs in each column
+        for b_idx, bite_py in enumerate((21.0, 42.5)):
             elems.append(
                 CompartmentElement(
                     shape=ElementShape.CIRCLE,
@@ -486,11 +495,11 @@ def _player_box_elements(variant: str) -> tuple[CompartmentElement, ...]:
                     offset=(px_c - bite_d / 2.0, bite_py - bite_d / 2.0),
                     depth=disc_depth,
                     pull_out=False,
-                    label=f"PlayerDiscBite_{row_idx}_{i}",
+                    label=f"PlayerDiscBite_{row_idx}_{b_idx}",
                 )
             )
 
-    # Innovation token (lightbulb: circle d=15 + rounded stem)
+    # Innovation token (lightbulb: circle d=15 + rounded stem, smooth floors)
     tok_depth = card_h + woman_man_player_thickness
     inno_px = innovation_diameter * 2.0 + 4.0  # 34.0
     inno_py = research_token_diameter * 3.0 + 2.0  # 36.5
@@ -500,6 +509,7 @@ def _player_box_elements(variant: str) -> tuple[CompartmentElement, ...]:
             size=(innovation_diameter, innovation_diameter),
             offset=(inno_px - innovation_diameter / 2.0, inno_py - innovation_diameter / 2.0),
             depth=tok_depth,
+            bottom_rounding=1.2,
             pull_out=False,
             label="InnovationBulb",
         )
@@ -510,6 +520,7 @@ def _player_box_elements(variant: str) -> tuple[CompartmentElement, ...]:
             size=(innovation_length / 2.0 + innovation_min_width / 2.0, innovation_min_width),
             offset=(inno_px, inno_py - innovation_min_width / 2.0),
             corner_radius=innovation_min_width / 2.0,
+            bottom_rounding=1.2,
             depth=tok_depth,
             pull_out=False,
             label="InnovationStem",
