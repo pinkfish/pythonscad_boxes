@@ -1131,13 +1131,36 @@ def build_element(
             valign="center"
         ).linear_extrude(height=depth).translate([0.0, 0.0, -depth / 2.0])
     elif element.shape is ElementShape.CIRCLE:
-        if eff_bottom_rounding > 0:
+        r = base_w / 2.0
+        if is_finger_bite_element(element) and element.bottom_rounding is None and r > 0.5 and depth > 0.5:
+            # Smooth spherical finger bowl (FR-108): exact spherical cap when shallow
+            # (depth <= r) so the mouth stays full width 2*r, or hemispherical bottom
+            # smoothly transitioning into a gently flared upper mouth when deep (depth > r).
+            if depth <= r:
+                cap_r = (r * r + depth * depth) / (2.0 * depth)
+                solid = sphere(radius=cap_r, **precision_kwargs()).translate(
+                    [0.0, 0.0, -depth / 2.0 + cap_r]
+                )
+            else:
+                bowl = sphere(radius=r, **precision_kwargs()).translate(
+                    [0.0, 0.0, -depth / 2.0 + r]
+                )
+                upper_h = depth - r + 0.5
+                flare = min(1.0, r * 0.12)
+                upper = cylinder(
+                    height=upper_h,
+                    radius1=r,
+                    radius2=r + flare,
+                    **precision_kwargs(),
+                ).translate([0.0, 0.0, -depth / 2.0 + r + upper_h / 2.0])
+                solid = bowl | upper
+        elif eff_bottom_rounding > 0:
             solid = cylinder(
-                height=depth, radius=base_w / 2, rounding1=eff_bottom_rounding,
+                height=depth, radius=r, rounding1=eff_bottom_rounding,
                 **precision_kwargs()
             )
         else:
-            solid = cylinder(height=depth, radius=base_w / 2, **precision_kwargs())
+            solid = cylinder(height=depth, radius=r, **precision_kwargs())
     elif element.shape is ElementShape.HEXAGON:
         # `w` is the flat-to-flat width, as `RegularPolygon(width=...)` reads it.
         solid = regular_prism(

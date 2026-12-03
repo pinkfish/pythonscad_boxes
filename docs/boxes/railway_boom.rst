@@ -16,12 +16,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=f1c16e9a,../_stl/boxes/railway_boom/PlayerBox_Green_lid.stl?v=308602e6,../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=84f84ba7,../_stl/boxes/railway_boom/PlayerBox_Blue_lid.stl?v=5997885a,../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=92280dfb,../_stl/boxes/railway_boom/PlayerBox_Red_lid.stl?v=8eabe530,../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=fd26acd3,../_stl/boxes/railway_boom/PlayerBox_Yellow_lid.stl?v=75bf7220,../_stl/boxes/railway_boom/SpacerPlayerBoardBox_body.stl?v=61a3d24a,../_stl/boxes/railway_boom/StationCardBox_body.stl?v=8faa5cd0,../_stl/boxes/railway_boom/StationCardBox_lid.stl?v=5272b7f1,../_stl/boxes/railway_boom/ObjectiveCardBox_body.stl?v=9dd69a34,../_stl/boxes/railway_boom/ObjectiveCardBox_lid.stl?v=cd68313c,../_stl/boxes/railway_boom/RouteCardBox_body.stl?v=f498f3df,../_stl/boxes/railway_boom/RouteCardBox_lid.stl?v=1b3966c3,../_stl/boxes/railway_boom/TouristTileBox_body.stl?v=ed8c3f23,../_stl/boxes/railway_boom/TouristTileBox_lid.stl?v=a77b0622,../_stl/boxes/railway_boom/SmallCardBox_Carriages_body.stl?v=4cd35bf3,../_stl/boxes/railway_boom/SmallCardBox_Carriages_lid.stl?v=cf9cb313,../_stl/boxes/railway_boom/SmallCardBox_Locomotives_body.stl?v=c2150f72,../_stl/boxes/railway_boom/SmallCardBox_Locomotives_lid.stl?v=af0af736,../_stl/boxes/railway_boom/SmallCardBox_CityTiles_body.stl?v=fd54a344,../_stl/boxes/railway_boom/SmallCardBox_CityTiles_lid.stl?v=c7858d38,../_stl/boxes/railway_boom/FrontSpacerBox_body.stl?v=cfb7549d,../_stl/boxes/railway_boom/DevelopmentCardBox_1_body.stl?v=a2719749,../_stl/boxes/railway_boom/DevelopmentCardBox_1_lid.stl?v=ec9433eb,../_stl/boxes/railway_boom/DevelopmentCardBox_2_body.stl?v=0eba2fa7,../_stl/boxes/railway_boom/DevelopmentCardBox_2_lid.stl?v=fcb8de3c,../_stl/boxes/railway_boom/ResourceBox_Materials_body.stl?v=c0908009,../_stl/boxes/railway_boom/ResourceBox_Materials_lid.stl?v=743d65ee,../_stl/boxes/railway_boom/ResourceBox_VP_body.stl?v=b211c5ef,../_stl/boxes/railway_boom/ResourceBox_VP_lid.stl?v=029e0761,../_stl/boxes/railway_boom/ResourceBox_Tech_body.stl?v=25db101e,../_stl/boxes/railway_boom/ResourceBox_Tech_lid.stl?v=68641e5c,../_stl/boxes/railway_boom/ResourceBox_Coal_body.stl?v=63e19c35,../_stl/boxes/railway_boom/ResourceBox_Coal_lid.stl?v=50ec73ae,../_stl/boxes/railway_boom/IndicatorBox_body.stl?v=7159ecf7,../_stl/boxes/railway_boom/IndicatorBox_lid.stl?v=40829411,../_stl/boxes/railway_boom/ResourceBox_Money_body.stl?v=37601381,../_stl/boxes/railway_boom/ResourceBox_Money_lid.stl?v=a4dd002c
+.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=b8aabc16,../_stl/boxes/railway_boom/PlayerBox_Green_lid.stl?v=308602e6,../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=0a1450e9,../_stl/boxes/railway_boom/PlayerBox_Blue_lid.stl?v=5997885a,../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=f3446549,../_stl/boxes/railway_boom/PlayerBox_Red_lid.stl?v=8eabe530,../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=1fcd643d,../_stl/boxes/railway_boom/PlayerBox_Yellow_lid.stl?v=75bf7220,../_stl/boxes/railway_boom/SpacerPlayerBoardBox_body.stl?v=61a3d24a,../_stl/boxes/railway_boom/StationCardBox_body.stl?v=8faa5cd0,../_stl/boxes/railway_boom/StationCardBox_lid.stl?v=5272b7f1,../_stl/boxes/railway_boom/ObjectiveCardBox_body.stl?v=9dd69a34,../_stl/boxes/railway_boom/ObjectiveCardBox_lid.stl?v=cd68313c,../_stl/boxes/railway_boom/RouteCardBox_body.stl?v=f498f3df,../_stl/boxes/railway_boom/RouteCardBox_lid.stl?v=1b3966c3,../_stl/boxes/railway_boom/TouristTileBox_body.stl?v=ed8c3f23,../_stl/boxes/railway_boom/TouristTileBox_lid.stl?v=a77b0622,../_stl/boxes/railway_boom/SmallCardBox_Carriages_body.stl?v=4cd35bf3,../_stl/boxes/railway_boom/SmallCardBox_Carriages_lid.stl?v=cf9cb313,../_stl/boxes/railway_boom/SmallCardBox_Locomotives_body.stl?v=c2150f72,../_stl/boxes/railway_boom/SmallCardBox_Locomotives_lid.stl?v=af0af736,../_stl/boxes/railway_boom/SmallCardBox_CityTiles_body.stl?v=fd54a344,../_stl/boxes/railway_boom/SmallCardBox_CityTiles_lid.stl?v=c7858d38,../_stl/boxes/railway_boom/FrontSpacerBox_body.stl?v=cfb7549d,../_stl/boxes/railway_boom/DevelopmentCardBox_1_body.stl?v=a2719749,../_stl/boxes/railway_boom/DevelopmentCardBox_1_lid.stl?v=ec9433eb,../_stl/boxes/railway_boom/DevelopmentCardBox_2_body.stl?v=0eba2fa7,../_stl/boxes/railway_boom/DevelopmentCardBox_2_lid.stl?v=fcb8de3c,../_stl/boxes/railway_boom/ResourceBox_Materials_body.stl?v=c0908009,../_stl/boxes/railway_boom/ResourceBox_Materials_lid.stl?v=743d65ee,../_stl/boxes/railway_boom/ResourceBox_VP_body.stl?v=b211c5ef,../_stl/boxes/railway_boom/ResourceBox_VP_lid.stl?v=029e0761,../_stl/boxes/railway_boom/ResourceBox_Tech_body.stl?v=25db101e,../_stl/boxes/railway_boom/ResourceBox_Tech_lid.stl?v=68641e5c,../_stl/boxes/railway_boom/ResourceBox_Coal_body.stl?v=63e19c35,../_stl/boxes/railway_boom/ResourceBox_Coal_lid.stl?v=50ec73ae,../_stl/boxes/railway_boom/IndicatorBox_body.stl?v=7159ecf7,../_stl/boxes/railway_boom/IndicatorBox_lid.stl?v=40829411,../_stl/boxes/railway_boom/ResourceBox_Money_body.stl?v=37601381,../_stl/boxes/railway_boom/ResourceBox_Money_lid.stl?v=a4dd002c
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=f1c16e9a" data-stl-combine="../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=f1c16e9a,../_stl/boxes/railway_boom/PlayerBox_Green_lid.stl?v=308602e6,../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=84f84ba7,../_stl/boxes/railway_boom/PlayerBox_Blue_lid.stl?v=5997885a,../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=92280dfb,../_stl/boxes/railway_boom/PlayerBox_Red_lid.stl?v=8eabe530,../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=fd26acd3,../_stl/boxes/railway_boom/PlayerBox_Yellow_lid.stl?v=75bf7220,../_stl/boxes/railway_boom/SpacerPlayerBoardBox_body.stl?v=61a3d24a,../_stl/boxes/railway_boom/StationCardBox_body.stl?v=8faa5cd0,../_stl/boxes/railway_boom/StationCardBox_lid.stl?v=5272b7f1,../_stl/boxes/railway_boom/ObjectiveCardBox_body.stl?v=9dd69a34,../_stl/boxes/railway_boom/ObjectiveCardBox_lid.stl?v=cd68313c,../_stl/boxes/railway_boom/RouteCardBox_body.stl?v=f498f3df,../_stl/boxes/railway_boom/RouteCardBox_lid.stl?v=1b3966c3,../_stl/boxes/railway_boom/TouristTileBox_body.stl?v=ed8c3f23,../_stl/boxes/railway_boom/TouristTileBox_lid.stl?v=a77b0622,../_stl/boxes/railway_boom/SmallCardBox_Carriages_body.stl?v=4cd35bf3,../_stl/boxes/railway_boom/SmallCardBox_Carriages_lid.stl?v=cf9cb313,../_stl/boxes/railway_boom/SmallCardBox_Locomotives_body.stl?v=c2150f72,../_stl/boxes/railway_boom/SmallCardBox_Locomotives_lid.stl?v=af0af736,../_stl/boxes/railway_boom/SmallCardBox_CityTiles_body.stl?v=fd54a344,../_stl/boxes/railway_boom/SmallCardBox_CityTiles_lid.stl?v=c7858d38,../_stl/boxes/railway_boom/FrontSpacerBox_body.stl?v=cfb7549d,../_stl/boxes/railway_boom/DevelopmentCardBox_1_body.stl?v=a2719749,../_stl/boxes/railway_boom/DevelopmentCardBox_1_lid.stl?v=ec9433eb,../_stl/boxes/railway_boom/DevelopmentCardBox_2_body.stl?v=0eba2fa7,../_stl/boxes/railway_boom/DevelopmentCardBox_2_lid.stl?v=fcb8de3c,../_stl/boxes/railway_boom/ResourceBox_Materials_body.stl?v=c0908009,../_stl/boxes/railway_boom/ResourceBox_Materials_lid.stl?v=743d65ee,../_stl/boxes/railway_boom/ResourceBox_VP_body.stl?v=b211c5ef,../_stl/boxes/railway_boom/ResourceBox_VP_lid.stl?v=029e0761,../_stl/boxes/railway_boom/ResourceBox_Tech_body.stl?v=25db101e,../_stl/boxes/railway_boom/ResourceBox_Tech_lid.stl?v=68641e5c,../_stl/boxes/railway_boom/ResourceBox_Coal_body.stl?v=63e19c35,../_stl/boxes/railway_boom/ResourceBox_Coal_lid.stl?v=50ec73ae,../_stl/boxes/railway_boom/IndicatorBox_body.stl?v=7159ecf7,../_stl/boxes/railway_boom/IndicatorBox_lid.stl?v=40829411,../_stl/boxes/railway_boom/ResourceBox_Money_body.stl?v=37601381,../_stl/boxes/railway_boom/ResourceBox_Money_lid.stl?v=a4dd002c" download="RailwayBoom_full_packing.stl">⬇ Download Full Box Packing STL (<code>RailwayBoom_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=b8aabc16" data-stl-combine="../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=b8aabc16,../_stl/boxes/railway_boom/PlayerBox_Green_lid.stl?v=308602e6,../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=0a1450e9,../_stl/boxes/railway_boom/PlayerBox_Blue_lid.stl?v=5997885a,../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=f3446549,../_stl/boxes/railway_boom/PlayerBox_Red_lid.stl?v=8eabe530,../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=1fcd643d,../_stl/boxes/railway_boom/PlayerBox_Yellow_lid.stl?v=75bf7220,../_stl/boxes/railway_boom/SpacerPlayerBoardBox_body.stl?v=61a3d24a,../_stl/boxes/railway_boom/StationCardBox_body.stl?v=8faa5cd0,../_stl/boxes/railway_boom/StationCardBox_lid.stl?v=5272b7f1,../_stl/boxes/railway_boom/ObjectiveCardBox_body.stl?v=9dd69a34,../_stl/boxes/railway_boom/ObjectiveCardBox_lid.stl?v=cd68313c,../_stl/boxes/railway_boom/RouteCardBox_body.stl?v=f498f3df,../_stl/boxes/railway_boom/RouteCardBox_lid.stl?v=1b3966c3,../_stl/boxes/railway_boom/TouristTileBox_body.stl?v=ed8c3f23,../_stl/boxes/railway_boom/TouristTileBox_lid.stl?v=a77b0622,../_stl/boxes/railway_boom/SmallCardBox_Carriages_body.stl?v=4cd35bf3,../_stl/boxes/railway_boom/SmallCardBox_Carriages_lid.stl?v=cf9cb313,../_stl/boxes/railway_boom/SmallCardBox_Locomotives_body.stl?v=c2150f72,../_stl/boxes/railway_boom/SmallCardBox_Locomotives_lid.stl?v=af0af736,../_stl/boxes/railway_boom/SmallCardBox_CityTiles_body.stl?v=fd54a344,../_stl/boxes/railway_boom/SmallCardBox_CityTiles_lid.stl?v=c7858d38,../_stl/boxes/railway_boom/FrontSpacerBox_body.stl?v=cfb7549d,../_stl/boxes/railway_boom/DevelopmentCardBox_1_body.stl?v=a2719749,../_stl/boxes/railway_boom/DevelopmentCardBox_1_lid.stl?v=ec9433eb,../_stl/boxes/railway_boom/DevelopmentCardBox_2_body.stl?v=0eba2fa7,../_stl/boxes/railway_boom/DevelopmentCardBox_2_lid.stl?v=fcb8de3c,../_stl/boxes/railway_boom/ResourceBox_Materials_body.stl?v=c0908009,../_stl/boxes/railway_boom/ResourceBox_Materials_lid.stl?v=743d65ee,../_stl/boxes/railway_boom/ResourceBox_VP_body.stl?v=b211c5ef,../_stl/boxes/railway_boom/ResourceBox_VP_lid.stl?v=029e0761,../_stl/boxes/railway_boom/ResourceBox_Tech_body.stl?v=25db101e,../_stl/boxes/railway_boom/ResourceBox_Tech_lid.stl?v=68641e5c,../_stl/boxes/railway_boom/ResourceBox_Coal_body.stl?v=63e19c35,../_stl/boxes/railway_boom/ResourceBox_Coal_lid.stl?v=50ec73ae,../_stl/boxes/railway_boom/IndicatorBox_body.stl?v=7159ecf7,../_stl/boxes/railway_boom/IndicatorBox_lid.stl?v=40829411,../_stl/boxes/railway_boom/ResourceBox_Money_body.stl?v=37601381,../_stl/boxes/railway_boom/ResourceBox_Money_lid.stl?v=a4dd002c" download="RailwayBoom_full_packing.stl">⬇ Download Full Box Packing STL (<code>RailwayBoom_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -255,21 +255,21 @@ PlayerBox_Green
 
 **Assembled Box (PlayerBox_Green — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=f1c16e9a,../_stl/boxes/railway_boom/PlayerBox_Green_lid.stl?v=308602e6
+.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=b8aabc16,../_stl/boxes/railway_boom/PlayerBox_Green_lid.stl?v=308602e6
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=f1c16e9a" data-stl-combine="../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=f1c16e9a,../_stl/boxes/railway_boom/PlayerBox_Green_lid.stl?v=308602e6" download="PlayerBox_Green_assembled.stl">⬇ Download Assembled PlayerBox_Green STL (<code>PlayerBox_Green_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=b8aabc16" data-stl-combine="../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=b8aabc16,../_stl/boxes/railway_boom/PlayerBox_Green_lid.stl?v=308602e6" download="PlayerBox_Green_assembled.stl">⬇ Download Assembled PlayerBox_Green STL (<code>PlayerBox_Green_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Green Body**
 
-.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=f1c16e9a
+.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=b8aabc16
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=f1c16e9a" download="PlayerBox_Green_body.stl">⬇ Download PlayerBox_Green Body STL (<code>PlayerBox_Green_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Green_body.stl?v=b8aabc16" download="PlayerBox_Green_body.stl">⬇ Download PlayerBox_Green Body STL (<code>PlayerBox_Green_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Green Lid**
 
@@ -293,21 +293,21 @@ PlayerBox_Blue
 
 **Assembled Box (PlayerBox_Blue — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=84f84ba7,../_stl/boxes/railway_boom/PlayerBox_Blue_lid.stl?v=5997885a
+.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=0a1450e9,../_stl/boxes/railway_boom/PlayerBox_Blue_lid.stl?v=5997885a
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=84f84ba7" data-stl-combine="../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=84f84ba7,../_stl/boxes/railway_boom/PlayerBox_Blue_lid.stl?v=5997885a" download="PlayerBox_Blue_assembled.stl">⬇ Download Assembled PlayerBox_Blue STL (<code>PlayerBox_Blue_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=0a1450e9" data-stl-combine="../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=0a1450e9,../_stl/boxes/railway_boom/PlayerBox_Blue_lid.stl?v=5997885a" download="PlayerBox_Blue_assembled.stl">⬇ Download Assembled PlayerBox_Blue STL (<code>PlayerBox_Blue_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Blue Body**
 
-.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=84f84ba7
+.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=0a1450e9
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=84f84ba7" download="PlayerBox_Blue_body.stl">⬇ Download PlayerBox_Blue Body STL (<code>PlayerBox_Blue_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Blue_body.stl?v=0a1450e9" download="PlayerBox_Blue_body.stl">⬇ Download PlayerBox_Blue Body STL (<code>PlayerBox_Blue_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Blue Lid**
 
@@ -331,21 +331,21 @@ PlayerBox_Red
 
 **Assembled Box (PlayerBox_Red — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=92280dfb,../_stl/boxes/railway_boom/PlayerBox_Red_lid.stl?v=8eabe530
+.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=f3446549,../_stl/boxes/railway_boom/PlayerBox_Red_lid.stl?v=8eabe530
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=92280dfb" data-stl-combine="../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=92280dfb,../_stl/boxes/railway_boom/PlayerBox_Red_lid.stl?v=8eabe530" download="PlayerBox_Red_assembled.stl">⬇ Download Assembled PlayerBox_Red STL (<code>PlayerBox_Red_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=f3446549" data-stl-combine="../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=f3446549,../_stl/boxes/railway_boom/PlayerBox_Red_lid.stl?v=8eabe530" download="PlayerBox_Red_assembled.stl">⬇ Download Assembled PlayerBox_Red STL (<code>PlayerBox_Red_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Red Body**
 
-.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=92280dfb
+.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=f3446549
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=92280dfb" download="PlayerBox_Red_body.stl">⬇ Download PlayerBox_Red Body STL (<code>PlayerBox_Red_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Red_body.stl?v=f3446549" download="PlayerBox_Red_body.stl">⬇ Download PlayerBox_Red Body STL (<code>PlayerBox_Red_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Red Lid**
 
@@ -369,21 +369,21 @@ PlayerBox_Yellow
 
 **Assembled Box (PlayerBox_Yellow — Body + Lid)**
 
-.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=fd26acd3,../_stl/boxes/railway_boom/PlayerBox_Yellow_lid.stl?v=75bf7220
+.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=1fcd643d,../_stl/boxes/railway_boom/PlayerBox_Yellow_lid.stl?v=75bf7220
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=fd26acd3" data-stl-combine="../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=fd26acd3,../_stl/boxes/railway_boom/PlayerBox_Yellow_lid.stl?v=75bf7220" download="PlayerBox_Yellow_assembled.stl">⬇ Download Assembled PlayerBox_Yellow STL (<code>PlayerBox_Yellow_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=1fcd643d" data-stl-combine="../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=1fcd643d,../_stl/boxes/railway_boom/PlayerBox_Yellow_lid.stl?v=75bf7220" download="PlayerBox_Yellow_assembled.stl">⬇ Download Assembled PlayerBox_Yellow STL (<code>PlayerBox_Yellow_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Yellow Body**
 
-.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=fd26acd3
+.. stl:: ../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=1fcd643d
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=fd26acd3" download="PlayerBox_Yellow_body.stl">⬇ Download PlayerBox_Yellow Body STL (<code>PlayerBox_Yellow_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/railway_boom/PlayerBox_Yellow_body.stl?v=1fcd643d" download="PlayerBox_Yellow_body.stl">⬇ Download PlayerBox_Yellow Body STL (<code>PlayerBox_Yellow_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Yellow Lid**
 
