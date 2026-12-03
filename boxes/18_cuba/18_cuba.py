@@ -190,10 +190,15 @@ rail_length = 25.0
 slip_train_inner_l = 61.1
 slip_large_inner_l = 80.1
 train_inner_h = tray_height - floor_thickness - lid_thickness  # 9.0mm
-large_inner_h = tray_height - floor_thickness - lid_thickness  # 9.0mm
-inside_inner_w = tray_width - wall_thickness * 2.0             # 221.0mm
-inside_inner_l = rest_section_len - wall_thickness * 2.0       # 82.0mm
-inside_inner_h = tray_height - floor_thickness                 # 10.0mm (NO_LID)
+large_body_h = 10.5
+large_inner_h = large_body_h - floor_thickness                 # 9.5mm (lower tier inside 22mm slipover lid)
+inside_tray_w = tray_width - 2.4                               # 221.6mm (fits inside LargeTokensBox sleeve)
+inside_tray_l = rest_section_len - 2.4                         # 82.6mm
+inside_tray_h = 10.0                                           # sits at z=10.5..20.5 inside 22mm lid
+inside_wall = 1.2
+inside_inner_w = inside_tray_w - inside_wall * 2.0             # 219.2mm
+inside_inner_l = inside_tray_l - inside_wall * 2.0             # 80.2mm
+inside_inner_h = inside_tray_h - floor_thickness               # 9.0mm (NO_LID drop-in tray)
 
 
 def _train_slot_elements(slot_idx: int) -> tuple[CompartmentElement, ...]:
@@ -478,14 +483,14 @@ def _inside_token_tray_elements() -> tuple[CompartmentElement, ...]:
     tok_r = tok_d / 2.0
     bite_d = 12.0
     pitch = token_diameter + 3.0
-    row_cys = (10.05, 31.95, 53.95, 73.55)
+    row_cys = (9.5, 30.0, 50.5, 70.7)
     label_depth = 0.4
     deck_label_z = inside_inner_h - label_depth
     col_cxs: list[float] = []
     for i in range(5):
         cx = 4.0 + tok_r + pitch * i
         col_cxs.append(cx)
-        outer_depth = 5.2 if i == 4 else 9.8
+        outer_depth = 5.2 if i == 4 else 8.8
         outer_z = inside_inner_h - outer_depth
         # Outer rows 0 & 3 for all 5 columns
         for r_idx in (0, 3):
@@ -521,20 +526,20 @@ def _inside_token_tray_elements() -> tuple[CompartmentElement, ...]:
                         shape=ElementShape.CIRCLE,
                         size=(tok_d, tok_d),
                         offset=(cx - tok_r, row_cys[r_idx] - tok_r),
-                        depth=9.8,
-                        z_offset=inside_inner_h - 9.8,
+                        depth=8.8,
+                        z_offset=inside_inner_h - 8.8,
                         bottom_rounding=1.5,
                         pull_out=False,
                         label=f"InsideToken_{r_idx}_{i}",
                     )
                 )
-            for b_idx, by in enumerate((43.0, 64.0)):
+            for b_idx, by in enumerate((40.25, 60.6)):
                 elems.append(
                     finger_bite(
                         (cx, by),
                         diameter=bite_d,
-                        depth=9.8,
-                        z_offset=inside_inner_h - 9.8,
+                        depth=8.8,
+                        z_offset=inside_inner_h - 8.8,
                         spherical=True,
                         label=f"InsideMidBite_{b_idx}_{i}",
                     )
@@ -550,7 +555,7 @@ def _inside_token_tray_elements() -> tuple[CompartmentElement, ...]:
                 shape=ElementShape.SVG,
                 shape_file=svg_path,
                 size=(lw, lh),
-                offset=(col_cxs[col_idx] - lw / 2.0, 42.95 - lh / 2.0),
+                offset=(col_cxs[col_idx] - lw / 2.0, 40.25 - lh / 2.0),
                 depth=label_depth,
                 z_offset=deck_label_z,
                 color="#ffffff",
@@ -560,14 +565,14 @@ def _inside_token_tray_elements() -> tuple[CompartmentElement, ...]:
         )
     # Far-end token well + smooth spherical scoop
     far_cx = inside_inner_w - tok_r - 12.0
-    far_cy = 39.75
+    far_cy = 40.1
     elems.append(
         CompartmentElement(
             shape=ElementShape.CIRCLE,
             size=(tok_d, tok_d),
             offset=(far_cx - tok_r, far_cy - tok_r),
-            depth=9.8,
-            z_offset=inside_inner_h - 9.8,
+            depth=8.8,
+            z_offset=inside_inner_h - 8.8,
             bottom_rounding=1.5,
             pull_out=False,
             label="InsideFarToken",
@@ -577,8 +582,8 @@ def _inside_token_tray_elements() -> tuple[CompartmentElement, ...]:
         finger_bite(
             (far_cx + tok_r, far_cy),
             diameter=bite_d,
-            depth=9.8,
-            z_offset=inside_inner_h - 9.8,
+            depth=8.8,
+            z_offset=inside_inner_h - 8.8,
             spherical=True,
             label="InsideFarBite",
         )
@@ -663,11 +668,12 @@ last_box.compartment(
     },
 )
 
-# ── 5. Large Tokens Box & Inside Token Tray (2-tier token section) ─
+# ── 5. Large Tokens Box & Nested Inside Token Tray (2-tier under 1 slipover lid) ─
 large_tokens = project.box(
     BoxType.SLIPOVER,
     "LargeTokensBox",
-    size=(tray_width, rest_section_len, tray_height),
+    size=(tray_width, rest_section_len, usable_height),
+    body_height=large_body_h,
     lid=_lid("Major Tokens", "darkblue"),
 )
 large_tokens.compartment(
@@ -680,7 +686,9 @@ large_tokens.compartment(
 inside_tray = project.box(
     BoxType.NO_LID,
     "InsideTokenTray",
-    size=(tray_width, rest_section_len, tray_height),
+    size=(inside_tray_w, inside_tray_l, inside_tray_h),
+    wall_thickness=inside_wall,
+    nested_in="LargeTokensBox",
 )
 inside_tray.compartment(
     "InsideTokens",

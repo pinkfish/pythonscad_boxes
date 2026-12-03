@@ -259,6 +259,9 @@ class BoxSpec:
     slipover_gap: float | None = None
     """Band of body left showing below the sleeve; ``None`` derives it as a
     quarter of the covered height, held between 3mm and 6mm (FR-002p)."""
+    body_height: float | None = None
+    """Optional lower body height for a multi-tier slipover box whose sleeve
+    covers both the lower body and a nested drop-in upper tray."""
     slipover_finger_height: float | None = None
     """Height of the sleeve's corner notches; ``None`` uses half the skirt,
     capped at 20mm (FR-002h)."""
@@ -629,6 +632,7 @@ class UnresolvedBoxSpec:
     foot: float = 2.0
     slip: float = 1.6
     slipover_gap: float | None = None
+    body_height: float | None = None
     slipover_finger_height: float | None = None
     inset: float = 1.0
 

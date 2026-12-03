@@ -55,6 +55,9 @@ class BoxBuilder:
     """Box dimensions [W, L, H] in mm. None = auto-compute from compartments."""
     position: tuple[float, float, float] | None = None
     """Manual packing position override [X, Y, Z] in mm."""
+    nested_in: str | None = None
+    """Optional label of an enclosing parent box that this tray drops inside
+    (e.g. an upper token tray seated inside a full-height slipover lid)."""
     stackable: StackableMode | None = None
     """Interlocking rim / stacking mode; ``None`` means not stackable."""
     stackable_shape: StackableShape | None = None

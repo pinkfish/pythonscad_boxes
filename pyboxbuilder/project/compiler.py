@@ -367,11 +367,14 @@ class LayoutCompiler:
         protrusions_map: dict[str, tuple[float, float, float, float, float, float]] = {}
         manual_placements: list[Placement] = []
         unplaced_builders: list[BoxBuilder] = []
+        nested_builders: list[BoxBuilder] = []
 
         for builder in manifest.boxes:
             size = cls.min_size(manifest, builder)
             resolved_min_sizes[builder.label] = size
-            if builder.position is not None:
+            if builder.nested_in is not None:
+                nested_builders.append(builder)
+            elif builder.position is not None:
                 manual_placements.append(
                     Placement(
                         label=builder.label,
@@ -388,6 +391,7 @@ class LayoutCompiler:
             packing = BoxPacking(container_size=packing_container, placements=list(manual_placements))
             for builder in manifest.boxes:
                 object.__setattr__(builder, "final_size", resolved_min_sizes[builder.label])
+            cls._place_nested_boxes(manifest, packing, nested_builders, resolved_min_sizes)
             cls._apply_stacking_order_configs(manifest, packing.placements)
             return packing
 
@@ -550,8 +554,59 @@ class LayoutCompiler:
             object.__setattr__(builder, "final_size", val)
 
         cls._absorb_vertical_gaps(manifest, packing)
+        cls._place_nested_boxes(manifest, packing, nested_builders, resolved_min_sizes)
         cls._apply_stacking_order_configs(manifest, packing.placements)
         return packing
+
+    @classmethod
+    def _place_nested_boxes(
+        cls,
+        manifest: ProjectManifest,
+        packing: BoxPacking,
+        nested_builders: list[BoxBuilder],
+        resolved_min_sizes: dict[str, tuple[float, float, float]],
+    ) -> None:
+        """Position nested drop-in trays centered inside their parent box's envelope."""
+        from pyboxbuilder.packing.layout import Placement
+
+        if not nested_builders:
+            return
+
+        by_label = {p.label: p for p in packing.placements}
+        for child in nested_builders:
+            assert child.nested_in is not None
+            parent_p = by_label.get(child.nested_in)
+            parent_b = manifest.get_by_label(child.nested_in)
+            if parent_p is None or parent_b is None:
+                raise ValueError(
+                    f"Box {child.label!r} specifies nested_in={child.nested_in!r}, "
+                    "which was not found in the project"
+                )
+            cw, cl, ch = resolved_min_sizes[child.label]
+            px, py, pz = parent_p.position
+            pw, pl, ph = parent_p.size
+            eff_w, eff_l = (cl, cw) if parent_p.rotation else (cw, cl)
+            parent_body_h = getattr(parent_b, "body_height", None)
+            if parent_body_h is None:
+                lt = (
+                    parent_b.lid_thickness
+                    if parent_b.lid_thickness is not None
+                    else manifest.lid_thickness
+                )
+                parent_body_h = max(0.0, ph - ch - lt)
+            child_placement = Placement(
+                label=child.label,
+                position=(
+                    px + (pw - eff_w) / 2.0,
+                    py + (pl - eff_l) / 2.0,
+                    pz + parent_body_h,
+                ),
+                size=(eff_w, eff_l, ch),
+                rotation=parent_p.rotation,
+            )
+            packing.placements.append(child_placement)
+            by_label[child.label] = child_placement
+            object.__setattr__(child, "final_size", (cw, cl, ch))
 
     @classmethod
     def _absorb_vertical_gaps(

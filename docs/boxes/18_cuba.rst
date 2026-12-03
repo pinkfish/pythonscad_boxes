@@ -17,19 +17,19 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856,../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=298d06f9,../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=5b6432a1,../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=7e1dd204,../_stl/boxes/18_cuba/TrainBox_body.stl?v=c5ee5a4b,../_stl/boxes/18_cuba/TrainBox_lid.stl?v=feee3781,../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=c0eff2f5,../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=ad237fd3,../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=94a8a6cd,../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=1f098d0d,../_stl/boxes/18_cuba/LastBox_body.stl?v=216d6fb4,../_stl/boxes/18_cuba/LastBox_lid.stl?v=0da8722c,../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=d5e494b5,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=b1138ccc,../_stl/boxes/18_cuba/InsideTokenTray_body.stl?v=f09c0275
+.. stl:: ../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856,../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=298d06f9,../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=5b6432a1,../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=7e1dd204,../_stl/boxes/18_cuba/TrainBox_body.stl?v=c5ee5a4b,../_stl/boxes/18_cuba/TrainBox_lid.stl?v=feee3781,../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=c0eff2f5,../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=ad237fd3,../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=94a8a6cd,../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=1f098d0d,../_stl/boxes/18_cuba/LastBox_body.stl?v=216d6fb4,../_stl/boxes/18_cuba/LastBox_lid.stl?v=0da8722c,../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=4b01e36e,../_stl/boxes/18_cuba/InsideTokenTray_body.stl?v=fd953a7b
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856" data-stl-combine="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856,../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=298d06f9,../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=5b6432a1,../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=7e1dd204,../_stl/boxes/18_cuba/TrainBox_body.stl?v=c5ee5a4b,../_stl/boxes/18_cuba/TrainBox_lid.stl?v=feee3781,../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=c0eff2f5,../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=ad237fd3,../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=94a8a6cd,../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=1f098d0d,../_stl/boxes/18_cuba/LastBox_body.stl?v=216d6fb4,../_stl/boxes/18_cuba/LastBox_lid.stl?v=0da8722c,../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=d5e494b5,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=b1138ccc,../_stl/boxes/18_cuba/InsideTokenTray_body.stl?v=f09c0275" download="18Cuba_full_packing.stl">⬇ Download Full Box Packing STL (<code>18Cuba_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856" data-stl-combine="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856,../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=298d06f9,../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=5b6432a1,../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=7e1dd204,../_stl/boxes/18_cuba/TrainBox_body.stl?v=c5ee5a4b,../_stl/boxes/18_cuba/TrainBox_lid.stl?v=feee3781,../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=c0eff2f5,../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=ad237fd3,../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=94a8a6cd,../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=1f098d0d,../_stl/boxes/18_cuba/LastBox_body.stl?v=216d6fb4,../_stl/boxes/18_cuba/LastBox_lid.stl?v=0da8722c,../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=4b01e36e,../_stl/boxes/18_cuba/InsideTokenTray_body.stl?v=fd953a7b" download="18Cuba_full_packing.stl">⬇ Download Full Box Packing STL (<code>18Cuba_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
-   <p><a href="../_pdf/boxes/18_cuba/18Cuba_packing_guide.pdf?v=21a829c7" download="18Cuba_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>18Cuba_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/18_cuba/18Cuba_packing_guide.pdf?v=21a829c7" target="_blank" rel="noopener">📄 Open in new tab</a></p>
+   <p><a href="../_pdf/boxes/18_cuba/18Cuba_packing_guide.pdf?v=58e359c0" download="18Cuba_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>18Cuba_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/18_cuba/18Cuba_packing_guide.pdf?v=58e359c0" target="_blank" rel="noopener">📄 Open in new tab</a></p>
    <details style="margin-bottom:1.2em">
      <summary style="cursor:pointer;font-weight:600">Preview Packing Guide PDF</summary>
-     <iframe src="../_pdf/boxes/18_cuba/18Cuba_packing_guide.pdf?v=21a829c7" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
+     <iframe src="../_pdf/boxes/18_cuba/18Cuba_packing_guide.pdf?v=58e359c0" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
    </details>
 
 Parts Overview
@@ -51,12 +51,12 @@ Parts Overview
    * - :ref:`MoneyBox_1 <box-18_cuba-moneybox_1>`
      - :ref:`BoxType.SLIPOVER <box-type-slipover>`
      - ``225 × 96 × 11 mm``
-     - ``(0, 0, 0)``
+     - ``(0, 85, 0)``
      - 100x Paper Banknotes
    * - :ref:`MoneyBox_2 <box-18_cuba-moneybox_2>`
      - :ref:`BoxType.SLIPOVER <box-type-slipover>`
      - ``225 × 96 × 11 mm``
-     - ``(0, 0, 11)``
+     - ``(0, 85, 11)``
      - 100x Paper Banknotes
    * - :ref:`TrainBox <box-18_cuba-trainbox>`
      - :ref:`BoxType.SLIPOVER <box-type-slipover>`
@@ -80,13 +80,13 @@ Parts Overview
      - 6x Concession Cards, 30x Minor Company Tokens, 3x Rail Pieces
    * - :ref:`LargeTokensBox <box-18_cuba-largetokensbox>`
      - :ref:`BoxType.SLIPOVER <box-type-slipover>`
-     - ``225 × 85 × 11 mm``
-     - ``(0, 96, 0)``
+     - ``225 × 85 × 22 mm``
+     - ``(0, 0, 0)``
      - 48x Major Company Tokens
    * - :ref:`InsideTokenTray <box-18_cuba-insidetokentray>`
      - :ref:`BoxType.NO_LID <box-type-no-lid>`
-     - ``225 × 85 × 11 mm``
-     - ``(0, 96, 11)``
+     - ``221.6 × 82.6 × 10 mm``
+     - ``(1.7, 1.2, 10.5)``
      - 17x Ferrocarril Central & Yellow Tokens
    * - Game Boards & Hex Track Trays
      - Board / Non-Printed
@@ -165,7 +165,7 @@ MoneyBox_1
 
 - **Box Type**: :ref:`BoxType.SLIPOVER <box-type-slipover>`
 - **Outer Dimensions**: ``225 × 96 × 11 mm``
-- **Packed Position**: ``(0, 0, 0)``
+- **Packed Position**: ``(0, 85, 0)``
 - **Pieces / Contents**: 100x Paper Banknotes
 - **Compartments (4)**: ``Denom_1`` (W=25%), ``Denom_2`` (W=25%), ``Denom_3`` (W=25%), ``Denom_4`` (W=25%)
 
@@ -203,7 +203,7 @@ MoneyBox_2
 
 - **Box Type**: :ref:`BoxType.SLIPOVER <box-type-slipover>`
 - **Outer Dimensions**: ``225 × 96 × 11 mm``
-- **Packed Position**: ``(0, 0, 11)``
+- **Packed Position**: ``(0, 85, 11)``
 - **Pieces / Contents**: 100x Paper Banknotes
 - **Compartments (4)**: ``Denom_1`` (W=25%), ``Denom_2`` (W=25%), ``Denom_3`` (W=25%), ``Denom_4`` (W=25%)
 
@@ -392,37 +392,37 @@ LargeTokensBox
 ^^^^^^^^^^^^^^
 
 - **Box Type**: :ref:`BoxType.SLIPOVER <box-type-slipover>`
-- **Outer Dimensions**: ``225 × 85 × 11 mm``
-- **Packed Position**: ``(0, 96, 0)``
+- **Outer Dimensions**: ``225 × 85 × 22 mm``
+- **Packed Position**: ``(0, 0, 0)``
 - **Pieces / Contents**: 48x Major Company Tokens
 - **Compartments (1)**: ``MajorTokens`` (104 elements)
 
 **Assembled Box (LargeTokensBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=d5e494b5,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=b1138ccc
+.. stl:: ../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=4b01e36e
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=d5e494b5" data-stl-combine="../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=d5e494b5,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=b1138ccc" download="LargeTokensBox_assembled.stl">⬇ Download Assembled LargeTokensBox STL (<code>LargeTokensBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296" data-stl-combine="../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=4b01e36e" download="LargeTokensBox_assembled.stl">⬇ Download Assembled LargeTokensBox STL (<code>LargeTokensBox_assembled.stl</code>)</a></p>
 
 **Part: LargeTokensBox Body**
 
-.. stl:: ../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=d5e494b5
+.. stl:: ../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=d5e494b5" download="LargeTokensBox_body.stl">⬇ Download LargeTokensBox Body STL (<code>LargeTokensBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296" download="LargeTokensBox_body.stl">⬇ Download LargeTokensBox Body STL (<code>LargeTokensBox_body.stl</code>)</a></p>
 
 **Part: LargeTokensBox Lid**
 
-.. stl:: ../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=b1138ccc
+.. stl:: ../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=4b01e36e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=b1138ccc" download="LargeTokensBox_lid.stl">⬇ Download LargeTokensBox Lid STL (<code>LargeTokensBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=4b01e36e" download="LargeTokensBox_lid.stl">⬇ Download LargeTokensBox Lid STL (<code>LargeTokensBox_lid.stl</code>)</a></p>
 
 .. _box-18_cuba-insidetokentray:
 
@@ -430,16 +430,16 @@ InsideTokenTray
 ^^^^^^^^^^^^^^^
 
 - **Box Type**: :ref:`BoxType.NO_LID <box-type-no-lid>`
-- **Outer Dimensions**: ``225 × 85 × 11 mm``
-- **Packed Position**: ``(0, 96, 11)``
+- **Outer Dimensions**: ``221.6 × 82.6 × 10 mm``
+- **Packed Position**: ``(1.7, 1.2, 10.5)``
 - **Pieces / Contents**: 17x Ferrocarril Central & Yellow Tokens
 - **Compartments (1)**: ``InsideTokens`` (36 elements)
 
 **Part: InsideTokenTray Body**
 
-.. stl:: ../_stl/boxes/18_cuba/InsideTokenTray_body.stl?v=f09c0275
+.. stl:: ../_stl/boxes/18_cuba/InsideTokenTray_body.stl?v=fd953a7b
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/InsideTokenTray_body.stl?v=f09c0275" download="InsideTokenTray_body.stl">⬇ Download InsideTokenTray Body STL (<code>InsideTokenTray_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/InsideTokenTray_body.stl?v=fd953a7b" download="InsideTokenTray_body.stl">⬇ Download InsideTokenTray Body STL (<code>InsideTokenTray_body.stl</code>)</a></p>

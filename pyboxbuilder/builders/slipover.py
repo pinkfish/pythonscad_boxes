@@ -35,6 +35,9 @@ class SlipoverBoxBuilder(BoxBuilder):
     foot matches the outer sleeve footprint for clean box stacking."""
     slip: float = 1.6
     """Thickness of the sleeve wall that wraps the body."""
+    body_height: float | None = None
+    """Optional lower tray body height when the full-height slipover lid covers
+    both this body and a nested drop-in upper tray."""
     path: tuple[tuple[float, float], ...] = ()
     """Closed 2D outline of the tray footprint, in mm, in the box's own frame.
     Empty falls back to the rectangle implied by ``size``."""
