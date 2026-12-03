@@ -548,6 +548,7 @@
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
 
+<span class="kn">import</span><span class="w"> </span><span class="nn">warnings</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span><span class="p">,</span> <span class="n">replace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">TYPE_CHECKING</span><span class="p">,</span> <span class="n">Any</span>
 
@@ -1447,6 +1448,62 @@
 <span class="c1"># ------------------------------------------------------------ retention catches (FR-099)</span>
 
 
+<span class="k">def</span><span class="w"> </span><span class="nf">_clamp_catch_depth_with_warning</span><span class="p">(</span>
+    <span class="n">spec</span><span class="p">:</span> <span class="n">BoxSpec</span><span class="p">,</span>
+    <span class="n">requested_depth</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+    <span class="n">available_wall</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">catch_label</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+    <span class="n">wall_label</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+    <span class="n">clearance</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="n">FIT_SLACK_MM</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">,</span>
+    <span class="n">min_depth</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.25</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Clamp a lid catch dimple/groove depth so it never punches through a wall.</span>
+
+<span class="sd">    Leaves at least ``max(0.4 mm, 40% of available_wall)`` of solid backing wall</span>
+<span class="sd">    behind the cut. Emits a ``UserWarning`` whenever the requested dimple/groove</span>
+<span class="sd">    would pierce the wall or must be omitted because the wall is too thin.</span>
+<span class="sd">    """</span>
+    <span class="n">available</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">available_wall</span><span class="p">)</span>
+    <span class="n">requested_cut</span> <span class="o">=</span> <span class="n">requested_depth</span> <span class="o">+</span> <span class="n">clearance</span>
+    <span class="n">min_backing</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.4</span><span class="p">,</span> <span class="n">available</span> <span class="o">*</span> <span class="mf">0.4</span><span class="p">)</span>
+    <span class="n">max_cut</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">available</span> <span class="o">-</span> <span class="n">min_backing</span><span class="p">)</span>
+    <span class="n">eff_depth</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">requested_depth</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">max_cut</span> <span class="o">-</span> <span class="n">clearance</span><span class="p">))</span>
+    <span class="n">pierces</span> <span class="o">=</span> <span class="n">requested_cut</span> <span class="o">&gt;</span> <span class="n">available</span> <span class="o">+</span> <span class="mf">1e-6</span>
+
+    <span class="k">if</span> <span class="n">eff_depth</span> <span class="o">&lt;</span> <span class="n">min_depth</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">pierces</span><span class="p">:</span>
+            <span class="n">warnings</span><span class="o">.</span><span class="n">warn</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">spec</span><span class="o">.</span><span class="n">label</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">catch_label</span><span class="si">}</span><span class="s2"> dimple (depth </span><span class="si">{</span><span class="n">requested_cut</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">mm) would punch "</span>
+                <span class="sa">f</span><span class="s2">"through the </span><span class="si">{</span><span class="n">available</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">mm </span><span class="si">{</span><span class="n">wall_label</span><span class="si">}</span><span class="s2"> "</span>
+                <span class="sa">f</span><span class="s2">"(wall_thickness=</span><span class="si">{</span><span class="n">spec</span><span class="o">.</span><span class="n">wall_thickness</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">mm); catch omitted — "</span>
+                <span class="sa">f</span><span class="s2">"increase wall_thickness or set catch_type=CatchType.NONE."</span><span class="p">,</span>
+                <span class="ne">UserWarning</span><span class="p">,</span>
+                <span class="n">stacklevel</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span>
+            <span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">warnings</span><span class="o">.</span><span class="n">warn</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">spec</span><span class="o">.</span><span class="n">label</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">catch_label</span><span class="si">}</span><span class="s2"> dimple cannot leave </span><span class="si">{</span><span class="n">min_backing</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">mm backing in "</span>
+                <span class="sa">f</span><span class="s2">"the </span><span class="si">{</span><span class="n">available</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">mm </span><span class="si">{</span><span class="n">wall_label</span><span class="si">}</span><span class="s2"> (wall_thickness=</span><span class="si">{</span><span class="n">spec</span><span class="o">.</span><span class="n">wall_thickness</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">mm); "</span>
+                <span class="sa">f</span><span class="s2">"catch omitted."</span><span class="p">,</span>
+                <span class="ne">UserWarning</span><span class="p">,</span>
+                <span class="n">stacklevel</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span>
+            <span class="p">)</span>
+        <span class="k">return</span> <span class="mf">0.0</span>
+
+    <span class="k">if</span> <span class="n">pierces</span><span class="p">:</span>
+        <span class="n">backing</span> <span class="o">=</span> <span class="n">available</span> <span class="o">-</span> <span class="p">(</span><span class="n">eff_depth</span> <span class="o">+</span> <span class="n">clearance</span><span class="p">)</span>
+        <span class="n">warnings</span><span class="o">.</span><span class="n">warn</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">spec</span><span class="o">.</span><span class="n">label</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">catch_label</span><span class="si">}</span><span class="s2"> dimple (depth </span><span class="si">{</span><span class="n">requested_cut</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">mm) would punch "</span>
+            <span class="sa">f</span><span class="s2">"through the </span><span class="si">{</span><span class="n">available</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">mm </span><span class="si">{</span><span class="n">wall_label</span><span class="si">}</span><span class="s2"> "</span>
+            <span class="sa">f</span><span class="s2">"(wall_thickness=</span><span class="si">{</span><span class="n">spec</span><span class="o">.</span><span class="n">wall_thickness</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">mm); clamped to </span><span class="si">{</span><span class="n">eff_depth</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">mm to "</span>
+            <span class="sa">f</span><span class="s2">"preserve </span><span class="si">{</span><span class="n">backing</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">mm backing — increase wall_thickness or reduce catch_radius."</span><span class="p">,</span>
+            <span class="ne">UserWarning</span><span class="p">,</span>
+            <span class="n">stacklevel</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span>
+        <span class="p">)</span>
+    <span class="k">return</span> <span class="n">eff_depth</span>
+
+
 <div class="viewcode-block" id="build_bump_detent">
 <a class="viewcode-back" href="../../../_autosummary/pyboxbuilder.box.features.build_bump_detent.html#pyboxbuilder.box.features.build_bump_detent">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">build_bump_detent</span><span class="p">(</span>
@@ -1608,7 +1665,7 @@
 <div class="viewcode-block" id="sliding_catch">
 <a class="viewcode-back" href="../../../_autosummary/pyboxbuilder.box.features.sliding_catch.html#pyboxbuilder.box.features.sliding_catch">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">sliding_catch</span><span class="p">(</span>
-    <span class="n">spec</span><span class="p">:</span> <span class="n">BoxSpec</span><span class="p">,</span> <span class="n">radius</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.0</span><span class="p">,</span> <span class="n">along_axis</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"x"</span>
+    <span class="n">spec</span><span class="p">:</span> <span class="n">BoxSpec</span><span class="p">,</span> <span class="n">radius</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">along_axis</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"x"</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Closure</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""Return a retention catch that clicks the sliding lid shut (FR-002e1, FR-099).</span>
 
@@ -1621,7 +1678,11 @@
     <span class="k">if</span> <span class="n">catch_type</span> <span class="o">==</span> <span class="n">CatchType</span><span class="o">.</span><span class="n">NONE</span><span class="p">:</span>
         <span class="k">return</span> <span class="n">Closure</span><span class="p">()</span>
 
-    <span class="n">eff_radius</span> <span class="o">=</span> <span class="n">radius</span> <span class="k">if</span> <span class="n">radius</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">spec</span><span class="o">.</span><span class="n">resolved_catch_size</span><span class="p">(</span><span class="mf">1.0</span><span class="p">)</span>
+    <span class="n">eff_radius</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">radius</span>
+        <span class="k">if</span> <span class="n">radius</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
+        <span class="k">else</span> <span class="n">spec</span><span class="o">.</span><span class="n">resolved_catch_size</span><span class="p">(</span><span class="n">spec</span><span class="o">.</span><span class="n">catch_radius</span> <span class="k">if</span> <span class="n">spec</span><span class="o">.</span><span class="n">catch_radius</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="mf">1.0</span><span class="p">)</span>
+    <span class="p">)</span>
     <span class="k">if</span> <span class="n">eff_radius</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
         <span class="k">return</span> <span class="n">Closure</span><span class="p">()</span>
 
@@ -1644,16 +1705,34 @@
         <span class="k">return</span> <span class="n">solid</span><span class="o">.</span><span class="n">translate</span><span class="p">([</span><span class="n">across_pos</span><span class="p">,</span> <span class="n">at_along</span><span class="p">,</span> <span class="n">z</span><span class="p">])</span>
 
     <span class="k">if</span> <span class="n">catch_type</span> <span class="o">==</span> <span class="n">CatchType</span><span class="o">.</span><span class="n">BUMP</span><span class="p">:</span>
-        <span class="n">bump</span><span class="p">,</span> <span class="n">dimple</span> <span class="o">=</span> <span class="n">build_bump_detent</span><span class="p">(</span><span class="n">eff_radius</span><span class="p">,</span> <span class="n">FIT_SLACK_MM</span> <span class="o">/</span> <span class="mi">2</span><span class="p">)</span>
+        <span class="n">safe_radius</span> <span class="o">=</span> <span class="n">_clamp_catch_depth_with_warning</span><span class="p">(</span>
+            <span class="n">spec</span><span class="p">,</span>
+            <span class="n">eff_radius</span><span class="p">,</span>
+            <span class="n">flank</span><span class="p">,</span>
+            <span class="n">catch_label</span><span class="o">=</span><span class="s2">"sliding lid bump catch"</span><span class="p">,</span>
+            <span class="n">wall_label</span><span class="o">=</span><span class="s2">"outer sliding wall"</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="k">if</span> <span class="n">safe_radius</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">Closure</span><span class="p">()</span>
+        <span class="n">bump</span><span class="p">,</span> <span class="n">dimple</span> <span class="o">=</span> <span class="n">build_bump_detent</span><span class="p">(</span><span class="n">safe_radius</span><span class="p">,</span> <span class="n">FIT_SLACK_MM</span> <span class="o">/</span> <span class="mi">2</span><span class="p">)</span>
         <span class="n">bumps</span> <span class="o">=</span> <span class="n">_place</span><span class="p">(</span><span class="n">bump</span><span class="p">,</span> <span class="n">flank</span><span class="p">)</span> <span class="o">|</span> <span class="n">_place</span><span class="p">(</span><span class="n">bump</span><span class="p">,</span> <span class="n">across</span> <span class="o">-</span> <span class="n">flank</span><span class="p">)</span>
         <span class="n">dimples</span> <span class="o">=</span> <span class="n">_place</span><span class="p">(</span><span class="n">dimple</span><span class="p">,</span> <span class="n">flank</span><span class="p">)</span> <span class="o">|</span> <span class="n">_place</span><span class="p">(</span><span class="n">dimple</span><span class="p">,</span> <span class="n">across</span> <span class="o">-</span> <span class="n">flank</span><span class="p">)</span>
         <span class="k">return</span> <span class="n">Closure</span><span class="p">(</span><span class="n">body</span><span class="o">=</span><span class="n">dimples</span><span class="p">,</span> <span class="n">lid</span><span class="o">=</span><span class="n">bumps</span> <span class="o">&amp;</span> <span class="n">envelope</span><span class="p">)</span>
 
     <span class="k">if</span> <span class="n">catch_type</span> <span class="o">==</span> <span class="n">CatchType</span><span class="o">.</span><span class="n">WEDGE</span><span class="p">:</span>
         <span class="n">w_depth</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">eff_radius</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.4</span><span class="p">,</span> <span class="n">bottom_key</span> <span class="o">/</span> <span class="mf">3.0</span><span class="p">))</span>
+        <span class="n">safe_depth</span> <span class="o">=</span> <span class="n">_clamp_catch_depth_with_warning</span><span class="p">(</span>
+            <span class="n">spec</span><span class="p">,</span>
+            <span class="n">w_depth</span><span class="p">,</span>
+            <span class="n">flank</span><span class="p">,</span>
+            <span class="n">catch_label</span><span class="o">=</span><span class="s2">"sliding lid wedge catch"</span><span class="p">,</span>
+            <span class="n">wall_label</span><span class="o">=</span><span class="s2">"outer sliding wall"</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="k">if</span> <span class="n">safe_depth</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">Closure</span><span class="p">()</span>
         <span class="n">w_width</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="mf">4.0</span><span class="p">,</span> <span class="n">along</span> <span class="o">/</span> <span class="mf">8.0</span><span class="p">)</span>
         <span class="n">w_height</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">lt</span> <span class="o">*</span> <span class="mf">0.8</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">)</span>
-        <span class="n">wedge</span><span class="p">,</span> <span class="n">groove</span> <span class="o">=</span> <span class="n">build_wedge_detent</span><span class="p">(</span><span class="n">w_depth</span><span class="p">,</span> <span class="n">w_width</span><span class="p">,</span> <span class="n">w_height</span><span class="p">)</span>
+        <span class="n">wedge</span><span class="p">,</span> <span class="n">groove</span> <span class="o">=</span> <span class="n">build_wedge_detent</span><span class="p">(</span><span class="n">safe_depth</span><span class="p">,</span> <span class="n">w_width</span><span class="p">,</span> <span class="n">w_height</span><span class="p">)</span>
 
         <span class="c1"># Place wedge and groove on both flanks pointing into wall (-Y on flank, +Y on across-flank)</span>
         <span class="n">w_low</span> <span class="o">=</span> <span class="n">wedge</span><span class="o">.</span><span class="n">mirror</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">])</span>
@@ -1777,14 +1856,19 @@
 
     <span class="c1"># Never let a catch dimple/groove punch through the stepped-in body wall:</span>
     <span class="c1"># keep at least 0.4 mm (one nozzle perimeter) or 40% of the remaining wall</span>
-    <span class="c1"># behind the detent.</span>
+    <span class="c1"># behind the detent, and warn when a requested cut would pierce the wall.</span>
     <span class="n">remaining_wall</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">spec</span><span class="o">.</span><span class="n">wall_thickness</span> <span class="o">-</span> <span class="n">inset</span><span class="p">)</span>
-    <span class="n">min_backing</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.4</span><span class="p">,</span> <span class="n">remaining_wall</span> <span class="o">*</span> <span class="mf">0.4</span><span class="p">)</span>
-    <span class="n">max_cut_depth</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">remaining_wall</span> <span class="o">-</span> <span class="n">min_backing</span><span class="p">)</span>
+    <span class="n">wall_desc</span> <span class="o">=</span> <span class="s2">"slipover inner wall"</span> <span class="k">if</span> <span class="n">is_slipover</span> <span class="k">else</span> <span class="s2">"stepped cap wall"</span>
 
     <span class="k">if</span> <span class="n">catch_type</span> <span class="o">==</span> <span class="n">CatchType</span><span class="o">.</span><span class="n">BUMP</span><span class="p">:</span>
-        <span class="n">eff_radius</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">radius</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">max_cut_depth</span> <span class="o">-</span> <span class="n">FIT_SLACK_MM</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">))</span>
-        <span class="k">if</span> <span class="n">eff_radius</span> <span class="o">&lt;</span> <span class="mf">0.25</span><span class="p">:</span>
+        <span class="n">eff_radius</span> <span class="o">=</span> <span class="n">_clamp_catch_depth_with_warning</span><span class="p">(</span>
+            <span class="n">spec</span><span class="p">,</span>
+            <span class="n">radius</span><span class="p">,</span>
+            <span class="n">remaining_wall</span><span class="p">,</span>
+            <span class="n">catch_label</span><span class="o">=</span><span class="s2">"lid bump catch"</span><span class="p">,</span>
+            <span class="n">wall_label</span><span class="o">=</span><span class="n">wall_desc</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="k">if</span> <span class="n">eff_radius</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
             <span class="k">return</span> <span class="n">Closure</span><span class="p">()</span>
         <span class="n">bump</span><span class="p">,</span> <span class="n">dimple</span> <span class="o">=</span> <span class="n">build_bump_detent</span><span class="p">(</span><span class="n">eff_radius</span><span class="p">,</span> <span class="n">FIT_SLACK_MM</span> <span class="o">/</span> <span class="mi">2</span><span class="p">)</span>
         <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">N</span><span class="p">):</span>
@@ -1808,8 +1892,15 @@
                 <span class="n">lid_solids</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">bump</span><span class="o">.</span><span class="n">translate</span><span class="p">(</span><span class="n">l_pt</span><span class="p">))</span>
 
     <span class="k">elif</span> <span class="n">catch_type</span> <span class="o">==</span> <span class="n">CatchType</span><span class="o">.</span><span class="n">WEDGE</span><span class="p">:</span>
-        <span class="n">w_depth</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">radius</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.4</span><span class="p">,</span> <span class="n">inset</span> <span class="o">*</span> <span class="mf">0.4</span><span class="p">),</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">max_cut_depth</span> <span class="o">-</span> <span class="n">FIT_SLACK_MM</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">))</span>
-        <span class="k">if</span> <span class="n">w_depth</span> <span class="o">&lt;</span> <span class="mf">0.25</span><span class="p">:</span>
+        <span class="n">requested_w_depth</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">radius</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.4</span><span class="p">,</span> <span class="n">inset</span> <span class="o">*</span> <span class="mf">0.4</span><span class="p">))</span>
+        <span class="n">w_depth</span> <span class="o">=</span> <span class="n">_clamp_catch_depth_with_warning</span><span class="p">(</span>
+            <span class="n">spec</span><span class="p">,</span>
+            <span class="n">requested_w_depth</span><span class="p">,</span>
+            <span class="n">remaining_wall</span><span class="p">,</span>
+            <span class="n">catch_label</span><span class="o">=</span><span class="s2">"lid wedge catch"</span><span class="p">,</span>
+            <span class="n">wall_label</span><span class="o">=</span><span class="n">wall_desc</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="k">if</span> <span class="n">w_depth</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
             <span class="k">return</span> <span class="n">Closure</span><span class="p">()</span>
         <span class="n">w_width</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="mf">6.0</span><span class="p">,</span> <span class="n">spacing</span> <span class="o">*</span> <span class="mf">0.3</span> <span class="k">if</span> <span class="n">spacing</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="mf">6.0</span><span class="p">)</span>
         <span class="n">w_height</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">radius</span> <span class="o">*</span> <span class="mf">2.0</span><span class="p">)</span>
@@ -1889,7 +1980,16 @@
     <span class="k">elif</span> <span class="n">catch_type</span> <span class="o">==</span> <span class="n">CatchType</span><span class="o">.</span><span class="n">LEAF_SPRING</span><span class="p">:</span>
         <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.box.shell</span><span class="w"> </span><span class="kn">import</span> <span class="n">block</span>
 
-        <span class="n">bump</span><span class="p">,</span> <span class="n">dimple</span> <span class="o">=</span> <span class="n">build_bump_detent</span><span class="p">(</span><span class="n">radius</span><span class="p">,</span> <span class="n">FIT_SLACK_MM</span> <span class="o">/</span> <span class="mi">2</span><span class="p">)</span>
+        <span class="n">eff_radius</span> <span class="o">=</span> <span class="n">_clamp_catch_depth_with_warning</span><span class="p">(</span>
+            <span class="n">spec</span><span class="p">,</span>
+            <span class="n">radius</span><span class="p">,</span>
+            <span class="n">remaining_wall</span><span class="p">,</span>
+            <span class="n">catch_label</span><span class="o">=</span><span class="s2">"lid leaf-spring catch"</span><span class="p">,</span>
+            <span class="n">wall_label</span><span class="o">=</span><span class="n">wall_desc</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="k">if</span> <span class="n">eff_radius</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">Closure</span><span class="p">()</span>
+        <span class="n">bump</span><span class="p">,</span> <span class="n">dimple</span> <span class="o">=</span> <span class="n">build_bump_detent</span><span class="p">(</span><span class="n">eff_radius</span><span class="p">,</span> <span class="n">FIT_SLACK_MM</span> <span class="o">/</span> <span class="mi">2</span><span class="p">)</span>
         <span class="n">slit_w</span> <span class="o">=</span> <span class="mf">0.8</span>
         <span class="n">slit_len</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="mf">6.0</span><span class="p">,</span> <span class="n">radius</span> <span class="o">*</span> <span class="mf">3.0</span><span class="p">)</span>
         <span class="n">slit_depth</span> <span class="o">=</span> <span class="n">inset</span> <span class="o">+</span> <span class="mf">1.0</span>
