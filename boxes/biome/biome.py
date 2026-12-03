@@ -146,7 +146,7 @@ project.board(
     allocates={"Main Game Board": 1, "Player Biome Boards": 4},
 )
 
-BIOME_PATTERN = PatternBuilder(PatternType.LEAF_VEINS)
+BIOME_PATTERN = PatternBuilder(PatternType.LEAF_VEINS, spacing=18.0, web=1.6)
 BIOME_FONT = "Georgia:style=Bold"
 
 
