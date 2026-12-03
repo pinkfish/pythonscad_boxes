@@ -203,19 +203,20 @@ first_player_inner_h = first_player_box_height - floor_thickness - lid_thickness
 def _middle_box_elements() -> tuple[CompartmentElement, ...]:
     """MiddleBox: 40 circular token wells (14 rows), Trains well, stepped Private well."""
     elems: list[CompartmentElement] = []
-    # 1. 14 columns of small circular token wells (d=6mm, depth=3mm flush with top)
-    #    paired with smooth spherical fingertip scoops (matching 1835.scad's sphere cutouts)
-    #    and official 1835 corporation monogram SVGs / deck labels above each group.
+    # 1. 14 columns of small circular token wells (d=6mm, depth=2.2mm for 2mm tokens)
+    #    paired with wide spherical fingertip scoops (d=13mm, dipping 2.8mm — 0.6mm below
+    #    the token seat so a fingertip slides underneath and rocks each token out easily)
+    #    and official 1835 corporation logos / deck labels above each group.
     token_depths = (1, 1, 3, 3, 3, 3, 3, 3, 3, 4, 3, 3, 4, 4)
     tok_d = 6.0
     tok_r = tok_d / 2.0
-    tok_depth = 3.0
-    tok_z = middle_inner_h - tok_depth  # 10.0mm
+    tok_depth = 2.2
+    tok_z = middle_inner_h - tok_depth  # 10.8mm (0.2mm clearance above 2mm token)
     cut_overshoot = 2.0  # punch cleanly through the top surface (no coplanar skin)
-    scoop_d = 10.4
+    scoop_d = 13.0
     scoop_r = scoop_d / 2.0
-    scoop_depth = 2.4
-    scoop_z = middle_inner_h - scoop_depth  # 10.6mm (smoothly dips 2.4mm below top surface)
+    scoop_depth = 2.8
+    scoop_z = middle_inner_h - scoop_depth  # 10.2mm (0.6mm below token floor for easy tilt-out)
     label_depth = 0.4
     deck_label_z = middle_inner_h - label_depth  # flush with top deck
     col_centers: list[float] = []
@@ -224,7 +225,7 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
         cx = 5.0 + col_idx * 14.0 + tok_r
         col_centers.append(cx)
         for j in range(count):
-            cy = 5.5 + j * 10.5
+            cy = 4.5 + j * 10.0
             elems.append(
                 CompartmentElement(
                     shape=ElementShape.CIRCLE,
@@ -236,7 +237,7 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
                     label=f"Token_{i}_{j}",
                 )
             )
-            scoop_cy = cy + 2.3
+            scoop_cy = cy + 2.8
             elems.append(
                 CompartmentElement(
                     shape=ElementShape.SPHERE_SCOOP,
@@ -250,7 +251,7 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
             )
 
     # Flush white deck labels for utility & minor columns (0..3)
-    lbl_cy = 46.8
+    lbl_cy = 46.5
     for i, tok_label in enumerate(("White", "Wheel", "1-3", "4-6")):
         cx = col_centers[i]
         lbl_w = 10.5 if len(tok_label) > 3 else 10.0
@@ -316,7 +317,7 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
     elems.append(
         finger_bite(
             (41.0, cards_y + trains_l / 2.0),
-            diameter=28.0,
+            diameter=34.0,
             depth=middle_inner_h,
             z_offset=0.0,
             spherical=True,
@@ -354,7 +355,7 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
     elems.append(
         finger_bite(
             (124.0 + share_length, cards_y + share_width / 2.0),
-            diameter=24.0,
+            diameter=28.0,
             depth=priv_depth,
             z_offset=priv_z,
             spherical=True,
