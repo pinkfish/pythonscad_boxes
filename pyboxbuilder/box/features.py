@@ -13,6 +13,7 @@ at the bed. pybosl2 primitives are centre-anchored, so placement goes through
 
 from __future__ import annotations
 
+import warnings
 from dataclasses import dataclass, replace
 from typing import TYPE_CHECKING, Any
 
@@ -861,6 +862,62 @@ def sliding_track(spec: BoxSpec) -> Closure:
 # ------------------------------------------------------------ retention catches (FR-099)
 
 
+def _clamp_catch_depth_with_warning(
+    spec: BoxSpec,
+    requested_depth: float,
+    available_wall: float,
+    *,
+    catch_label: str,
+    wall_label: str,
+    clearance: float = FIT_SLACK_MM / 2.0,
+    min_depth: float = 0.25,
+) -> float:
+    """Clamp a lid catch dimple/groove depth so it never punches through a wall.
+
+    Leaves at least ``max(0.4 mm, 40% of available_wall)`` of solid backing wall
+    behind the cut. Emits a ``UserWarning`` whenever the requested dimple/groove
+    would pierce the wall or must be omitted because the wall is too thin.
+    """
+    available = max(0.0, available_wall)
+    requested_cut = requested_depth + clearance
+    min_backing = max(0.4, available * 0.4)
+    max_cut = max(0.0, available - min_backing)
+    eff_depth = min(requested_depth, max(0.0, max_cut - clearance))
+    pierces = requested_cut > available + 1e-6
+
+    if eff_depth < min_depth:
+        if pierces:
+            warnings.warn(
+                f"{spec.label}: {catch_label} dimple (depth {requested_cut:.2f}mm) would punch "
+                f"through the {available:.2f}mm {wall_label} "
+                f"(wall_thickness={spec.wall_thickness:.2f}mm); catch omitted — "
+                f"increase wall_thickness or set catch_type=CatchType.NONE.",
+                UserWarning,
+                stacklevel=3,
+            )
+        else:
+            warnings.warn(
+                f"{spec.label}: {catch_label} dimple cannot leave {min_backing:.2f}mm backing in "
+                f"the {available:.2f}mm {wall_label} (wall_thickness={spec.wall_thickness:.2f}mm); "
+                f"catch omitted.",
+                UserWarning,
+                stacklevel=3,
+            )
+        return 0.0
+
+    if pierces:
+        backing = available - (eff_depth + clearance)
+        warnings.warn(
+            f"{spec.label}: {catch_label} dimple (depth {requested_cut:.2f}mm) would punch "
+            f"through the {available:.2f}mm {wall_label} "
+            f"(wall_thickness={spec.wall_thickness:.2f}mm); clamped to {eff_depth:.2f}mm to "
+            f"preserve {backing:.2f}mm backing — increase wall_thickness or reduce catch_radius.",
+            UserWarning,
+            stacklevel=3,
+        )
+    return eff_depth
+
+
 def build_bump_detent(
     radius: float,
     clearance: float = FIT_SLACK_MM / 2,
@@ -1005,7 +1062,7 @@ def build_leaf_spring_detent(
 
 
 def sliding_catch(
-    spec: BoxSpec, radius: float = 1.0, along_axis: str = "x"
+    spec: BoxSpec, radius: float | None = None, along_axis: str = "x"
 ) -> Closure:
     """Return a retention catch that clicks the sliding lid shut (FR-002e1, FR-099).
 
@@ -1018,7 +1075,11 @@ def sliding_catch(
     if catch_type == CatchType.NONE:
         return Closure()
 
-    eff_radius = radius if radius is not None else spec.resolved_catch_size(1.0)
+    eff_radius = (
+        radius
+        if radius is not None
+        else spec.resolved_catch_size(spec.catch_radius if spec.catch_radius is not None else 1.0)
+    )
     if eff_radius <= 0.0:
         return Closure()
 
@@ -1041,16 +1102,34 @@ def sliding_catch(
         return solid.translate([across_pos, at_along, z])
 
     if catch_type == CatchType.BUMP:
-        bump, dimple = build_bump_detent(eff_radius, FIT_SLACK_MM / 2)
+        safe_radius = _clamp_catch_depth_with_warning(
+            spec,
+            eff_radius,
+            flank,
+            catch_label="sliding lid bump catch",
+            wall_label="outer sliding wall",
+        )
+        if safe_radius <= 0.0:
+            return Closure()
+        bump, dimple = build_bump_detent(safe_radius, FIT_SLACK_MM / 2)
         bumps = _place(bump, flank) | _place(bump, across - flank)
         dimples = _place(dimple, flank) | _place(dimple, across - flank)
         return Closure(body=dimples, lid=bumps & envelope)
 
     if catch_type == CatchType.WEDGE:
         w_depth = min(eff_radius, max(0.4, bottom_key / 3.0))
+        safe_depth = _clamp_catch_depth_with_warning(
+            spec,
+            w_depth,
+            flank,
+            catch_label="sliding lid wedge catch",
+            wall_label="outer sliding wall",
+        )
+        if safe_depth <= 0.0:
+            return Closure()
         w_width = min(4.0, along / 8.0)
         w_height = min(lt * 0.8, 2.0)
-        wedge, groove = build_wedge_detent(w_depth, w_width, w_height)
+        wedge, groove = build_wedge_detent(safe_depth, w_width, w_height)
 
         # Place wedge and groove on both flanks pointing into wall (-Y on flank, +Y on across-flank)
         w_low = wedge.mirror([0, 1, 0])
@@ -1171,14 +1250,19 @@ def cap_slipover_catch(spec: BoxSpec, is_slipover: bool = False) -> Closure:
 
     # Never let a catch dimple/groove punch through the stepped-in body wall:
     # keep at least 0.4 mm (one nozzle perimeter) or 40% of the remaining wall
-    # behind the detent.
+    # behind the detent, and warn when a requested cut would pierce the wall.
     remaining_wall = max(0.0, spec.wall_thickness - inset)
-    min_backing = max(0.4, remaining_wall * 0.4)
-    max_cut_depth = max(0.0, remaining_wall - min_backing)
+    wall_desc = "slipover inner wall" if is_slipover else "stepped cap wall"
 
     if catch_type == CatchType.BUMP:
-        eff_radius = min(radius, max(0.0, max_cut_depth - FIT_SLACK_MM / 2.0))
-        if eff_radius < 0.25:
+        eff_radius = _clamp_catch_depth_with_warning(
+            spec,
+            radius,
+            remaining_wall,
+            catch_label="lid bump catch",
+            wall_label=wall_desc,
+        )
+        if eff_radius <= 0.0:
             return Closure()
         bump, dimple = build_bump_detent(eff_radius, FIT_SLACK_MM / 2)
         for i in range(N):
@@ -1202,8 +1286,15 @@ def cap_slipover_catch(spec: BoxSpec, is_slipover: bool = False) -> Closure:
                 lid_solids.append(bump.translate(l_pt))
 
     elif catch_type == CatchType.WEDGE:
-        w_depth = min(radius, max(0.4, inset * 0.4), max(0.0, max_cut_depth - FIT_SLACK_MM / 2.0))
-        if w_depth < 0.25:
+        requested_w_depth = min(radius, max(0.4, inset * 0.4))
+        w_depth = _clamp_catch_depth_with_warning(
+            spec,
+            requested_w_depth,
+            remaining_wall,
+            catch_label="lid wedge catch",
+            wall_label=wall_desc,
+        )
+        if w_depth <= 0.0:
             return Closure()
         w_width = min(6.0, spacing * 0.3 if spacing > 0 else 6.0)
         w_height = min(2.0, radius * 2.0)
@@ -1283,7 +1374,16 @@ def cap_slipover_catch(spec: BoxSpec, is_slipover: bool = False) -> Closure:
     elif catch_type == CatchType.LEAF_SPRING:
         from pyboxbuilder.box.shell import block
 
-        bump, dimple = build_bump_detent(radius, FIT_SLACK_MM / 2)
+        eff_radius = _clamp_catch_depth_with_warning(
+            spec,
+            radius,
+            remaining_wall,
+            catch_label="lid leaf-spring catch",
+            wall_label=wall_desc,
+        )
+        if eff_radius <= 0.0:
+            return Closure()
+        bump, dimple = build_bump_detent(eff_radius, FIT_SLACK_MM / 2)
         slit_w = 0.8
         slit_len = min(6.0, radius * 3.0)
         slit_depth = inset + 1.0
