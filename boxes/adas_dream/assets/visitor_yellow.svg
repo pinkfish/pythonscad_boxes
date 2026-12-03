@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 280" width="120" height="280">
+  <!-- Ada's Dream (Great Exhibition) Yellow Visitor: Victorian Gentleman in Top Hat with Cane (12 x 28mm) -->
+  <path fill="#000000" d="
+    M 46,6
+    L 92,6
+    C 96,6 98,10 98,16
+    L 98,46
+    C 104,47 108,50 108,54
+    C 108,58 104,61 98,62
+    C 98,74 96,84 100,94
+    C 106,106 110,126 110,164
+    L 108,274
+    L 8,274
+    L 22,172
+    C 14,166 10,158 12,148
+    C 14,138 22,134 32,132
+    C 38,116 44,98 44,78
+    L 42,62
+    C 36,61 32,58 32,54
+    C 32,50 36,47 42,46
+    L 42,16
+    C 42,10 44,6 46,6
+    Z
+  " />
+</svg>
