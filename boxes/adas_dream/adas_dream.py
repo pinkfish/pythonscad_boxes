@@ -1110,7 +1110,7 @@ univ_box.compartment(
         CompartmentElement(
             shape=ElementShape.DISC_CRADLE,
             size=(workshop_bonus_slot_w, workshop_bonus_diameter + 1.0),
-            offset=(0.0, 0.0),
+            offset=(0.0, univ_inner_length - (workshop_bonus_diameter + 1.0)),
             depth=workshop_bonus_diameter + 0.5,
             pull_out=False,
             label="WorkshopBonusTiles",
@@ -1120,7 +1120,7 @@ univ_box.compartment(
             shape=ElementShape.SVG,
             shape_file=str(ASSETS / "university_tile.svg"),
             size=(university_width, university_length),
-            offset=(univ_inner_width - university_width, 0.0),
+            offset=(univ_inner_width - university_width, univ_inner_length - university_length),
             depth=cardboard_thickness * 16.0 + 1.0,
             pull_out=False,
             label="UniversityTiles",
@@ -1131,10 +1131,10 @@ univ_box.compartment(
         "University Tiles": 15,
     },
 )
-# Exterior front-wall finger scoops (keeps both left/right sliding-lid rails intact):
+# Exterior back-wall finger scoops on the open lid-entry side (keeps rails & closed front intact):
 # left for Workshop Bonus discs, right for University tiles
-univ_box.finger_hole(ScoopSide.FRONT, width=13.0, depth=20.0, offset=-12.0)
-univ_box.finger_hole(ScoopSide.FRONT, width=14.0, depth=26.0, offset=10.25)
+univ_box.finger_hole(ScoopSide.BACK, width=13.0, depth=20.0, offset=-12.0)
+univ_box.finger_hole(ScoopSide.BACK, width=14.0, depth=26.0, offset=10.25)
 
 project.box(
     BoxType.SLIDING,
