@@ -2,7 +2,8 @@
 # SPDX-License-Identifier: Apache-2.0
 """1835 board game organizer.
 
-BoardGameGeek: https://boardgamegeek.com/boardgame/1835/1835
+BoardGameGeek: https://boardgamegeek.com/boardgame/422/1835
+Rulebook: https://boardgamegeek.com/filepage/30065/1835-rules-in-english
 Ports examples/1835.scad to the pyboxbuilder Project API.
 Organizes Prussian/Bavarian railroad company shares, money denominations,
 hex track tiles, and the priority deal marker with automated spacers.
@@ -69,10 +70,10 @@ money_box_height_1 = floor_thickness + lid_thickness + money_one_thickness + 0.5
 money_box_height_2 = money_box_height_1 - 1.0                          # 8.5mm
 middle_box_height = usable_height - money_box_height_1 - money_box_height_2       # 17.0mm
 
-# Row 2: 3x HexBox (stacked to 35.0mm: Yellow 12.5mm + Green 11.5mm + Brown & Grey 11.0mm)
+# Row 2: 3x HexBox (stacked to 35.0mm: Yellow 13.0mm + Green 11.5mm + Brown 10.5mm)
 hex_box_width = box_width - 1.0                                        # 215.0mm
 hex_box_length = tile_radius * 6.0 + wall_thickness * 2.0              # ~142.564mm
-hex_box_heights = (12.5, 11.5, 11.0)                                   # sum = 35.0mm
+hex_box_heights = (13.0, 11.5, 10.5)                                   # sum = 35.0mm
 
 # Row 3: 4x SharesBox (stacked to 35.0mm) + FirstPlayerBox (24.0mm) + auto Spacer (11.0mm)
 shares_box_width = share_length * 2.0 + 3.0 * 2.0                      # 138.0mm
@@ -101,25 +102,34 @@ project.define_piece("Banknotes", 200, bulk=True)
 project.define_piece("Station Tokens", 41, diameter=6.0, thickness=3.0)
 project.define_cards("Train Cards", 33, size=(share_width, share_length), thickness=0.35)
 project.define_cards("Private Railroad Cards", 6, size=(share_width, share_length), thickness=0.35)
+# Official 1835 Hans im Glück rulebook (p. 2): 147 yellow, green, and brown tiles (0 grey)
 for _tile_name, _tile_qty in [
-    ("Yellow Track Hex Tiles", 53),
-    ("Green Track Hex Tiles", 46),
-    ("Brown Track Hex Tiles", 34),
-    ("Grey Track Hex Tiles", 4),
+    ("Yellow Track Hex Tiles", 63),
+    ("Green Track Hex Tiles", 53),
+    ("Brown Track Hex Tiles", 31),
 ]:
-    project.define_tile(_tile_name, _tile_qty, size=(tile_width, tile_width, 2.0), bulk=True)
+    project.define_tile(_tile_name, _tile_qty, size=(tile_width, tile_width, 1.65), bulk=True)
 project.define_cards("Company Share Certificates", 68, size=(share_width, share_length), thickness=0.35)
 project.define_piece("First Player Marker", 1, size=(large_marker_diameter, 41.0, large_marker_diameter))
 project.component("Game Board", 1, kind="board")
+project.component("Share Price Index", 1, kind="board")
 project.component("Company Charters", 8, kind="board")
+project.component("Minor Company Charters", 6, kind="board")
+project.component("Phase Reference Card", 1, kind="board")
 
 project.board(
-    "Game Board & Charters",
+    "Game Board, Share Price Index & Charters",
     size=(box_width, box_length, board_thickness),
     position=(0.0, 0.0, usable_height),
-    count=9,
-    notes="Mounted map board and 8 railroad company charters atop insert",
-    allocates={"Game Board": 1, "Company Charters": 8},
+    count=17,
+    notes="Mounted map board, Share Price Index, 8 major charters, 6 minor charters, and phase card atop insert",
+    allocates={
+        "Game Board": 1,
+        "Share Price Index": 1,
+        "Company Charters": 8,
+        "Minor Company Charters": 6,
+        "Phase Reference Card": 1,
+    },
 )
 
 TRAIN_PATTERN = PatternBuilder(PatternType.OCTAGON)
@@ -193,13 +203,10 @@ first_player_inner_h = first_player_box_height - floor_thickness - lid_thickness
 def _middle_box_elements() -> tuple[CompartmentElement, ...]:
     """MiddleBox: 40 circular token wells (14 rows), Trains well, stepped Private well."""
     elems: list[CompartmentElement] = []
-    # 1. 14 rows of small circular token wells (d=6mm, depth=3mm flush with top)
+    # 1. 14 columns of small circular token wells (d=6mm, depth=3mm flush with top)
     #    paired with smooth spherical fingertip scoops (matching 1835.scad's sphere cutouts)
-    #    and white deck labels identifying each token column.
+    #    and official 1835 corporation monogram SVGs / deck labels above each group.
     token_depths = (1, 1, 3, 3, 3, 3, 3, 3, 3, 4, 3, 3, 4, 4)
-    token_labels = (
-        "White", "Wheel", "1-3", "4-6", "L", "A", "E", "T", "S", "X", "Y", "Y", "R", "R",
-    )
     tok_d = 6.0
     tok_r = tok_d / 2.0
     tok_depth = 3.0
@@ -211,9 +218,11 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
     scoop_z = middle_inner_h - scoop_depth  # 10.6mm (smoothly dips 2.4mm below top surface)
     label_depth = 0.4
     deck_label_z = middle_inner_h - label_depth  # flush with top deck
-    for i, (count, tok_label) in enumerate(zip(token_depths, token_labels, strict=True)):
+    col_centers: list[float] = []
+    for i, count in enumerate(token_depths):
         col_idx = i if i < 4 else i + 1
         cx = 5.0 + col_idx * 14.0 + tok_r
+        col_centers.append(cx)
         for j in range(count):
             cy = 5.5 + j * 10.5
             elems.append(
@@ -239,10 +248,13 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
                     label=f"TokenBite_{i}_{j}",
                 )
             )
-        # Flush white column label cleanly aligned right above the token column
-        lbl_w = 10.5 if len(tok_label) > 3 else (10.0 if len(tok_label) > 1 else 8.0)
+
+    # Flush white deck labels for utility & minor columns (0..3)
+    lbl_cy = 46.8
+    for i, tok_label in enumerate(("White", "Wheel", "1-3", "4-6")):
+        cx = col_centers[i]
+        lbl_w = 10.5 if len(tok_label) > 3 else 10.0
         lbl_h = 4.2
-        lbl_cy = 46.8
         elems.append(
             CompartmentElement(
                 shape=ElementShape.TEXT,
@@ -254,6 +266,35 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
                 color="#ffffff",
                 pull_out=False,
                 label=f"TokenLabel_{i}",
+            )
+        )
+
+    # Official 1835 corporation monogram SVGs above each state railroad's token column(s)
+    # Single-column corps: OL (4), BA (5), HE (6), WT (7), MS (8), SX (9)
+    # Two-column corps: BY (10+11 = 6 tokens), PR (12+13 = 8 tokens)
+    corp_token_logos: tuple[tuple[str, str, tuple[int, ...], float], ...] = (
+        ("OL", str(ASSETS / "company_ol.svg"), (4,), 6.2),
+        ("BA", str(ASSETS / "company_ba.svg"), (5,), 6.2),
+        ("HE", str(ASSETS / "company_he.svg"), (6,), 6.2),
+        ("WT", str(ASSETS / "company_wt.svg"), (7,), 6.2),
+        ("MS", str(ASSETS / "company_ms.svg"), (8,), 6.2),
+        ("SX", str(ASSETS / "company_sx.svg"), (9,), 6.2),
+        ("BY", str(ASSETS / "company_by.svg"), (10, 11), 7.2),
+        ("PR", str(ASSETS / "company_pr.svg"), (12, 13), 7.2),
+    )
+    for corp_code, logo_path, cols, logo_sz in corp_token_logos:
+        grp_cx = sum(col_centers[c] for c in cols) / len(cols)
+        elems.append(
+            CompartmentElement(
+                shape=ElementShape.SVG,
+                shape_file=logo_path,
+                size=(logo_sz, logo_sz),
+                offset=(grp_cx - logo_sz / 2.0, lbl_cy - logo_sz / 2.0),
+                depth=label_depth,
+                z_offset=deck_label_z,
+                color="#ffffff",
+                pull_out=False,
+                label=f"TokenLogo_{corp_code}",
             )
         )
 
@@ -363,7 +404,7 @@ def _hex_box_elements(
                     depth=inner_h + cut_overshoot,
                     z_offset=0.0,
                     pull_out=False,
-                    push_block_height=1.2,
+                    push_block_height=1.0,
                     push_block_width=10.0,
                     label=f"Hex_{row}_{col}",
                 )
@@ -497,7 +538,7 @@ hex_tiers: list[
         "#b45309",
         "#1f2937",
         "#facc15",
-        {"Yellow Track Hex Tiles": 53},
+        {"Yellow Track Hex Tiles": 63},
         None,
     ),
     (
@@ -507,18 +548,18 @@ hex_tiers: list[
         "#15803d",
         "#143322",
         "#4ade80",
-        {"Green Track Hex Tiles": 46},
+        {"Green Track Hex Tiles": 53},
         None,
     ),
     (
-        "Brown & Grey",
+        "Brown Track",
         hex_box_heights[2],
         "#8d5524",
         "#78350f",
         "#2c1810",
-        "#cbd5e1",
-        {"Brown Track Hex Tiles": 34, "Grey Track Hex Tiles": 4},
-        ("Brown", "Brown", "Brown", "Brown", "Grey"),
+        "#f59e0b",
+        {"Brown Track Hex Tiles": 31},
+        None,
     ),
 ]
 for tier, (tier_label, tier_h, box_col, frame_col, bg_col, icon_col, tier_allocs, col_labels) in enumerate(hex_tiers):
