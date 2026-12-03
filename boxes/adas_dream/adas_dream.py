@@ -1106,13 +1106,12 @@ univ_box.compartment(
     size=(univ_inner_width, univ_inner_length),
     position=(0.0, 0.0),
     elements=(
-        # Left: 6 circular workshop bonus tiles standing on edge (curved floor)
+        # Left: 6 circular workshop bonus tiles standing on edge in a cylindrical cradle
         CompartmentElement(
-            shape=ElementShape.RECT,
+            shape=ElementShape.DISC_CRADLE,
             size=(workshop_bonus_slot_w, workshop_bonus_diameter + 1.0),
             offset=(0.0, 0.0),
             depth=workshop_bonus_diameter + 0.5,
-            bottom_rounding=8.0,
             pull_out=False,
             label="WorkshopBonusTiles",
         ),
