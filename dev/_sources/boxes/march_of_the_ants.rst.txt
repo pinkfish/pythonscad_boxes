@@ -16,12 +16,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/march_of_the_ants/HexTileBox_body.stl?v=b63ce541,../_stl/boxes/march_of_the_ants/HexTileBox_lid.stl?v=d2c3f56f,../_stl/boxes/march_of_the_ants/CardBox_Base_body.stl?v=d0dad111,../_stl/boxes/march_of_the_ants/CardBox_Base_lid.stl?v=423d0240,../_stl/boxes/march_of_the_ants/CardBox_Expansion_body.stl?v=1cb4adbb,../_stl/boxes/march_of_the_ants/CardBox_Expansion_lid.stl?v=c12fe971,../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=66add3d7,../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_lid.stl?v=1f33a71f,../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=bffcc6a1,../_stl/boxes/march_of_the_ants/FoodTokensBox_lid.stl?v=7f68414c,../_stl/boxes/march_of_the_ants/PredatorsBox_body.stl?v=f99c2c4a,../_stl/boxes/march_of_the_ants/PredatorsBox_lid.stl?v=2b2632f6,../_stl/boxes/march_of_the_ants/PlayerBox_Red_body.stl?v=77942550,../_stl/boxes/march_of_the_ants/PlayerBox_Red_lid.stl?v=8f49e3ac,../_stl/boxes/march_of_the_ants/PlayerBox_Yellow_body.stl?v=65e8fe81,../_stl/boxes/march_of_the_ants/PlayerBox_Yellow_lid.stl?v=20b34ae0,../_stl/boxes/march_of_the_ants/PlayerBox_Black_body.stl?v=fb21d20d,../_stl/boxes/march_of_the_ants/PlayerBox_Black_lid.stl?v=2f989ec7,../_stl/boxes/march_of_the_ants/PlayerBox_Blue_body.stl?v=407e2cbd,../_stl/boxes/march_of_the_ants/PlayerBox_Blue_lid.stl?v=69400108,../_stl/boxes/march_of_the_ants/PlayerBox_Green_body.stl?v=1fa34460,../_stl/boxes/march_of_the_ants/PlayerBox_Green_lid.stl?v=ea1fa214,../_stl/boxes/march_of_the_ants/AphidBox_body.stl?v=af5425c0,../_stl/boxes/march_of_the_ants/AphidBox_lid.stl?v=504f70f2
+.. stl:: ../_stl/boxes/march_of_the_ants/HexTileBox_body.stl?v=b63ce541,../_stl/boxes/march_of_the_ants/HexTileBox_lid.stl?v=d2c3f56f,../_stl/boxes/march_of_the_ants/CardBox_Base_body.stl?v=d0dad111,../_stl/boxes/march_of_the_ants/CardBox_Base_lid.stl?v=423d0240,../_stl/boxes/march_of_the_ants/CardBox_Expansion_body.stl?v=1cb4adbb,../_stl/boxes/march_of_the_ants/CardBox_Expansion_lid.stl?v=c12fe971,../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=830b1b8e,../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_lid.stl?v=1f33a71f,../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=18d95ff0,../_stl/boxes/march_of_the_ants/FoodTokensBox_lid.stl?v=7f68414c,../_stl/boxes/march_of_the_ants/PredatorsBox_body.stl?v=f99c2c4a,../_stl/boxes/march_of_the_ants/PredatorsBox_lid.stl?v=2b2632f6,../_stl/boxes/march_of_the_ants/PlayerBox_Red_body.stl?v=77942550,../_stl/boxes/march_of_the_ants/PlayerBox_Red_lid.stl?v=8f49e3ac,../_stl/boxes/march_of_the_ants/PlayerBox_Yellow_body.stl?v=65e8fe81,../_stl/boxes/march_of_the_ants/PlayerBox_Yellow_lid.stl?v=20b34ae0,../_stl/boxes/march_of_the_ants/PlayerBox_Black_body.stl?v=fb21d20d,../_stl/boxes/march_of_the_ants/PlayerBox_Black_lid.stl?v=2f989ec7,../_stl/boxes/march_of_the_ants/PlayerBox_Blue_body.stl?v=407e2cbd,../_stl/boxes/march_of_the_ants/PlayerBox_Blue_lid.stl?v=69400108,../_stl/boxes/march_of_the_ants/PlayerBox_Green_body.stl?v=1fa34460,../_stl/boxes/march_of_the_ants/PlayerBox_Green_lid.stl?v=ea1fa214,../_stl/boxes/march_of_the_ants/AphidBox_body.stl?v=af5425c0,../_stl/boxes/march_of_the_ants/AphidBox_lid.stl?v=504f70f2
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/march_of_the_ants/HexTileBox_body.stl?v=b63ce541" data-stl-combine="../_stl/boxes/march_of_the_ants/HexTileBox_body.stl?v=b63ce541,../_stl/boxes/march_of_the_ants/HexTileBox_lid.stl?v=d2c3f56f,../_stl/boxes/march_of_the_ants/CardBox_Base_body.stl?v=d0dad111,../_stl/boxes/march_of_the_ants/CardBox_Base_lid.stl?v=423d0240,../_stl/boxes/march_of_the_ants/CardBox_Expansion_body.stl?v=1cb4adbb,../_stl/boxes/march_of_the_ants/CardBox_Expansion_lid.stl?v=c12fe971,../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=66add3d7,../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_lid.stl?v=1f33a71f,../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=bffcc6a1,../_stl/boxes/march_of_the_ants/FoodTokensBox_lid.stl?v=7f68414c,../_stl/boxes/march_of_the_ants/PredatorsBox_body.stl?v=f99c2c4a,../_stl/boxes/march_of_the_ants/PredatorsBox_lid.stl?v=2b2632f6,../_stl/boxes/march_of_the_ants/PlayerBox_Red_body.stl?v=77942550,../_stl/boxes/march_of_the_ants/PlayerBox_Red_lid.stl?v=8f49e3ac,../_stl/boxes/march_of_the_ants/PlayerBox_Yellow_body.stl?v=65e8fe81,../_stl/boxes/march_of_the_ants/PlayerBox_Yellow_lid.stl?v=20b34ae0,../_stl/boxes/march_of_the_ants/PlayerBox_Black_body.stl?v=fb21d20d,../_stl/boxes/march_of_the_ants/PlayerBox_Black_lid.stl?v=2f989ec7,../_stl/boxes/march_of_the_ants/PlayerBox_Blue_body.stl?v=407e2cbd,../_stl/boxes/march_of_the_ants/PlayerBox_Blue_lid.stl?v=69400108,../_stl/boxes/march_of_the_ants/PlayerBox_Green_body.stl?v=1fa34460,../_stl/boxes/march_of_the_ants/PlayerBox_Green_lid.stl?v=ea1fa214,../_stl/boxes/march_of_the_ants/AphidBox_body.stl?v=af5425c0,../_stl/boxes/march_of_the_ants/AphidBox_lid.stl?v=504f70f2" download="MarchOfTheAnts_full_packing.stl">⬇ Download Full Box Packing STL (<code>MarchOfTheAnts_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/march_of_the_ants/HexTileBox_body.stl?v=b63ce541" data-stl-combine="../_stl/boxes/march_of_the_ants/HexTileBox_body.stl?v=b63ce541,../_stl/boxes/march_of_the_ants/HexTileBox_lid.stl?v=d2c3f56f,../_stl/boxes/march_of_the_ants/CardBox_Base_body.stl?v=d0dad111,../_stl/boxes/march_of_the_ants/CardBox_Base_lid.stl?v=423d0240,../_stl/boxes/march_of_the_ants/CardBox_Expansion_body.stl?v=1cb4adbb,../_stl/boxes/march_of_the_ants/CardBox_Expansion_lid.stl?v=c12fe971,../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=830b1b8e,../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_lid.stl?v=1f33a71f,../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=18d95ff0,../_stl/boxes/march_of_the_ants/FoodTokensBox_lid.stl?v=7f68414c,../_stl/boxes/march_of_the_ants/PredatorsBox_body.stl?v=f99c2c4a,../_stl/boxes/march_of_the_ants/PredatorsBox_lid.stl?v=2b2632f6,../_stl/boxes/march_of_the_ants/PlayerBox_Red_body.stl?v=77942550,../_stl/boxes/march_of_the_ants/PlayerBox_Red_lid.stl?v=8f49e3ac,../_stl/boxes/march_of_the_ants/PlayerBox_Yellow_body.stl?v=65e8fe81,../_stl/boxes/march_of_the_ants/PlayerBox_Yellow_lid.stl?v=20b34ae0,../_stl/boxes/march_of_the_ants/PlayerBox_Black_body.stl?v=fb21d20d,../_stl/boxes/march_of_the_ants/PlayerBox_Black_lid.stl?v=2f989ec7,../_stl/boxes/march_of_the_ants/PlayerBox_Blue_body.stl?v=407e2cbd,../_stl/boxes/march_of_the_ants/PlayerBox_Blue_lid.stl?v=69400108,../_stl/boxes/march_of_the_ants/PlayerBox_Green_body.stl?v=1fa34460,../_stl/boxes/march_of_the_ants/PlayerBox_Green_lid.stl?v=ea1fa214,../_stl/boxes/march_of_the_ants/AphidBox_body.stl?v=af5425c0,../_stl/boxes/march_of_the_ants/AphidBox_lid.stl?v=504f70f2" download="MarchOfTheAnts_full_packing.stl">⬇ Download Full Box Packing STL (<code>MarchOfTheAnts_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -307,21 +307,21 @@ MinionsOfTheMeadowBox
 
 **Assembled Box (MinionsOfTheMeadowBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=66add3d7,../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_lid.stl?v=1f33a71f
+.. stl:: ../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=830b1b8e,../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_lid.stl?v=1f33a71f
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=66add3d7" data-stl-combine="../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=66add3d7,../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_lid.stl?v=1f33a71f" download="MinionsOfTheMeadowBox_assembled.stl">⬇ Download Assembled MinionsOfTheMeadowBox STL (<code>MinionsOfTheMeadowBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=830b1b8e" data-stl-combine="../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=830b1b8e,../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_lid.stl?v=1f33a71f" download="MinionsOfTheMeadowBox_assembled.stl">⬇ Download Assembled MinionsOfTheMeadowBox STL (<code>MinionsOfTheMeadowBox_assembled.stl</code>)</a></p>
 
 **Part: MinionsOfTheMeadowBox Body**
 
-.. stl:: ../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=66add3d7
+.. stl:: ../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=830b1b8e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=66add3d7" download="MinionsOfTheMeadowBox_body.stl">⬇ Download MinionsOfTheMeadowBox Body STL (<code>MinionsOfTheMeadowBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/march_of_the_ants/MinionsOfTheMeadowBox_body.stl?v=830b1b8e" download="MinionsOfTheMeadowBox_body.stl">⬇ Download MinionsOfTheMeadowBox Body STL (<code>MinionsOfTheMeadowBox_body.stl</code>)</a></p>
 
 **Part: MinionsOfTheMeadowBox Lid**
 
@@ -345,21 +345,21 @@ FoodTokensBox
 
 **Assembled Box (FoodTokensBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=bffcc6a1,../_stl/boxes/march_of_the_ants/FoodTokensBox_lid.stl?v=7f68414c
+.. stl:: ../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=18d95ff0,../_stl/boxes/march_of_the_ants/FoodTokensBox_lid.stl?v=7f68414c
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=bffcc6a1" data-stl-combine="../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=bffcc6a1,../_stl/boxes/march_of_the_ants/FoodTokensBox_lid.stl?v=7f68414c" download="FoodTokensBox_assembled.stl">⬇ Download Assembled FoodTokensBox STL (<code>FoodTokensBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=18d95ff0" data-stl-combine="../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=18d95ff0,../_stl/boxes/march_of_the_ants/FoodTokensBox_lid.stl?v=7f68414c" download="FoodTokensBox_assembled.stl">⬇ Download Assembled FoodTokensBox STL (<code>FoodTokensBox_assembled.stl</code>)</a></p>
 
 **Part: FoodTokensBox Body**
 
-.. stl:: ../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=bffcc6a1
+.. stl:: ../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=18d95ff0
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=bffcc6a1" download="FoodTokensBox_body.stl">⬇ Download FoodTokensBox Body STL (<code>FoodTokensBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/march_of_the_ants/FoodTokensBox_body.stl?v=18d95ff0" download="FoodTokensBox_body.stl">⬇ Download FoodTokensBox Body STL (<code>FoodTokensBox_body.stl</code>)</a></p>
 
 **Part: FoodTokensBox Lid**
 

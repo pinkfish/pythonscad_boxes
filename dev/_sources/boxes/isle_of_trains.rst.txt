@@ -16,12 +16,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379,../_stl/boxes/isle_of_trains/DestinationBox_lid.stl?v=9672bc82,../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=3d881fb7,../_stl/boxes/isle_of_trains/VictoryBox_lid.stl?v=a432cd0d,../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=fd519f79,../_stl/boxes/isle_of_trains/MiddleBox_lid.stl?v=0067a000,../_stl/boxes/isle_of_trains/CardBox_body.stl?v=6228fb75,../_stl/boxes/isle_of_trains/CardBox_lid.stl?v=43565e33,../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=2a3da328,../_stl/boxes/isle_of_trains/TicketBox_lid.stl?v=363c8202
+.. stl:: ../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=8f235c82,../_stl/boxes/isle_of_trains/DestinationBox_lid.stl?v=9672bc82,../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=add08b24,../_stl/boxes/isle_of_trains/VictoryBox_lid.stl?v=a432cd0d,../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=fd519f79,../_stl/boxes/isle_of_trains/MiddleBox_lid.stl?v=0067a000,../_stl/boxes/isle_of_trains/CardBox_body.stl?v=6228fb75,../_stl/boxes/isle_of_trains/CardBox_lid.stl?v=43565e33,../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=5b51ccaa,../_stl/boxes/isle_of_trains/TicketBox_lid.stl?v=363c8202
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379" data-stl-combine="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379,../_stl/boxes/isle_of_trains/DestinationBox_lid.stl?v=9672bc82,../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=3d881fb7,../_stl/boxes/isle_of_trains/VictoryBox_lid.stl?v=a432cd0d,../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=fd519f79,../_stl/boxes/isle_of_trains/MiddleBox_lid.stl?v=0067a000,../_stl/boxes/isle_of_trains/CardBox_body.stl?v=6228fb75,../_stl/boxes/isle_of_trains/CardBox_lid.stl?v=43565e33,../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=2a3da328,../_stl/boxes/isle_of_trains/TicketBox_lid.stl?v=363c8202" download="IsleOfTrains_full_packing.stl">⬇ Download Full Box Packing STL (<code>IsleOfTrains_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=8f235c82" data-stl-combine="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=8f235c82,../_stl/boxes/isle_of_trains/DestinationBox_lid.stl?v=9672bc82,../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=add08b24,../_stl/boxes/isle_of_trains/VictoryBox_lid.stl?v=a432cd0d,../_stl/boxes/isle_of_trains/MiddleBox_body.stl?v=fd519f79,../_stl/boxes/isle_of_trains/MiddleBox_lid.stl?v=0067a000,../_stl/boxes/isle_of_trains/CardBox_body.stl?v=6228fb75,../_stl/boxes/isle_of_trains/CardBox_lid.stl?v=43565e33,../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=5b51ccaa,../_stl/boxes/isle_of_trains/TicketBox_lid.stl?v=363c8202" download="IsleOfTrains_full_packing.stl">⬇ Download Full Box Packing STL (<code>IsleOfTrains_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -134,21 +134,21 @@ DestinationBox
 
 **Assembled Box (DestinationBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379,../_stl/boxes/isle_of_trains/DestinationBox_lid.stl?v=9672bc82
+.. stl:: ../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=8f235c82,../_stl/boxes/isle_of_trains/DestinationBox_lid.stl?v=9672bc82
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379" data-stl-combine="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379,../_stl/boxes/isle_of_trains/DestinationBox_lid.stl?v=9672bc82" download="DestinationBox_assembled.stl">⬇ Download Assembled DestinationBox STL (<code>DestinationBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=8f235c82" data-stl-combine="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=8f235c82,../_stl/boxes/isle_of_trains/DestinationBox_lid.stl?v=9672bc82" download="DestinationBox_assembled.stl">⬇ Download Assembled DestinationBox STL (<code>DestinationBox_assembled.stl</code>)</a></p>
 
 **Part: DestinationBox Body**
 
-.. stl:: ../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379
+.. stl:: ../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=8f235c82
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=11906379" download="DestinationBox_body.stl">⬇ Download DestinationBox Body STL (<code>DestinationBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/isle_of_trains/DestinationBox_body.stl?v=8f235c82" download="DestinationBox_body.stl">⬇ Download DestinationBox Body STL (<code>DestinationBox_body.stl</code>)</a></p>
 
 **Part: DestinationBox Lid**
 
@@ -172,21 +172,21 @@ VictoryBox
 
 **Assembled Box (VictoryBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=3d881fb7,../_stl/boxes/isle_of_trains/VictoryBox_lid.stl?v=a432cd0d
+.. stl:: ../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=add08b24,../_stl/boxes/isle_of_trains/VictoryBox_lid.stl?v=a432cd0d
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=3d881fb7" data-stl-combine="../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=3d881fb7,../_stl/boxes/isle_of_trains/VictoryBox_lid.stl?v=a432cd0d" download="VictoryBox_assembled.stl">⬇ Download Assembled VictoryBox STL (<code>VictoryBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=add08b24" data-stl-combine="../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=add08b24,../_stl/boxes/isle_of_trains/VictoryBox_lid.stl?v=a432cd0d" download="VictoryBox_assembled.stl">⬇ Download Assembled VictoryBox STL (<code>VictoryBox_assembled.stl</code>)</a></p>
 
 **Part: VictoryBox Body**
 
-.. stl:: ../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=3d881fb7
+.. stl:: ../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=add08b24
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=3d881fb7" download="VictoryBox_body.stl">⬇ Download VictoryBox Body STL (<code>VictoryBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/isle_of_trains/VictoryBox_body.stl?v=add08b24" download="VictoryBox_body.stl">⬇ Download VictoryBox Body STL (<code>VictoryBox_body.stl</code>)</a></p>
 
 **Part: VictoryBox Lid**
 
@@ -286,21 +286,21 @@ TicketBox
 
 **Assembled Box (TicketBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=2a3da328,../_stl/boxes/isle_of_trains/TicketBox_lid.stl?v=363c8202
+.. stl:: ../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=5b51ccaa,../_stl/boxes/isle_of_trains/TicketBox_lid.stl?v=363c8202
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=2a3da328" data-stl-combine="../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=2a3da328,../_stl/boxes/isle_of_trains/TicketBox_lid.stl?v=363c8202" download="TicketBox_assembled.stl">⬇ Download Assembled TicketBox STL (<code>TicketBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=5b51ccaa" data-stl-combine="../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=5b51ccaa,../_stl/boxes/isle_of_trains/TicketBox_lid.stl?v=363c8202" download="TicketBox_assembled.stl">⬇ Download Assembled TicketBox STL (<code>TicketBox_assembled.stl</code>)</a></p>
 
 **Part: TicketBox Body**
 
-.. stl:: ../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=2a3da328
+.. stl:: ../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=5b51ccaa
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=2a3da328" download="TicketBox_body.stl">⬇ Download TicketBox Body STL (<code>TicketBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/isle_of_trains/TicketBox_body.stl?v=5b51ccaa" download="TicketBox_body.stl">⬇ Download TicketBox Body STL (<code>TicketBox_body.stl</code>)</a></p>
 
 **Part: TicketBox Lid**
 
