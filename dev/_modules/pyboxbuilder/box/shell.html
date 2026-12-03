@@ -1051,7 +1051,13 @@
     <span class="c1"># instead of a scoop, filleted the whole way round (FR-065). The window's</span>
     <span class="c1"># top then needs the same allowance as its bottom, since the fillet grows</span>
     <span class="c1"># past both — hence `ends`.</span>
-    <span class="n">walled_over</span> <span class="o">=</span> <span class="n">interior_top</span> <span class="o">&lt;</span> <span class="n">spec</span><span class="o">.</span><span class="n">height</span> <span class="o">-</span> <span class="mf">1e-9</span>
+    <span class="c1"># When `spec.wall_tops` explicitly declares this wall's physical top (e.g.</span>
+    <span class="c1"># SlidingBox's stepped-down open lid-entry wall), there is no wall standing</span>
+    <span class="c1"># above `interior_top`, so the cut is an open scoop rolling over that rim.</span>
+    <span class="n">walled_over</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">hole</span><span class="o">.</span><span class="n">side</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">spec</span><span class="o">.</span><span class="n">wall_tops</span>
+        <span class="ow">and</span> <span class="n">interior_top</span> <span class="o">&lt;</span> <span class="n">spec</span><span class="o">.</span><span class="n">height</span> <span class="o">-</span> <span class="mf">1e-9</span>
+    <span class="p">)</span>
     <span class="n">flare</span> <span class="o">=</span> <span class="n">_hole_flare</span><span class="p">(</span><span class="n">wt</span><span class="p">,</span> <span class="n">hole</span><span class="p">,</span> <span class="n">reach</span><span class="p">,</span> <span class="n">ends</span><span class="o">=</span><span class="mi">2</span> <span class="k">if</span> <span class="n">walled_over</span> <span class="k">else</span> <span class="mi">1</span><span class="p">)</span>
     <span class="c1"># Both ends are set by the outline's height, not by shifting the solid: the</span>
     <span class="c1"># cut runs a flare past each end of its outline, so an outline this much</span>

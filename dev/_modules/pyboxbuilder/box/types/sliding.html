@@ -747,6 +747,19 @@
 <a class="viewcode-back" href="../../../../_autosummary/pyboxbuilder.box.types.sliding.SlidingBox.html#pyboxbuilder.box.types.sliding.SlidingBox.build_body">[docs]</a>
     <span class="k">def</span><span class="w"> </span><span class="nf">build_body</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">spec</span><span class="p">:</span> <span class="n">BoxSpec</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Bosl2Solid</span><span class="p">:</span>
 <span class="w">        </span><span class="sd">"""Build the complete box body with dovetail grooves."""</span>
+        <span class="k">if</span> <span class="n">spec</span><span class="o">.</span><span class="n">finger_holes</span><span class="p">:</span>
+            <span class="kn">import</span><span class="w"> </span><span class="nn">warnings</span>
+
+            <span class="n">open_side</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">open_end_side</span><span class="p">(</span><span class="n">spec</span><span class="p">)</span>
+            <span class="k">for</span> <span class="n">hole</span> <span class="ow">in</span> <span class="n">spec</span><span class="o">.</span><span class="n">finger_holes</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">hole</span><span class="o">.</span><span class="n">side</span> <span class="o">!=</span> <span class="n">open_side</span><span class="p">:</span>
+                    <span class="n">warnings</span><span class="o">.</span><span class="n">warn</span><span class="p">(</span>
+                        <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">spec</span><span class="o">.</span><span class="n">label</span><span class="si">}</span><span class="s2">: finger hole on </span><span class="si">{</span><span class="n">hole</span><span class="o">.</span><span class="n">side</span><span class="o">.</span><span class="n">value</span><span class="si">}</span><span class="s2"> is on a closed/railed "</span>
+                        <span class="sa">f</span><span class="s2">"wall of a sliding box; place finger holes on the open lid-entry side "</span>
+                        <span class="sa">f</span><span class="s2">"(</span><span class="si">{</span><span class="n">open_side</span><span class="o">.</span><span class="n">value</span><span class="si">}</span><span class="s2">) instead."</span><span class="p">,</span>
+                        <span class="ne">UserWarning</span><span class="p">,</span>
+                        <span class="n">stacklevel</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>
+                    <span class="p">)</span>
         <span class="n">body</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_build_shell</span><span class="p">(</span><span class="n">spec</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">spec</span><span class="o">.</span><span class="n">dovetail</span><span class="p">:</span>
             <span class="n">body</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_cut_lid_channel</span><span class="p">(</span><span class="n">body</span><span class="p">,</span> <span class="n">spec</span><span class="p">)</span>
