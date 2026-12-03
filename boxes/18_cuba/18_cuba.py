@@ -3,6 +3,7 @@
 """18Cuba board game organizer.
 
 BoardGameGeek: https://boardgamegeek.com/boardgame/355736/18cuba
+Rulebook: https://boardgamegeek.com/filepage/271493/english-rules-of-18cuba
 Ports examples/18cuba.scad to the pyboxbuilder Project API.
 Organizes train cards, company stock share certificates, money slipovers,
 hex track tiles, and tokens with automated spacers.
@@ -31,6 +32,7 @@ from pyboxbuilder import (
     PatternBuilder,
     PatternType,
     Project,
+    finger_bite,
     run,
 )
 
@@ -226,9 +228,12 @@ def _train_slot_elements(slot_idx: int) -> tuple[CompartmentElement, ...]:
 
 
 def _last_box_elements() -> tuple[CompartmentElement, ...]:
-    """LastBox: Concession card pocket, 30 minor-company circular token wells, rail well."""
+    """LastBox: Concession pocket, 30 smooth minor/machine token wells with logos, and rail well."""
     elems: list[CompartmentElement] = []
-    # 1. Concession card pocket (40 x 60mm, full depth) with 16mm base push-out hole
+    label_depth = 0.4
+    deck_label_z = train_inner_h - label_depth
+
+    # 1. Concession card pocket (40 x 60mm, full depth) with 16mm base push-out hole & floor label
     elems.append(
         CompartmentElement(
             shape=ElementShape.RECT,
@@ -241,8 +246,22 @@ def _last_box_elements() -> tuple[CompartmentElement, ...]:
             label="ConcessionCards",
         )
     )
+    elems.append(
+        CompartmentElement(
+            shape=ElementShape.TEXT,
+            shape_file="Concession",
+            size=(34.0, 6.0),
+            offset=(0.5 + (train_card_width - 34.0) / 2.0, 42.0),
+            depth=label_depth,
+            z_offset=0.0,
+            color="#ffffff",
+            pull_out=False,
+            label="ConcessionLabel",
+        )
+    )
 
-    # 2. 30 circular minor-company token wells (d=15.5mm, depth=5.5mm flush with top)
+    # 2. 30 circular minor/machine token wells (d=15.5mm, depth=5.5mm, smooth rounded floor)
+    #    paired with smooth spherical finger scoops and official 18Cuba company/machine logos.
     tok_d = token_diameter + 0.5  # 15.5mm
     tok_r = tok_d / 2.0
     tok_depth = token_thin_thickness + 0.5  # 5.5mm
@@ -250,8 +269,10 @@ def _last_box_elements() -> tuple[CompartmentElement, ...]:
     bite_d = 12.0
     pitch = 15.8
     row_cys = (8.5, 30.5, 52.5)
+    col_cxs: list[float] = []
     for i in range(10):
         cx = 42.5 + tok_r + pitch * i
+        col_cxs.append(cx)
         for r_idx in (0, 1):
             cy = row_cys[r_idx]
             elems.append(
@@ -261,6 +282,7 @@ def _last_box_elements() -> tuple[CompartmentElement, ...]:
                     offset=(cx - tok_r, cy - tok_r),
                     depth=tok_depth,
                     z_offset=tok_z,
+                    bottom_rounding=1.2,
                     pull_out=False,
                     label=f"MinorToken_{r_idx}_{i}",
                 )
@@ -275,46 +297,72 @@ def _last_box_elements() -> tuple[CompartmentElement, ...]:
                 offset=(cx2 - tok_r, row_cys[2] - tok_r),
                 depth=tok_depth,
                 z_offset=tok_z,
+                bottom_rounding=1.2,
                 pull_out=False,
                 label=f"MinorToken_2_{i}",
             )
         )
-        # Finger bites (front edge, middle between row 1 & 2, back edge)
+        # Smooth spherical finger scoops (front edge, middle between row 1 & 2, back edge)
         elems.append(
-            CompartmentElement(
-                shape=ElementShape.CIRCLE,
-                size=(bite_d, bite_d),
-                offset=(cx - bite_d / 2.0, 0.0),
+            finger_bite(
+                (cx, bite_d / 2.0),
+                diameter=bite_d,
                 depth=tok_depth,
                 z_offset=tok_z,
-                pull_out=False,
+                spherical=True,
                 label=f"MinorBiteFront_{i}",
             )
         )
         elems.append(
-            CompartmentElement(
-                shape=ElementShape.CIRCLE,
-                size=(bite_d, bite_d),
-                offset=(cx - bite_d / 2.0, 41.5 - bite_d / 2.0),
+            finger_bite(
+                (cx, 41.5),
+                diameter=bite_d,
                 depth=tok_depth,
                 z_offset=tok_z,
-                pull_out=False,
+                spherical=True,
                 label=f"MinorBiteMid_{i}",
             )
         )
         elems.append(
-            CompartmentElement(
-                shape=ElementShape.CIRCLE,
-                size=(bite_d, bite_d),
-                offset=(cx2 - bite_d / 2.0, slip_train_inner_l - bite_d),
+            finger_bite(
+                (cx2, slip_train_inner_l - bite_d / 2.0),
+                diameter=bite_d,
                 depth=tok_depth,
                 z_offset=tok_z,
-                pull_out=False,
+                spherical=True,
                 label=f"MinorBiteBack_{i}",
             )
         )
 
-    # 3. Rail well (15 x 25mm, depth=6.0mm) + finger bite
+    # Official 18Cuba minor company & machine logos along the clear deck band between row 0 & 1
+    band_y = 19.5
+    minor_logos: tuple[tuple[str, str, tuple[int, ...], float, float], ...] = (
+        ("HG", str(ASSETS / "minor_hg.svg"), (0,), 9.5, 4.8),
+        ("JU", str(ASSETS / "minor_ju.svg"), (1,), 9.5, 4.8),
+        ("HY", str(ASSETS / "minor_hy.svg"), (2,), 9.5, 4.8),
+        ("DQ", str(ASSETS / "minor_dq.svg"), (3,), 9.5, 4.8),
+        ("CO", str(ASSETS / "minor_co.svg"), (4,), 9.5, 4.8),
+        ("SB", str(ASSETS / "minor_sb.svg"), (5,), 9.5, 4.8),
+        ("M20", str(ASSETS / "machine_20.svg"), (6, 7), 11.0, 5.2),
+        ("M40", str(ASSETS / "machine_40.svg"), (8, 9), 11.0, 5.2),
+    )
+    for code, svg_path, cols, lw, lh in minor_logos:
+        grp_cx = sum(col_cxs[c] for c in cols) / len(cols)
+        elems.append(
+            CompartmentElement(
+                shape=ElementShape.SVG,
+                shape_file=svg_path,
+                size=(lw, lh),
+                offset=(grp_cx - lw / 2.0, band_y - lh / 2.0),
+                depth=label_depth,
+                z_offset=deck_label_z,
+                color="#ffffff",
+                pull_out=False,
+                label=f"MinorLogo_{code}",
+            )
+        )
+
+    # 3. Rail well (15 x 25mm, depth=6.0mm, smooth rounded floor) + spherical finger scoop + label
     rail_w = rail_thickness * 3.0  # 15.0mm
     rail_depth = rail_thickness + 1.0  # 6.0mm
     rail_z = train_inner_h - rail_depth
@@ -327,32 +375,57 @@ def _last_box_elements() -> tuple[CompartmentElement, ...]:
             offset=(rail_x, rail_y),
             depth=rail_depth,
             z_offset=rail_z,
+            bottom_rounding=1.5,
             pull_out=False,
             label="RailWell",
         )
     )
     elems.append(
-        CompartmentElement(
-            shape=ElementShape.CIRCLE,
-            size=(10.0, 10.0),
-            offset=(rail_x + rail_w / 2.0 - 5.0, rail_y + rail_length - 5.0),
+        finger_bite(
+            (rail_x + rail_w / 2.0, rail_y + rail_length),
+            diameter=12.0,
             depth=rail_depth,
             z_offset=rail_z,
-            pull_out=False,
+            spherical=True,
             label="RailBite",
+        )
+    )
+    elems.append(
+        CompartmentElement(
+            shape=ElementShape.TEXT,
+            shape_file="Rails",
+            size=(14.0, 4.5),
+            offset=(rail_x + (rail_w - 14.0) / 2.0, 2.0),
+            depth=label_depth,
+            z_offset=deck_label_z,
+            color="#ffffff",
+            pull_out=False,
+            label="RailsLabel",
         )
     )
     return tuple(elems)
 
 
 def _large_tokens_elements() -> tuple[CompartmentElement, ...]:
-    """LargeTokensBox: 48 circular major-company token wells (12x4) with finger bites."""
+    """LargeTokensBox: 48 smooth major-company token wells (12x4) with spherical scoops & logos."""
     elems: list[CompartmentElement] = []
     tok_d = token_diameter + 0.5  # 15.5mm
     tok_r = tok_d / 2.0
     bite_d = 12.0
     pitch = 17.8
     row_cys = (9.5, 30.0, 50.5, 71.0)
+    label_depth = 0.4
+    deck_label_z = large_inner_h - label_depth
+    major_logos = (
+        ("Oe", str(ASSETS / "major_oe.svg")),
+        ("MS", str(ASSETS / "major_ms.svg")),
+        ("CVC", str(ASSETS / "major_cvc.svg")),
+        ("NPP", str(ASSETS / "major_npp.svg")),
+        ("SdC", str(ASSETS / "major_sdc.svg")),
+        ("TSS", str(ASSETS / "major_tss.svg")),
+        ("StSp", str(ASSETS / "major_stsp.svg")),
+        ("FEC", str(ASSETS / "major_fec.svg")),
+    )
     for i in range(12):
         cx = 3.0 + tok_r + pitch * i
         for r_idx, cy in enumerate(row_cys):
@@ -362,35 +435,56 @@ def _large_tokens_elements() -> tuple[CompartmentElement, ...]:
                     size=(tok_d, tok_d),
                     offset=(cx - tok_r, cy - tok_r),
                     depth=large_inner_h,
+                    bottom_rounding=1.5,
                     pull_out=False,
                     label=f"MajorToken_{r_idx}_{i}",
                 )
             )
-        # Outer & middle finger bites matching .scad xcyl/sphere cutouts
-        for b_idx, by in enumerate((0.0, 34.25, 54.75, slip_large_inner_l - bite_d)):
+        # Smooth spherical scoops at outer edges & between middle rows
+        for b_idx, by in enumerate((bite_d / 2.0, 40.25, 60.75, slip_large_inner_l - bite_d / 2.0)):
+            elems.append(
+                finger_bite(
+                    (cx, by),
+                    diameter=bite_d,
+                    depth=large_inner_h,
+                    z_offset=0.0,
+                    spherical=True,
+                    label=f"MajorBite_{b_idx}_{i}",
+                )
+            )
+        if i < len(major_logos):
+            code, svg_path = major_logos[i]
+            lw, lh = 10.5, 4.4
             elems.append(
                 CompartmentElement(
-                    shape=ElementShape.CIRCLE,
-                    size=(bite_d, bite_d),
-                    offset=(cx - bite_d / 2.0, by),
-                    depth=large_inner_h,
+                    shape=ElementShape.SVG,
+                    shape_file=svg_path,
+                    size=(lw, lh),
+                    offset=(cx - lw / 2.0, 19.75 - lh / 2.0),
+                    depth=label_depth,
+                    z_offset=deck_label_z,
+                    color="#ffffff",
                     pull_out=False,
-                    label=f"MajorBite_{b_idx}_{i}",
+                    label=f"MajorLogo_{code}",
                 )
             )
     return tuple(elems)
 
 
 def _inside_token_tray_elements() -> tuple[CompartmentElement, ...]:
-    """InsideTokenTray: 5-col stepped circular token wells + far-end token well."""
+    """InsideTokenTray: 5-col smooth stepped token wells with spherical scoops & FC/+10 logos."""
     elems: list[CompartmentElement] = []
     tok_d = token_diameter + 0.5
     tok_r = tok_d / 2.0
     bite_d = 12.0
     pitch = token_diameter + 3.0
     row_cys = (10.05, 31.95, 53.95, 73.55)
+    label_depth = 0.4
+    deck_label_z = inside_inner_h - label_depth
+    col_cxs: list[float] = []
     for i in range(5):
         cx = 4.0 + tok_r + pitch * i
+        col_cxs.append(cx)
         outer_depth = 5.2 if i == 4 else 9.8
         outer_z = inside_inner_h - outer_depth
         # Outer rows 0 & 3 for all 5 columns
@@ -402,24 +496,24 @@ def _inside_token_tray_elements() -> tuple[CompartmentElement, ...]:
                     offset=(cx - tok_r, row_cys[r_idx] - tok_r),
                     depth=outer_depth,
                     z_offset=outer_z,
+                    bottom_rounding=1.5,
                     pull_out=False,
                     label=f"InsideToken_{r_idx}_{i}",
                 )
             )
-        # Outer finger bites
-        for b_idx, by in enumerate((0.0, inside_inner_l - bite_d)):
+        # Smooth spherical outer scoops
+        for b_idx, by in enumerate((bite_d / 2.0, inside_inner_l - bite_d / 2.0)):
             elems.append(
-                CompartmentElement(
-                    shape=ElementShape.CIRCLE,
-                    size=(bite_d, bite_d),
-                    offset=(cx - bite_d / 2.0, by),
+                finger_bite(
+                    (cx, by),
+                    diameter=bite_d,
                     depth=outer_depth,
                     z_offset=outer_z,
-                    pull_out=False,
+                    spherical=True,
                     label=f"InsideOuterBite_{b_idx}_{i}",
                 )
             )
-        # Middle rows 1 & 2 for cols 0, 2, 3 (leaving cols 1 & 4 for labels)
+        # Middle rows 1 & 2 for cols 0, 2, 3 (leaving cols 1 & 4 for FC and +10 logos)
         if i not in (1, 4):
             for r_idx in (1, 2):
                 elems.append(
@@ -429,23 +523,42 @@ def _inside_token_tray_elements() -> tuple[CompartmentElement, ...]:
                         offset=(cx - tok_r, row_cys[r_idx] - tok_r),
                         depth=9.8,
                         z_offset=inside_inner_h - 9.8,
+                        bottom_rounding=1.5,
                         pull_out=False,
                         label=f"InsideToken_{r_idx}_{i}",
                     )
                 )
-            for b_idx, by in enumerate((43.0 - bite_d / 2.0, 64.0 - bite_d / 2.0)):
+            for b_idx, by in enumerate((43.0, 64.0)):
                 elems.append(
-                    CompartmentElement(
-                        shape=ElementShape.CIRCLE,
-                        size=(bite_d, bite_d),
-                        offset=(cx - bite_d / 2.0, by),
+                    finger_bite(
+                        (cx, by),
+                        diameter=bite_d,
                         depth=9.8,
                         z_offset=inside_inner_h - 9.8,
-                        pull_out=False,
+                        spherical=True,
                         label=f"InsideMidBite_{b_idx}_{i}",
                     )
                 )
-    # Far-end token well + finger bite
+    # Official FC and +10 logos in the two dedicated open deck columns (cols 1 and 4)
+    for col_idx, code, svg_path in (
+        (1, "FC", str(ASSETS / "company_fc.svg")),
+        (4, "M10", str(ASSETS / "machine_10.svg")),
+    ):
+        lw, lh = 14.0, 7.0
+        elems.append(
+            CompartmentElement(
+                shape=ElementShape.SVG,
+                shape_file=svg_path,
+                size=(lw, lh),
+                offset=(col_cxs[col_idx] - lw / 2.0, 42.95 - lh / 2.0),
+                depth=label_depth,
+                z_offset=deck_label_z,
+                color="#ffffff",
+                pull_out=False,
+                label=f"InsideLogo_{code}",
+            )
+        )
+    # Far-end token well + smooth spherical scoop
     far_cx = inside_inner_w - tok_r - 12.0
     far_cy = 39.75
     elems.append(
@@ -455,18 +568,18 @@ def _inside_token_tray_elements() -> tuple[CompartmentElement, ...]:
             offset=(far_cx - tok_r, far_cy - tok_r),
             depth=9.8,
             z_offset=inside_inner_h - 9.8,
+            bottom_rounding=1.5,
             pull_out=False,
             label="InsideFarToken",
         )
     )
     elems.append(
-        CompartmentElement(
-            shape=ElementShape.CIRCLE,
-            size=(bite_d, bite_d),
-            offset=(far_cx + tok_r - bite_d / 2.0, far_cy - bite_d / 2.0),
+        finger_bite(
+            (far_cx + tok_r, far_cy),
+            diameter=bite_d,
             depth=9.8,
             z_offset=inside_inner_h - 9.8,
-            pull_out=False,
+            spherical=True,
             label="InsideFarBite",
         )
     )
