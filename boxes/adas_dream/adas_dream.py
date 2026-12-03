@@ -1154,7 +1154,12 @@ project.box(
         logo_position="left",
         logo_size_mm=18.0,
     ),
-).compartment("Brass", cut=FingerCut.SCOOP, component="Brass Resource Tokens", count=30)
+).compartment(
+    "Brass",
+    holds_pieces=True,
+    component="Brass Resource Tokens",
+    count=30,
+)
 
 project.box(
     BoxType.SLIDING,
@@ -1173,7 +1178,12 @@ project.box(
         logo_position="left",
         logo_size_mm=18.0,
     ),
-).compartment("Coal", cut=FingerCut.SCOOP, component="Coal Resource Tokens", count=30)
+).compartment(
+    "Coal",
+    holds_pieces=True,
+    component="Coal Resource Tokens",
+    count=30,
+)
 
 # ── 5. Gear / Cog Boxes (3 stacked, 5 circular gear wells + finger bites each)
 gear_width = 26.0
