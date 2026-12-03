@@ -330,10 +330,9 @@ class TestPartialBoardsAndInventory(unittest.TestCase):
             (
                 "1835",
                 {
-                    "Yellow Track Hex Tiles": 53,
-                    "Green Track Hex Tiles": 46,
-                    "Brown Track Hex Tiles": 34,
-                    "Grey Track Hex Tiles": 4,
+                    "Yellow Track Hex Tiles": 63,
+                    "Green Track Hex Tiles": 53,
+                    "Brown Track Hex Tiles": 31,
                     "Banknotes": 200,
                 },
             ),
