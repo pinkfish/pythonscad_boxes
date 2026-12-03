@@ -66,3 +66,21 @@ class Test18Cuba(unittest.TestCase):
             self.assertLessEqual(x + w, box_width + tol, f"{piece.label} overflows box width ({x+w} > {box_width})")
             self.assertLessEqual(y + l, box_length + tol, f"{piece.label} overflows box length ({y+l} > {box_length})")
             self.assertLessEqual(z + h, box_height + tol, f"{piece.label} overflows box height ({z+h} > {box_height})")
+
+    def test_inside_token_tray_nested_inside_large_tokens_box(self) -> None:
+        """InsideTokenTray must sit on top of LargeTokensBox's lower body inside its full slipover lid."""
+        build = project.build()
+        parent = next(p for p in build.pieces if p.label == "LargeTokensBox" and p.kind == "body")
+        child = next(p for p in build.pieces if p.label == "InsideTokenTray" and p.kind == "body")
+        assert parent.position is not None and parent.size is not None
+        assert child.position is not None and child.size is not None
+        px, py, pz = parent.position
+        pw, pl, ph = parent.size
+        cx, cy, cz = child.position
+        cw, cl, ch = child.size
+        self.assertGreater(cx, px)
+        self.assertGreater(cy, py)
+        self.assertLess(cx + cw, px + pw)
+        self.assertLess(cy + cl, py + pl)
+        self.assertAlmostEqual(cz, pz + cuba_mod.large_body_h, places=3)
+        self.assertLess(cz + ch, pz + ph)

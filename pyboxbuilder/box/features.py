@@ -458,7 +458,9 @@ def slipover_metrics(spec: BoxSpec) -> tuple[float, float]:
     wt = spec.wall_thickness
     lt = spec.lid_thickness
     wiggle = spec.size_spacing
-    return wt * SLIPOVER_SLEEVE_WALL_SHARE + wiggle, spec.height - lt - wiggle
+    default_bh = spec.height - lt - wiggle
+    bh = min(spec.body_height, default_bh) if spec.body_height is not None else default_bh
+    return wt * SLIPOVER_SLEEVE_WALL_SHARE + wiggle, bh
 
 
 @dataclass(frozen=True)
