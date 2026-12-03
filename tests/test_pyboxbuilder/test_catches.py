@@ -202,6 +202,30 @@ class CapSlipoverCatchTests(unittest.TestCase):
         self.assertIsNone(closure_slip.body)
         self.assertIsNone(closure_slip.lid)
 
+    def test_cap_bump_dimple_never_punches_through_wall(self) -> None:
+        """Dimples must leave a solid backing wall and never pierce the interior."""
+        # Thin 1.5mm wall (0.6mm stepped band) is too thin for a bump detent -> skipped.
+        thin = replace(SPEC, wall_thickness=1.5, catch_type=CatchType.BUMP)
+        thin_catch = cap_slipover_catch(thin, is_slipover=False)
+        self.assertIsNone(thin_catch.body)
+        self.assertIsNone(thin_catch.lid)
+
+        # Moderate 2.5mm wall (1.1mm stepped band) clamps dimple depth so >= 0.4mm remains.
+        mod = replace(SPEC, width=97.0, length=33.5, height=14.2, wall_thickness=2.5, catch_type=CatchType.BUMP)
+        mod_catch = cap_slipover_catch(mod, is_slipover=False)
+        self.assertIsNotNone(mod_catch.body)
+        assert mod_catch.body is not None
+        from pyboxbuilder.box.features import cap_metrics
+
+        m = cap_metrics(mod)
+        b = mod_catch.body.bounds()
+        # Each dimple is a sphere centered on y = m.inset (and y = length - m.inset);
+        # its radius (b.height / 2) must leave at least 0.4 mm of solid wall before
+        # the interior boundary at y = mod.wall_thickness.
+        dimple_radius = b.height / 2.0
+        self.assertGreater(dimple_radius, 0.25)
+        self.assertLessEqual(m.inset + dimple_radius, mod.wall_thickness - 0.4 + 1e-6)
+
 
 class HingeCatchTests(unittest.TestCase):
     """Tests for hinged front catches across all CatchTypes (FR-099, FR-100)."""

@@ -106,12 +106,14 @@ player_box_height = (
     + single_card_thickness * (starting_player_card_num + 2)
 )  # 22.4mm
 
+scoring_wall = 2.0
 scoring_box_width = card_box_width  # 97.0mm
-scoring_box_length = wall_thickness * 2.0 + scoring_length  # 40.5mm
+scoring_box_length = scoring_wall * 2.0 + scoring_length  # 38.5mm
 scoring_box_height = box_height - player_box_height * 2.0 - board_thickness  # 14.2mm
 
+visitor_wall = 2.5
 visitor_box_width = card_box_width  # 97.0mm
-visitor_box_length = card_box_length - scoring_box_length  # 31.5mm
+visitor_box_length = card_box_length - scoring_box_length  # 33.5mm
 visitor_box_height = scoring_box_height  # 14.2mm
 
 money_box_width = box_width - card_box_width - 1.0  # 114.0mm
@@ -661,6 +663,7 @@ scoring_box = project.box(
     "ScoringBox",
     size=(scoring_box_width, scoring_box_length, scoring_box_height),
     position=(0.0, 0.0, player_box_height * 2.0),
+    wall_thickness=scoring_wall,
     lid=_lid("Scoring", "gold"),
 )
 for i in range(4):
@@ -672,8 +675,7 @@ for i in range(4):
         count=4,
     )
 
-visitor_wall = 1.5
-visitor_inner_width = visitor_box_width - visitor_wall * 2.0  # 94.0mm
+visitor_inner_width = visitor_box_width - visitor_wall * 2.0  # 92.0mm
 visitor_inner_length = visitor_box_length - visitor_wall * 2.0  # 28.5mm
 visitor_thickness = 8.5
 visitor_grab_depth = visitor_thickness / 2.0  # 4.25mm partial-depth grab shelf (top half exposed to pinch)
@@ -709,7 +711,7 @@ project.box(
             shape=ElementShape.SVG,
             shape_file=str(ASSETS / "visitor_yellow.svg"),
             size=(12.0, 28.0),
-            offset=(5.0, 0.25),
+            offset=(4.0, 0.25),
             depth=visitor_thickness,
             pull_out=False,
             label="VisitorYellow",
@@ -719,7 +721,7 @@ project.box(
             shape_file="Yellow",
             size=(11.0, 3.5),
             rotation=90.0,
-            offset=(10.0, 2.5),
+            offset=(9.0, 2.5),
             depth=visitor_label_depth,
             z_offset=visitor_label_z,
             color="#ffffff",
@@ -730,7 +732,7 @@ project.box(
             shape=ElementShape.SVG,
             shape_file=str(ASSETS / "visitor_purple.svg"),
             size=(17.0, 27.5),
-            offset=(21.0, 0.5),
+            offset=(20.0, 0.5),
             depth=visitor_thickness,
             pull_out=False,
             label="VisitorPurple",
@@ -739,7 +741,7 @@ project.box(
             shape=ElementShape.TEXT,
             shape_file="Purple",
             size=(11.5, 3.8),
-            offset=(24.2, 4.0),
+            offset=(23.2, 4.0),
             depth=visitor_label_depth,
             z_offset=visitor_label_z,
             color="#ffffff",
@@ -750,7 +752,7 @@ project.box(
             shape=ElementShape.SVG,
             shape_file=str(ASSETS / "visitor_blue.svg"),
             size=(20.0, 26.5),
-            offset=(42.0, 1.0),
+            offset=(41.0, 1.0),
             depth=visitor_thickness,
             pull_out=False,
             label="VisitorBlue",
@@ -759,7 +761,7 @@ project.box(
             shape=ElementShape.TEXT,
             shape_file="Blue",
             size=(11.0, 4.2),
-            offset=(46.5, 6.0),
+            offset=(45.5, 6.0),
             depth=visitor_label_depth,
             z_offset=visitor_label_z,
             color="#ffffff",
@@ -770,7 +772,7 @@ project.box(
             shape=ElementShape.SVG,
             shape_file=str(ASSETS / "visitor_green.svg"),
             size=(23.0, 25.0),
-            offset=(66.0, 1.75),
+            offset=(65.0, 1.75),
             depth=visitor_thickness,
             pull_out=False,
             label="VisitorGreen",
@@ -779,7 +781,7 @@ project.box(
             shape=ElementShape.TEXT,
             shape_file="Green",
             size=(12.5, 4.2),
-            offset=(71.5, 5.5),
+            offset=(70.5, 5.5),
             depth=visitor_label_depth,
             z_offset=visitor_label_z,
             color="#ffffff",

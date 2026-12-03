@@ -1169,8 +1169,18 @@ def cap_slipover_catch(spec: BoxSpec, is_slipover: bool = False) -> Closure:
     lid_solids = []
     lid_cuts = []
 
+    # Never let a catch dimple/groove punch through the stepped-in body wall:
+    # keep at least 0.4 mm (one nozzle perimeter) or 40% of the remaining wall
+    # behind the detent.
+    remaining_wall = max(0.0, spec.wall_thickness - inset)
+    min_backing = max(0.4, remaining_wall * 0.4)
+    max_cut_depth = max(0.0, remaining_wall - min_backing)
+
     if catch_type == CatchType.BUMP:
-        bump, dimple = build_bump_detent(radius, FIT_SLACK_MM / 2)
+        eff_radius = min(radius, max(0.0, max_cut_depth - FIT_SLACK_MM / 2.0))
+        if eff_radius < 0.25:
+            return Closure()
+        bump, dimple = build_bump_detent(eff_radius, FIT_SLACK_MM / 2)
         for i in range(N):
             pos_long = margin + i * spacing
             for face in ("low", "high"):
@@ -1192,7 +1202,9 @@ def cap_slipover_catch(spec: BoxSpec, is_slipover: bool = False) -> Closure:
                 lid_solids.append(bump.translate(l_pt))
 
     elif catch_type == CatchType.WEDGE:
-        w_depth = min(radius, max(0.4, inset * 0.4))
+        w_depth = min(radius, max(0.4, inset * 0.4), max(0.0, max_cut_depth - FIT_SLACK_MM / 2.0))
+        if w_depth < 0.25:
+            return Closure()
         w_width = min(6.0, spacing * 0.3 if spacing > 0 else 6.0)
         w_height = min(2.0, radius * 2.0)
         wedge, groove = build_wedge_detent(
