@@ -572,6 +572,9 @@
 <span class="sd">    foot matches the outer sleeve footprint for clean box stacking."""</span>
     <span class="n">slip</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.6</span>
 <span class="w">    </span><span class="sd">"""Thickness of the sleeve wall that wraps the body."""</span>
+    <span class="n">body_height</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<span class="w">    </span><span class="sd">"""Optional lower tray body height when the full-height slipover lid covers</span>
+<span class="sd">    both this body and a nested drop-in upper tray."""</span>
     <span class="n">path</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
 <span class="w">    </span><span class="sd">"""Closed 2D outline of the tray footprint, in mm, in the box's own frame.</span>
 <span class="sd">    Empty falls back to the rectangle implied by ``size``."""</span>

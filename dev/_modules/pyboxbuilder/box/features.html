@@ -1019,7 +1019,9 @@
     <span class="n">wt</span> <span class="o">=</span> <span class="n">spec</span><span class="o">.</span><span class="n">wall_thickness</span>
     <span class="n">lt</span> <span class="o">=</span> <span class="n">spec</span><span class="o">.</span><span class="n">lid_thickness</span>
     <span class="n">wiggle</span> <span class="o">=</span> <span class="n">spec</span><span class="o">.</span><span class="n">size_spacing</span>
-    <span class="k">return</span> <span class="n">wt</span> <span class="o">*</span> <span class="n">SLIPOVER_SLEEVE_WALL_SHARE</span> <span class="o">+</span> <span class="n">wiggle</span><span class="p">,</span> <span class="n">spec</span><span class="o">.</span><span class="n">height</span> <span class="o">-</span> <span class="n">lt</span> <span class="o">-</span> <span class="n">wiggle</span></div>
+    <span class="n">default_bh</span> <span class="o">=</span> <span class="n">spec</span><span class="o">.</span><span class="n">height</span> <span class="o">-</span> <span class="n">lt</span> <span class="o">-</span> <span class="n">wiggle</span>
+    <span class="n">bh</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">spec</span><span class="o">.</span><span class="n">body_height</span><span class="p">,</span> <span class="n">default_bh</span><span class="p">)</span> <span class="k">if</span> <span class="n">spec</span><span class="o">.</span><span class="n">body_height</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">default_bh</span>
+    <span class="k">return</span> <span class="n">wt</span> <span class="o">*</span> <span class="n">SLIPOVER_SLEEVE_WALL_SHARE</span> <span class="o">+</span> <span class="n">wiggle</span><span class="p">,</span> <span class="n">bh</span></div>
 
 
 
