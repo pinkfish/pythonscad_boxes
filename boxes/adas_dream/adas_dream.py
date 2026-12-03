@@ -675,6 +675,8 @@ visitor_wall = 1.5
 visitor_inner_width = visitor_box_width - visitor_wall * 2.0  # 94.0mm
 visitor_inner_length = visitor_box_length - visitor_wall * 2.0  # 28.5mm
 visitor_thickness = 8.5
+visitor_grab_depth = visitor_thickness / 2.0  # 4.25mm partial-depth grab shelf (top half exposed to pinch)
+visitor_label_depth = 0.4
 
 project.box(
     BoxType.CAP,
@@ -688,29 +690,79 @@ project.box(
     size=(visitor_inner_width, visitor_inner_length),
     position=(0.0, 0.0),
     elements=(
+        # Smooth partial-depth grab shelf exposing the upper half of all 4 visitor tokens
+        CompartmentElement(
+            shape=ElementShape.ROUNDED_RECT,
+            size=(visitor_inner_width - 2.0, visitor_inner_length - 1.0),
+            offset=(1.0, 0.5),
+            corner_radius=4.0,
+            bottom_rounding=2.0,
+            depth=visitor_grab_depth,
+            pull_out=False,
+            label="VisitorGrabShelf",
+        ),
         CompartmentElement(
             shape=ElementShape.RECT,
             size=(12.0, 28.0),
             offset=(2.0, 0.25),
             depth=visitor_thickness,
+            bottom_rounding=1.0,
             pull_out=False,
             label="VisitorYellow",
+        ),
+        CompartmentElement(
+            shape=ElementShape.TEXT,
+            shape_file="Yellow",
+            size=(20.0, 4.5),
+            rotation=90.0,
+            offset=(2.0 + (12.0 - 4.5) / 2.0, 0.25 + (28.0 - 20.0) / 2.0),
+            depth=visitor_label_depth,
+            z_offset=0.0,
+            color="#ffffff",
+            pull_out=False,
+            label="VisitorYellowLabel",
         ),
         CompartmentElement(
             shape=ElementShape.RECT,
             size=(17.0, 27.5),
             offset=(16.0, 0.5),
             depth=visitor_thickness,
+            bottom_rounding=1.0,
             pull_out=False,
             label="VisitorPurple",
+        ),
+        CompartmentElement(
+            shape=ElementShape.TEXT,
+            shape_file="Purple",
+            size=(20.0, 5.0),
+            rotation=90.0,
+            offset=(16.0 + (17.0 - 5.0) / 2.0, 0.5 + (27.5 - 20.0) / 2.0),
+            depth=visitor_label_depth,
+            z_offset=0.0,
+            color="#ffffff",
+            pull_out=False,
+            label="VisitorPurpleLabel",
         ),
         CompartmentElement(
             shape=ElementShape.RECT,
             size=(20.0, 26.5),
             offset=(35.0, 1.0),
             depth=visitor_thickness,
+            bottom_rounding=1.0,
             pull_out=False,
             label="VisitorBlue",
+        ),
+        CompartmentElement(
+            shape=ElementShape.TEXT,
+            shape_file="Blue",
+            size=(18.0, 5.0),
+            rotation=90.0,
+            offset=(35.0 + (20.0 - 5.0) / 2.0, 1.0 + (26.5 - 18.0) / 2.0),
+            depth=visitor_label_depth,
+            z_offset=0.0,
+            color="#ffffff",
+            pull_out=False,
+            label="VisitorBlueLabel",
         ),
         # Green visitor token has an L-shaped silhouette
         CompartmentElement(
@@ -718,6 +770,7 @@ project.box(
             size=(12.0, 25.0),
             offset=(57.0, 1.75),
             depth=visitor_thickness,
+            bottom_rounding=1.0,
             pull_out=False,
             label="VisitorGreenStem",
         ),
@@ -726,8 +779,21 @@ project.box(
             size=(23.0, 19.5),
             offset=(57.0, 7.25),
             depth=visitor_thickness,
+            bottom_rounding=1.0,
             pull_out=False,
             label="VisitorGreenBase",
+        ),
+        CompartmentElement(
+            shape=ElementShape.TEXT,
+            shape_file="Green",
+            size=(17.0, 5.0),
+            rotation=90.0,
+            offset=(57.0 + (23.0 - 5.0) / 2.0, 7.25 + (19.5 - 17.0) / 2.0),
+            depth=visitor_label_depth,
+            z_offset=0.0,
+            color="#ffffff",
+            pull_out=False,
+            label="VisitorGreenLabel",
         ),
     ),
     component="Visitor Tokens",
