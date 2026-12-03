@@ -194,62 +194,41 @@ inside_inner_l = rest_section_len - wall_thickness * 2.0       # 82.0mm
 inside_inner_h = tray_height - floor_thickness                 # 10.0mm (NO_LID)
 
 
-def _train_box_elements() -> tuple[CompartmentElement, ...]:
-    """5 train/wagon card pockets with finger bites and floor icon inlays."""
-    elems: list[CompartmentElement] = []
-    slot_w = train_card_width + 0.5   # 40.5mm
+def _train_slot_elements(slot_idx: int) -> tuple[CompartmentElement, ...]:
+    """One train or wagon card pocket (41.4 x 60.5mm) with its flush floor icon inlay."""
+    slot_w = 41.4
     slot_l = train_card_length + 0.5  # 60.5mm
-    pitch = 43.8
-    bite_d = 16.0
-    train_svg = str(ASSETS / "train_icon.svg")
-    wagon_svg = str(ASSETS / "wagon_icon.svg")
-    for i in range(5):
-        x0 = 1.5 + i * pitch
-        y0 = 0.3
-        elems.append(
-            CompartmentElement(
-                shape=ElementShape.RECT,
-                size=(slot_w, slot_l),
-                offset=(x0, y0),
-                depth=train_inner_h,
-                pull_out=False,
-                label=f"TrainPocket_{i + 1}",
-            )
-        )
-        # Finger bite at front edge
-        elems.append(
-            CompartmentElement(
-                shape=ElementShape.CIRCLE,
-                size=(bite_d, bite_d),
-                offset=(x0 + slot_w / 2.0 - bite_d / 2.0, 0.0),
-                depth=train_inner_h,
-                pull_out=False,
-                label=f"TrainBite_{i + 1}",
-            )
-        )
-        # Floor positive icon inlay (3 steam locomotives + 2 sugar wagons)
-        icon_w, icon_l = 18.0, 30.0
-        elems.append(
-            CompartmentElement(
-                shape=ElementShape.SVG,
-                shape_file=train_svg if i < 3 else wagon_svg,
-                size=(30.0, 18.0),
-                rotation=90.0,
-                offset=(x0 + (slot_w - icon_w) / 2.0, y0 + (slot_l - icon_l) / 2.0),
-                depth=0.4,
-                z_offset=0.0,
-                color="black",
-                pull_out=False,
-                label=f"{'Train' if i < 3 else 'Wagon'}Inlay_{i + 1}",
-            )
-        )
-    return tuple(elems)
+    is_train = slot_idx < 3
+    icon_svg = str(ASSETS / ("train_icon.svg" if is_train else "wagon_icon.svg"))
+    icon_w, icon_l = 18.0, 30.0
+    return (
+        CompartmentElement(
+            shape=ElementShape.RECT,
+            size=(slot_w, slot_l),
+            offset=(0.0, 0.0),
+            depth=train_inner_h,
+            pull_out=False,
+            label=f"TrainPocket_{slot_idx + 1}",
+        ),
+        CompartmentElement(
+            shape=ElementShape.SVG,
+            shape_file=icon_svg,
+            size=(30.0, 18.0),
+            rotation=90.0,
+            offset=((slot_w - icon_w) / 2.0, (slot_l - icon_l) / 2.0),
+            depth=0.4,
+            z_offset=0.0,
+            color="black",
+            pull_out=False,
+            label=f"{'Train' if is_train else 'Wagon'}Inlay_{slot_idx + 1}",
+        ),
+    )
 
 
 def _last_box_elements() -> tuple[CompartmentElement, ...]:
     """LastBox: Concession card pocket, 30 minor-company circular token wells, rail well."""
     elems: list[CompartmentElement] = []
-    # 1. Concession card pocket (40 x 60mm, full depth)
+    # 1. Concession card pocket (40 x 60mm, full depth) with 16mm base push-out hole
     elems.append(
         CompartmentElement(
             shape=ElementShape.RECT,
@@ -257,17 +236,9 @@ def _last_box_elements() -> tuple[CompartmentElement, ...]:
             offset=(0.5, 0.5),
             depth=train_inner_h,
             pull_out=False,
+            push_hole_diameter=16.0,
+            push_hole_offset=(0.0, -14.0),
             label="ConcessionCards",
-        )
-    )
-    elems.append(
-        CompartmentElement(
-            shape=ElementShape.CIRCLE,
-            size=(16.0, 16.0),
-            offset=(0.5 + train_card_width / 2.0 - 8.0, 0.0),
-            depth=train_inner_h,
-            pull_out=False,
-            label="ConcessionBite",
         )
     )
 
@@ -515,11 +486,16 @@ t_box = project.box(
     ),
     expandable=False,
 )
-t_box.compartment(
-    "TrainSlots",
-    elements=_train_box_elements(),
-    allocates={"Train Cards": 36, "Wagon Cards": 18},
-)
+for slot in range(5):
+    is_train = slot < 3
+    t_box.compartment(
+        f"{'Train' if is_train else 'Wagon'}Slot_{slot + 1}",
+        width_ratio=0.2,
+        cut=FingerCut.SCOOP,
+        elements=_train_slot_elements(slot),
+        component="Train Cards" if is_train else "Wagon Cards",
+        count=12 if is_train else 9,
+    )
 
 # ── 3. Corporate Shares Boxes (2 full-width boxes, 5 companies each)
 # 8 major companies x 9 shares = 72, Ferrocarril Central = 10, Help/Commissioner = 12
