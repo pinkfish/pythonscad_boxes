@@ -269,27 +269,27 @@ def _middle_box_elements() -> tuple[CompartmentElement, ...]:
             )
         )
 
-    # Official 1835 corporation monogram SVGs above each state railroad's token column(s)
+    # Official 1835 corporation 2-letter logos above each state railroad's token column(s)
     # Single-column corps: OL (4), BA (5), HE (6), WT (7), MS (8), SX (9)
     # Two-column corps: BY (10+11 = 6 tokens), PR (12+13 = 8 tokens)
-    corp_token_logos: tuple[tuple[str, str, tuple[int, ...], float], ...] = (
-        ("OL", str(ASSETS / "company_ol.svg"), (4,), 6.2),
-        ("BA", str(ASSETS / "company_ba.svg"), (5,), 6.2),
-        ("HE", str(ASSETS / "company_he.svg"), (6,), 6.2),
-        ("WT", str(ASSETS / "company_wt.svg"), (7,), 6.2),
-        ("MS", str(ASSETS / "company_ms.svg"), (8,), 6.2),
-        ("SX", str(ASSETS / "company_sx.svg"), (9,), 6.2),
-        ("BY", str(ASSETS / "company_by.svg"), (10, 11), 7.2),
-        ("PR", str(ASSETS / "company_pr.svg"), (12, 13), 7.2),
+    corp_token_logos: tuple[tuple[str, str, tuple[int, ...], float, float], ...] = (
+        ("OL", str(ASSETS / "company_ol.svg"), (4,), 7.5, 4.4),
+        ("BA", str(ASSETS / "company_ba.svg"), (5,), 7.5, 4.4),
+        ("HE", str(ASSETS / "company_he.svg"), (6,), 7.5, 4.4),
+        ("WT", str(ASSETS / "company_wt.svg"), (7,), 7.5, 4.4),
+        ("MS", str(ASSETS / "company_ms.svg"), (8,), 7.5, 4.4),
+        ("SX", str(ASSETS / "company_sx.svg"), (9,), 7.5, 4.4),
+        ("BY", str(ASSETS / "company_by.svg"), (10, 11), 8.6, 5.0),
+        ("PR", str(ASSETS / "company_pr.svg"), (12, 13), 8.6, 5.0),
     )
-    for corp_code, logo_path, cols, logo_sz in corp_token_logos:
+    for corp_code, logo_path, cols, logo_w, logo_h in corp_token_logos:
         grp_cx = sum(col_centers[c] for c in cols) / len(cols)
         elems.append(
             CompartmentElement(
                 shape=ElementShape.SVG,
                 shape_file=logo_path,
-                size=(logo_sz, logo_sz),
-                offset=(grp_cx - logo_sz / 2.0, lbl_cy - logo_sz / 2.0),
+                size=(logo_w, logo_h),
+                offset=(grp_cx - logo_w / 2.0, lbl_cy - logo_h / 2.0),
                 depth=label_depth,
                 z_offset=deck_label_z,
                 color="#ffffff",
