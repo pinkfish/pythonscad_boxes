@@ -932,6 +932,7 @@ fp_inner_width = first_player_box_width - wall_thickness * 2.0  # 91.0mm
 fp_inner_length = first_player_box_length - wall_thickness * 2.0  # 21.0mm
 first_player_thickness = 11.5
 fp_x0 = (fp_inner_width - 46.5) / 2.0  # 22.25mm
+fp_cutout_depth = first_player_thickness + 0.5
 project.box(
     BoxType.SLIDING,
     "FirstPlayerBox",
@@ -943,43 +944,26 @@ project.box(
     size=(fp_inner_width, fp_inner_length),
     position=(0.0, 0.0),
     elements=(
-        # Recessed grab-shelf at half token depth
+        # Smooth stadium grab-shelf at half token depth (exposes top half to pinch from either side)
         CompartmentElement(
             shape=ElementShape.ROUNDED_RECT,
-            size=(fp_inner_width - 2.0, fp_inner_length - 2.0),
-            offset=(1.0, 1.0),
-            corner_radius=5.0,
+            size=(fp_inner_width, fp_inner_length),
+            offset=(0.0, 0.0),
+            corner_radius=10.0,
+            bottom_rounding=3.0,
             depth=first_player_thickness / 2.0,
             pull_out=False,
             label="FirstPlayerShelf",
         ),
-        # Stepped FirstPlayerToken silhouette (base, arms, head) rotated 90 deg
+        # Official Ada Lovelace First Player token silhouette (46.5 x 21.0mm)
         CompartmentElement(
-            shape=ElementShape.ROUNDED_RECT,
-            size=(46.5 - 19.0, fp_inner_length),
+            shape=ElementShape.SVG,
+            shape_file=str(ASSETS / "first_player_ada.svg"),
+            size=(46.5, fp_inner_length),
             offset=(fp_x0, 0.0),
-            corner_radius=1.0,
-            depth=first_player_thickness + 0.5,
+            depth=fp_cutout_depth,
             pull_out=False,
-            label="FirstPlayerBase",
-        ),
-        CompartmentElement(
-            shape=ElementShape.ROUNDED_RECT,
-            size=(46.5 - 9.0, 13.0),
-            offset=(fp_x0, (fp_inner_length - 13.0) / 2.0),
-            corner_radius=1.0,
-            depth=first_player_thickness + 0.5,
-            pull_out=False,
-            label="FirstPlayerArms",
-        ),
-        CompartmentElement(
-            shape=ElementShape.ROUNDED_RECT,
-            size=(46.5, 5.5),
-            offset=(fp_x0, (fp_inner_length - 5.5) / 2.0),
-            corner_radius=1.0,
-            depth=first_player_thickness + 0.5,
-            pull_out=False,
-            label="FirstPlayerHead",
+            label="FirstPlayerAda",
         ),
     ),
     component="First Player Token",
