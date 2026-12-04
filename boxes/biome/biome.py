@@ -207,7 +207,7 @@ for layer_idx, items in enumerate(col0_layers):
             size=(player_box_width, player_box_length, player_box_height),
             position=(0.0, player_box_length * row_idx, player_box_height * layer_idx),
             lid=_biome_lid(title, color_name, logo_file=logo_file, logo_size=14.0),
-        ).compartment("Tokens", cut=FingerCut.SCOOP, allocates=allocs)
+        ).compartment("Tokens", holds_pieces=True, allocates=allocs)
 
 # ── Column 1: Nest Boards Longitudinal Tray (X = 57 .. 109) ───────
 project.box(
