@@ -333,13 +333,13 @@ def _extra_bits_elements() -> tuple[CompartmentElement, ...]:
             offset=(cx - trough_w / 2.0, 22.5 - 18.0),
             depth=cube_depth - 4.0,
             corner_radius=6.0,
-            bottom_rounding=2.0,
+            bottom_rounding=3.5,
             pull_out=False,
             label="PhaseYearFingerTrough",
         )
     )
 
-    # Coin well (depth 3.5mm) + top/bottom circular finger bites
+    # Coin well (depth 3.5mm) + top/bottom smooth spherical finger bowls dipping under the coin
     coin_cy = extra_bits_inner_length / 2.0  # 137.3mm
     coin_depth = coin_thickness + 0.5
     elems.append(
@@ -360,8 +360,7 @@ def _extra_bits_elements() -> tuple[CompartmentElement, ...]:
                 shape=ElementShape.CIRCLE,
                 size=(coin_bite_d, coin_bite_d),
                 offset=(cx - coin_bite_d / 2.0, bite_cy - coin_bite_d / 2.0),
-                depth=coin_depth,
-                bottom_rounding=1.5,
+                depth=coin_depth + 2.0,
                 pull_out=False,
                 label=f"CoinBite_{side_idx}",
             )
@@ -427,7 +426,7 @@ def _extra_bits_elements() -> tuple[CompartmentElement, ...]:
             offset=(cx - trough_w / 2.0, die_cy - 17.0),
             depth=die_depth - die_size / 2.0,
             corner_radius=6.0,
-            bottom_rounding=3.0,
+            bottom_rounding=5.0,
             pull_out=False,
             label="DieFingerTrough",
         )
