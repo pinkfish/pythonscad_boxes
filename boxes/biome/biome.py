@@ -216,7 +216,7 @@ project.box(
     size=(nest_box_width, nest_box_length, nest_box_height),
     position=(player_box_width, 0.0, 0.0),
     lid=_biome_lid("Nests", "peru", logo_file="nest.svg", logo_size=16.0),
-).compartment("NestBoards", cut=FingerCut.SCOOP, component="Nest Player Boards", count=4)
+).compartment("NestBoards", holds_pieces=True, component="Nest Player Boards", count=4)
 
 # ── Columns 2–3: Card Boxes & Spinner Holder (X = 109 .. 255) ─────
 cards_x0 = player_box_width + nest_box_width  # 109.0mm
