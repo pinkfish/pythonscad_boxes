@@ -566,6 +566,7 @@ def build_contents(
                 placement.depth > 35.0
                 and not getattr(builder, "is_card", False)
                 and cut.kind is not FingerCut.THROUGH_FLOOR
+                and default_side is None
             ):
                 opposing = {
                     ScoopSide.FRONT: ScoopSide.BACK,
