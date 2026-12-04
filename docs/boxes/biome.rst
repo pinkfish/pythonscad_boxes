@@ -16,12 +16,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/biome/PlayerBox_Red_body.stl?v=cb6fece8,../_stl/boxes/biome/PlayerBox_Red_lid.stl?v=17ae03c2,../_stl/boxes/biome/PlayerBox_Blue_body.stl?v=a4b15362,../_stl/boxes/biome/PlayerBox_Blue_lid.stl?v=5845b880,../_stl/boxes/biome/PlayerBox_Green_body.stl?v=e93e76a8,../_stl/boxes/biome/PlayerBox_Green_lid.stl?v=de4d03f4,../_stl/boxes/biome/PlayerBox_Yellow_body.stl?v=f2cdccab,../_stl/boxes/biome/PlayerBox_Yellow_lid.stl?v=827a97d7,../_stl/boxes/biome/Resource_Mouse_body.stl?v=59848c9d,../_stl/boxes/biome/Resource_Mouse_lid.stl?v=b173f4b4,../_stl/boxes/biome/Resource_Sun_body.stl?v=53b5e817,../_stl/boxes/biome/Resource_Sun_lid.stl?v=6a4c2ba7,../_stl/boxes/biome/Resource_Fish_body.stl?v=f12e0953,../_stl/boxes/biome/Resource_Fish_lid.stl?v=400cbec4,../_stl/boxes/biome/Resource_Leaf_body.stl?v=72cf85b9,../_stl/boxes/biome/Resource_Leaf_lid.stl?v=1db70633,../_stl/boxes/biome/Resource_Spider_body.stl?v=89c0a4dd,../_stl/boxes/biome/Resource_Spider_lid.stl?v=f161137d,../_stl/boxes/biome/Resource_Berry_body.stl?v=86bcc435,../_stl/boxes/biome/Resource_Berry_lid.stl?v=b1e6b2d9,../_stl/boxes/biome/Resource_Chicks_body.stl?v=8d8dbd2a,../_stl/boxes/biome/Resource_Chicks_lid.stl?v=e43cc40a,../_stl/boxes/biome/Resource_Rabbits_body.stl?v=bc2bd7ed,../_stl/boxes/biome/Resource_Rabbits_lid.stl?v=5ccd5bf3,../_stl/boxes/biome/NestBox_body.stl?v=746be20b,../_stl/boxes/biome/NestBox_lid.stl?v=48bd71b4,../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=0c8d6630,../_stl/boxes/biome/CardBox_MainDeck1_lid.stl?v=8c757ecb,../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=50c3b81c,../_stl/boxes/biome/CardBox_MainDeck2_lid.stl?v=a7b268f6,../_stl/boxes/biome/CardBox_Starting_body.stl?v=ef22aed5,../_stl/boxes/biome/CardBox_Starting_lid.stl?v=d8f6e2f2,../_stl/boxes/biome/CardBox_Achievement_body.stl?v=4ef6b46e,../_stl/boxes/biome/CardBox_Achievement_lid.stl?v=7749da66,../_stl/boxes/biome/CardBox_ChangingCondition_body.stl?v=9d26b5fe,../_stl/boxes/biome/CardBox_ChangingCondition_lid.stl?v=c40bbf8b,../_stl/boxes/biome/CardBox_Legend_body.stl?v=21eac736,../_stl/boxes/biome/CardBox_Legend_lid.stl?v=e7a5bc35,../_stl/boxes/biome/CardBox_PlantAnimalExtra_body.stl?v=1457be4d,../_stl/boxes/biome/CardBox_PlantAnimalExtra_lid.stl?v=d99d3cb6,../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=33fad10e,../_stl/boxes/biome/CardBox_BigBiome_lid.stl?v=2a974192,../_stl/boxes/biome/SpinnerHolder_body.stl?v=31ee75d4,../_stl/boxes/biome/ExtraBitsBox_body.stl?v=965c3c76,../_stl/boxes/biome/ExtraBitsBox_lid.stl?v=8cc2532a,../_stl/boxes/biome/spacer_1.stl?v=61d0d003,../_stl/boxes/biome/spacer_2.stl?v=d6af0ac4
+.. stl:: ../_stl/boxes/biome/PlayerBox_Red_body.stl?v=cb6fece8,../_stl/boxes/biome/PlayerBox_Red_lid.stl?v=17ae03c2,../_stl/boxes/biome/PlayerBox_Blue_body.stl?v=a4b15362,../_stl/boxes/biome/PlayerBox_Blue_lid.stl?v=5845b880,../_stl/boxes/biome/PlayerBox_Green_body.stl?v=e93e76a8,../_stl/boxes/biome/PlayerBox_Green_lid.stl?v=de4d03f4,../_stl/boxes/biome/PlayerBox_Yellow_body.stl?v=f2cdccab,../_stl/boxes/biome/PlayerBox_Yellow_lid.stl?v=827a97d7,../_stl/boxes/biome/Resource_Mouse_body.stl?v=59848c9d,../_stl/boxes/biome/Resource_Mouse_lid.stl?v=b173f4b4,../_stl/boxes/biome/Resource_Sun_body.stl?v=53b5e817,../_stl/boxes/biome/Resource_Sun_lid.stl?v=6a4c2ba7,../_stl/boxes/biome/Resource_Fish_body.stl?v=f12e0953,../_stl/boxes/biome/Resource_Fish_lid.stl?v=400cbec4,../_stl/boxes/biome/Resource_Leaf_body.stl?v=72cf85b9,../_stl/boxes/biome/Resource_Leaf_lid.stl?v=1db70633,../_stl/boxes/biome/Resource_Spider_body.stl?v=89c0a4dd,../_stl/boxes/biome/Resource_Spider_lid.stl?v=f161137d,../_stl/boxes/biome/Resource_Berry_body.stl?v=86bcc435,../_stl/boxes/biome/Resource_Berry_lid.stl?v=b1e6b2d9,../_stl/boxes/biome/Resource_Chicks_body.stl?v=8d8dbd2a,../_stl/boxes/biome/Resource_Chicks_lid.stl?v=e43cc40a,../_stl/boxes/biome/Resource_Rabbits_body.stl?v=bc2bd7ed,../_stl/boxes/biome/Resource_Rabbits_lid.stl?v=5ccd5bf3,../_stl/boxes/biome/NestBox_body.stl?v=746be20b,../_stl/boxes/biome/NestBox_lid.stl?v=48bd71b4,../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=2a93a798,../_stl/boxes/biome/CardBox_MainDeck1_lid.stl?v=8c757ecb,../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=42785680,../_stl/boxes/biome/CardBox_MainDeck2_lid.stl?v=a7b268f6,../_stl/boxes/biome/CardBox_Starting_body.stl?v=ef22aed5,../_stl/boxes/biome/CardBox_Starting_lid.stl?v=d8f6e2f2,../_stl/boxes/biome/CardBox_Achievement_body.stl?v=4ef6b46e,../_stl/boxes/biome/CardBox_Achievement_lid.stl?v=7749da66,../_stl/boxes/biome/CardBox_ChangingCondition_body.stl?v=9d26b5fe,../_stl/boxes/biome/CardBox_ChangingCondition_lid.stl?v=c40bbf8b,../_stl/boxes/biome/CardBox_Legend_body.stl?v=21eac736,../_stl/boxes/biome/CardBox_Legend_lid.stl?v=e7a5bc35,../_stl/boxes/biome/CardBox_PlantAnimalExtra_body.stl?v=1457be4d,../_stl/boxes/biome/CardBox_PlantAnimalExtra_lid.stl?v=d99d3cb6,../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=2b94ab10,../_stl/boxes/biome/CardBox_BigBiome_lid.stl?v=2a974192,../_stl/boxes/biome/SpinnerHolder_body.stl?v=31ee75d4,../_stl/boxes/biome/ExtraBitsBox_body.stl?v=965c3c76,../_stl/boxes/biome/ExtraBitsBox_lid.stl?v=8cc2532a,../_stl/boxes/biome/spacer_1.stl?v=61d0d003,../_stl/boxes/biome/spacer_2.stl?v=d6af0ac4
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/biome/PlayerBox_Red_body.stl?v=cb6fece8" data-stl-combine="../_stl/boxes/biome/PlayerBox_Red_body.stl?v=cb6fece8,../_stl/boxes/biome/PlayerBox_Red_lid.stl?v=17ae03c2,../_stl/boxes/biome/PlayerBox_Blue_body.stl?v=a4b15362,../_stl/boxes/biome/PlayerBox_Blue_lid.stl?v=5845b880,../_stl/boxes/biome/PlayerBox_Green_body.stl?v=e93e76a8,../_stl/boxes/biome/PlayerBox_Green_lid.stl?v=de4d03f4,../_stl/boxes/biome/PlayerBox_Yellow_body.stl?v=f2cdccab,../_stl/boxes/biome/PlayerBox_Yellow_lid.stl?v=827a97d7,../_stl/boxes/biome/Resource_Mouse_body.stl?v=59848c9d,../_stl/boxes/biome/Resource_Mouse_lid.stl?v=b173f4b4,../_stl/boxes/biome/Resource_Sun_body.stl?v=53b5e817,../_stl/boxes/biome/Resource_Sun_lid.stl?v=6a4c2ba7,../_stl/boxes/biome/Resource_Fish_body.stl?v=f12e0953,../_stl/boxes/biome/Resource_Fish_lid.stl?v=400cbec4,../_stl/boxes/biome/Resource_Leaf_body.stl?v=72cf85b9,../_stl/boxes/biome/Resource_Leaf_lid.stl?v=1db70633,../_stl/boxes/biome/Resource_Spider_body.stl?v=89c0a4dd,../_stl/boxes/biome/Resource_Spider_lid.stl?v=f161137d,../_stl/boxes/biome/Resource_Berry_body.stl?v=86bcc435,../_stl/boxes/biome/Resource_Berry_lid.stl?v=b1e6b2d9,../_stl/boxes/biome/Resource_Chicks_body.stl?v=8d8dbd2a,../_stl/boxes/biome/Resource_Chicks_lid.stl?v=e43cc40a,../_stl/boxes/biome/Resource_Rabbits_body.stl?v=bc2bd7ed,../_stl/boxes/biome/Resource_Rabbits_lid.stl?v=5ccd5bf3,../_stl/boxes/biome/NestBox_body.stl?v=746be20b,../_stl/boxes/biome/NestBox_lid.stl?v=48bd71b4,../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=0c8d6630,../_stl/boxes/biome/CardBox_MainDeck1_lid.stl?v=8c757ecb,../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=50c3b81c,../_stl/boxes/biome/CardBox_MainDeck2_lid.stl?v=a7b268f6,../_stl/boxes/biome/CardBox_Starting_body.stl?v=ef22aed5,../_stl/boxes/biome/CardBox_Starting_lid.stl?v=d8f6e2f2,../_stl/boxes/biome/CardBox_Achievement_body.stl?v=4ef6b46e,../_stl/boxes/biome/CardBox_Achievement_lid.stl?v=7749da66,../_stl/boxes/biome/CardBox_ChangingCondition_body.stl?v=9d26b5fe,../_stl/boxes/biome/CardBox_ChangingCondition_lid.stl?v=c40bbf8b,../_stl/boxes/biome/CardBox_Legend_body.stl?v=21eac736,../_stl/boxes/biome/CardBox_Legend_lid.stl?v=e7a5bc35,../_stl/boxes/biome/CardBox_PlantAnimalExtra_body.stl?v=1457be4d,../_stl/boxes/biome/CardBox_PlantAnimalExtra_lid.stl?v=d99d3cb6,../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=33fad10e,../_stl/boxes/biome/CardBox_BigBiome_lid.stl?v=2a974192,../_stl/boxes/biome/SpinnerHolder_body.stl?v=31ee75d4,../_stl/boxes/biome/ExtraBitsBox_body.stl?v=965c3c76,../_stl/boxes/biome/ExtraBitsBox_lid.stl?v=8cc2532a,../_stl/boxes/biome/spacer_1.stl?v=61d0d003,../_stl/boxes/biome/spacer_2.stl?v=d6af0ac4" download="Biome_full_packing.stl">⬇ Download Full Box Packing STL (<code>Biome_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/biome/PlayerBox_Red_body.stl?v=cb6fece8" data-stl-combine="../_stl/boxes/biome/PlayerBox_Red_body.stl?v=cb6fece8,../_stl/boxes/biome/PlayerBox_Red_lid.stl?v=17ae03c2,../_stl/boxes/biome/PlayerBox_Blue_body.stl?v=a4b15362,../_stl/boxes/biome/PlayerBox_Blue_lid.stl?v=5845b880,../_stl/boxes/biome/PlayerBox_Green_body.stl?v=e93e76a8,../_stl/boxes/biome/PlayerBox_Green_lid.stl?v=de4d03f4,../_stl/boxes/biome/PlayerBox_Yellow_body.stl?v=f2cdccab,../_stl/boxes/biome/PlayerBox_Yellow_lid.stl?v=827a97d7,../_stl/boxes/biome/Resource_Mouse_body.stl?v=59848c9d,../_stl/boxes/biome/Resource_Mouse_lid.stl?v=b173f4b4,../_stl/boxes/biome/Resource_Sun_body.stl?v=53b5e817,../_stl/boxes/biome/Resource_Sun_lid.stl?v=6a4c2ba7,../_stl/boxes/biome/Resource_Fish_body.stl?v=f12e0953,../_stl/boxes/biome/Resource_Fish_lid.stl?v=400cbec4,../_stl/boxes/biome/Resource_Leaf_body.stl?v=72cf85b9,../_stl/boxes/biome/Resource_Leaf_lid.stl?v=1db70633,../_stl/boxes/biome/Resource_Spider_body.stl?v=89c0a4dd,../_stl/boxes/biome/Resource_Spider_lid.stl?v=f161137d,../_stl/boxes/biome/Resource_Berry_body.stl?v=86bcc435,../_stl/boxes/biome/Resource_Berry_lid.stl?v=b1e6b2d9,../_stl/boxes/biome/Resource_Chicks_body.stl?v=8d8dbd2a,../_stl/boxes/biome/Resource_Chicks_lid.stl?v=e43cc40a,../_stl/boxes/biome/Resource_Rabbits_body.stl?v=bc2bd7ed,../_stl/boxes/biome/Resource_Rabbits_lid.stl?v=5ccd5bf3,../_stl/boxes/biome/NestBox_body.stl?v=746be20b,../_stl/boxes/biome/NestBox_lid.stl?v=48bd71b4,../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=2a93a798,../_stl/boxes/biome/CardBox_MainDeck1_lid.stl?v=8c757ecb,../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=42785680,../_stl/boxes/biome/CardBox_MainDeck2_lid.stl?v=a7b268f6,../_stl/boxes/biome/CardBox_Starting_body.stl?v=ef22aed5,../_stl/boxes/biome/CardBox_Starting_lid.stl?v=d8f6e2f2,../_stl/boxes/biome/CardBox_Achievement_body.stl?v=4ef6b46e,../_stl/boxes/biome/CardBox_Achievement_lid.stl?v=7749da66,../_stl/boxes/biome/CardBox_ChangingCondition_body.stl?v=9d26b5fe,../_stl/boxes/biome/CardBox_ChangingCondition_lid.stl?v=c40bbf8b,../_stl/boxes/biome/CardBox_Legend_body.stl?v=21eac736,../_stl/boxes/biome/CardBox_Legend_lid.stl?v=e7a5bc35,../_stl/boxes/biome/CardBox_PlantAnimalExtra_body.stl?v=1457be4d,../_stl/boxes/biome/CardBox_PlantAnimalExtra_lid.stl?v=d99d3cb6,../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=2b94ab10,../_stl/boxes/biome/CardBox_BigBiome_lid.stl?v=2a974192,../_stl/boxes/biome/SpinnerHolder_body.stl?v=31ee75d4,../_stl/boxes/biome/ExtraBitsBox_body.stl?v=965c3c76,../_stl/boxes/biome/ExtraBitsBox_lid.stl?v=8cc2532a,../_stl/boxes/biome/spacer_1.stl?v=61d0d003,../_stl/boxes/biome/spacer_2.stl?v=d6af0ac4" download="Biome_full_packing.stl">⬇ Download Full Box Packing STL (<code>Biome_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -779,21 +779,21 @@ CardBox_MainDeck1
 
 **Assembled Box (CardBox_MainDeck1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=0c8d6630,../_stl/boxes/biome/CardBox_MainDeck1_lid.stl?v=8c757ecb
+.. stl:: ../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=2a93a798,../_stl/boxes/biome/CardBox_MainDeck1_lid.stl?v=8c757ecb
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=0c8d6630" data-stl-combine="../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=0c8d6630,../_stl/boxes/biome/CardBox_MainDeck1_lid.stl?v=8c757ecb" download="CardBox_MainDeck1_assembled.stl">⬇ Download Assembled CardBox_MainDeck1 STL (<code>CardBox_MainDeck1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=2a93a798" data-stl-combine="../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=2a93a798,../_stl/boxes/biome/CardBox_MainDeck1_lid.stl?v=8c757ecb" download="CardBox_MainDeck1_assembled.stl">⬇ Download Assembled CardBox_MainDeck1 STL (<code>CardBox_MainDeck1_assembled.stl</code>)</a></p>
 
 **Part: CardBox_MainDeck1 Body**
 
-.. stl:: ../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=0c8d6630
+.. stl:: ../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=2a93a798
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=0c8d6630" download="CardBox_MainDeck1_body.stl">⬇ Download CardBox_MainDeck1 Body STL (<code>CardBox_MainDeck1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/biome/CardBox_MainDeck1_body.stl?v=2a93a798" download="CardBox_MainDeck1_body.stl">⬇ Download CardBox_MainDeck1 Body STL (<code>CardBox_MainDeck1_body.stl</code>)</a></p>
 
 **Part: CardBox_MainDeck1 Lid**
 
@@ -817,21 +817,21 @@ CardBox_MainDeck2
 
 **Assembled Box (CardBox_MainDeck2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=50c3b81c,../_stl/boxes/biome/CardBox_MainDeck2_lid.stl?v=a7b268f6
+.. stl:: ../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=42785680,../_stl/boxes/biome/CardBox_MainDeck2_lid.stl?v=a7b268f6
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=50c3b81c" data-stl-combine="../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=50c3b81c,../_stl/boxes/biome/CardBox_MainDeck2_lid.stl?v=a7b268f6" download="CardBox_MainDeck2_assembled.stl">⬇ Download Assembled CardBox_MainDeck2 STL (<code>CardBox_MainDeck2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=42785680" data-stl-combine="../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=42785680,../_stl/boxes/biome/CardBox_MainDeck2_lid.stl?v=a7b268f6" download="CardBox_MainDeck2_assembled.stl">⬇ Download Assembled CardBox_MainDeck2 STL (<code>CardBox_MainDeck2_assembled.stl</code>)</a></p>
 
 **Part: CardBox_MainDeck2 Body**
 
-.. stl:: ../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=50c3b81c
+.. stl:: ../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=42785680
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=50c3b81c" download="CardBox_MainDeck2_body.stl">⬇ Download CardBox_MainDeck2 Body STL (<code>CardBox_MainDeck2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/biome/CardBox_MainDeck2_body.stl?v=42785680" download="CardBox_MainDeck2_body.stl">⬇ Download CardBox_MainDeck2 Body STL (<code>CardBox_MainDeck2_body.stl</code>)</a></p>
 
 **Part: CardBox_MainDeck2 Lid**
 
@@ -1045,21 +1045,21 @@ CardBox_BigBiome
 
 **Assembled Box (CardBox_BigBiome — Body + Lid)**
 
-.. stl:: ../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=33fad10e,../_stl/boxes/biome/CardBox_BigBiome_lid.stl?v=2a974192
+.. stl:: ../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=2b94ab10,../_stl/boxes/biome/CardBox_BigBiome_lid.stl?v=2a974192
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=33fad10e" data-stl-combine="../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=33fad10e,../_stl/boxes/biome/CardBox_BigBiome_lid.stl?v=2a974192" download="CardBox_BigBiome_assembled.stl">⬇ Download Assembled CardBox_BigBiome STL (<code>CardBox_BigBiome_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=2b94ab10" data-stl-combine="../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=2b94ab10,../_stl/boxes/biome/CardBox_BigBiome_lid.stl?v=2a974192" download="CardBox_BigBiome_assembled.stl">⬇ Download Assembled CardBox_BigBiome STL (<code>CardBox_BigBiome_assembled.stl</code>)</a></p>
 
 **Part: CardBox_BigBiome Body**
 
-.. stl:: ../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=33fad10e
+.. stl:: ../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=2b94ab10
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=33fad10e" download="CardBox_BigBiome_body.stl">⬇ Download CardBox_BigBiome Body STL (<code>CardBox_BigBiome_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/biome/CardBox_BigBiome_body.stl?v=2b94ab10" download="CardBox_BigBiome_body.stl">⬇ Download CardBox_BigBiome Body STL (<code>CardBox_BigBiome_body.stl</code>)</a></p>
 
 **Part: CardBox_BigBiome Lid**
 
