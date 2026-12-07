@@ -2,6 +2,8 @@
 
 This document details the layout, component inventory, sub-box specifications, and 3D packing configuration for the **Earth** (+ Abundance expansion) board game organizer, ported faithfully from `boxes/earth/earth.scad` to PythonSCAD (`pyboxbuilder`).
 
+* **Rulebook**: https://insideupgames.com/earth-rules-faq-and-card-index/
+
 ---
 
 ## 1. Game Box Dimensions & Constraints
