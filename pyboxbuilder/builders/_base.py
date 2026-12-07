@@ -55,6 +55,11 @@ class BoxBuilder:
     """Box dimensions [W, L, H] in mm. None = auto-compute from compartments."""
     position: tuple[float, float, float] | None = None
     """Manual packing position override [X, Y, Z] in mm."""
+    pack_rotation: tuple[float, float, float] | None = None
+    """Optional 3D packing rotation ``(rx, ry, rz)`` in degrees (multiples of 90°).
+
+    The box is still built and exported flat in its own local frame ``size`` for
+    3D printing, and rotated by ``pack_rotation`` when positioned inside the game box."""
     nested_in: str | None = None
     """Optional label of an enclosing parent box that this tray drops inside
     (e.g. an upper token tray seated inside a full-height slipover lid)."""
@@ -190,6 +195,18 @@ class BoxBuilder:
             TypeError: If ``stackable``, ``magnet_type``, ``catch_type``, or ``interlock_type`` is not its enum.
 
         """
+        if self.pack_rotation is not None and (
+            len(self.pack_rotation) != 3
+            or any(
+                abs(a % 90.0) > 1e-6 and abs((a % 90.0) - 90.0) > 1e-6
+                for a in self.pack_rotation
+            )
+        ):
+            raise ValueError(
+                f"Box '{self.label}': pack_rotation must be a 3-tuple of multiples of 90°; "
+                f"got {self.pack_rotation!r}"
+            )
+
         from pyboxbuilder.enums import HingeCatchType
 
         if isinstance(self.catch_type, HingeCatchType):

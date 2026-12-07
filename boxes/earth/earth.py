@@ -300,7 +300,7 @@ project.box(
     size=(card_box_width, card_box_length, compost_box_height),
     position=(card_box_width * 3.0, 0.0, earth_small_box_height),
     lid=_lid("Compost", "dimgray", shape=LabelShape.OVAL, logo_file="compost.svg", logo_size=15.0),
-).compartment("Compost", cut=FingerCut.SCOOP, component="Soil Tokens", count=76)
+).compartment("Compost", holds_pieces=True, rounded_corners=wall_thickness, component="Soil Tokens", count=76)
 
 project.box(
     BoxType.FILAMENT_HINGE,
@@ -308,16 +308,16 @@ project.box(
     size=(card_box_width, card_box_length, compost_box_height),
     position=(card_box_width * 3.0, 0.0, earth_small_box_height + compost_box_height),
     lid=_lid("Compost", "dimgray", shape=LabelShape.OVAL, logo_file="compost.svg", logo_size=15.0),
-).compartment("Compost", cut=FingerCut.SCOOP, component="Soil Tokens", count=75)
+).compartment("Compost", holds_pieces=True, rounded_corners=wall_thickness, component="Soil Tokens", count=75)
 
 project.box(
-    BoxType.SLIPOVER,
+    BoxType.FILAMENT_HINGE,
     "SeedBox",
-    size=(seed_box_width, seed_box_length, seed_box_height),
+    size=(seed_box_length, seed_box_height, seed_box_width),
     position=(card_box_width * 4.0, 0.0, 0.0),
-    wall_thickness=2.0,
-    lid=_lid("Seeds", "saddlebrown", shape=LabelShape.OVAL, narrow=True),
-).compartment("Seeds", cut=FingerCut.SCOOP, component="Seed Tokens", count=32)
+    pack_rotation=(90.0, 0.0, 90.0),
+    lid=_lid("Seeds", "saddlebrown", shape=LabelShape.OVAL),
+).compartment("Seeds", holds_pieces=True, rounded_corners=wall_thickness, component="Seed Tokens", count=32)
 
 project.box(
     BoxType.NO_LID,
@@ -481,8 +481,8 @@ def _start_box_elements() -> tuple[CompartmentElement, ...]:
     return tuple(elems)
 
 
-player_inner_width = 58.6  # SlipoverBox interior width for 68mm outer width
-player_inner_length = 89.6  # SlipoverBox interior length for 99mm outer length
+player_inner_width = 60.1  # SlipoverBox interior width for 68mm outer width (wall_thickness=2.5)
+player_inner_length = 91.1  # SlipoverBox interior length for 99mm outer length (wall_thickness=2.5)
 
 
 def _player_box_elements() -> tuple[CompartmentElement, ...]:
@@ -590,6 +590,8 @@ for idx, color_name in enumerate(player_colors):
         f"PlayerBox_{color_name.title()}",
         size=(player_box_width, player_box_length, player_box_height),
         position=(card_box_width * 3.0, card_box_length, player_box_height * idx),
+        wall_thickness=2.5,
+        catch_size=0.5,
         lid=_lid(
             f"Player ({color_name.title()})",
             color_name,
@@ -616,7 +618,8 @@ project.box(
     lid=_lid("Canopy", "peru", shape=LabelShape.OVAL, logo_file="canopy.svg", logo_size=18.0),
 ).compartment(
     "CanopiesAndTrunks",
-    cut=FingerCut.SCOOP,
+    holds_pieces=True,
+    rounded_corners=wall_thickness,
     allocates={"Tree Trunks": 125, "Tree Canopies": 104},
 )
 
@@ -634,7 +637,7 @@ project.box(
     size=(sprout_box_width, sprout_box_length, sprout_box_height),
     position=(canopy_box_width, card_box_length * 2.0, score_pad_box_height),
     lid=_lid("Sprouts", "limegreen", shape=LabelShape.OVAL, logo_file="sprout.svg", logo_size=16.0),
-).compartment("SproutCubes", cut=FingerCut.SCOOP, component="Sprout Cubes", count=195)
+).compartment("SproutCubes", holds_pieces=True, rounded_corners=wall_thickness, component="Sprout Cubes", count=195)
 
 # ── Export ────────────────────────────────────────────────────────
 if __name__ == "__main__":

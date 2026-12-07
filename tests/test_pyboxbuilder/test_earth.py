@@ -62,7 +62,7 @@ class TestEarth(unittest.TestCase):
             if piece.position is None or piece.size is None:
                 continue
             x, y, z = piece.position
-            w, l, h = piece.size
+            w, l, h = piece.packed_size
             self.assertGreaterEqual(x, -tol, f"{piece.label} X < 0")
             self.assertGreaterEqual(y, -tol, f"{piece.label} Y < 0")
             self.assertGreaterEqual(z, -tol, f"{piece.label} Z < 0")
@@ -74,17 +74,25 @@ class TestEarth(unittest.TestCase):
                 z + h, box_height + tol, f"{piece.label} overflows box height ({z + h} > {box_height})"
             )
 
+    def test_seed_box_rotated_sideways(self) -> None:
+        """Verify SeedBox prints flat (46x72x16) and packs on its side (16x46x72)."""
+        build = project.build()
+        seed_body = next(p for p in build.pieces if p.label == "SeedBox" and p.kind == "body")
+        self.assertEqual(seed_body.size, (46.0, 72.0, 16.0))
+        self.assertEqual(seed_body.packed_size, (16.0, 46.0, 72.0))
+        self.assertEqual(seed_body.pack_rotation, (90.0, 0.0, 90.0))
+
     def test_no_box_overlaps(self) -> None:
         """Verify distinct box bases do not overlap in 3D space."""
         build = project.build()
-        bases = [p for p in build.pieces if p.kind == "box" and p.position is not None and p.size is not None]
+        bases = [p for p in build.pieces if p.kind == "body" and p.position is not None and p.size is not None]
         tol = 1e-3
         for i, a in enumerate(bases):
             ax, ay, az = a.position  # type: ignore[misc]
-            aw, al, ah = a.size  # type: ignore[misc]
+            aw, al, ah = a.packed_size
             for b in bases[i + 1 :]:
                 bx, by, bz = b.position  # type: ignore[misc]
-                bw, bl, bh = b.size  # type: ignore[misc]
+                bw, bl, bh = b.packed_size
                 overlaps = (
                     ax < bx + bw - tol
                     and bx < ax + aw - tol

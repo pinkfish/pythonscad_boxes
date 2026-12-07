@@ -375,12 +375,18 @@ class LayoutCompiler:
             if builder.nested_in is not None:
                 nested_builders.append(builder)
             elif builder.position is not None:
+                placed_size = size
+                if builder.pack_rotation is not None:
+                    from pyboxbuilder.packing.layout import rotate_box_bounds
+
+                    placed_size = rotate_box_bounds(size, builder.pack_rotation)[0]
                 manual_placements.append(
                     Placement(
                         label=builder.label,
                         position=builder.position,
-                        size=size,
+                        size=placed_size,
                         rotation=False,
+                        pack_rotation=builder.pack_rotation,
                     )
                 )
             else:
