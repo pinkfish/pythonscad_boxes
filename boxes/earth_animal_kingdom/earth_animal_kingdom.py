@@ -117,6 +117,23 @@ def _animal_lid(
     )
 
 
+def _icon_lid(
+    logo_file: str,
+    icon_color: str,
+    *,
+    logo_size: float = 38.0,
+    border_margin_mm: float | None = None,
+) -> LidBuilder:
+    """Build an icon-only lid using the official Earth rulebook resource icon."""
+    return LidBuilder(
+        pattern=ANIMAL_PATTERN,
+        logo=str(ASSETS / logo_file),
+        logo_color=Color(icon_color),
+        label_logo_size_mm=logo_size,
+        border_margin_mm=border_margin_mm,
+    )
+
+
 # ── 1. Oversized Animal Cards & Sprout Box ────────────────────────
 project.box(
     BoxType.SLIDING,
@@ -127,6 +144,7 @@ project.box(
 ).compartment(
     "Cards",
     cut=FingerCut.SCOOP,
+    is_card=True,
     component="Large Animal Cards",
     count=36,
 )
@@ -135,11 +153,12 @@ project.box(
     BoxType.CAP,
     "ExpansionSproutBox",
     size=(sprout_box_width, sprout_box_length, sprout_box_height),
-    lid=_animal_lid("Sprouts", "forestgreen", logo_file="sprout.svg", logo_size=16.0),
+    lid=_icon_lid("sprout.svg", "forestgreen", logo_size=38.0),
     expandable=False,
 ).compartment(
     "Cubes",
-    cut=FingerCut.SCOOP,
+    holds_pieces=True,
+    rounded_corners=wall_thickness,
     component="Sprout Cubes",
     count=50,
 )
@@ -149,11 +168,12 @@ project.box(
     BoxType.CAP,
     "ExpansionCanopyBox",
     size=(canopy_box_width, canopy_box_length, canopy_box_height),
-    lid=_animal_lid("Canopies", "peru", logo_file="canopy.svg", logo_size=14.0),
+    lid=_icon_lid("canopy.svg", "peru", logo_size=24.0, border_margin_mm=7.0),
     expandable=False,
 ).compartment(
     "Canopies",
-    cut=FingerCut.SCOOP,
+    holds_pieces=True,
+    rounded_corners=wall_thickness,
     component="Wooden Canopies",
     count=20,
 )
