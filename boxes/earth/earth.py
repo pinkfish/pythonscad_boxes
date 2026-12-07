@@ -514,7 +514,6 @@ def _player_box_elements() -> tuple[CompartmentElement, ...]:
             size=(ready_grab_d, ready_grab_d),
             offset=(ready_cx - ready_grab_d / 2.0, ready_y0 + readiness_token_width - ready_grab_d / 2.0),
             depth=ready_depth,
-            bottom_rounding=2.0,
             pull_out=False,
             label="ReadinessFingerGrab",
         )
@@ -553,7 +552,6 @@ def _player_box_elements() -> tuple[CompartmentElement, ...]:
                 size=(leaf_grab_d, leaf_grab_d),
                 offset=(grab_cx - leaf_grab_d / 2.0, lcy - leaf_grab_d / 2.0),
                 depth=player_inner_height,
-                bottom_rounding=2.0,
                 pull_out=False,
                 label=f"LeafFingerGrab_{leaf_idx}",
             )
