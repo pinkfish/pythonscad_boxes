@@ -17,12 +17,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/cascadero/PlayerBox_1_body.stl?v=2bf344a0,../_stl/boxes/cascadero/PlayerBox_1_lid.stl?v=8434fe87,../_stl/boxes/cascadero/PlayerBox_2_body.stl?v=39f32af3,../_stl/boxes/cascadero/PlayerBox_2_lid.stl?v=662a3263,../_stl/boxes/cascadero/PlayerBox_3_body.stl?v=399c80dd,../_stl/boxes/cascadero/PlayerBox_3_lid.stl?v=a5620b5f,../_stl/boxes/cascadero/PlayerBox_4_body.stl?v=d679467d,../_stl/boxes/cascadero/PlayerBox_4_lid.stl?v=4a38de4f,../_stl/boxes/cascadero/SealsBox_body.stl?v=d83ba431,../_stl/boxes/cascadero/SealsBox_lid.stl?v=0730cebd,../_stl/boxes/cascadero/HeraldBox_body.stl?v=bd0c35a2,../_stl/boxes/cascadero/HeraldBox_lid.stl?v=333fc13c,../_stl/boxes/cascadero/FarmerBox_body.stl?v=dda06e1a,../_stl/boxes/cascadero/FarmerBox_lid.stl?v=44a34d6c
+.. stl:: ../_stl/boxes/cascadero/PlayerBox_1_body.stl?v=2bf344a0,../_stl/boxes/cascadero/PlayerBox_1_lid.stl?v=3852629c,../_stl/boxes/cascadero/PlayerBox_2_body.stl?v=39f32af3,../_stl/boxes/cascadero/PlayerBox_2_lid.stl?v=3bedf857,../_stl/boxes/cascadero/PlayerBox_3_body.stl?v=399c80dd,../_stl/boxes/cascadero/PlayerBox_3_lid.stl?v=31f64a97,../_stl/boxes/cascadero/PlayerBox_4_body.stl?v=d679467d,../_stl/boxes/cascadero/PlayerBox_4_lid.stl?v=d27d6601,../_stl/boxes/cascadero/SealsBox_body.stl?v=d83ba431,../_stl/boxes/cascadero/SealsBox_lid.stl?v=0730cebd,../_stl/boxes/cascadero/HeraldBox_body.stl?v=bd0c35a2,../_stl/boxes/cascadero/HeraldBox_lid.stl?v=333fc13c,../_stl/boxes/cascadero/FarmerBox_body.stl?v=dda06e1a,../_stl/boxes/cascadero/FarmerBox_lid.stl?v=44a34d6c
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/cascadero/PlayerBox_1_body.stl?v=2bf344a0" data-stl-combine="../_stl/boxes/cascadero/PlayerBox_1_body.stl?v=2bf344a0,../_stl/boxes/cascadero/PlayerBox_1_lid.stl?v=8434fe87,../_stl/boxes/cascadero/PlayerBox_2_body.stl?v=39f32af3,../_stl/boxes/cascadero/PlayerBox_2_lid.stl?v=662a3263,../_stl/boxes/cascadero/PlayerBox_3_body.stl?v=399c80dd,../_stl/boxes/cascadero/PlayerBox_3_lid.stl?v=a5620b5f,../_stl/boxes/cascadero/PlayerBox_4_body.stl?v=d679467d,../_stl/boxes/cascadero/PlayerBox_4_lid.stl?v=4a38de4f,../_stl/boxes/cascadero/SealsBox_body.stl?v=d83ba431,../_stl/boxes/cascadero/SealsBox_lid.stl?v=0730cebd,../_stl/boxes/cascadero/HeraldBox_body.stl?v=bd0c35a2,../_stl/boxes/cascadero/HeraldBox_lid.stl?v=333fc13c,../_stl/boxes/cascadero/FarmerBox_body.stl?v=dda06e1a,../_stl/boxes/cascadero/FarmerBox_lid.stl?v=44a34d6c" download="Cascadero_full_packing.stl">⬇ Download Full Box Packing STL (<code>Cascadero_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/cascadero/PlayerBox_1_body.stl?v=2bf344a0" data-stl-combine="../_stl/boxes/cascadero/PlayerBox_1_body.stl?v=2bf344a0,../_stl/boxes/cascadero/PlayerBox_1_lid.stl?v=3852629c,../_stl/boxes/cascadero/PlayerBox_2_body.stl?v=39f32af3,../_stl/boxes/cascadero/PlayerBox_2_lid.stl?v=3bedf857,../_stl/boxes/cascadero/PlayerBox_3_body.stl?v=399c80dd,../_stl/boxes/cascadero/PlayerBox_3_lid.stl?v=31f64a97,../_stl/boxes/cascadero/PlayerBox_4_body.stl?v=d679467d,../_stl/boxes/cascadero/PlayerBox_4_lid.stl?v=d27d6601,../_stl/boxes/cascadero/SealsBox_body.stl?v=d83ba431,../_stl/boxes/cascadero/SealsBox_lid.stl?v=0730cebd,../_stl/boxes/cascadero/HeraldBox_body.stl?v=bd0c35a2,../_stl/boxes/cascadero/HeraldBox_lid.stl?v=333fc13c,../_stl/boxes/cascadero/FarmerBox_body.stl?v=dda06e1a,../_stl/boxes/cascadero/FarmerBox_lid.stl?v=44a34d6c" download="Cascadero_full_packing.stl">⬇ Download Full Box Packing STL (<code>Cascadero_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -142,12 +142,12 @@ PlayerBox_1
 
 **Assembled Box (PlayerBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/cascadero/PlayerBox_1_body.stl?v=2bf344a0,../_stl/boxes/cascadero/PlayerBox_1_lid.stl?v=8434fe87
+.. stl:: ../_stl/boxes/cascadero/PlayerBox_1_body.stl?v=2bf344a0,../_stl/boxes/cascadero/PlayerBox_1_lid.stl?v=3852629c
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/cascadero/PlayerBox_1_body.stl?v=2bf344a0" data-stl-combine="../_stl/boxes/cascadero/PlayerBox_1_body.stl?v=2bf344a0,../_stl/boxes/cascadero/PlayerBox_1_lid.stl?v=8434fe87" download="PlayerBox_1_assembled.stl">⬇ Download Assembled PlayerBox_1 STL (<code>PlayerBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/cascadero/PlayerBox_1_body.stl?v=2bf344a0" data-stl-combine="../_stl/boxes/cascadero/PlayerBox_1_body.stl?v=2bf344a0,../_stl/boxes/cascadero/PlayerBox_1_lid.stl?v=3852629c" download="PlayerBox_1_assembled.stl">⬇ Download Assembled PlayerBox_1 STL (<code>PlayerBox_1_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_1 Body**
 
@@ -160,12 +160,12 @@ PlayerBox_1
 
 **Part: PlayerBox_1 Lid**
 
-.. stl:: ../_stl/boxes/cascadero/PlayerBox_1_lid.stl?v=8434fe87
+.. stl:: ../_stl/boxes/cascadero/PlayerBox_1_lid.stl?v=3852629c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/cascadero/PlayerBox_1_lid.stl?v=8434fe87" download="PlayerBox_1_lid.stl">⬇ Download PlayerBox_1 Lid STL (<code>PlayerBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/cascadero/PlayerBox_1_lid.stl?v=3852629c" download="PlayerBox_1_lid.stl">⬇ Download PlayerBox_1 Lid STL (<code>PlayerBox_1_lid.stl</code>)</a></p>
 
 .. _box-cascadero-playerbox_2:
 
@@ -180,12 +180,12 @@ PlayerBox_2
 
 **Assembled Box (PlayerBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/cascadero/PlayerBox_2_body.stl?v=39f32af3,../_stl/boxes/cascadero/PlayerBox_2_lid.stl?v=662a3263
+.. stl:: ../_stl/boxes/cascadero/PlayerBox_2_body.stl?v=39f32af3,../_stl/boxes/cascadero/PlayerBox_2_lid.stl?v=3bedf857
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/cascadero/PlayerBox_2_body.stl?v=39f32af3" data-stl-combine="../_stl/boxes/cascadero/PlayerBox_2_body.stl?v=39f32af3,../_stl/boxes/cascadero/PlayerBox_2_lid.stl?v=662a3263" download="PlayerBox_2_assembled.stl">⬇ Download Assembled PlayerBox_2 STL (<code>PlayerBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/cascadero/PlayerBox_2_body.stl?v=39f32af3" data-stl-combine="../_stl/boxes/cascadero/PlayerBox_2_body.stl?v=39f32af3,../_stl/boxes/cascadero/PlayerBox_2_lid.stl?v=3bedf857" download="PlayerBox_2_assembled.stl">⬇ Download Assembled PlayerBox_2 STL (<code>PlayerBox_2_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_2 Body**
 
@@ -198,12 +198,12 @@ PlayerBox_2
 
 **Part: PlayerBox_2 Lid**
 
-.. stl:: ../_stl/boxes/cascadero/PlayerBox_2_lid.stl?v=662a3263
+.. stl:: ../_stl/boxes/cascadero/PlayerBox_2_lid.stl?v=3bedf857
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/cascadero/PlayerBox_2_lid.stl?v=662a3263" download="PlayerBox_2_lid.stl">⬇ Download PlayerBox_2 Lid STL (<code>PlayerBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/cascadero/PlayerBox_2_lid.stl?v=3bedf857" download="PlayerBox_2_lid.stl">⬇ Download PlayerBox_2 Lid STL (<code>PlayerBox_2_lid.stl</code>)</a></p>
 
 .. _box-cascadero-playerbox_3:
 
@@ -218,12 +218,12 @@ PlayerBox_3
 
 **Assembled Box (PlayerBox_3 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/cascadero/PlayerBox_3_body.stl?v=399c80dd,../_stl/boxes/cascadero/PlayerBox_3_lid.stl?v=a5620b5f
+.. stl:: ../_stl/boxes/cascadero/PlayerBox_3_body.stl?v=399c80dd,../_stl/boxes/cascadero/PlayerBox_3_lid.stl?v=31f64a97
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/cascadero/PlayerBox_3_body.stl?v=399c80dd" data-stl-combine="../_stl/boxes/cascadero/PlayerBox_3_body.stl?v=399c80dd,../_stl/boxes/cascadero/PlayerBox_3_lid.stl?v=a5620b5f" download="PlayerBox_3_assembled.stl">⬇ Download Assembled PlayerBox_3 STL (<code>PlayerBox_3_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/cascadero/PlayerBox_3_body.stl?v=399c80dd" data-stl-combine="../_stl/boxes/cascadero/PlayerBox_3_body.stl?v=399c80dd,../_stl/boxes/cascadero/PlayerBox_3_lid.stl?v=31f64a97" download="PlayerBox_3_assembled.stl">⬇ Download Assembled PlayerBox_3 STL (<code>PlayerBox_3_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_3 Body**
 
@@ -236,12 +236,12 @@ PlayerBox_3
 
 **Part: PlayerBox_3 Lid**
 
-.. stl:: ../_stl/boxes/cascadero/PlayerBox_3_lid.stl?v=a5620b5f
+.. stl:: ../_stl/boxes/cascadero/PlayerBox_3_lid.stl?v=31f64a97
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/cascadero/PlayerBox_3_lid.stl?v=a5620b5f" download="PlayerBox_3_lid.stl">⬇ Download PlayerBox_3 Lid STL (<code>PlayerBox_3_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/cascadero/PlayerBox_3_lid.stl?v=31f64a97" download="PlayerBox_3_lid.stl">⬇ Download PlayerBox_3 Lid STL (<code>PlayerBox_3_lid.stl</code>)</a></p>
 
 .. _box-cascadero-playerbox_4:
 
@@ -256,12 +256,12 @@ PlayerBox_4
 
 **Assembled Box (PlayerBox_4 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/cascadero/PlayerBox_4_body.stl?v=d679467d,../_stl/boxes/cascadero/PlayerBox_4_lid.stl?v=4a38de4f
+.. stl:: ../_stl/boxes/cascadero/PlayerBox_4_body.stl?v=d679467d,../_stl/boxes/cascadero/PlayerBox_4_lid.stl?v=d27d6601
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/cascadero/PlayerBox_4_body.stl?v=d679467d" data-stl-combine="../_stl/boxes/cascadero/PlayerBox_4_body.stl?v=d679467d,../_stl/boxes/cascadero/PlayerBox_4_lid.stl?v=4a38de4f" download="PlayerBox_4_assembled.stl">⬇ Download Assembled PlayerBox_4 STL (<code>PlayerBox_4_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/cascadero/PlayerBox_4_body.stl?v=d679467d" data-stl-combine="../_stl/boxes/cascadero/PlayerBox_4_body.stl?v=d679467d,../_stl/boxes/cascadero/PlayerBox_4_lid.stl?v=d27d6601" download="PlayerBox_4_assembled.stl">⬇ Download Assembled PlayerBox_4 STL (<code>PlayerBox_4_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_4 Body**
 
@@ -274,12 +274,12 @@ PlayerBox_4
 
 **Part: PlayerBox_4 Lid**
 
-.. stl:: ../_stl/boxes/cascadero/PlayerBox_4_lid.stl?v=4a38de4f
+.. stl:: ../_stl/boxes/cascadero/PlayerBox_4_lid.stl?v=d27d6601
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/cascadero/PlayerBox_4_lid.stl?v=4a38de4f" download="PlayerBox_4_lid.stl">⬇ Download PlayerBox_4 Lid STL (<code>PlayerBox_4_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/cascadero/PlayerBox_4_lid.stl?v=d27d6601" download="PlayerBox_4_lid.stl">⬇ Download PlayerBox_4 Lid STL (<code>PlayerBox_4_lid.stl</code>)</a></p>
 
 .. _box-cascadero-sealsbox:
 

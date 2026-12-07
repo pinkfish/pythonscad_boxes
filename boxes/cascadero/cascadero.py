@@ -150,7 +150,7 @@ for idx, color_name in enumerate(player_colors):
         f"PlayerBox_{idx + 1}",
         size=(player_width, player_length, section_height),
         lid=LidBuilder(
-            text=f"Player {idx + 1}",
+            text="Player",
             label_mode=LabelMode.FRAMED,
             label_shape=LabelShape.SHIELD,
             label_finial=LabelFinial.DIAMOND,
