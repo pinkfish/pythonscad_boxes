@@ -65,6 +65,8 @@ class Label:
     """Optional decorative typographic ornament placed underneath the text."""
     image_slot: tuple[float, float, float, float] | None = None
     """Reserved ``(cx, cy, width, length)`` bay inside the plaque for an embedded logo/image."""
+    image_angle: float = 0.0
+    """Rotation in degrees (0 or 90) matching the label's text orientation."""
 
     @property
     def backing(self) -> Bosl2Solid | None:
@@ -1475,6 +1477,7 @@ def _build_decorative_label(
             background=bg,
             finial=placed_finial,
             image_slot=image_slot,
+            image_angle=90.0 if is_vertical else 0.0,
         )
 
     # Explicit opt-in to diagonal through-hole hatching inside a decorative shape
@@ -1509,4 +1512,5 @@ def _build_decorative_label(
         frame=frame,
         finial=placed_finial,
         image_slot=image_slot,
+        image_angle=90.0 if is_vertical else 0.0,
     )
