@@ -3,6 +3,7 @@
 """Cascadero board game organizer.
 
 BoardGameGeek: https://boardgamegeek.com/boardgame/401216/cascadero
+Rulebook: https://boardgamegeek.com/filepage/278257/cascadero-english-rules
 Ports examples/cascadero.scad to the pyboxbuilder Project API.
 Organizes player wooden envoys, heralds, farmers, and royal seal tokens
 with automated spacers.
@@ -23,7 +24,6 @@ from pyboxbuilder import (
     Color,
     CompartmentElement,
     ElementShape,
-    FingerCut,
     LabelFinial,
     LabelMode,
     LabelShape,
@@ -142,8 +142,9 @@ def _player_box_elements() -> tuple[CompartmentElement, ...]:
     )
 
 
-player_colors = ["red", "gold", "forestgreen", "royalblue"]
+player_colors = ["mediumvioletred", "royalblue", "darkorange", "gold"]
 for idx, color_name in enumerate(player_colors):
+    ink_col = Color("black" if color_name == "gold" else "white")
     p_box = project.box(
         BoxType.SLIDING,
         f"PlayerBox_{idx + 1}",
@@ -155,8 +156,12 @@ for idx, color_name in enumerate(player_colors):
             label_finial=LabelFinial.DIAMOND,
             font=CASCADERO_FONT,
             pattern=CASCADERO_PATTERN,
-            text_color=Color("white"),
+            text_color=ink_col,
             frame_color=Color(color_name),
+            logo=str(ASSETS / "envoy.svg"),
+            logo_color=ink_col,
+            logo_position="left",
+            label_logo_size_mm=16.0,
         ),
     )
     p_box.compartment(
@@ -171,7 +176,7 @@ for idx, color_name in enumerate(player_colors):
         },
     )
 
-# ── 2. Herald, Farmer & Seal Boxes ────────────────────────────────
+# ── 2. Herald, Farmer & Seal Token Boxes ──────────────────────────
 project.box(
     BoxType.SLIDING,
     "SealsBox",
@@ -192,7 +197,7 @@ project.box(
     ),
 ).compartment(
     "Seals",
-    cut=FingerCut.SCOOP,
+    holds_pieces=True,
     component="Royal Seals",
     count=12,
 )
@@ -217,7 +222,7 @@ project.box(
     ),
 ).compartment(
     "Heralds",
-    cut=FingerCut.SCOOP,
+    holds_pieces=True,
     component="Royal Heralds",
     count=4,
 )
@@ -242,7 +247,7 @@ project.box(
     ),
 ).compartment(
     "Farmers",
-    cut=FingerCut.SCOOP,
+    holds_pieces=True,
     component="Farmer Tiles",
     count=24,
 )

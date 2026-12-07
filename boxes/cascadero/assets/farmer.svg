@@ -1,6 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="20mm" height="20mm">
-  <!-- Crisp medieval farmer with wide-brimmed straw hat silhouette (filled elements only, no strokes) -->
-  <polygon fill="#000000" points="32,26 42,10 58,10 68,26 90,32 88,38 12,38 10,32"/>
-  <circle fill="#000000" cx="50" cy="48" r="13"/>
-  <path fill="#000000" d="M 22,94 L 26,70 C 28,62 37,59 50,59 C 63,59 72,62 74,70 L 78,94 Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Cascadero Farmer silhouette (rulebook p. 1 & Farmer board): farmer in wide hat with 3-pronged pitchfork -->
+  <!-- Wide-brimmed sun hat -->
+  <path fill="#000000" d="M 16,22 C 26,18 32,12 42,12 C 52,12 58,18 68,22 C 56,25 28,25 16,22 Z"/>
+  <!-- Head & torso & legs -->
+  <circle fill="#000000" cx="42" cy="30" r="8"/>
+  <path fill="#000000" d="
+    M 30,40
+    L 54,40
+    L 66,52
+    L 62,58
+    L 52,50
+    L 54,94
+    L 44,94
+    L 42,68
+    L 40,94
+    L 30,94
+    L 32,52
+    L 22,62
+    L 16,56
+    Z"/>
+  <!-- Tall 3-pronged pitchfork on right -->
+  <rect fill="#000000" x="74" y="28" width="6" height="66" rx="2"/>
+  <path fill="#000000" d="
+    M 65,6 L 70,6 L 70,22
+    L 74,22 L 74,6 L 80,6 L 80,22
+    L 84,22 L 84,6 L 89,6 L 89,24
+    C 89,29 85,31 77,31
+    C 69,31 65,29 65,24
+    Z"/>
 </svg>

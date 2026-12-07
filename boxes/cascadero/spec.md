@@ -20,10 +20,10 @@ This document details the layout, component inventory, sub-box specifications, a
 
 | Component | Quantity / Dimension | Storage Location | Box Type | Lid Style / Decoration |
 |---|---|---|---|---|
-| Player Pieces (4 Colors) | Wooden envoys, scoring cylinders | `PlayerBox_1` .. `PlayerBox_4` (4 boxes) | Sliding Lid | Color-coded Framed lids |
-| Royal Seals | Cardboard seal award tokens | `SealsBox` | Sliding Lid | Framed "Seals" (Firebrick) |
-| Heralds | Wooden herald figures | `HeraldBox` | Sliding Lid | Framed "Herald" (Goldenrod) |
-| Farmers | Wooden farmer figures | `FarmerBox` | Sliding Lid | Framed "Farmer" (Seagreen) |
+| Player Pieces (4 Colors) | 30 wooden mounted envoys, 5 cubes, 12 flags, 1 shield per color (Pink, Blue, Orange, Yellow) | `PlayerBox_1` .. `PlayerBox_4` (4 boxes) | Sliding Lid | Shield-framed lids with mounted Envoy SVG (`envoy.svg`), 3 rounded-bottom wells |
+| Royal Seals | 12 red wooden wax-seal discs with gold crown | `SealsBox` | Sliding Lid | Shield-framed "Seals" with crowned wax-seal SVG (`seal.svg`), `holds_pieces=True` rounded-bottom tray (solid walls) |
+| Heralds | 4 white wooden hooded herald figures (+ First Player marker) | `HeraldBox` | Sliding Lid | Shield-framed "Herald" with hooded herald SVG (`herald.svg`), `holds_pieces=True` rounded-bottom tray (solid walls) |
+| Farmers | 24 olive hexagonal farmer tiles | `FarmerBox` | Sliding Lid | Shield-framed "Farmer" with wide-hatted farmer & pitchfork SVG (`farmer.svg`), `holds_pieces=True` rounded-bottom tray (solid walls) |
 | Main Map Board | Mounted game board | Sits atop insert (`Z = 26.0 .. 40.0mm`) | Board Layer | Flat storage beneath box lid |
 | Automatic Spacers | Remaining 3D void volume | Derived automatically | No-Lid Trays | Auto finger scoops |
 
