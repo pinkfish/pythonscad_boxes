@@ -3,10 +3,59 @@
 
 from __future__ import annotations
 
+import math
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 from itertools import pairwise
 from typing import Any
+
+
+def rotate_box_bounds(
+    size: tuple[float, float, float],
+    rotation_deg: tuple[float, float, float],
+) -> tuple[tuple[float, float, float], tuple[float, float, float]]:
+    """Return ``(packed_size, shift)`` for a box rotated by ``rotation_deg`` (X, Y, Z).
+
+    Applies OpenSCAD/pybosl2 Euler order ``Rz(rz) @ Ry(ry) @ Rx(rx)`` to the 8 corners of
+    ``[0, W] x [0, L] x [0, H]`` and returns:
+    - ``packed_size``: axis-aligned ``(W', L', H')`` extent after rotation.
+    - ``shift``: translation ``(-min_x, -min_y, -min_z)`` that moves the rotated box's
+      bounding box back into ``[0, W'] x [0, L'] x [0, H']``.
+    """
+    rx, ry, rz = (math.radians(a) for a in rotation_deg)
+    cx, sx = math.cos(rx), math.sin(rx)
+    cy, sy = math.cos(ry), math.sin(ry)
+    cz, sz = math.cos(rz), math.sin(rz)
+
+    w, length, h = size
+    xs: list[float] = []
+    ys: list[float] = []
+    zs: list[float] = []
+    for x0 in (0.0, w):
+        for y0 in (0.0, length):
+            for z0 in (0.0, h):
+                # Rx
+                x1 = x0
+                y1 = cx * y0 - sx * z0
+                z1 = sx * y0 + cx * z0
+                # Ry
+                x2 = cy * x1 + sy * z1
+                y2 = y1
+                z2 = -sy * x1 + cy * z1
+                # Rz
+                x3 = cz * x2 - sz * y2
+                y3 = sz * x2 + cz * y2
+                z3 = z2
+                xs.append(x3)
+                ys.append(y3)
+                zs.append(z3)
+
+    min_x, max_x = min(xs), max(xs)
+    min_y, max_y = min(ys), max(ys)
+    min_z, max_z = min(zs), max(zs)
+    packed_size = (round(max_x - min_x, 6), round(max_y - min_y, 6), round(max_z - min_z, 6))
+    shift = (round(-min_x, 6), round(-min_y, 6), round(-min_z, 6))
+    return packed_size, shift
 
 
 class PackingError(ValueError):
@@ -25,6 +74,8 @@ class Placement:
     position: tuple[float, float, float]
     size: tuple[float, float, float]
     rotation: bool = False
+    pack_rotation: tuple[float, float, float] | None = None
+    """Optional 3D packing rotation ``(rx, ry, rz)`` in degrees (multiples of 90°)."""
     path: tuple[tuple[float, float], ...] | None = None
     """Footprint outline relative to `position`, when it is not a rectangle.
 

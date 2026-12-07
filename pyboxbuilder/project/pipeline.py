@@ -205,12 +205,14 @@ class GeometryPipeline:
             pl = placements_by_label.get(builder.label)
             at = pl.position if pl is not None else (builder.position or (0.0, 0.0, 0.0))
             rot = pl.rotation if pl is not None else False
+            pack_rot = pl.pack_rotation if pl is not None else builder.pack_rotation
             pieces.extend(
                 self._box_pieces(
                     manifest,
                     builder,
                     at,
                     rotation=rot,
+                    pack_rotation=pack_rot,
                     build_box_solids_fn=build_box_solids_fn,
                 )
             )
@@ -237,6 +239,7 @@ class GeometryPipeline:
         builder: BoxBuilder,
         at: tuple[float, float, float],
         rotation: bool = False,
+        pack_rotation: tuple[float, float, float] | None = None,
         build_box_solids_fn: Any = None,
     ) -> list[Piece]:
         """Return the body and lid pieces for one box, at the position it packs to."""
@@ -266,6 +269,7 @@ class GeometryPipeline:
                 _build=lambda: build_once()[0],
                 _build_inserts=lambda: build_once()[3],
                 rotation=rotation,
+                pack_rotation=pack_rotation,
             )
         ]
         if self._has_lid(builder):
@@ -278,6 +282,7 @@ class GeometryPipeline:
                     builder=builder,
                     _build=lambda: build_once()[1],
                     rotation=rotation,
+                    pack_rotation=pack_rotation,
                 )
             )
         return pieces
@@ -679,7 +684,12 @@ class GeometryPipeline:
                 colour = lid_color(colour)
 
             def _place_in_container(s: Bosl2Solid, pc: Piece) -> Bosl2Solid:
-                if pc.rotation:
+                if pc.pack_rotation is not None:
+                    from pyboxbuilder.packing.layout import rotate_box_bounds
+
+                    _, shift = rotate_box_bounds(pc.size, pc.pack_rotation)
+                    s = s.rotate(list(pc.pack_rotation)).translate(list(shift))
+                elif pc.rotation:
                     s = s.rotate([0.0, 0.0, 90.0]).translate([pc.size[1], 0.0, 0.0])
                 return s.translate(list(pc.position))
 

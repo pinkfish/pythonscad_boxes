@@ -44,10 +44,16 @@ class Piece:
     """Builds this piece's coloured positive inserts, or ``None`` for none."""
     rotation: bool = False
     """True when the packer rotated this piece 90° around Z in the container frame."""
+    pack_rotation: tuple[float, float, float] | None = None
+    """Optional 3D packing rotation ``(rx, ry, rz)`` in degrees (multiples of 90°)."""
 
     @property
     def packed_size(self) -> tuple[float, float, float]:
-        """Dimensions occupied inside the container frame after any 90° Z rotation."""
+        """Dimensions occupied inside the container frame after any packing rotation."""
+        if self.pack_rotation is not None:
+            from pyboxbuilder.packing.layout import rotate_box_bounds
+
+            return rotate_box_bounds(self.size, self.pack_rotation)[0]
         if self.rotation:
             return (self.size[1], self.size[0], self.size[2])
         return self.size
