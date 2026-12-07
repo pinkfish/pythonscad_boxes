@@ -37,11 +37,12 @@ This document details the layout, component inventory, sub-box specifications, a
 
 ### 3.1 Hex Tile Storage (`HexBox_1` .. `HexBox_4`)
 * **Dimensions**: `147.56mm x 129.0mm x 16.0mm` each.
-* **Arrangement**: Stored in 2 columns at `Y = 0.0` and `Y = 129.0mm`, stacked 2 high (`Z = 0.0` and `Z = 16.0mm`).
+* **Arrangement**: Stored in 2 columns at `Y = 0.0` and `Y = 129.0mm`, stacked 2 high (`Z = 0.0` and `Z = 16.0mm`), holding all 144 official tiles (`64` Yellow, `48` Green, `32` Brown, `0` Grey across 36 wells).
+* **Ergonomics**: Central push pillars, open flat dividers between adjacent hexes, shared `18mm` chamfered through-floor base push-out holes, and floor color labels on mixed-color trays (`HexBox_2`, `HexBox_4`).
 
 ### 3.2 Share & Money Bank Column (`X = 147.56mm`)
 * **Dimensions**: `76.44mm x 258.0mm x 16.66mm` each.
-* **Arrangement**: Stacked 3 high from `Z = 0.0` to `Z = 50.0mm`:
+* **Arrangement**: Stacked 3 high from `Z = 0.0` to `Z = 50.0mm` with smooth half-round internal divider fillets:
   * Tier 1 & 2: `ShareBox_1` & `ShareBox_2` (4 share certificate wells each).
   * Tier 3: `MoneyBox` (5 currency wells).
 

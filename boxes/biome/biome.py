@@ -339,7 +339,7 @@ def _extra_bits_elements() -> tuple[CompartmentElement, ...]:
         )
     )
 
-    # Coin well (depth 3.5mm) + top/bottom smooth spherical finger bowls dipping under the coin
+    # Coin well (depth 3.5mm) + top/bottom smooth spherical finger bowls flush with the coin base
     coin_cy = extra_bits_inner_length / 2.0  # 137.3mm
     coin_depth = coin_thickness + 0.5
     elems.append(
@@ -360,7 +360,7 @@ def _extra_bits_elements() -> tuple[CompartmentElement, ...]:
                 shape=ElementShape.CIRCLE,
                 size=(coin_bite_d, coin_bite_d),
                 offset=(cx - coin_bite_d / 2.0, bite_cy - coin_bite_d / 2.0),
-                depth=coin_depth + 2.0,
+                depth=coin_depth,
                 pull_out=False,
                 label=f"CoinBite_{side_idx}",
             )
