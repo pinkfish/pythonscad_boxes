@@ -117,7 +117,8 @@ for box_id, col_x, card_alloc in (
         ),
     ).compartment(
         "ArtCards",
-        cut=FingerCut.SCOOP,
+        cut=FingerCut.THROUGH_FLOOR,
+        is_card=True,
         allocates=card_alloc,
     )
 
@@ -177,7 +178,7 @@ for col_x, group in ((0.0, left_ribbons), (right_col_x, right_ribbons)):
         )
         r_box.compartment(
             "Ribbons",
-            cut=FingerCut.SCOOP,
+            holds_pieces=True,
             component=comp_name,
             count=qty,
         )
