@@ -16,12 +16,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/earth/CardBox_Flora_body.stl?v=7da5e6e5,../_stl/boxes/earth/CardBox_Flora_lid.stl?v=26276793,../_stl/boxes/earth/CardBox_Terrain_body.stl?v=eb2c5cad,../_stl/boxes/earth/CardBox_Terrain_lid.stl?v=22db349a,../_stl/boxes/earth/CardBox_Events_body.stl?v=170b35d0,../_stl/boxes/earth/CardBox_Events_lid.stl?v=eff0af49,../_stl/boxes/earth/CardBox_Abundance_body.stl?v=d4236675,../_stl/boxes/earth/CardBox_Abundance_lid.stl?v=e5bee3b4,../_stl/boxes/earth/EarthCardBoxSmall_body.stl?v=7d255415,../_stl/boxes/earth/EarthCardBoxSmall_lid.stl?v=1a1bb8ce,../_stl/boxes/earth/CompostBox_1_body.stl?v=eea96fcc,../_stl/boxes/earth/CompostBox_1_lid.stl?v=13cc131a,../_stl/boxes/earth/CompostBox_2_body.stl?v=f641103e,../_stl/boxes/earth/CompostBox_2_lid.stl?v=b0948ed8,../_stl/boxes/earth/SeedBox_body.stl?v=432a7a62,../_stl/boxes/earth/SeedBox_lid.stl?v=15f2d5f0,../_stl/boxes/earth/TopSpacedBox_body.stl?v=27524cc7,../_stl/boxes/earth/EcosystemCardBox_body.stl?v=bfd1b084,../_stl/boxes/earth/EcosystemCardBox_lid.stl?v=cfa6d78d,../_stl/boxes/earth/FaunaCardBox_body.stl?v=1a65c4d5,../_stl/boxes/earth/FaunaCardBox_lid.stl?v=bb04f66c,../_stl/boxes/earth/IslandCardBox_body.stl?v=c0f7cfed,../_stl/boxes/earth/IslandCardBox_lid.stl?v=a08867cd,../_stl/boxes/earth/ClimateCardBox_body.stl?v=87cf6e91,../_stl/boxes/earth/ClimateCardBox_lid.stl?v=94a296e6,../_stl/boxes/earth/SoloCardBox_body.stl?v=2db3d7c9,../_stl/boxes/earth/SoloCardBox_lid.stl?v=547e8c98,../_stl/boxes/earth/SeasonCardBox_body.stl?v=11c4794f,../_stl/boxes/earth/SeasonCardBox_lid.stl?v=e2ed44ef,../_stl/boxes/earth/AbundanceOtherCardBox_body.stl?v=41a30c97,../_stl/boxes/earth/AbundanceOtherCardBox_lid.stl?v=cecda6f8,../_stl/boxes/earth/StartBox_body.stl?v=1017d56a,../_stl/boxes/earth/StartBox_lid.stl?v=f1d2141b,../_stl/boxes/earth/PlayerBox_Red_body.stl?v=347a678e,../_stl/boxes/earth/PlayerBox_Red_lid.stl?v=66551e6c,../_stl/boxes/earth/PlayerBox_Green_body.stl?v=e90438bd,../_stl/boxes/earth/PlayerBox_Green_lid.stl?v=bf3dd3a8,../_stl/boxes/earth/PlayerBox_Yellow_body.stl?v=03b0a0c7,../_stl/boxes/earth/PlayerBox_Yellow_lid.stl?v=4a13af27,../_stl/boxes/earth/PlayerBox_Blue_body.stl?v=87570421,../_stl/boxes/earth/PlayerBox_Blue_lid.stl?v=3bf0a042,../_stl/boxes/earth/PlayerBox_Purple_body.stl?v=60813c75,../_stl/boxes/earth/PlayerBox_Purple_lid.stl?v=37a15faa,../_stl/boxes/earth/PlayerBox_Pink_body.stl?v=37697817,../_stl/boxes/earth/PlayerBox_Pink_lid.stl?v=325cdc18,../_stl/boxes/earth/CanopyBox_body.stl?v=36b95620,../_stl/boxes/earth/CanopyBox_lid.stl?v=6c983160,../_stl/boxes/earth/ScorePadBox_body.stl?v=6c97d57d,../_stl/boxes/earth/SproutBox_body.stl?v=e2c76559,../_stl/boxes/earth/SproutBox_lid.stl?v=79dcf83b
+.. stl:: ../_stl/boxes/earth/CardBox_Flora_body.stl?v=159a378f,../_stl/boxes/earth/CardBox_Flora_lid.stl?v=26276793,../_stl/boxes/earth/CardBox_Terrain_body.stl?v=7b9d45c8,../_stl/boxes/earth/CardBox_Terrain_lid.stl?v=22db349a,../_stl/boxes/earth/CardBox_Events_body.stl?v=2f46601c,../_stl/boxes/earth/CardBox_Events_lid.stl?v=eff0af49,../_stl/boxes/earth/CardBox_Abundance_body.stl?v=8677ff24,../_stl/boxes/earth/CardBox_Abundance_lid.stl?v=e5bee3b4,../_stl/boxes/earth/EarthCardBoxSmall_body.stl?v=7d255415,../_stl/boxes/earth/EarthCardBoxSmall_lid.stl?v=1a1bb8ce,../_stl/boxes/earth/CompostBox_1_body.stl?v=eea96fcc,../_stl/boxes/earth/CompostBox_1_lid.stl?v=13cc131a,../_stl/boxes/earth/CompostBox_2_body.stl?v=f641103e,../_stl/boxes/earth/CompostBox_2_lid.stl?v=b0948ed8,../_stl/boxes/earth/SeedBox_body.stl?v=432a7a62,../_stl/boxes/earth/SeedBox_lid.stl?v=15f2d5f0,../_stl/boxes/earth/TopSpacedBox_body.stl?v=27524cc7,../_stl/boxes/earth/EcosystemCardBox_body.stl?v=bfd1b084,../_stl/boxes/earth/EcosystemCardBox_lid.stl?v=cfa6d78d,../_stl/boxes/earth/FaunaCardBox_body.stl?v=1a65c4d5,../_stl/boxes/earth/FaunaCardBox_lid.stl?v=bb04f66c,../_stl/boxes/earth/IslandCardBox_body.stl?v=c0f7cfed,../_stl/boxes/earth/IslandCardBox_lid.stl?v=a08867cd,../_stl/boxes/earth/ClimateCardBox_body.stl?v=87cf6e91,../_stl/boxes/earth/ClimateCardBox_lid.stl?v=94a296e6,../_stl/boxes/earth/SoloCardBox_body.stl?v=2db3d7c9,../_stl/boxes/earth/SoloCardBox_lid.stl?v=547e8c98,../_stl/boxes/earth/SeasonCardBox_body.stl?v=11c4794f,../_stl/boxes/earth/SeasonCardBox_lid.stl?v=e2ed44ef,../_stl/boxes/earth/AbundanceOtherCardBox_body.stl?v=41a30c97,../_stl/boxes/earth/AbundanceOtherCardBox_lid.stl?v=cecda6f8,../_stl/boxes/earth/StartBox_body.stl?v=1017d56a,../_stl/boxes/earth/StartBox_lid.stl?v=f1d2141b,../_stl/boxes/earth/PlayerBox_Red_body.stl?v=347a678e,../_stl/boxes/earth/PlayerBox_Red_lid.stl?v=66551e6c,../_stl/boxes/earth/PlayerBox_Green_body.stl?v=e90438bd,../_stl/boxes/earth/PlayerBox_Green_lid.stl?v=bf3dd3a8,../_stl/boxes/earth/PlayerBox_Yellow_body.stl?v=03b0a0c7,../_stl/boxes/earth/PlayerBox_Yellow_lid.stl?v=4a13af27,../_stl/boxes/earth/PlayerBox_Blue_body.stl?v=87570421,../_stl/boxes/earth/PlayerBox_Blue_lid.stl?v=3bf0a042,../_stl/boxes/earth/PlayerBox_Purple_body.stl?v=60813c75,../_stl/boxes/earth/PlayerBox_Purple_lid.stl?v=37a15faa,../_stl/boxes/earth/PlayerBox_Pink_body.stl?v=37697817,../_stl/boxes/earth/PlayerBox_Pink_lid.stl?v=325cdc18,../_stl/boxes/earth/CanopyBox_body.stl?v=36b95620,../_stl/boxes/earth/CanopyBox_lid.stl?v=6c983160,../_stl/boxes/earth/ScorePadBox_body.stl?v=6c97d57d,../_stl/boxes/earth/SproutBox_body.stl?v=e2c76559,../_stl/boxes/earth/SproutBox_lid.stl?v=79dcf83b
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth/CardBox_Flora_body.stl?v=7da5e6e5" data-stl-combine="../_stl/boxes/earth/CardBox_Flora_body.stl?v=7da5e6e5,../_stl/boxes/earth/CardBox_Flora_lid.stl?v=26276793,../_stl/boxes/earth/CardBox_Terrain_body.stl?v=eb2c5cad,../_stl/boxes/earth/CardBox_Terrain_lid.stl?v=22db349a,../_stl/boxes/earth/CardBox_Events_body.stl?v=170b35d0,../_stl/boxes/earth/CardBox_Events_lid.stl?v=eff0af49,../_stl/boxes/earth/CardBox_Abundance_body.stl?v=d4236675,../_stl/boxes/earth/CardBox_Abundance_lid.stl?v=e5bee3b4,../_stl/boxes/earth/EarthCardBoxSmall_body.stl?v=7d255415,../_stl/boxes/earth/EarthCardBoxSmall_lid.stl?v=1a1bb8ce,../_stl/boxes/earth/CompostBox_1_body.stl?v=eea96fcc,../_stl/boxes/earth/CompostBox_1_lid.stl?v=13cc131a,../_stl/boxes/earth/CompostBox_2_body.stl?v=f641103e,../_stl/boxes/earth/CompostBox_2_lid.stl?v=b0948ed8,../_stl/boxes/earth/SeedBox_body.stl?v=432a7a62,../_stl/boxes/earth/SeedBox_lid.stl?v=15f2d5f0,../_stl/boxes/earth/TopSpacedBox_body.stl?v=27524cc7,../_stl/boxes/earth/EcosystemCardBox_body.stl?v=bfd1b084,../_stl/boxes/earth/EcosystemCardBox_lid.stl?v=cfa6d78d,../_stl/boxes/earth/FaunaCardBox_body.stl?v=1a65c4d5,../_stl/boxes/earth/FaunaCardBox_lid.stl?v=bb04f66c,../_stl/boxes/earth/IslandCardBox_body.stl?v=c0f7cfed,../_stl/boxes/earth/IslandCardBox_lid.stl?v=a08867cd,../_stl/boxes/earth/ClimateCardBox_body.stl?v=87cf6e91,../_stl/boxes/earth/ClimateCardBox_lid.stl?v=94a296e6,../_stl/boxes/earth/SoloCardBox_body.stl?v=2db3d7c9,../_stl/boxes/earth/SoloCardBox_lid.stl?v=547e8c98,../_stl/boxes/earth/SeasonCardBox_body.stl?v=11c4794f,../_stl/boxes/earth/SeasonCardBox_lid.stl?v=e2ed44ef,../_stl/boxes/earth/AbundanceOtherCardBox_body.stl?v=41a30c97,../_stl/boxes/earth/AbundanceOtherCardBox_lid.stl?v=cecda6f8,../_stl/boxes/earth/StartBox_body.stl?v=1017d56a,../_stl/boxes/earth/StartBox_lid.stl?v=f1d2141b,../_stl/boxes/earth/PlayerBox_Red_body.stl?v=347a678e,../_stl/boxes/earth/PlayerBox_Red_lid.stl?v=66551e6c,../_stl/boxes/earth/PlayerBox_Green_body.stl?v=e90438bd,../_stl/boxes/earth/PlayerBox_Green_lid.stl?v=bf3dd3a8,../_stl/boxes/earth/PlayerBox_Yellow_body.stl?v=03b0a0c7,../_stl/boxes/earth/PlayerBox_Yellow_lid.stl?v=4a13af27,../_stl/boxes/earth/PlayerBox_Blue_body.stl?v=87570421,../_stl/boxes/earth/PlayerBox_Blue_lid.stl?v=3bf0a042,../_stl/boxes/earth/PlayerBox_Purple_body.stl?v=60813c75,../_stl/boxes/earth/PlayerBox_Purple_lid.stl?v=37a15faa,../_stl/boxes/earth/PlayerBox_Pink_body.stl?v=37697817,../_stl/boxes/earth/PlayerBox_Pink_lid.stl?v=325cdc18,../_stl/boxes/earth/CanopyBox_body.stl?v=36b95620,../_stl/boxes/earth/CanopyBox_lid.stl?v=6c983160,../_stl/boxes/earth/ScorePadBox_body.stl?v=6c97d57d,../_stl/boxes/earth/SproutBox_body.stl?v=e2c76559,../_stl/boxes/earth/SproutBox_lid.stl?v=79dcf83b" download="Earth_full_packing.stl">⬇ Download Full Box Packing STL (<code>Earth_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth/CardBox_Flora_body.stl?v=159a378f" data-stl-combine="../_stl/boxes/earth/CardBox_Flora_body.stl?v=159a378f,../_stl/boxes/earth/CardBox_Flora_lid.stl?v=26276793,../_stl/boxes/earth/CardBox_Terrain_body.stl?v=7b9d45c8,../_stl/boxes/earth/CardBox_Terrain_lid.stl?v=22db349a,../_stl/boxes/earth/CardBox_Events_body.stl?v=2f46601c,../_stl/boxes/earth/CardBox_Events_lid.stl?v=eff0af49,../_stl/boxes/earth/CardBox_Abundance_body.stl?v=8677ff24,../_stl/boxes/earth/CardBox_Abundance_lid.stl?v=e5bee3b4,../_stl/boxes/earth/EarthCardBoxSmall_body.stl?v=7d255415,../_stl/boxes/earth/EarthCardBoxSmall_lid.stl?v=1a1bb8ce,../_stl/boxes/earth/CompostBox_1_body.stl?v=eea96fcc,../_stl/boxes/earth/CompostBox_1_lid.stl?v=13cc131a,../_stl/boxes/earth/CompostBox_2_body.stl?v=f641103e,../_stl/boxes/earth/CompostBox_2_lid.stl?v=b0948ed8,../_stl/boxes/earth/SeedBox_body.stl?v=432a7a62,../_stl/boxes/earth/SeedBox_lid.stl?v=15f2d5f0,../_stl/boxes/earth/TopSpacedBox_body.stl?v=27524cc7,../_stl/boxes/earth/EcosystemCardBox_body.stl?v=bfd1b084,../_stl/boxes/earth/EcosystemCardBox_lid.stl?v=cfa6d78d,../_stl/boxes/earth/FaunaCardBox_body.stl?v=1a65c4d5,../_stl/boxes/earth/FaunaCardBox_lid.stl?v=bb04f66c,../_stl/boxes/earth/IslandCardBox_body.stl?v=c0f7cfed,../_stl/boxes/earth/IslandCardBox_lid.stl?v=a08867cd,../_stl/boxes/earth/ClimateCardBox_body.stl?v=87cf6e91,../_stl/boxes/earth/ClimateCardBox_lid.stl?v=94a296e6,../_stl/boxes/earth/SoloCardBox_body.stl?v=2db3d7c9,../_stl/boxes/earth/SoloCardBox_lid.stl?v=547e8c98,../_stl/boxes/earth/SeasonCardBox_body.stl?v=11c4794f,../_stl/boxes/earth/SeasonCardBox_lid.stl?v=e2ed44ef,../_stl/boxes/earth/AbundanceOtherCardBox_body.stl?v=41a30c97,../_stl/boxes/earth/AbundanceOtherCardBox_lid.stl?v=cecda6f8,../_stl/boxes/earth/StartBox_body.stl?v=1017d56a,../_stl/boxes/earth/StartBox_lid.stl?v=f1d2141b,../_stl/boxes/earth/PlayerBox_Red_body.stl?v=347a678e,../_stl/boxes/earth/PlayerBox_Red_lid.stl?v=66551e6c,../_stl/boxes/earth/PlayerBox_Green_body.stl?v=e90438bd,../_stl/boxes/earth/PlayerBox_Green_lid.stl?v=bf3dd3a8,../_stl/boxes/earth/PlayerBox_Yellow_body.stl?v=03b0a0c7,../_stl/boxes/earth/PlayerBox_Yellow_lid.stl?v=4a13af27,../_stl/boxes/earth/PlayerBox_Blue_body.stl?v=87570421,../_stl/boxes/earth/PlayerBox_Blue_lid.stl?v=3bf0a042,../_stl/boxes/earth/PlayerBox_Purple_body.stl?v=60813c75,../_stl/boxes/earth/PlayerBox_Purple_lid.stl?v=37a15faa,../_stl/boxes/earth/PlayerBox_Pink_body.stl?v=37697817,../_stl/boxes/earth/PlayerBox_Pink_lid.stl?v=325cdc18,../_stl/boxes/earth/CanopyBox_body.stl?v=36b95620,../_stl/boxes/earth/CanopyBox_lid.stl?v=6c983160,../_stl/boxes/earth/ScorePadBox_body.stl?v=6c97d57d,../_stl/boxes/earth/SproutBox_body.stl?v=e2c76559,../_stl/boxes/earth/SproutBox_lid.stl?v=79dcf83b" download="Earth_full_packing.stl">⬇ Download Full Box Packing STL (<code>Earth_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -286,21 +286,21 @@ CardBox_Flora
 
 **Assembled Box (CardBox_Flora — Body + Lid)**
 
-.. stl:: ../_stl/boxes/earth/CardBox_Flora_body.stl?v=7da5e6e5,../_stl/boxes/earth/CardBox_Flora_lid.stl?v=26276793
+.. stl:: ../_stl/boxes/earth/CardBox_Flora_body.stl?v=159a378f,../_stl/boxes/earth/CardBox_Flora_lid.stl?v=26276793
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth/CardBox_Flora_body.stl?v=7da5e6e5" data-stl-combine="../_stl/boxes/earth/CardBox_Flora_body.stl?v=7da5e6e5,../_stl/boxes/earth/CardBox_Flora_lid.stl?v=26276793" download="CardBox_Flora_assembled.stl">⬇ Download Assembled CardBox_Flora STL (<code>CardBox_Flora_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth/CardBox_Flora_body.stl?v=159a378f" data-stl-combine="../_stl/boxes/earth/CardBox_Flora_body.stl?v=159a378f,../_stl/boxes/earth/CardBox_Flora_lid.stl?v=26276793" download="CardBox_Flora_assembled.stl">⬇ Download Assembled CardBox_Flora STL (<code>CardBox_Flora_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Flora Body**
 
-.. stl:: ../_stl/boxes/earth/CardBox_Flora_body.stl?v=7da5e6e5
+.. stl:: ../_stl/boxes/earth/CardBox_Flora_body.stl?v=159a378f
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth/CardBox_Flora_body.stl?v=7da5e6e5" download="CardBox_Flora_body.stl">⬇ Download CardBox_Flora Body STL (<code>CardBox_Flora_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth/CardBox_Flora_body.stl?v=159a378f" download="CardBox_Flora_body.stl">⬇ Download CardBox_Flora Body STL (<code>CardBox_Flora_body.stl</code>)</a></p>
 
 **Part: CardBox_Flora Lid**
 
@@ -324,21 +324,21 @@ CardBox_Terrain
 
 **Assembled Box (CardBox_Terrain — Body + Lid)**
 
-.. stl:: ../_stl/boxes/earth/CardBox_Terrain_body.stl?v=eb2c5cad,../_stl/boxes/earth/CardBox_Terrain_lid.stl?v=22db349a
+.. stl:: ../_stl/boxes/earth/CardBox_Terrain_body.stl?v=7b9d45c8,../_stl/boxes/earth/CardBox_Terrain_lid.stl?v=22db349a
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth/CardBox_Terrain_body.stl?v=eb2c5cad" data-stl-combine="../_stl/boxes/earth/CardBox_Terrain_body.stl?v=eb2c5cad,../_stl/boxes/earth/CardBox_Terrain_lid.stl?v=22db349a" download="CardBox_Terrain_assembled.stl">⬇ Download Assembled CardBox_Terrain STL (<code>CardBox_Terrain_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth/CardBox_Terrain_body.stl?v=7b9d45c8" data-stl-combine="../_stl/boxes/earth/CardBox_Terrain_body.stl?v=7b9d45c8,../_stl/boxes/earth/CardBox_Terrain_lid.stl?v=22db349a" download="CardBox_Terrain_assembled.stl">⬇ Download Assembled CardBox_Terrain STL (<code>CardBox_Terrain_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Terrain Body**
 
-.. stl:: ../_stl/boxes/earth/CardBox_Terrain_body.stl?v=eb2c5cad
+.. stl:: ../_stl/boxes/earth/CardBox_Terrain_body.stl?v=7b9d45c8
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth/CardBox_Terrain_body.stl?v=eb2c5cad" download="CardBox_Terrain_body.stl">⬇ Download CardBox_Terrain Body STL (<code>CardBox_Terrain_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth/CardBox_Terrain_body.stl?v=7b9d45c8" download="CardBox_Terrain_body.stl">⬇ Download CardBox_Terrain Body STL (<code>CardBox_Terrain_body.stl</code>)</a></p>
 
 **Part: CardBox_Terrain Lid**
 
@@ -362,21 +362,21 @@ CardBox_Events
 
 **Assembled Box (CardBox_Events — Body + Lid)**
 
-.. stl:: ../_stl/boxes/earth/CardBox_Events_body.stl?v=170b35d0,../_stl/boxes/earth/CardBox_Events_lid.stl?v=eff0af49
+.. stl:: ../_stl/boxes/earth/CardBox_Events_body.stl?v=2f46601c,../_stl/boxes/earth/CardBox_Events_lid.stl?v=eff0af49
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth/CardBox_Events_body.stl?v=170b35d0" data-stl-combine="../_stl/boxes/earth/CardBox_Events_body.stl?v=170b35d0,../_stl/boxes/earth/CardBox_Events_lid.stl?v=eff0af49" download="CardBox_Events_assembled.stl">⬇ Download Assembled CardBox_Events STL (<code>CardBox_Events_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth/CardBox_Events_body.stl?v=2f46601c" data-stl-combine="../_stl/boxes/earth/CardBox_Events_body.stl?v=2f46601c,../_stl/boxes/earth/CardBox_Events_lid.stl?v=eff0af49" download="CardBox_Events_assembled.stl">⬇ Download Assembled CardBox_Events STL (<code>CardBox_Events_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Events Body**
 
-.. stl:: ../_stl/boxes/earth/CardBox_Events_body.stl?v=170b35d0
+.. stl:: ../_stl/boxes/earth/CardBox_Events_body.stl?v=2f46601c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth/CardBox_Events_body.stl?v=170b35d0" download="CardBox_Events_body.stl">⬇ Download CardBox_Events Body STL (<code>CardBox_Events_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth/CardBox_Events_body.stl?v=2f46601c" download="CardBox_Events_body.stl">⬇ Download CardBox_Events Body STL (<code>CardBox_Events_body.stl</code>)</a></p>
 
 **Part: CardBox_Events Lid**
 
@@ -400,21 +400,21 @@ CardBox_Abundance
 
 **Assembled Box (CardBox_Abundance — Body + Lid)**
 
-.. stl:: ../_stl/boxes/earth/CardBox_Abundance_body.stl?v=d4236675,../_stl/boxes/earth/CardBox_Abundance_lid.stl?v=e5bee3b4
+.. stl:: ../_stl/boxes/earth/CardBox_Abundance_body.stl?v=8677ff24,../_stl/boxes/earth/CardBox_Abundance_lid.stl?v=e5bee3b4
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth/CardBox_Abundance_body.stl?v=d4236675" data-stl-combine="../_stl/boxes/earth/CardBox_Abundance_body.stl?v=d4236675,../_stl/boxes/earth/CardBox_Abundance_lid.stl?v=e5bee3b4" download="CardBox_Abundance_assembled.stl">⬇ Download Assembled CardBox_Abundance STL (<code>CardBox_Abundance_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth/CardBox_Abundance_body.stl?v=8677ff24" data-stl-combine="../_stl/boxes/earth/CardBox_Abundance_body.stl?v=8677ff24,../_stl/boxes/earth/CardBox_Abundance_lid.stl?v=e5bee3b4" download="CardBox_Abundance_assembled.stl">⬇ Download Assembled CardBox_Abundance STL (<code>CardBox_Abundance_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Abundance Body**
 
-.. stl:: ../_stl/boxes/earth/CardBox_Abundance_body.stl?v=d4236675
+.. stl:: ../_stl/boxes/earth/CardBox_Abundance_body.stl?v=8677ff24
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth/CardBox_Abundance_body.stl?v=d4236675" download="CardBox_Abundance_body.stl">⬇ Download CardBox_Abundance Body STL (<code>CardBox_Abundance_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth/CardBox_Abundance_body.stl?v=8677ff24" download="CardBox_Abundance_body.stl">⬇ Download CardBox_Abundance Body STL (<code>CardBox_Abundance_body.stl</code>)</a></p>
 
 **Part: CardBox_Abundance Lid**
 

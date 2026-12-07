@@ -284,7 +284,7 @@ for label, title, color_name, pos, card_count in main_decks:
         size=(card_box_width, card_box_length, card_box_height),
         position=pos,
         lid=_lid(title, color_name),
-    ).compartment("Cards", cut=FingerCut.SCOOP, component="Earth Cards", count=card_count)
+    ).compartment("Cards", cut=FingerCut.SCOOP, is_card=True, component="Earth Cards", count=card_count)
 
 project.box(
     BoxType.SLIDING,
@@ -292,7 +292,7 @@ project.box(
     size=(card_box_width, card_box_length, earth_small_box_height),
     position=(card_box_width * 3.0, 0.0, 0.0),
     lid=_lid("Earth", "olive"),
-).compartment("Cards", cut=FingerCut.SCOOP, component="Earth Cards", count=23)
+).compartment("Cards", cut=FingerCut.SCOOP, is_card=True, component="Earth Cards", count=23)
 
 project.box(
     BoxType.FILAMENT_HINGE,
@@ -334,7 +334,7 @@ project.box(
     size=(card_box_width, card_box_length, ecosystem_cards_height),
     position=(0.0, card_box_length, 0.0),
     lid=_lid("Ecosystem", "seagreen"),
-).compartment("EcosystemCards", cut=FingerCut.SCOOP, component="Ecosystem Cards", count=ecosystem_cards)
+).compartment("EcosystemCards", cut=FingerCut.SCOOP, is_card=True, component="Ecosystem Cards", count=ecosystem_cards)
 
 project.box(
     BoxType.SLIDING,
@@ -342,7 +342,7 @@ project.box(
     size=(card_box_width, card_box_length, fauna_cards_height),
     position=(0.0, card_box_length, ecosystem_cards_height),
     lid=_lid("Fauna", "chocolate"),
-).compartment("FaunaCards", cut=FingerCut.SCOOP, component="Fauna Cards", count=fauna_cards)
+).compartment("FaunaCards", cut=FingerCut.SCOOP, is_card=True, component="Fauna Cards", count=fauna_cards)
 
 project.box(
     BoxType.SLIDING,
@@ -350,7 +350,7 @@ project.box(
     size=(card_box_width, card_box_length, island_cards_height),
     position=(0.0, card_box_length, ecosystem_cards_height + fauna_cards_height),
     lid=_lid("Island", "teal"),
-).compartment("IslandCards", cut=FingerCut.SCOOP, component="Island Cards", count=10)
+).compartment("IslandCards", cut=FingerCut.SCOOP, is_card=True, component="Island Cards", count=10)
 
 # ── 3. Row 1 Col 1 (X = 68..136, Y = 99..198): Climate, Solo, Season, Abundance, Start
 col1_z = 0.0
@@ -374,7 +374,7 @@ for label, title, color_name, h, comp_name, card_count in col1_cards:
         size=(card_box_width, card_box_length, h),
         position=(card_box_width, card_box_length, col1_z),
         lid=_lid(title, color_name),
-    ).compartment("Cards", cut=FingerCut.SCOOP, component=comp_name, count=card_count)
+    ).compartment("Cards", cut=FingerCut.SCOOP, is_card=True, component=comp_name, count=card_count)
     col1_z += h
 
 card_inner_width = card_box_width - wall_thickness * 2.0  # 62.0mm
