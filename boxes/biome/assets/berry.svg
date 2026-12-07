@@ -1,9 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
-  <!-- Biome berry cluster resource icon -->
-  <circle fill="#000000" cx="34" cy="56" r="18"/>
-  <circle fill="#000000" cx="66" cy="56" r="18"/>
-  <circle fill="#000000" cx="50" cy="76" r="18"/>
-  <polygon fill="#000000" points="47,38 53,38 55,14 45,14"/>
-  <path fill="#000000" d="M 48,26 C 32,12 18,14 14,24 C 24,34 38,34 48,26 Z"/>
-  <path fill="#000000" d="M 52,26 C 68,12 82,14 86,24 C 76,34 62,34 52,26 Z"/>
+  <!-- Biome Fruit/Berry wooden token: curved 5-berry sprig on a stem -->
+  <circle fill="#000000" cx="52" cy="18" r="14"/>
+  <circle fill="#000000" cx="28" cy="38" r="14"/>
+  <circle fill="#000000" cx="72" cy="44" r="14"/>
+  <circle fill="#000000" cx="26" cy="68" r="14"/>
+  <circle fill="#000000" cx="68" cy="74" r="14"/>
+  <!-- Connecting central sprig stem & short base stalk -->
+  <path fill="#000000" d="
+    M 45,20 L 59,20
+    C 58,34 62,48 56,64
+    C 52,74 52,84 54,96
+    L 42,96
+    C 41,84 41,72 44,60
+    C 47,48 44,34 45,20
+    Z"/>
+  <polygon fill="#000000" points="28,33 52,35 50,47 26,45"/>
+  <polygon fill="#000000" points="48,38 74,38 72,50 48,50"/>
+  <polygon fill="#000000" points="26,62 50,60 50,72 26,74"/>
+  <polygon fill="#000000" points="46,66 70,68 68,80 46,78"/>
 </svg>

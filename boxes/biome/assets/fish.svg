@@ -1,15 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 60" width="100" height="60">
-  <!-- Biome fish resource icon -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 56" width="100" height="56">
+  <!-- Biome Fish wooden token: sleek oval body with small fin notches & rounded V-tail -->
   <path fill="#000000" d="
-    M 96,30
-    C 86,14 66,8 46,12
-    C 34,14 25,20 18,26
-    L 4,10
-    L 10,30
-    L 4,50
-    L 18,34
-    C 25,40 34,46 46,48
-    C 66,52 86,46 96,30
+    M 96,28
+    C 88,12 68,4 48,8
+    C 44,4 38,4 36,10
+    C 28,14 22,18 18,22
+    C 12,12 6,10 4,14
+    C 2,18 6,24 10,28
+    C 6,32 2,38 4,42
+    C 6,46 12,44 18,34
+    C 22,38 28,42 36,46
+    C 38,52 44,52 48,48
+    C 68,52 88,44 96,28
     Z"/>
-  <polygon fill="#000000" points="46,12 58,2 68,14"/>
 </svg>

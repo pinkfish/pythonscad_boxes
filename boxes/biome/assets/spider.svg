@@ -1,15 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
-  <!-- Biome spider resource icon -->
-  <circle fill="#000000" cx="50" cy="64" r="18"/>
-  <circle fill="#000000" cx="50" cy="36" r="12"/>
-  <!-- Left legs -->
-  <polygon fill="#000000" points="40,32 22,12 10,20 14,25 23,19 37,37"/>
-  <polygon fill="#000000" points="38,40 16,32 6,46 11,49 19,38 38,46"/>
-  <polygon fill="#000000" points="38,48 16,56 8,72 13,75 20,61 39,54"/>
-  <polygon fill="#000000" points="40,56 22,76 16,92 22,94 27,79 44,61"/>
-  <!-- Right legs -->
-  <polygon fill="#000000" points="60,32 78,12 90,20 86,25 77,19 63,37"/>
-  <polygon fill="#000000" points="62,40 84,32 94,46 89,49 81,38 62,46"/>
-  <polygon fill="#000000" points="62,48 84,56 92,72 87,75 80,61 61,54"/>
-  <polygon fill="#000000" points="60,56 78,76 84,92 78,94 73,79 56,61"/>
+  <!-- Biome Insect/Spider wooden token: chunky 6-legged beetle/insect with mandibles -->
+  <!-- Oval abdomen & thorax -->
+  <ellipse fill="#000000" cx="50" cy="58" rx="22" ry="30"/>
+  <!-- Head & twin mandibles -->
+  <circle fill="#000000" cx="50" cy="24" r="13"/>
+  <path fill="#000000" d="M 41,18 C 36,10 38,4 44,6 C 46,8 46,14 47,18 Z"/>
+  <path fill="#000000" d="M 59,18 C 64,10 62,4 56,6 C 54,8 54,14 53,18 Z"/>
+  <!-- 3 chunky splayed legs on left -->
+  <path fill="#000000" d="M 34,36 L 14,22 C 9,19 5,24 9,29 L 26,44 Z"/>
+  <path fill="#000000" d="M 30,52 L 8,48 C 3,48 3,56 8,58 L 30,62 Z"/>
+  <path fill="#000000" d="M 34,68 L 12,78 C 7,81 10,88 16,86 L 38,76 Z"/>
+  <!-- 3 chunky splayed legs on right -->
+  <path fill="#000000" d="M 66,36 L 86,22 C 91,19 95,24 91,29 L 74,44 Z"/>
+  <path fill="#000000" d="M 70,52 L 92,48 C 97,48 97,56 92,58 L 70,62 Z"/>
+  <path fill="#000000" d="M 66,68 L 88,78 C 93,81 90,88 84,86 L 62,76 Z"/>
 </svg>
