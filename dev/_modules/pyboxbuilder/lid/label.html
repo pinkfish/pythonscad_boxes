@@ -602,6 +602,8 @@
 <span class="w">    </span><span class="sd">"""Optional decorative typographic ornament placed underneath the text."""</span>
     <span class="n">image_slot</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
 <span class="w">    </span><span class="sd">"""Reserved ``(cx, cy, width, length)`` bay inside the plaque for an embedded logo/image."""</span>
+    <span class="n">image_angle</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0</span>
+<span class="w">    </span><span class="sd">"""Rotation in degrees (0 or 90) matching the label's text orientation."""</span>
 
     <span class="nd">@property</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">backing</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Bosl2Solid</span> <span class="o">|</span> <span class="kc">None</span><span class="p">:</span>
@@ -2022,6 +2024,7 @@
             <span class="n">background</span><span class="o">=</span><span class="n">bg</span><span class="p">,</span>
             <span class="n">finial</span><span class="o">=</span><span class="n">placed_finial</span><span class="p">,</span>
             <span class="n">image_slot</span><span class="o">=</span><span class="n">image_slot</span><span class="p">,</span>
+            <span class="n">image_angle</span><span class="o">=</span><span class="mf">90.0</span> <span class="k">if</span> <span class="n">is_vertical</span> <span class="k">else</span> <span class="mf">0.0</span><span class="p">,</span>
         <span class="p">)</span>
 
     <span class="c1"># Explicit opt-in to diagonal through-hole hatching inside a decorative shape</span>
@@ -2056,6 +2059,7 @@
         <span class="n">frame</span><span class="o">=</span><span class="n">frame</span><span class="p">,</span>
         <span class="n">finial</span><span class="o">=</span><span class="n">placed_finial</span><span class="p">,</span>
         <span class="n">image_slot</span><span class="o">=</span><span class="n">image_slot</span><span class="p">,</span>
+        <span class="n">image_angle</span><span class="o">=</span><span class="mf">90.0</span> <span class="k">if</span> <span class="n">is_vertical</span> <span class="k">else</span> <span class="mf">0.0</span><span class="p">,</span>
     <span class="p">)</span>
 </code></pre></div>
 
