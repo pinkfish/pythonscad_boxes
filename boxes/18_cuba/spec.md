@@ -38,19 +38,18 @@ This document details the layout, component inventory, sub-box specifications, a
 * **Compartments**: 4 currency pockets per box with thumb indent scoops.
 
 ### 3.2 Large Tokens Section (`LargeTokensBox`, `InsideTokenTray`)
-* **Dimensions**: `224.0mm x 85.0mm x 11.0mm` each.
-* **Arrangement**: Stacked 2-high (`Z = 0.0..11.0mm` and `Z = 11.0..22.0mm`) at `Y = 96.0..181.0mm`.
-* **Compartments**: 4 major company token rows in `LargeTokensBox`, 2 token sections in `InsideTokenTray`.
+* **Dimensions**: `LargeTokensBox` outer `224.0mm x 85.0mm x 22.0mm` (`body_height=11.0mm` multi-tier `BoxType.SLIPOVER`); `InsideTokenTray` nested directly inside `LargeTokensBox` (`nested_in="LargeTokensBox"`) so one full-height `22.0mm` slipover lid covers both trays.
+* **Compartments**: Smooth spherical token scoops and official 18Cuba company SVG inlays across all major railroad station token rows in `LargeTokensBox` and the Ferrocarril Central & Yellow token sections in `InsideTokenTray`.
 
 ### 3.3 Train Card & Shares Row (`TrainBox`, `SharesBox_1`)
 * **Dimensions**: `224.0mm x 66.0mm x 11.0mm` each.
 * **Arrangement**: Stacked 2-high (`Z = 0.0..11.0mm` and `Z = 11.0..22.0mm`) at `Y = 181.0..247.0mm`.
-* **Compartments**: 5 pockets each (3 train + 2 wagon pockets in `TrainBox`; 5 company share pockets in `SharesBox_1`).
+* **Compartments**: 5 pockets each (3 train + 2 wagon pockets in `TrainBox` with front-wall `FingerCut.SCOOP` and floor train/wagon icon inlays; 5 company share pockets in `SharesBox_1`).
 
 ### 3.4 Shares & Machine/Minor Row (`SharesBox_2`, `LastBox`)
 * **Dimensions**: `224.0mm x 66.0mm x 11.0mm` each.
 * **Arrangement**: Stacked 2-high (`Z = 0.0..11.0mm` and `Z = 11.0..22.0mm`) at `Y = 247.0..313.0mm`.
-* **Compartments**: 5 company share pockets in `SharesBox_2`; Concession cards, minor/phase tokens, and rails in `LastBox`.
+* **Compartments**: 5 company share pockets in `SharesBox_2`; Concession cards (`16mm` base push-out hole), smooth curved minor/phase token wells with official 18Cuba company/machine SVG inlays, and rails in `LastBox`.
 
 ---
 
