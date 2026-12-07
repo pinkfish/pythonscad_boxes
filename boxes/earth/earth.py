@@ -520,45 +520,44 @@ def _player_box_elements() -> tuple[CompartmentElement, ...]:
         )
     )
 
-    # 2. 5 staggered leaf teardrop wells (rotated 90 deg -> 17.5x13mm) + left finger grabs (d=14mm)
+    # 2. 5 staggered leaf teardrop wells (rotated 90 deg -> 17.5x13mm, pointy tip on -X,
+    #    wide rounded bulb on +X) + deeper right-side finger grabs (d=13mm) on the rounded end
     leaf_depth = leaf_thickness + 0.3  # 3.3mm
-    leaf_grab_d = 14.0
-    base_cx = player_inner_width / 2.0 + 1.5  # 30.8mm
-    base_cy = 54.5
+    leaf_grab_d = 13.0
     leaf_svg = LEAF_TEARDROP_SVG
-    leaf_idx = 0
-    for i in range(3):
-        for j in range(2):
-            if j == 0 and i == 1:
-                continue
-            leaf_idx += 1
-            lcx = base_cx + 13.5 * (i - 1)
-            lcy = base_cy + 26.5 * (j - (i % 2) * 0.5)
-            # After 90 deg rotation, footprint is (leaf_length, leaf_width) = (17.5, 13.0)
-            elems.append(
-                CompartmentElement(
-                    shape=ElementShape.SVG,
-                    shape_file=leaf_svg,
-                    size=(leaf_width, leaf_length),
-                    rotation=90.0,
-                    offset=(lcx - leaf_length / 2.0, lcy - leaf_width / 2.0),
-                    depth=leaf_depth,
-                    pull_out=False,
-                    label=f"LeafToken_{leaf_idx}",
-                )
+    leaf_centers = (
+        (11.5, 55.5),
+        (41.5, 55.5),
+        (26.5, 69.5),
+        (11.5, 83.0),
+        (41.5, 83.0),
+    )
+    for leaf_idx, (lcx, lcy) in enumerate(leaf_centers, start=1):
+        # After 90 deg rotation, footprint is (leaf_length, leaf_width) = (17.5, 13.0)
+        elems.append(
+            CompartmentElement(
+                shape=ElementShape.SVG,
+                shape_file=leaf_svg,
+                size=(leaf_width, leaf_length),
+                rotation=90.0,
+                offset=(lcx - leaf_length / 2.0, lcy - leaf_width / 2.0),
+                depth=leaf_depth,
+                pull_out=False,
+                label=f"LeafToken_{leaf_idx}",
             )
-            grab_cx = lcx - leaf_length / 2.0
-            elems.append(
-                CompartmentElement(
-                    shape=ElementShape.CIRCLE,
-                    size=(leaf_grab_d, leaf_grab_d),
-                    offset=(grab_cx - leaf_grab_d / 2.0, lcy - leaf_grab_d / 2.0),
-                    depth=leaf_depth,
-                    bottom_rounding=1.5,
-                    pull_out=False,
-                    label=f"LeafFingerGrab_{leaf_idx}",
-                )
+        )
+        grab_cx = lcx + leaf_length / 2.0
+        elems.append(
+            CompartmentElement(
+                shape=ElementShape.CIRCLE,
+                size=(leaf_grab_d, leaf_grab_d),
+                offset=(grab_cx - leaf_grab_d / 2.0, lcy - leaf_grab_d / 2.0),
+                depth=player_inner_height,
+                bottom_rounding=2.0,
+                pull_out=False,
+                label=f"LeafFingerGrab_{leaf_idx}",
             )
+        )
 
     return tuple(elems)
 
