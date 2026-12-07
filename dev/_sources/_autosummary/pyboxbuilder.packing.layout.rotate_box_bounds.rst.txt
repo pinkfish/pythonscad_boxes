@@ -1,0 +1,6 @@
+pyboxbuilder.packing.layout.rotate\_box\_bounds
+===============================================
+
+.. currentmodule:: pyboxbuilder.packing.layout
+
+.. autofunction:: rotate_box_bounds

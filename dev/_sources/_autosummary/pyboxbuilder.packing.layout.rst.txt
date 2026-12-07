@@ -29,5 +29,6 @@ pyboxbuilder.packing.layout
       :nosignatures:
    
       pack_boxes
+      rotate_box_bounds
    
    

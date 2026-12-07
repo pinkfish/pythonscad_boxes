@@ -932,12 +932,18 @@
             <span class="k">if</span> <span class="n">builder</span><span class="o">.</span><span class="n">nested_in</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
                 <span class="n">nested_builders</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">builder</span><span class="p">)</span>
             <span class="k">elif</span> <span class="n">builder</span><span class="o">.</span><span class="n">position</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="n">placed_size</span> <span class="o">=</span> <span class="n">size</span>
+                <span class="k">if</span> <span class="n">builder</span><span class="o">.</span><span class="n">pack_rotation</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+                    <span class="kn">from</span><span class="w"> </span><span class="nn">pyboxbuilder.packing.layout</span><span class="w"> </span><span class="kn">import</span> <span class="n">rotate_box_bounds</span>
+
+                    <span class="n">placed_size</span> <span class="o">=</span> <span class="n">rotate_box_bounds</span><span class="p">(</span><span class="n">size</span><span class="p">,</span> <span class="n">builder</span><span class="o">.</span><span class="n">pack_rotation</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
                 <span class="n">manual_placements</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
                     <span class="n">Placement</span><span class="p">(</span>
                         <span class="n">label</span><span class="o">=</span><span class="n">builder</span><span class="o">.</span><span class="n">label</span><span class="p">,</span>
                         <span class="n">position</span><span class="o">=</span><span class="n">builder</span><span class="o">.</span><span class="n">position</span><span class="p">,</span>
-                        <span class="n">size</span><span class="o">=</span><span class="n">size</span><span class="p">,</span>
+                        <span class="n">size</span><span class="o">=</span><span class="n">placed_size</span><span class="p">,</span>
                         <span class="n">rotation</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+                        <span class="n">pack_rotation</span><span class="o">=</span><span class="n">builder</span><span class="o">.</span><span class="n">pack_rotation</span><span class="p">,</span>
                     <span class="p">)</span>
                 <span class="p">)</span>
             <span class="k">else</span><span class="p">:</span>
