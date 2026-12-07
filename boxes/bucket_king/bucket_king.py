@@ -26,7 +26,6 @@ from pyboxbuilder import (
     BoxType,
     Color,
     CompartmentElement,
-    Cut,
     ElementShape,
     FingerCut,
     LabelFinial,
@@ -36,7 +35,6 @@ from pyboxbuilder import (
     PatternBuilder,
     PatternType,
     Project,
-    ScoopSide,
     run,
 )
 
@@ -146,13 +144,14 @@ project.define_tile(
 BUCKET_PATTERN = PatternBuilder(PatternType.CIRCLE)
 BUCKET_FONT = "Futura:style=Bold"
 
-# ── 1. Playing Card Box (single full-width well + through-floor left scoop) ──
+# ── 1. Playing Card Box (sliding lid along X + through-floor open-end scoop) ──
 c_box = project.box(
-    BoxType.CAP,
+    BoxType.SLIDING,
     "CardBox",
     size=(card_box_width, card_box_length, card_box_height),
     position=(0.0, 0.0, 0.0),
     wall_thickness=2.5,
+    lid_slide_axis="x",
     lid=LidBuilder(
         text="Bucket King",
         label_mode=LabelMode.FRAMED,
@@ -166,7 +165,7 @@ c_box = project.box(
 )
 c_box.compartment(
     "Cards",
-    cut=Cut(FingerCut.THROUGH_FLOOR, side=ScoopSide.LEFT),
+    cut=FingerCut.THROUGH_FLOOR,
     is_card=True,
     component="Animal Suit Cards",
     count=80,

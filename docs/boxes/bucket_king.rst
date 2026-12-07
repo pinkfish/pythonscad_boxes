@@ -9,19 +9,19 @@ Bucket King 3D board game organizer.
 - **BoardGameGeek**: `https://boardgamegeek.com/boardgame/3201/bucket-king <https://boardgamegeek.com/boardgame/3201/bucket-king>`_
 - **Game Box Dimensions**: ``140 × 288 × 70 mm``
 - **Boxes**: 7 sub-box(es), 1 spacer tray(s)
-- **Box Types Used**: :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`
+- **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`
 
 Full Box Packing
 ----------------
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/bucket_king/CardBox_body.stl?v=3ea92382,../_stl/boxes/bucket_king/CardBox_lid.stl?v=592e419e,../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf,../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=68f2971f,../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0,../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=a6a1f320,../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3,../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=703f85ab,../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb,../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=198ef8e7,../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e,../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=37814433,../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3,../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=2273f3d9,../_stl/boxes/bucket_king/spacer_1.stl?v=0c41ab51
+.. stl:: ../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea,../_stl/boxes/bucket_king/CardBox_lid.stl?v=e37ac605,../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf,../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=68f2971f,../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0,../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=a6a1f320,../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3,../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=703f85ab,../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb,../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=198ef8e7,../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e,../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=37814433,../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3,../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=2273f3d9,../_stl/boxes/bucket_king/spacer_1.stl?v=0c41ab51
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/CardBox_body.stl?v=3ea92382" data-stl-combine="../_stl/boxes/bucket_king/CardBox_body.stl?v=3ea92382,../_stl/boxes/bucket_king/CardBox_lid.stl?v=592e419e,../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf,../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=68f2971f,../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0,../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=a6a1f320,../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3,../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=703f85ab,../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb,../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=198ef8e7,../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e,../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=37814433,../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3,../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=2273f3d9,../_stl/boxes/bucket_king/spacer_1.stl?v=0c41ab51" download="BucketKing_full_packing.stl">⬇ Download Full Box Packing STL (<code>BucketKing_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea" data-stl-combine="../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea,../_stl/boxes/bucket_king/CardBox_lid.stl?v=e37ac605,../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf,../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=68f2971f,../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0,../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=a6a1f320,../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3,../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=703f85ab,../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb,../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=198ef8e7,../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e,../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=37814433,../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3,../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=2273f3d9,../_stl/boxes/bucket_king/spacer_1.stl?v=0c41ab51" download="BucketKing_full_packing.stl">⬇ Download Full Box Packing STL (<code>BucketKing_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -47,7 +47,7 @@ Parts Overview
      - Packed Position
      - Pieces / Contents
    * - :ref:`CardBox <box-bucket_king-cardbox>`
-     - :ref:`BoxType.CAP <box-type-cap>`
+     - :ref:`BoxType.SLIDING <box-type-sliding>`
      - ``138 × 73 × 68 mm``
      - ``(0, 0, 0)``
      - 80x Animal Suit Cards
@@ -114,7 +114,7 @@ Individual Boxes & Parts
 CardBox
 ^^^^^^^
 
-- **Box Type**: :ref:`BoxType.CAP <box-type-cap>`
+- **Box Type**: :ref:`BoxType.SLIDING <box-type-sliding>`
 - **Outer Dimensions**: ``138 × 73 × 68 mm``
 - **Packed Position**: ``(0, 0, 0)``
 - **Pieces / Contents**: 80x Animal Suit Cards
@@ -122,30 +122,30 @@ CardBox
 
 **Assembled Box (CardBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/bucket_king/CardBox_body.stl?v=3ea92382,../_stl/boxes/bucket_king/CardBox_lid.stl?v=592e419e
+.. stl:: ../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea,../_stl/boxes/bucket_king/CardBox_lid.stl?v=e37ac605
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/CardBox_body.stl?v=3ea92382" data-stl-combine="../_stl/boxes/bucket_king/CardBox_body.stl?v=3ea92382,../_stl/boxes/bucket_king/CardBox_lid.stl?v=592e419e" download="CardBox_assembled.stl">⬇ Download Assembled CardBox STL (<code>CardBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea" data-stl-combine="../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea,../_stl/boxes/bucket_king/CardBox_lid.stl?v=e37ac605" download="CardBox_assembled.stl">⬇ Download Assembled CardBox STL (<code>CardBox_assembled.stl</code>)</a></p>
 
 **Part: CardBox Body**
 
-.. stl:: ../_stl/boxes/bucket_king/CardBox_body.stl?v=3ea92382
+.. stl:: ../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/CardBox_body.stl?v=3ea92382" download="CardBox_body.stl">⬇ Download CardBox Body STL (<code>CardBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea" download="CardBox_body.stl">⬇ Download CardBox Body STL (<code>CardBox_body.stl</code>)</a></p>
 
 **Part: CardBox Lid**
 
-.. stl:: ../_stl/boxes/bucket_king/CardBox_lid.stl?v=592e419e
+.. stl:: ../_stl/boxes/bucket_king/CardBox_lid.stl?v=e37ac605
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/CardBox_lid.stl?v=592e419e" download="CardBox_lid.stl">⬇ Download CardBox Lid STL (<code>CardBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/CardBox_lid.stl?v=e37ac605" download="CardBox_lid.stl">⬇ Download CardBox Lid STL (<code>CardBox_lid.stl</code>)</a></p>
 
 .. _box-bucket_king-playerbox_1:
 
