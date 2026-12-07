@@ -628,6 +628,9 @@ def _build_logo_parts(
         margin = builder.border_margin
         logo_w = width - 2 * margin
         logo_l = length - 2 * margin
+        if builder.label_logo_size_mm is not None:
+            logo_w = min(logo_w, builder.label_logo_size_mm)
+            logo_l = min(logo_l, builder.label_logo_size_mm)
         target_cx, target_cy = width / 2.0, length / 2.0
     if logo_w <= 0 or logo_l <= 0:
         return None

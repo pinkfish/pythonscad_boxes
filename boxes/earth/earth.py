@@ -3,6 +3,7 @@
 """Earth (+ Abundance expansion) board game organizer.
 
 BoardGameGeek: https://boardgamegeek.com/boardgame/350184/earth
+Rulebook: https://insideupgames.com/earth-rules-faq-and-card-index/
 Ports boxes/earth/earth.scad to the pyboxbuilder Project API.
 Organizes all 26 boxes/trays: 4 main Earth card boxes + small Earth card box,
 Ecosystem/Fauna/Island/Climate/Solo/Season/Abundance card boxes, Start token
@@ -270,6 +271,21 @@ def _lid(
     )
 
 
+def _icon_lid(
+    logo_file: str,
+    icon_color: str,
+    *,
+    logo_size: float = 38.0,
+) -> LidBuilder:
+    """Build an icon-only lid using an official Earth rulebook resource icon."""
+    return LidBuilder(
+        pattern=EARTH_PATTERN,
+        logo=str(ASSETS / logo_file),
+        logo_color=Color(icon_color),
+        label_logo_size_mm=logo_size,
+    )
+
+
 # ── 1. Row 0 (Y = 0..99): Main Earth Card Decks, Compost, Seed ───
 main_decks = [
     ("CardBox_Flora", "Earth", "forestgreen", (0.0, 0.0, 0.0), 85),
@@ -299,7 +315,7 @@ project.box(
     "CompostBox_1",
     size=(card_box_width, card_box_length, compost_box_height),
     position=(card_box_width * 3.0, 0.0, earth_small_box_height),
-    lid=_lid("Compost", "dimgray", shape=LabelShape.OVAL, logo_file="compost.svg", logo_size=15.0),
+    lid=_icon_lid("compost.svg", "dimgray", logo_size=38.0),
 ).compartment("Compost", holds_pieces=True, rounded_corners=wall_thickness, component="Soil Tokens", count=76)
 
 project.box(
@@ -307,7 +323,7 @@ project.box(
     "CompostBox_2",
     size=(card_box_width, card_box_length, compost_box_height),
     position=(card_box_width * 3.0, 0.0, earth_small_box_height + compost_box_height),
-    lid=_lid("Compost", "dimgray", shape=LabelShape.OVAL, logo_file="compost.svg", logo_size=15.0),
+    lid=_icon_lid("compost.svg", "dimgray", logo_size=38.0),
 ).compartment("Compost", holds_pieces=True, rounded_corners=wall_thickness, component="Soil Tokens", count=75)
 
 project.box(
@@ -316,7 +332,7 @@ project.box(
     size=(seed_box_length, seed_box_height, seed_box_width),
     position=(card_box_width * 4.0, 0.0, 0.0),
     pack_rotation=(90.0, 0.0, 90.0),
-    lid=_lid("Seeds", "saddlebrown", shape=LabelShape.OVAL),
+    lid=_icon_lid("seed.svg", "saddlebrown", logo_size=26.0),
 ).compartment("Seeds", holds_pieces=True, rounded_corners=wall_thickness, component="Seed Tokens", count=32)
 
 project.box(
@@ -612,7 +628,7 @@ project.box(
     "CanopyBox",
     size=(canopy_box_width, canopy_box_length, canopy_box_height),
     position=(0.0, card_box_length * 2.0, 0.0),
-    lid=_lid("Canopy", "peru", shape=LabelShape.OVAL, logo_file="canopy.svg", logo_size=18.0),
+    lid=_icon_lid("canopy.svg", "peru", logo_size=44.0),
 ).compartment(
     "CanopiesAndTrunks",
     holds_pieces=True,
@@ -633,7 +649,7 @@ project.box(
     "SproutBox",
     size=(sprout_box_width, sprout_box_length, sprout_box_height),
     position=(canopy_box_width, card_box_length * 2.0, score_pad_box_height),
-    lid=_lid("Sprouts", "limegreen", shape=LabelShape.OVAL, logo_file="sprout.svg", logo_size=16.0),
+    lid=_icon_lid("sprout.svg", "limegreen", logo_size=42.0),
 ).compartment("SproutCubes", holds_pieces=True, rounded_corners=wall_thickness, component="Sprout Cubes", count=195)
 
 # ── Export ────────────────────────────────────────────────────────
