@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Official Emberleaf 5-pointed leaf emblem (Rulebook p.1 & p.3 score token) -->
+  <path fill="#000000" d="
+    M 50,6
+    L 60,30 L 76,22 L 72,40 L 94,44 L 74,58 L 80,74 L 56,70
+    L 54,94 L 46,94 L 44,70
+    L 20,74 L 26,58 L 6,44 L 28,40 L 24,22 L 40,30
+    Z"/>
+</svg>

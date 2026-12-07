@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Official Emberleaf Trophy chalice icon (Rulebook p.7) -->
+  <path fill="#000000" fill-rule="evenodd" d="
+    M 22,12 L 78,12 L 78,22
+    L 90,22 C 92,38 84,52 70,54
+    C 66,62 60,67 56,69 L 56,82 L 72,82 L 76,92 L 24,92 L 28,82 L 44,82 L 44,69
+    C 40,67 34,62 30,54
+    C 16,52 8,38 10,22 L 22,22 Z
+    M 18,30 C 17,39 21,45 28,46 L 26,30 Z
+    M 82,30 L 74,30 L 72,46 C 79,45 83,39 82,30 Z"/>
+</svg>

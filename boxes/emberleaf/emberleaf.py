@@ -3,6 +3,7 @@
 """Emberleaf board game organizer.
 
 BoardGameGeek: https://boardgamegeek.com/boardgame/426513/emberleaf
+Rulebook: https://thecityofkings.com/games/emberleaf/resources/
 Ports boxes/emberleaf/emberleaf.scad to the pyboxbuilder Project API.
 Organizes 5 player animal meeple boxes (black, red, yellow, blue, grey),
 4 material boxes (food, stone, honey, wood), 3 main card boxes (favors,
@@ -385,10 +386,10 @@ for label, color_name, hero_svg, hero_rot, pos in player_placements:
         size=(PLAYER_BOX_WIDTH, PLAYER_BOX_LENGTH, PLAYER_BOX_HEIGHT),
         position=pos,
         lid=_ember_lid(
-            label.replace("PlayerBox", "Player "),
+            "Player",
             color_name,
             shape=LabelShape.SHIELD,
-            logo_path=str(SVG_DIR / hero_svg),
+            logo_path=str(ASSETS / "emberleaf.svg"),
             logo_size=16.0,
         ),
     ).compartment(
@@ -466,11 +467,11 @@ for label, text, color_name, row_idx, comp_name, comp_count in card_configs:
 col2_x = PLAYER_BOX_WIDTH + CARD_BOX_WIDTH
 
 player_card_configs = [
-    ("CardBoxPlayerBlack", "Player Black", "black"),
-    ("CardBoxPlayerBlue", "Player Blue", "navy"),
-    ("CardBoxPlayerYellow", "Player Yellow", "gold"),
-    ("CardBoxPlayerGrey", "Player Grey", "gray"),
-    ("CardBoxPlayerRed", "Player Red", "darkred"),
+    ("CardBoxPlayerBlack", "Player", "black"),
+    ("CardBoxPlayerBlue", "Player", "navy"),
+    ("CardBoxPlayerYellow", "Player", "gold"),
+    ("CardBoxPlayerGrey", "Player", "gray"),
+    ("CardBoxPlayerRed", "Player", "darkred"),
 ]
 
 for layer_idx, (label, text, color_name) in enumerate(player_card_configs):
@@ -583,7 +584,7 @@ project.box(
     "CommonBox",
     size=(COMMON_BOX_WIDTH, COMMON_BOX_LENGTH, COMMON_BOX_HEIGHT),
     position=(col2_x, PLAYER_CARD_BOX_LENGTH, 0.0),
-    lid=_ember_lid("Trophy", "saddlebrown"),
+    lid=_ember_lid("Trophy", "saddlebrown", logo_path=str(ASSETS / "trophy.svg"), logo_size=16.0),
 ).compartment(
     "CommonHexesAndTrophies",
     size=(common_inner_width, common_inner_length),
