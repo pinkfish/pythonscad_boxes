@@ -179,6 +179,7 @@ for col_x, group in ((0.0, left_ribbons), (right_col_x, right_ribbons)):
         r_box.compartment(
             "Ribbons",
             holds_pieces=True,
+            rounded_corners=wall_thickness,
             component=comp_name,
             count=qty,
         )
