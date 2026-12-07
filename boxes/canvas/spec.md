@@ -21,7 +21,7 @@ This document details the layout, component inventory, sub-box specifications, a
 |---|---|---|---|---|
 | Transparent Art Cards & Scoring Cards | Two `70 x 120mm` Tarot card stacks | `ArtCardsBox_Left` & `ArtCardsBox_Right` (`73 x 124 x 30mm` each, `FingerCut.THROUGH_FLOOR` on open lid-entry end) | Sliding Lid | Pill-framed darkslateblue lids (Circle pattern) |
 | Rolled Cloth Playmat | Rolled cloth mat (~45mm diameter) | `PlaymatSpacer` (`50 x 247 x 29mm` at `X = 73..123mm`) | No-Lid Cradle | Open front/back ends, 50% mid-wall height (`14.5mm`), full-height (`29mm`) 30mm end walls |
-| Ribbon Tokens (6 Types) | Red, Green, Grey, Blue, Purple, Palette ribbon award tokens | `RibbonBox_Red` .. `RibbonBox_Palette` (`73 x 41 x 29mm`, `holds_pieces=True` smooth rounded-bottom trays, solid walls) | Cap Lid | Pill-framed color-coded lids (Circle pattern) |
+| Ribbon Tokens (6 Types) | Red, Green, Grey, Blue, Purple, Palette ribbon award tokens | `RibbonBox_Red` .. `RibbonBox_Palette` (`73 x 41 x 29mm`, `holds_pieces=True`, `rounded_corners=3.0mm` matching wall thickness, solid walls) | Cap Lid | Pill-framed color-coded lids (Circle pattern) |
 
 ---
 
