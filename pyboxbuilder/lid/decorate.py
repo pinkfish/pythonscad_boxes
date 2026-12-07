@@ -256,8 +256,9 @@ def decorate_lid(
         result.skipped_label = True
 
     logo_target = label.image_slot if label is not None else None
+    logo_angle = label.image_angle if label is not None else 0.0
     logo_parts = (
-        _build_logo_parts(resolved, width, length, mode_str, target_box=logo_target)
+        _build_logo_parts(resolved, width, length, mode_str, target_box=logo_target, rotation=logo_angle)
         if resolved.logo is not None
         else None
     )
@@ -615,6 +616,7 @@ def _build_logo_parts(
     length: float,
     mode: str,
     target_box: tuple[float, float, float, float] | None = None,
+    rotation: float = 0.0,
 ) -> list[tuple[Bosl2Solid, Color | None]] | None:
     """Build single- or multi-colored logo/shape solids, centered on the lid face or inside ``target_box``."""
     if builder.logo is None or builder.logo == () or builder.logo == []:
@@ -630,6 +632,11 @@ def _build_logo_parts(
     if logo_w <= 0 or logo_l <= 0:
         return None
 
+    # When rotating 90 deg to match a vertical label, size the upright logo to
+    # the unrotated local slot (logo_l x logo_w) before rotating into place.
+    quarter_turn = abs((rotation % 180.0) - 90.0) < 1e-3
+    fit_w, fit_l = (logo_l, logo_w) if quarter_turn else (logo_w, logo_l)
+
     depth = INLAY_DEPTH_MM
     raw_logo = builder.logo
     fallback = builder.logo_color
@@ -637,7 +644,7 @@ def _build_logo_parts(
     from pathlib import Path
 
     if callable(raw_logo):
-        produced = raw_logo(logo_w, logo_l, depth)
+        produced = raw_logo(fit_w, fit_l, depth)
         if produced is None:
             return None
         if hasattr(produced, "inlays"):
@@ -646,22 +653,26 @@ def _build_logo_parts(
             parts = _collect_sequence_parts(produced, depth, fallback)
         else:
             parts = _extract_colored_solids(produced, fallback)
-        # Callables already compute layout/scale for (logo_w, logo_l, depth); keep XY as returned
+        # Callables already compute layout/scale for (fit_w, fit_l, depth); keep XY as returned
+        if rotation:
+            parts = [(s.rotate([0.0, 0.0, rotation]), c) for s, c in parts]
         parts = [(s.translate([target_cx, target_cy, 0.0]), c) for s, c in parts]
         return parts or None
 
     if isinstance(raw_logo, (str, Path)) or hasattr(raw_logo, "inlays"):
         raw_parts = _to_solid_part(raw_logo, depth, fallback)
-        scaled = _center_and_scale_parts(raw_parts, logo_w, logo_l, depth, rescale_xy=True)
+        scaled = _center_and_scale_parts(raw_parts, fit_w, fit_l, depth, rescale_xy=True)
     elif isinstance(raw_logo, (list, tuple)):
         raw_parts = _collect_sequence_parts(raw_logo, depth, fallback)
-        scaled = _center_and_scale_parts(raw_parts, logo_w, logo_l, depth, rescale_xy=True)
+        scaled = _center_and_scale_parts(raw_parts, fit_w, fit_l, depth, rescale_xy=True)
     else:
         raw_parts = _extract_colored_solids(raw_logo, fallback)
-        scaled = _center_and_scale_parts(raw_parts, logo_w, logo_l, depth, rescale_xy=True)
+        scaled = _center_and_scale_parts(raw_parts, fit_w, fit_l, depth, rescale_xy=True)
 
     if not scaled:
         return None
+    if rotation:
+        scaled = [(s.rotate([0.0, 0.0, rotation]), c) for s, c in scaled]
     return [(s.translate([target_cx, target_cy, 0.0]), c) for s, c in scaled]
 
 
