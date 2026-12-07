@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 100" width="90" height="100">
+  <!-- Biome Yellow/Tan Player Point Token: Giraffe silhouette -->
+  <path fill="#000000" d="
+    M 22,4
+    C 26,4 28,8 28,12
+    C 32,8 36,6 38,10
+    C 40,14 36,18 34,20
+    L 42,48
+    C 54,48 68,50 76,58
+    C 82,64 84,72 82,82
+    L 76,96
+    L 66,96
+    L 68,72
+    L 48,72
+    L 46,96
+    L 36,96
+    L 36,68
+    L 26,28
+    L 12,26
+    C 8,25 8,18 14,16
+    L 20,14
+    C 18,8 19,4 22,4
+    Z"/>
+</svg>

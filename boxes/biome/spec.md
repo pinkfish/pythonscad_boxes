@@ -23,8 +23,8 @@ This document details the layout, component inventory, sub-box specifications, a
 
 | Component | Quantity / Dimension | Storage Location | Box Type | Lid Style / Decoration |
 |---|---|---|---|---|
-| Player Bits (4 Colors) | Red, Blue, Green, Yellow wooden cubes & tokens | `PlayerBox_Red` .. `PlayerBox_Yellow` (4 boxes) | Cap Lid | Color-coded Framed lids (rounded-bottom piece trays, solid walls) |
-| Food & Animal Tokens (8 Types) | Mouse, Sun, Fish, Leaf, Spider, Berry, Chicks, Rabbits | `Resource_Mouse` .. `Resource_Rabbits` (8 boxes) | Cap Lid | Color-coded Framed lids with SVG icons (rounded-bottom piece trays, solid walls) |
+| Player Bits (4 Colors) | Red, Blue, Green, Yellow wooden cubes & animal point tokens | `PlayerBox_Red` .. `PlayerBox_Yellow` (4 boxes) | Cap Lid | Color-coded Framed lids with Kangaroo/Koala/Penguin/Giraffe SVGs (rounded-bottom piece trays, solid walls) |
+| Food & Animal Tokens (8 Types) | Mouse, Sun, Fish, Leaf, Spider, Berry, Chicks, Rabbits | `Resource_Mouse` .. `Resource_Rabbits` (8 boxes) | Cap Lid | Color-coded Framed lids with official token silhouette SVGs (rounded-bottom piece trays, solid walls) |
 | Nest Player Boards | 4 cardboard nest strips (`45.0 x 180.0mm`) | `NestBox` | Cap Lid | Framed "Nests" (Peru, rounded-bottom tray, solid walls) |
 | Main Plant & Animal Cards | 2 main play decks (`66.0 x 91.0mm`) | `CardBox_MainDeck1`, `CardBox_MainDeck2` (2 boxes) | Sliding Lid | Framed "Play" (single open-end scoop, `is_card=True`) |
 | Starting Cards | 14 starting cards | `CardBox_Starting` | Sliding Lid | Framed "Starting" (single open-end scoop, `is_card=True`) |

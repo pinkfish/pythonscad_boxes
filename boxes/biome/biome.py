@@ -3,6 +3,7 @@
 """Biome board game organizer.
 
 BoardGameGeek: https://boardgamegeek.com/boardgame/382549/biome
+Rulebook: https://www.lionessgames.com/rulebooks
 Ports boxes/biome/biome.scad to the pyboxbuilder Project API.
 Organizes 4 player boxes, 8 wooden resource boxes (mouse, sun, fish, leaf,
 spider, berry, chicks, rabbits), nest boards tray, climate spinner holder,
@@ -180,10 +181,16 @@ def _biome_lid(
 # ── Column 0: Player & Resource Trays (4x3 stack at X = 0 .. 57) ──
 col0_layers: list[list[tuple[str, str, str, str | None, dict[str, int]]]] = [
     [
-        ("PlayerBox_Red", "Red", "darkred", None, {"Player Wooden Cubes": 16, "Player Point Trackers": 1}),
-        ("PlayerBox_Blue", "Blue", "navy", None, {"Player Wooden Cubes": 16, "Player Point Trackers": 1}),
-        ("PlayerBox_Green", "Green", "green", None, {"Player Wooden Cubes": 16, "Player Point Trackers": 1}),
-        ("PlayerBox_Yellow", "Yellow", "goldenrod", None, {"Player Wooden Cubes": 16, "Player Point Trackers": 1}),
+        ("PlayerBox_Red", "Red", "darkred", "kangaroo.svg", {"Player Wooden Cubes": 16, "Player Point Trackers": 1}),
+        ("PlayerBox_Blue", "Blue", "navy", "koala.svg", {"Player Wooden Cubes": 16, "Player Point Trackers": 1}),
+        ("PlayerBox_Green", "Green", "green", "penguin.svg", {"Player Wooden Cubes": 16, "Player Point Trackers": 1}),
+        (
+            "PlayerBox_Yellow",
+            "Yellow",
+            "goldenrod",
+            "giraffe.svg",
+            {"Player Wooden Cubes": 16, "Player Point Trackers": 1},
+        ),
     ],
     [
         ("Resource_Mouse", "Mouse", "gray", "mouse.svg", {"Mouse Resource Tokens": 20}),
