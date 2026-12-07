@@ -198,16 +198,17 @@ for idx, (num, frame_col) in enumerate(player_colors):
         lid=LidBuilder(
             text="Buckets",
             label_mode=LabelMode.FRAMED,
-            label_shape=LabelShape.PILL,
+            label_shape=LabelShape.CHAMFERED,
             label_finial=LabelFinial.TRIPLE_DOT,
             font=BUCKET_FONT,
             pattern=BUCKET_PATTERN,
             text_color=player_ink,
             frame_color=Color(frame_col),
+            border_margin_mm=5.0,
             logo=BUCKET_SVG,
             logo_color=player_ink,
             logo_position="left",
-            label_logo_size_mm=15.0,
+            label_logo_size_mm=11.0,
         ),
     )
     p_box.compartment(

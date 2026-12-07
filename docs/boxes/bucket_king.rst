@@ -16,12 +16,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea,../_stl/boxes/bucket_king/CardBox_lid.stl?v=e37ac605,../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf,../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=68f2971f,../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0,../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=a6a1f320,../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3,../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=703f85ab,../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb,../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=198ef8e7,../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e,../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=37814433,../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3,../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=2273f3d9,../_stl/boxes/bucket_king/spacer_1.stl?v=0c41ab51
+.. stl:: ../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea,../_stl/boxes/bucket_king/CardBox_lid.stl?v=e37ac605,../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf,../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=11696210,../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0,../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=26cd4e3c,../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3,../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=42de3953,../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb,../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=50b51093,../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e,../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=21426652,../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3,../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=d777cc2b,../_stl/boxes/bucket_king/spacer_1.stl?v=0c41ab51
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea" data-stl-combine="../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea,../_stl/boxes/bucket_king/CardBox_lid.stl?v=e37ac605,../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf,../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=68f2971f,../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0,../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=a6a1f320,../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3,../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=703f85ab,../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb,../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=198ef8e7,../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e,../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=37814433,../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3,../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=2273f3d9,../_stl/boxes/bucket_king/spacer_1.stl?v=0c41ab51" download="BucketKing_full_packing.stl">⬇ Download Full Box Packing STL (<code>BucketKing_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea" data-stl-combine="../_stl/boxes/bucket_king/CardBox_body.stl?v=58d552ea,../_stl/boxes/bucket_king/CardBox_lid.stl?v=e37ac605,../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf,../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=11696210,../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0,../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=26cd4e3c,../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3,../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=42de3953,../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb,../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=50b51093,../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e,../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=21426652,../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3,../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=d777cc2b,../_stl/boxes/bucket_king/spacer_1.stl?v=0c41ab51" download="BucketKing_full_packing.stl">⬇ Download Full Box Packing STL (<code>BucketKing_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -160,12 +160,12 @@ PlayerBox_1
 
 **Assembled Box (PlayerBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf,../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=68f2971f
+.. stl:: ../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf,../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=11696210
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf" data-stl-combine="../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf,../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=68f2971f" download="PlayerBox_1_assembled.stl">⬇ Download Assembled PlayerBox_1 STL (<code>PlayerBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf" data-stl-combine="../_stl/boxes/bucket_king/PlayerBox_1_body.stl?v=af28a4bf,../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=11696210" download="PlayerBox_1_assembled.stl">⬇ Download Assembled PlayerBox_1 STL (<code>PlayerBox_1_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_1 Body**
 
@@ -178,12 +178,12 @@ PlayerBox_1
 
 **Part: PlayerBox_1 Lid**
 
-.. stl:: ../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=68f2971f
+.. stl:: ../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=11696210
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=68f2971f" download="PlayerBox_1_lid.stl">⬇ Download PlayerBox_1 Lid STL (<code>PlayerBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/PlayerBox_1_lid.stl?v=11696210" download="PlayerBox_1_lid.stl">⬇ Download PlayerBox_1 Lid STL (<code>PlayerBox_1_lid.stl</code>)</a></p>
 
 .. _box-bucket_king-playerbox_2:
 
@@ -198,12 +198,12 @@ PlayerBox_2
 
 **Assembled Box (PlayerBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0,../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=a6a1f320
+.. stl:: ../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0,../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=26cd4e3c
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0" data-stl-combine="../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0,../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=a6a1f320" download="PlayerBox_2_assembled.stl">⬇ Download Assembled PlayerBox_2 STL (<code>PlayerBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0" data-stl-combine="../_stl/boxes/bucket_king/PlayerBox_2_body.stl?v=daf604c0,../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=26cd4e3c" download="PlayerBox_2_assembled.stl">⬇ Download Assembled PlayerBox_2 STL (<code>PlayerBox_2_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_2 Body**
 
@@ -216,12 +216,12 @@ PlayerBox_2
 
 **Part: PlayerBox_2 Lid**
 
-.. stl:: ../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=a6a1f320
+.. stl:: ../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=26cd4e3c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=a6a1f320" download="PlayerBox_2_lid.stl">⬇ Download PlayerBox_2 Lid STL (<code>PlayerBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/PlayerBox_2_lid.stl?v=26cd4e3c" download="PlayerBox_2_lid.stl">⬇ Download PlayerBox_2 Lid STL (<code>PlayerBox_2_lid.stl</code>)</a></p>
 
 .. _box-bucket_king-playerbox_3:
 
@@ -236,12 +236,12 @@ PlayerBox_3
 
 **Assembled Box (PlayerBox_3 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3,../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=703f85ab
+.. stl:: ../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3,../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=42de3953
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3" data-stl-combine="../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3,../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=703f85ab" download="PlayerBox_3_assembled.stl">⬇ Download Assembled PlayerBox_3 STL (<code>PlayerBox_3_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3" data-stl-combine="../_stl/boxes/bucket_king/PlayerBox_3_body.stl?v=2d367ad3,../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=42de3953" download="PlayerBox_3_assembled.stl">⬇ Download Assembled PlayerBox_3 STL (<code>PlayerBox_3_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_3 Body**
 
@@ -254,12 +254,12 @@ PlayerBox_3
 
 **Part: PlayerBox_3 Lid**
 
-.. stl:: ../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=703f85ab
+.. stl:: ../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=42de3953
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=703f85ab" download="PlayerBox_3_lid.stl">⬇ Download PlayerBox_3 Lid STL (<code>PlayerBox_3_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/PlayerBox_3_lid.stl?v=42de3953" download="PlayerBox_3_lid.stl">⬇ Download PlayerBox_3 Lid STL (<code>PlayerBox_3_lid.stl</code>)</a></p>
 
 .. _box-bucket_king-playerbox_4:
 
@@ -274,12 +274,12 @@ PlayerBox_4
 
 **Assembled Box (PlayerBox_4 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb,../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=198ef8e7
+.. stl:: ../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb,../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=50b51093
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb" data-stl-combine="../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb,../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=198ef8e7" download="PlayerBox_4_assembled.stl">⬇ Download Assembled PlayerBox_4 STL (<code>PlayerBox_4_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb" data-stl-combine="../_stl/boxes/bucket_king/PlayerBox_4_body.stl?v=0770faeb,../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=50b51093" download="PlayerBox_4_assembled.stl">⬇ Download Assembled PlayerBox_4 STL (<code>PlayerBox_4_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_4 Body**
 
@@ -292,12 +292,12 @@ PlayerBox_4
 
 **Part: PlayerBox_4 Lid**
 
-.. stl:: ../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=198ef8e7
+.. stl:: ../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=50b51093
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=198ef8e7" download="PlayerBox_4_lid.stl">⬇ Download PlayerBox_4 Lid STL (<code>PlayerBox_4_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/PlayerBox_4_lid.stl?v=50b51093" download="PlayerBox_4_lid.stl">⬇ Download PlayerBox_4 Lid STL (<code>PlayerBox_4_lid.stl</code>)</a></p>
 
 .. _box-bucket_king-playerbox_5:
 
@@ -312,12 +312,12 @@ PlayerBox_5
 
 **Assembled Box (PlayerBox_5 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e,../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=37814433
+.. stl:: ../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e,../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=21426652
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e" data-stl-combine="../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e,../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=37814433" download="PlayerBox_5_assembled.stl">⬇ Download Assembled PlayerBox_5 STL (<code>PlayerBox_5_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e" data-stl-combine="../_stl/boxes/bucket_king/PlayerBox_5_body.stl?v=5045129e,../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=21426652" download="PlayerBox_5_assembled.stl">⬇ Download Assembled PlayerBox_5 STL (<code>PlayerBox_5_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_5 Body**
 
@@ -330,12 +330,12 @@ PlayerBox_5
 
 **Part: PlayerBox_5 Lid**
 
-.. stl:: ../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=37814433
+.. stl:: ../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=21426652
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=37814433" download="PlayerBox_5_lid.stl">⬇ Download PlayerBox_5 Lid STL (<code>PlayerBox_5_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/PlayerBox_5_lid.stl?v=21426652" download="PlayerBox_5_lid.stl">⬇ Download PlayerBox_5 Lid STL (<code>PlayerBox_5_lid.stl</code>)</a></p>
 
 .. _box-bucket_king-playerbox_6:
 
@@ -350,12 +350,12 @@ PlayerBox_6
 
 **Assembled Box (PlayerBox_6 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3,../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=2273f3d9
+.. stl:: ../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3,../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=d777cc2b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3" data-stl-combine="../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3,../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=2273f3d9" download="PlayerBox_6_assembled.stl">⬇ Download Assembled PlayerBox_6 STL (<code>PlayerBox_6_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3" data-stl-combine="../_stl/boxes/bucket_king/PlayerBox_6_body.stl?v=1640c8a3,../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=d777cc2b" download="PlayerBox_6_assembled.stl">⬇ Download Assembled PlayerBox_6 STL (<code>PlayerBox_6_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_6 Body**
 
@@ -368,12 +368,12 @@ PlayerBox_6
 
 **Part: PlayerBox_6 Lid**
 
-.. stl:: ../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=2273f3d9
+.. stl:: ../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=d777cc2b
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=2273f3d9" download="PlayerBox_6_lid.stl">⬇ Download PlayerBox_6 Lid STL (<code>PlayerBox_6_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/bucket_king/PlayerBox_6_lid.stl?v=d777cc2b" download="PlayerBox_6_lid.stl">⬇ Download PlayerBox_6 Lid STL (<code>PlayerBox_6_lid.stl</code>)</a></p>
 
 Spacer Trays
 ------------

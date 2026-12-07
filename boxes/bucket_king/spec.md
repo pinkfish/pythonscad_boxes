@@ -21,7 +21,7 @@ This document details the layout, component inventory, sub-box specifications, a
 | Component | Quantity / Dimension | Storage Location | Box Type | Lid Style / Decoration |
 |---|---|---|---|---|
 | Card Deck | Animal suit cards (`68 x 92mm`, 80 cards) | `CardBox` (`138 x 73 x 68mm`, `2.5mm` walls, single well + `THROUGH_FLOOR` open-end scoop) | Sliding Lid | Double-framed "Bucket King" (Royal Blue) |
-| Player Bucket Tokens (6 Players) | 15 Cardboard buckets per player (`3 + 4 + 4 + 4` bucket-shaped wells, `2.0mm` tiles) | `PlayerBox_1` .. `PlayerBox_6` (`69 x 71 x 13.5mm`, 2×3 grid) | Cap Lid | Pill-framed "Buckets" (6 player colors) |
+| Player Bucket Tokens (6 Players) | 15 Cardboard buckets per player (`3 + 4 + 4 + 4` bucket-shaped wells, `2.0mm` tiles) | `PlayerBox_1` .. `PlayerBox_6` (`69 x 71 x 13.5mm`, 2×3 grid) | Cap Lid | Chamfered-framed "Buckets" + `11mm` bucket icon (6 player colors) |
 | Automatic Spacers | Upper layer above `PlayerBox_1..6` (`Z = 13.5 .. 68.0mm`) | Derived automatically | No-Lid Tray | Auto finger scoops |
 
 ---
