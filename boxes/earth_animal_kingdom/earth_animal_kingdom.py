@@ -165,7 +165,7 @@ project.box(
 
 # ── 2. Canopy Toppers Box ─────────────────────────────────────────
 project.box(
-    BoxType.CAP,
+    BoxType.FILAMENT_HINGE,
     "ExpansionCanopyBox",
     size=(canopy_box_width, canopy_box_length, canopy_box_height),
     lid=_icon_lid("canopy.svg", "peru", logo_size=24.0, border_margin_mm=7.0),
