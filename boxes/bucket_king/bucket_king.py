@@ -5,9 +5,10 @@
 BoardGameGeek: https://boardgamegeek.com/boardgame/3201/bucket-king
 Ports examples/bucket_king.scad to the pyboxbuilder Project API.
 Organizes:
-- 1 CardBox (single full-width well for 68 x 92mm cards with left finger scoop)
-- 6 PlayerBoxes (69 x 71 x 34.5mm, each with a 2x2 grid of 3+4+4+4 = 15
-  bucket-shaped tile wells and finger access cutouts)
+- 1 CardBox (single full-width well for 68 x 92mm cards with through-floor
+  left finger scoop for easy push-up retrieval)
+- 6 PlayerBoxes (69 x 71 x 13.5mm, each with a 2x2 grid of 3+4+4+4 = 15
+  bucket-shaped tile wells and smooth spherical finger-pinch bowls)
 - Automated spacer tray above the 2x3 player box layer.
 """
 
@@ -25,7 +26,9 @@ from pyboxbuilder import (
     BoxType,
     Color,
     CompartmentElement,
+    Cut,
     ElementShape,
+    FingerCut,
     LabelFinial,
     LabelMode,
     LabelShape,
@@ -59,7 +62,9 @@ card_box_height = box_height - 2.0                              # 68.0mm
 
 player_box_width = (box_width - 2.0) / 2.0                      # 69.0mm
 player_box_length = (box_length - 2.0 - card_box_length) / 3.0  # 71.0mm
-player_box_height = (box_height - 1.0) / 2.0                    # 34.5mm
+# 4 tiles * 2.0mm + 0.5mm clearance = 8.5mm max stack; 13.5mm outer (9.5mm interior)
+# avoids a 22mm solid plastic brick while still giving CapBox full corner cutouts.
+player_box_height = 13.5                                        # 13.5mm (was 34.5mm)
 
 SVG_DIR = Path(__file__).resolve().parent / "svg"
 BUCKET_SVG = str(SVG_DIR / "bucket.svg")
@@ -98,7 +103,7 @@ def _player_bucket_elements(
                     label=f"BucketStack_{j * 2 + i + 1}",
                 )
             )
-            # Top & bottom finger-pinch slots for easy tile retrieval
+            # Top & bottom smooth spherical finger-pinch bowls for easy tile retrieval
             finger_d = 12.0
             for side_idx, fy in enumerate((by, by + bucket_length)):
                 clamped_y = max(finger_d / 2.0, min(inner_length - finger_d / 2.0, fy))
@@ -107,7 +112,6 @@ def _player_bucket_elements(
                         offset=(cx - finger_d / 2.0, clamped_y - finger_d / 2.0),
                         size=(finger_d, finger_d),
                         shape=ElementShape.CIRCLE,
-                        bottom_rounding=3.0,
                         depth=depth,
                         z_offset=z_off,
                         pull_out=False,
@@ -142,12 +146,13 @@ project.define_tile(
 BUCKET_PATTERN = PatternBuilder(PatternType.CIRCLE)
 BUCKET_FONT = "Futura:style=Bold"
 
-# ── 1. Playing Card Box (single full-width compartment + left finger hole) ──
+# ── 1. Playing Card Box (single full-width well + through-floor left scoop) ──
 c_box = project.box(
     BoxType.CAP,
     "CardBox",
     size=(card_box_width, card_box_length, card_box_height),
     position=(0.0, 0.0, 0.0),
+    wall_thickness=2.5,
     lid=LidBuilder(
         text="Bucket King",
         label_mode=LabelMode.FRAMED,
@@ -159,8 +164,13 @@ c_box = project.box(
         frame_color=Color("royalblue"),
     ),
 )
-c_box.compartment("Cards", component="Animal Suit Cards", count=80)
-c_box.finger_hole(ScoopSide.LEFT, width=20.0)
+c_box.compartment(
+    "Cards",
+    cut=Cut(FingerCut.THROUGH_FLOOR, side=ScoopSide.LEFT),
+    is_card=True,
+    component="Animal Suit Cards",
+    count=80,
+)
 
 # ── 2. Six Player Bucket Boxes (2x3 grid behind CardBox) ──────────
 player_inner_w = player_box_width - 2.0 * wall_thickness
@@ -185,6 +195,7 @@ for idx, (num, frame_col) in enumerate(player_colors):
         f"PlayerBox_{num}",
         size=(player_box_width, player_box_length, player_box_height),
         position=(col * player_box_width, card_box_length + row * player_box_length, 0.0),
+        catch_size=0.35,
         lid=LidBuilder(
             text="Buckets",
             label_mode=LabelMode.FRAMED,

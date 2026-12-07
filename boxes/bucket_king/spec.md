@@ -20,21 +20,21 @@ This document details the layout, component inventory, sub-box specifications, a
 
 | Component | Quantity / Dimension | Storage Location | Box Type | Lid Style / Decoration |
 |---|---|---|---|---|
-| Card Deck | Animal suit cards (`68 x 92mm`) | `CardBox` (`138 x 73 x 68mm`, single well + left finger hole) | Cap Lid | Double-framed "Bucket King" (Royal Blue) |
-| Player Bucket Tokens (6 Players) | 15 Cardboard buckets per player (`3 + 4 + 4 + 4` bucket-shaped wells) | `PlayerBox_1` .. `PlayerBox_6` (`69 x 71 x 34.5mm`, 2×3 grid) | Cap Lid | Pill-framed "Buckets" (6 player colors) |
-| Automatic Spacers | Upper layer above `PlayerBox_1..6` | Derived automatically | No-Lid Tray | Auto finger scoops |
+| Card Deck | Animal suit cards (`68 x 92mm`, 80 cards) | `CardBox` (`138 x 73 x 68mm`, `2.5mm` walls, single well + `THROUGH_FLOOR` left scoop) | Cap Lid | Double-framed "Bucket King" (Royal Blue) |
+| Player Bucket Tokens (6 Players) | 15 Cardboard buckets per player (`3 + 4 + 4 + 4` bucket-shaped wells, `2.0mm` tiles) | `PlayerBox_1` .. `PlayerBox_6` (`69 x 71 x 13.5mm`, 2×3 grid) | Cap Lid | Pill-framed "Buckets" (6 player colors) |
+| Automatic Spacers | Upper layer above `PlayerBox_1..6` (`Z = 13.5 .. 68.0mm`) | Derived automatically | No-Lid Tray | Auto finger scoops |
 
 ---
 
 ## 3. Sub-Box Specifications
 
 ### 3.1 Card Box (Row 0, `Y = 0.0 .. 73.0mm`)
-* **Dimensions**: `138.0mm x 73.0mm x 68.0mm` (`134.0 x 69.0 x 64.0mm` interior).
-* **Arrangement**: Single full-width card well holding the `68 x 92mm` deck cleanly with a `20mm` left-wall finger hole for easy lifting.
+* **Dimensions**: `138.0mm x 73.0mm x 68.0mm` (`133.0 x 68.0 x 64.0mm` interior, `2.5mm` walls).
+* **Arrangement**: Single full-width card well holding the 80 `68 x 92mm` cards with a `FingerCut.THROUGH_FLOOR` left-wall scoop curving through the base floor for easy push-up retrieval.
 
 ### 3.2 Player Bucket Boxes (Rows 1–3, `Y = 73.0 .. 286.0mm`)
-* **Dimensions**: `69.0mm x 71.0mm x 34.5mm` each (`65.0 x 67.0 x 30.5mm` interior).
-* **Arrangement**: 2 columns across X × 3 rows along Y, each carved with a 2×2 grid of `28 x 32mm` bucket-shaped wells (`3 + 4 + 4 + 4 = 15` tiles) and finger-pinch slots.
+* **Dimensions**: `69.0mm x 71.0mm x 13.5mm` each (`65.0 x 67.0 x 9.5mm` interior; trimmed from `34.5mm` to eliminate 22mm of wasted solid base plastic).
+* **Arrangement**: 2 columns across X × 3 rows along Y, each carved with a 2×2 grid of `28 x 32mm` bucket-shaped wells (`3 + 4 + 4 + 4 = 15` tiles; max stack `8.5mm` deep) and smooth spherical finger-pinch bowls.
 
 ---
 
@@ -42,13 +42,13 @@ This document details the layout, component inventory, sub-box specifications, a
 
 ```
 +-------------------------------------------------------------------------------+
-| CardBox (Full width: 138.0mm x 73.0mm x 68.0mm, single well + left scoop)     |
+| CardBox (138.0 x 73.0 x 68.0mm, single well + THROUGH_FLOOR left scoop)       |
 +---------------------------------------+---------------------------------------+
-| PlayerBox_1 (69.0 x 71.0 x 34.5mm)    | PlayerBox_2 (69.0 x 71.0 x 34.5mm)    |
+| PlayerBox_1 (69.0 x 71.0 x 13.5mm)    | PlayerBox_2 (69.0 x 71.0 x 13.5mm)    |
 +---------------------------------------+---------------------------------------+
-| PlayerBox_3 (69.0 x 71.0 x 34.5mm)    | PlayerBox_4 (69.0 x 71.0 x 34.5mm)    |
+| PlayerBox_3 (69.0 x 71.0 x 13.5mm)    | PlayerBox_4 (69.0 x 71.0 x 13.5mm)    |
 +---------------------------------------+---------------------------------------+
-| PlayerBox_5 (69.0 x 71.0 x 34.5mm)    | PlayerBox_6 (69.0 x 71.0 x 34.5mm)    |
+| PlayerBox_5 (69.0 x 71.0 x 13.5mm)    | PlayerBox_6 (69.0 x 71.0 x 13.5mm)    |
 +---------------------------------------+---------------------------------------+
 |<------------------------------ 140.0mm -------------------------------------->|
 ```
