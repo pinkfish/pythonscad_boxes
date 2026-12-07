@@ -21,7 +21,7 @@ This document details the layout, component inventory, sub-box specifications, a
 | Component | Quantity / Dimension | Storage Location | Box Type | Lid Style / Decoration |
 |---|---|---|---|---|
 | Large Animal Cards | 36 Tarot/oversized animal habitat cards (`72 x 123mm`) | `AnimalCardsBox` | Sliding Lid | Framed "Animal Cards" (Maroon) |
-| Wooden Canopies | 20 Extra wooden canopy tree tops | `ExpansionCanopyBox` | Cap Lid | Icon-only Earth Growth rings (Peru), rounded resource tray (no finger scoop) |
+| Wooden Canopies | 20 Extra wooden canopy tree tops | `ExpansionCanopyBox` | Filament Hinge | Icon-only Earth Growth rings (Peru), rounded resource tray (no finger scoop) |
 | Sprout Cubes | 50 Extra green sprout resource cubes | `ExpansionSproutBox` | Cap Lid | Icon-only Earth Sprout cube (Forest Green), rounded resource tray (no finger scoop) |
 | Animal Habitat Tokens | Cutout wooden animal tokens | `AnimalTokensBox_1`, `AnimalTokensBox_2` | Cap Lid | Framed "Animal Tokens" (Goldenrod) |
 | Automatic Spacers | Remaining 3D void volume | Derived automatically | No-Lid Trays | Auto finger scoops |

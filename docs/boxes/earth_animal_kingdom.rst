@@ -9,19 +9,19 @@ Earth: Animal Kingdom expansion organizer.
 - **BoardGameGeek**: `https://boardgamegeek.com/boardgameexpansion/442298/earth-animal-kingdom <https://boardgamegeek.com/boardgameexpansion/442298/earth-animal-kingdom>`_
 - **Game Box Dimensions**: ``288 × 158 × 47 mm``
 - **Boxes**: 5 sub-box(es), 3 spacer tray(s)
-- **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.NO_LID <box-type-no-lid>`
+- **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.CAP <box-type-cap>`, :ref:`BoxType.FILAMENT_HINGE <box-type-filament-hinge>`, :ref:`BoxType.NO_LID <box-type-no-lid>`
 
 Full Box Packing
 ----------------
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=deb1b0f1,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=57497dd8,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_body.stl?v=e15b10cc,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_lid.stl?v=e3a27363,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=85942480,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=b7f425f0,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=939fae01,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=1e1715c3,../_stl/boxes/earth_animal_kingdom/spacer_1.stl?v=720458b3,../_stl/boxes/earth_animal_kingdom/spacer_2.stl?v=2efb4f1f,../_stl/boxes/earth_animal_kingdom/spacer_3.stl?v=a3a6937b
+.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=deb1b0f1,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=57497dd8,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_body.stl?v=e15b10cc,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_lid.stl?v=e3a27363,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=7be24c38,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=711bc852,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=939fae01,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=1e1715c3,../_stl/boxes/earth_animal_kingdom/spacer_1.stl?v=720458b3,../_stl/boxes/earth_animal_kingdom/spacer_2.stl?v=2efb4f1f,../_stl/boxes/earth_animal_kingdom/spacer_3.stl?v=a3a6937b
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=deb1b0f1" data-stl-combine="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=deb1b0f1,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=57497dd8,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_body.stl?v=e15b10cc,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_lid.stl?v=e3a27363,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=85942480,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=b7f425f0,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=939fae01,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=1e1715c3,../_stl/boxes/earth_animal_kingdom/spacer_1.stl?v=720458b3,../_stl/boxes/earth_animal_kingdom/spacer_2.stl?v=2efb4f1f,../_stl/boxes/earth_animal_kingdom/spacer_3.stl?v=a3a6937b" download="EarthAnimalKingdom_full_packing.stl">⬇ Download Full Box Packing STL (<code>EarthAnimalKingdom_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=deb1b0f1" data-stl-combine="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=deb1b0f1,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=57497dd8,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_body.stl?v=e15b10cc,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_lid.stl?v=e3a27363,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=7be24c38,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=711bc852,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=b95b3972,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=939fae01,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=227fea2e,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=1e1715c3,../_stl/boxes/earth_animal_kingdom/spacer_1.stl?v=720458b3,../_stl/boxes/earth_animal_kingdom/spacer_2.stl?v=2efb4f1f,../_stl/boxes/earth_animal_kingdom/spacer_3.stl?v=a3a6937b" download="EarthAnimalKingdom_full_packing.stl">⬇ Download Full Box Packing STL (<code>EarthAnimalKingdom_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -57,7 +57,7 @@ Parts Overview
      - ``(0, 0, 26)``
      - 50x Sprout Cubes
    * - :ref:`ExpansionCanopyBox <box-earth_animal_kingdom-expansioncanopybox>`
-     - :ref:`BoxType.CAP <box-type-cap>`
+     - :ref:`BoxType.FILAMENT_HINGE <box-type-filament-hinge>`
      - ``38 × 129 × 47 mm``
      - ``(248, 0, 0)``
      - 20x Wooden Canopies
@@ -196,7 +196,7 @@ ExpansionSproutBox
 ExpansionCanopyBox
 ^^^^^^^^^^^^^^^^^^
 
-- **Box Type**: :ref:`BoxType.CAP <box-type-cap>`
+- **Box Type**: :ref:`BoxType.FILAMENT_HINGE <box-type-filament-hinge>`
 - **Outer Dimensions**: ``38 × 129 × 47 mm``
 - **Packed Position**: ``(248, 0, 0)``
 - **Pieces / Contents**: 20x Wooden Canopies
@@ -204,30 +204,30 @@ ExpansionCanopyBox
 
 **Assembled Box (ExpansionCanopyBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=85942480,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=b7f425f0
+.. stl:: ../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=7be24c38,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=711bc852
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=85942480" data-stl-combine="../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=85942480,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=b7f425f0" download="ExpansionCanopyBox_assembled.stl">⬇ Download Assembled ExpansionCanopyBox STL (<code>ExpansionCanopyBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=7be24c38" data-stl-combine="../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=7be24c38,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=711bc852" download="ExpansionCanopyBox_assembled.stl">⬇ Download Assembled ExpansionCanopyBox STL (<code>ExpansionCanopyBox_assembled.stl</code>)</a></p>
 
 **Part: ExpansionCanopyBox Body**
 
-.. stl:: ../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=85942480
+.. stl:: ../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=7be24c38
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=85942480" download="ExpansionCanopyBox_body.stl">⬇ Download ExpansionCanopyBox Body STL (<code>ExpansionCanopyBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=7be24c38" download="ExpansionCanopyBox_body.stl">⬇ Download ExpansionCanopyBox Body STL (<code>ExpansionCanopyBox_body.stl</code>)</a></p>
 
 **Part: ExpansionCanopyBox Lid**
 
-.. stl:: ../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=b7f425f0
+.. stl:: ../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=711bc852
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=b7f425f0" download="ExpansionCanopyBox_lid.stl">⬇ Download ExpansionCanopyBox Lid STL (<code>ExpansionCanopyBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=711bc852" download="ExpansionCanopyBox_lid.stl">⬇ Download ExpansionCanopyBox Lid STL (<code>ExpansionCanopyBox_lid.stl</code>)</a></p>
 
 .. _box-earth_animal_kingdom-animaltokensbox_1:
 
