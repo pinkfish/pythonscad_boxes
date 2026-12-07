@@ -17,12 +17,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/emberleaf/PlayerBoxBlack_body.stl?v=d4fdbd94,../_stl/boxes/emberleaf/PlayerBoxBlack_lid.stl?v=b0a163c4,../_stl/boxes/emberleaf/PlayerBoxRed_body.stl?v=c3adc5ad,../_stl/boxes/emberleaf/PlayerBoxRed_lid.stl?v=cc0f50ae,../_stl/boxes/emberleaf/PlayerBoxYellow_body.stl?v=06ef7d9a,../_stl/boxes/emberleaf/PlayerBoxYellow_lid.stl?v=89feabf2,../_stl/boxes/emberleaf/PlayerBoxBlue_body.stl?v=64704d73,../_stl/boxes/emberleaf/PlayerBoxBlue_lid.stl?v=a8b72f4f,../_stl/boxes/emberleaf/PlayerBoxGrey_body.stl?v=766a1b47,../_stl/boxes/emberleaf/PlayerBoxGrey_lid.stl?v=b2dd2b91,../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=3da578cb,../_stl/boxes/emberleaf/MaterialBoxFood_lid.stl?v=08148fce,../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=701cd916,../_stl/boxes/emberleaf/MaterialBoxStone_lid.stl?v=d5a6bd71,../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=33d66d4e,../_stl/boxes/emberleaf/MaterialBoxHoney_lid.stl?v=5053b1b3,../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=5484d0c9,../_stl/boxes/emberleaf/MaterialBoxWood_lid.stl?v=fce9ad8b,../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=a9683af2,../_stl/boxes/emberleaf/CardBoxFavor_lid.stl?v=76aea347,../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=69b087bf,../_stl/boxes/emberleaf/CardBoxHero_lid.stl?v=1619ed15,../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=6ad39bd0,../_stl/boxes/emberleaf/CardBoxSolo_lid.stl?v=408961c7,../_stl/boxes/emberleaf/CardBoxPlayerBlack_body.stl?v=e0c93789,../_stl/boxes/emberleaf/CardBoxPlayerBlack_lid.stl?v=d13597e4,../_stl/boxes/emberleaf/CardBoxPlayerBlue_body.stl?v=01c6f232,../_stl/boxes/emberleaf/CardBoxPlayerBlue_lid.stl?v=64756eaf,../_stl/boxes/emberleaf/CardBoxPlayerYellow_body.stl?v=a6f2eb78,../_stl/boxes/emberleaf/CardBoxPlayerYellow_lid.stl?v=3005fd88,../_stl/boxes/emberleaf/CardBoxPlayerGrey_body.stl?v=630e385e,../_stl/boxes/emberleaf/CardBoxPlayerGrey_lid.stl?v=dbde949b,../_stl/boxes/emberleaf/CardBoxPlayerRed_body.stl?v=8313ce70,../_stl/boxes/emberleaf/CardBoxPlayerRed_lid.stl?v=672104b9,../_stl/boxes/emberleaf/CommonBox_body.stl?v=c59905c4,../_stl/boxes/emberleaf/CommonBox_lid.stl?v=74fac614,../_stl/boxes/emberleaf/spacer_1.stl?v=5f3f60b8,../_stl/boxes/emberleaf/spacer_2.stl?v=52518392,../_stl/boxes/emberleaf/spacer_3.stl?v=207efb9b
+.. stl:: ../_stl/boxes/emberleaf/PlayerBoxBlack_body.stl?v=d4fdbd94,../_stl/boxes/emberleaf/PlayerBoxBlack_lid.stl?v=b0a163c4,../_stl/boxes/emberleaf/PlayerBoxRed_body.stl?v=c3adc5ad,../_stl/boxes/emberleaf/PlayerBoxRed_lid.stl?v=cc0f50ae,../_stl/boxes/emberleaf/PlayerBoxYellow_body.stl?v=06ef7d9a,../_stl/boxes/emberleaf/PlayerBoxYellow_lid.stl?v=89feabf2,../_stl/boxes/emberleaf/PlayerBoxBlue_body.stl?v=64704d73,../_stl/boxes/emberleaf/PlayerBoxBlue_lid.stl?v=a8b72f4f,../_stl/boxes/emberleaf/PlayerBoxGrey_body.stl?v=766a1b47,../_stl/boxes/emberleaf/PlayerBoxGrey_lid.stl?v=b2dd2b91,../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=fad4671d,../_stl/boxes/emberleaf/MaterialBoxFood_lid.stl?v=08148fce,../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=2b40cfe5,../_stl/boxes/emberleaf/MaterialBoxStone_lid.stl?v=d5a6bd71,../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=cdf679b7,../_stl/boxes/emberleaf/MaterialBoxHoney_lid.stl?v=5053b1b3,../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=8d725d25,../_stl/boxes/emberleaf/MaterialBoxWood_lid.stl?v=fce9ad8b,../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=1b2db6f8,../_stl/boxes/emberleaf/CardBoxFavor_lid.stl?v=76aea347,../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=aeda5fc0,../_stl/boxes/emberleaf/CardBoxHero_lid.stl?v=1619ed15,../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=b27bba15,../_stl/boxes/emberleaf/CardBoxSolo_lid.stl?v=408961c7,../_stl/boxes/emberleaf/CardBoxPlayerBlack_body.stl?v=e0c93789,../_stl/boxes/emberleaf/CardBoxPlayerBlack_lid.stl?v=d13597e4,../_stl/boxes/emberleaf/CardBoxPlayerBlue_body.stl?v=01c6f232,../_stl/boxes/emberleaf/CardBoxPlayerBlue_lid.stl?v=64756eaf,../_stl/boxes/emberleaf/CardBoxPlayerYellow_body.stl?v=a6f2eb78,../_stl/boxes/emberleaf/CardBoxPlayerYellow_lid.stl?v=3005fd88,../_stl/boxes/emberleaf/CardBoxPlayerGrey_body.stl?v=630e385e,../_stl/boxes/emberleaf/CardBoxPlayerGrey_lid.stl?v=dbde949b,../_stl/boxes/emberleaf/CardBoxPlayerRed_body.stl?v=8313ce70,../_stl/boxes/emberleaf/CardBoxPlayerRed_lid.stl?v=672104b9,../_stl/boxes/emberleaf/CommonBox_body.stl?v=c59905c4,../_stl/boxes/emberleaf/CommonBox_lid.stl?v=74fac614,../_stl/boxes/emberleaf/spacer_1.stl?v=5f3f60b8,../_stl/boxes/emberleaf/spacer_2.stl?v=52518392,../_stl/boxes/emberleaf/spacer_3.stl?v=207efb9b
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/PlayerBoxBlack_body.stl?v=d4fdbd94" data-stl-combine="../_stl/boxes/emberleaf/PlayerBoxBlack_body.stl?v=d4fdbd94,../_stl/boxes/emberleaf/PlayerBoxBlack_lid.stl?v=b0a163c4,../_stl/boxes/emberleaf/PlayerBoxRed_body.stl?v=c3adc5ad,../_stl/boxes/emberleaf/PlayerBoxRed_lid.stl?v=cc0f50ae,../_stl/boxes/emberleaf/PlayerBoxYellow_body.stl?v=06ef7d9a,../_stl/boxes/emberleaf/PlayerBoxYellow_lid.stl?v=89feabf2,../_stl/boxes/emberleaf/PlayerBoxBlue_body.stl?v=64704d73,../_stl/boxes/emberleaf/PlayerBoxBlue_lid.stl?v=a8b72f4f,../_stl/boxes/emberleaf/PlayerBoxGrey_body.stl?v=766a1b47,../_stl/boxes/emberleaf/PlayerBoxGrey_lid.stl?v=b2dd2b91,../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=3da578cb,../_stl/boxes/emberleaf/MaterialBoxFood_lid.stl?v=08148fce,../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=701cd916,../_stl/boxes/emberleaf/MaterialBoxStone_lid.stl?v=d5a6bd71,../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=33d66d4e,../_stl/boxes/emberleaf/MaterialBoxHoney_lid.stl?v=5053b1b3,../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=5484d0c9,../_stl/boxes/emberleaf/MaterialBoxWood_lid.stl?v=fce9ad8b,../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=a9683af2,../_stl/boxes/emberleaf/CardBoxFavor_lid.stl?v=76aea347,../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=69b087bf,../_stl/boxes/emberleaf/CardBoxHero_lid.stl?v=1619ed15,../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=6ad39bd0,../_stl/boxes/emberleaf/CardBoxSolo_lid.stl?v=408961c7,../_stl/boxes/emberleaf/CardBoxPlayerBlack_body.stl?v=e0c93789,../_stl/boxes/emberleaf/CardBoxPlayerBlack_lid.stl?v=d13597e4,../_stl/boxes/emberleaf/CardBoxPlayerBlue_body.stl?v=01c6f232,../_stl/boxes/emberleaf/CardBoxPlayerBlue_lid.stl?v=64756eaf,../_stl/boxes/emberleaf/CardBoxPlayerYellow_body.stl?v=a6f2eb78,../_stl/boxes/emberleaf/CardBoxPlayerYellow_lid.stl?v=3005fd88,../_stl/boxes/emberleaf/CardBoxPlayerGrey_body.stl?v=630e385e,../_stl/boxes/emberleaf/CardBoxPlayerGrey_lid.stl?v=dbde949b,../_stl/boxes/emberleaf/CardBoxPlayerRed_body.stl?v=8313ce70,../_stl/boxes/emberleaf/CardBoxPlayerRed_lid.stl?v=672104b9,../_stl/boxes/emberleaf/CommonBox_body.stl?v=c59905c4,../_stl/boxes/emberleaf/CommonBox_lid.stl?v=74fac614,../_stl/boxes/emberleaf/spacer_1.stl?v=5f3f60b8,../_stl/boxes/emberleaf/spacer_2.stl?v=52518392,../_stl/boxes/emberleaf/spacer_3.stl?v=207efb9b" download="Emberleaf_full_packing.stl">⬇ Download Full Box Packing STL (<code>Emberleaf_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/PlayerBoxBlack_body.stl?v=d4fdbd94" data-stl-combine="../_stl/boxes/emberleaf/PlayerBoxBlack_body.stl?v=d4fdbd94,../_stl/boxes/emberleaf/PlayerBoxBlack_lid.stl?v=b0a163c4,../_stl/boxes/emberleaf/PlayerBoxRed_body.stl?v=c3adc5ad,../_stl/boxes/emberleaf/PlayerBoxRed_lid.stl?v=cc0f50ae,../_stl/boxes/emberleaf/PlayerBoxYellow_body.stl?v=06ef7d9a,../_stl/boxes/emberleaf/PlayerBoxYellow_lid.stl?v=89feabf2,../_stl/boxes/emberleaf/PlayerBoxBlue_body.stl?v=64704d73,../_stl/boxes/emberleaf/PlayerBoxBlue_lid.stl?v=a8b72f4f,../_stl/boxes/emberleaf/PlayerBoxGrey_body.stl?v=766a1b47,../_stl/boxes/emberleaf/PlayerBoxGrey_lid.stl?v=b2dd2b91,../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=fad4671d,../_stl/boxes/emberleaf/MaterialBoxFood_lid.stl?v=08148fce,../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=2b40cfe5,../_stl/boxes/emberleaf/MaterialBoxStone_lid.stl?v=d5a6bd71,../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=cdf679b7,../_stl/boxes/emberleaf/MaterialBoxHoney_lid.stl?v=5053b1b3,../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=8d725d25,../_stl/boxes/emberleaf/MaterialBoxWood_lid.stl?v=fce9ad8b,../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=1b2db6f8,../_stl/boxes/emberleaf/CardBoxFavor_lid.stl?v=76aea347,../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=aeda5fc0,../_stl/boxes/emberleaf/CardBoxHero_lid.stl?v=1619ed15,../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=b27bba15,../_stl/boxes/emberleaf/CardBoxSolo_lid.stl?v=408961c7,../_stl/boxes/emberleaf/CardBoxPlayerBlack_body.stl?v=e0c93789,../_stl/boxes/emberleaf/CardBoxPlayerBlack_lid.stl?v=d13597e4,../_stl/boxes/emberleaf/CardBoxPlayerBlue_body.stl?v=01c6f232,../_stl/boxes/emberleaf/CardBoxPlayerBlue_lid.stl?v=64756eaf,../_stl/boxes/emberleaf/CardBoxPlayerYellow_body.stl?v=a6f2eb78,../_stl/boxes/emberleaf/CardBoxPlayerYellow_lid.stl?v=3005fd88,../_stl/boxes/emberleaf/CardBoxPlayerGrey_body.stl?v=630e385e,../_stl/boxes/emberleaf/CardBoxPlayerGrey_lid.stl?v=dbde949b,../_stl/boxes/emberleaf/CardBoxPlayerRed_body.stl?v=8313ce70,../_stl/boxes/emberleaf/CardBoxPlayerRed_lid.stl?v=672104b9,../_stl/boxes/emberleaf/CommonBox_body.stl?v=c59905c4,../_stl/boxes/emberleaf/CommonBox_lid.stl?v=74fac614,../_stl/boxes/emberleaf/spacer_1.stl?v=5f3f60b8,../_stl/boxes/emberleaf/spacer_2.stl?v=52518392,../_stl/boxes/emberleaf/spacer_3.stl?v=207efb9b" download="Emberleaf_full_packing.stl">⬇ Download Full Box Packing STL (<code>Emberleaf_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
@@ -447,21 +447,21 @@ MaterialBoxFood
 
 **Assembled Box (MaterialBoxFood — Body + Lid)**
 
-.. stl:: ../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=3da578cb,../_stl/boxes/emberleaf/MaterialBoxFood_lid.stl?v=08148fce
+.. stl:: ../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=fad4671d,../_stl/boxes/emberleaf/MaterialBoxFood_lid.stl?v=08148fce
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=3da578cb" data-stl-combine="../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=3da578cb,../_stl/boxes/emberleaf/MaterialBoxFood_lid.stl?v=08148fce" download="MaterialBoxFood_assembled.stl">⬇ Download Assembled MaterialBoxFood STL (<code>MaterialBoxFood_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=fad4671d" data-stl-combine="../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=fad4671d,../_stl/boxes/emberleaf/MaterialBoxFood_lid.stl?v=08148fce" download="MaterialBoxFood_assembled.stl">⬇ Download Assembled MaterialBoxFood STL (<code>MaterialBoxFood_assembled.stl</code>)</a></p>
 
 **Part: MaterialBoxFood Body**
 
-.. stl:: ../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=3da578cb
+.. stl:: ../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=fad4671d
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=3da578cb" download="MaterialBoxFood_body.stl">⬇ Download MaterialBoxFood Body STL (<code>MaterialBoxFood_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/MaterialBoxFood_body.stl?v=fad4671d" download="MaterialBoxFood_body.stl">⬇ Download MaterialBoxFood Body STL (<code>MaterialBoxFood_body.stl</code>)</a></p>
 
 **Part: MaterialBoxFood Lid**
 
@@ -485,21 +485,21 @@ MaterialBoxStone
 
 **Assembled Box (MaterialBoxStone — Body + Lid)**
 
-.. stl:: ../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=701cd916,../_stl/boxes/emberleaf/MaterialBoxStone_lid.stl?v=d5a6bd71
+.. stl:: ../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=2b40cfe5,../_stl/boxes/emberleaf/MaterialBoxStone_lid.stl?v=d5a6bd71
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=701cd916" data-stl-combine="../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=701cd916,../_stl/boxes/emberleaf/MaterialBoxStone_lid.stl?v=d5a6bd71" download="MaterialBoxStone_assembled.stl">⬇ Download Assembled MaterialBoxStone STL (<code>MaterialBoxStone_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=2b40cfe5" data-stl-combine="../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=2b40cfe5,../_stl/boxes/emberleaf/MaterialBoxStone_lid.stl?v=d5a6bd71" download="MaterialBoxStone_assembled.stl">⬇ Download Assembled MaterialBoxStone STL (<code>MaterialBoxStone_assembled.stl</code>)</a></p>
 
 **Part: MaterialBoxStone Body**
 
-.. stl:: ../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=701cd916
+.. stl:: ../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=2b40cfe5
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=701cd916" download="MaterialBoxStone_body.stl">⬇ Download MaterialBoxStone Body STL (<code>MaterialBoxStone_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/MaterialBoxStone_body.stl?v=2b40cfe5" download="MaterialBoxStone_body.stl">⬇ Download MaterialBoxStone Body STL (<code>MaterialBoxStone_body.stl</code>)</a></p>
 
 **Part: MaterialBoxStone Lid**
 
@@ -523,21 +523,21 @@ MaterialBoxHoney
 
 **Assembled Box (MaterialBoxHoney — Body + Lid)**
 
-.. stl:: ../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=33d66d4e,../_stl/boxes/emberleaf/MaterialBoxHoney_lid.stl?v=5053b1b3
+.. stl:: ../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=cdf679b7,../_stl/boxes/emberleaf/MaterialBoxHoney_lid.stl?v=5053b1b3
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=33d66d4e" data-stl-combine="../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=33d66d4e,../_stl/boxes/emberleaf/MaterialBoxHoney_lid.stl?v=5053b1b3" download="MaterialBoxHoney_assembled.stl">⬇ Download Assembled MaterialBoxHoney STL (<code>MaterialBoxHoney_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=cdf679b7" data-stl-combine="../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=cdf679b7,../_stl/boxes/emberleaf/MaterialBoxHoney_lid.stl?v=5053b1b3" download="MaterialBoxHoney_assembled.stl">⬇ Download Assembled MaterialBoxHoney STL (<code>MaterialBoxHoney_assembled.stl</code>)</a></p>
 
 **Part: MaterialBoxHoney Body**
 
-.. stl:: ../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=33d66d4e
+.. stl:: ../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=cdf679b7
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=33d66d4e" download="MaterialBoxHoney_body.stl">⬇ Download MaterialBoxHoney Body STL (<code>MaterialBoxHoney_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/MaterialBoxHoney_body.stl?v=cdf679b7" download="MaterialBoxHoney_body.stl">⬇ Download MaterialBoxHoney Body STL (<code>MaterialBoxHoney_body.stl</code>)</a></p>
 
 **Part: MaterialBoxHoney Lid**
 
@@ -561,21 +561,21 @@ MaterialBoxWood
 
 **Assembled Box (MaterialBoxWood — Body + Lid)**
 
-.. stl:: ../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=5484d0c9,../_stl/boxes/emberleaf/MaterialBoxWood_lid.stl?v=fce9ad8b
+.. stl:: ../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=8d725d25,../_stl/boxes/emberleaf/MaterialBoxWood_lid.stl?v=fce9ad8b
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=5484d0c9" data-stl-combine="../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=5484d0c9,../_stl/boxes/emberleaf/MaterialBoxWood_lid.stl?v=fce9ad8b" download="MaterialBoxWood_assembled.stl">⬇ Download Assembled MaterialBoxWood STL (<code>MaterialBoxWood_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=8d725d25" data-stl-combine="../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=8d725d25,../_stl/boxes/emberleaf/MaterialBoxWood_lid.stl?v=fce9ad8b" download="MaterialBoxWood_assembled.stl">⬇ Download Assembled MaterialBoxWood STL (<code>MaterialBoxWood_assembled.stl</code>)</a></p>
 
 **Part: MaterialBoxWood Body**
 
-.. stl:: ../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=5484d0c9
+.. stl:: ../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=8d725d25
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=5484d0c9" download="MaterialBoxWood_body.stl">⬇ Download MaterialBoxWood Body STL (<code>MaterialBoxWood_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/MaterialBoxWood_body.stl?v=8d725d25" download="MaterialBoxWood_body.stl">⬇ Download MaterialBoxWood Body STL (<code>MaterialBoxWood_body.stl</code>)</a></p>
 
 **Part: MaterialBoxWood Lid**
 
@@ -599,21 +599,21 @@ CardBoxFavor
 
 **Assembled Box (CardBoxFavor — Body + Lid)**
 
-.. stl:: ../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=a9683af2,../_stl/boxes/emberleaf/CardBoxFavor_lid.stl?v=76aea347
+.. stl:: ../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=1b2db6f8,../_stl/boxes/emberleaf/CardBoxFavor_lid.stl?v=76aea347
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=a9683af2" data-stl-combine="../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=a9683af2,../_stl/boxes/emberleaf/CardBoxFavor_lid.stl?v=76aea347" download="CardBoxFavor_assembled.stl">⬇ Download Assembled CardBoxFavor STL (<code>CardBoxFavor_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=1b2db6f8" data-stl-combine="../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=1b2db6f8,../_stl/boxes/emberleaf/CardBoxFavor_lid.stl?v=76aea347" download="CardBoxFavor_assembled.stl">⬇ Download Assembled CardBoxFavor STL (<code>CardBoxFavor_assembled.stl</code>)</a></p>
 
 **Part: CardBoxFavor Body**
 
-.. stl:: ../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=a9683af2
+.. stl:: ../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=1b2db6f8
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=a9683af2" download="CardBoxFavor_body.stl">⬇ Download CardBoxFavor Body STL (<code>CardBoxFavor_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/CardBoxFavor_body.stl?v=1b2db6f8" download="CardBoxFavor_body.stl">⬇ Download CardBoxFavor Body STL (<code>CardBoxFavor_body.stl</code>)</a></p>
 
 **Part: CardBoxFavor Lid**
 
@@ -637,21 +637,21 @@ CardBoxHero
 
 **Assembled Box (CardBoxHero — Body + Lid)**
 
-.. stl:: ../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=69b087bf,../_stl/boxes/emberleaf/CardBoxHero_lid.stl?v=1619ed15
+.. stl:: ../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=aeda5fc0,../_stl/boxes/emberleaf/CardBoxHero_lid.stl?v=1619ed15
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=69b087bf" data-stl-combine="../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=69b087bf,../_stl/boxes/emberleaf/CardBoxHero_lid.stl?v=1619ed15" download="CardBoxHero_assembled.stl">⬇ Download Assembled CardBoxHero STL (<code>CardBoxHero_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=aeda5fc0" data-stl-combine="../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=aeda5fc0,../_stl/boxes/emberleaf/CardBoxHero_lid.stl?v=1619ed15" download="CardBoxHero_assembled.stl">⬇ Download Assembled CardBoxHero STL (<code>CardBoxHero_assembled.stl</code>)</a></p>
 
 **Part: CardBoxHero Body**
 
-.. stl:: ../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=69b087bf
+.. stl:: ../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=aeda5fc0
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=69b087bf" download="CardBoxHero_body.stl">⬇ Download CardBoxHero Body STL (<code>CardBoxHero_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/CardBoxHero_body.stl?v=aeda5fc0" download="CardBoxHero_body.stl">⬇ Download CardBoxHero Body STL (<code>CardBoxHero_body.stl</code>)</a></p>
 
 **Part: CardBoxHero Lid**
 
@@ -675,21 +675,21 @@ CardBoxSolo
 
 **Assembled Box (CardBoxSolo — Body + Lid)**
 
-.. stl:: ../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=6ad39bd0,../_stl/boxes/emberleaf/CardBoxSolo_lid.stl?v=408961c7
+.. stl:: ../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=b27bba15,../_stl/boxes/emberleaf/CardBoxSolo_lid.stl?v=408961c7
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=6ad39bd0" data-stl-combine="../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=6ad39bd0,../_stl/boxes/emberleaf/CardBoxSolo_lid.stl?v=408961c7" download="CardBoxSolo_assembled.stl">⬇ Download Assembled CardBoxSolo STL (<code>CardBoxSolo_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=b27bba15" data-stl-combine="../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=b27bba15,../_stl/boxes/emberleaf/CardBoxSolo_lid.stl?v=408961c7" download="CardBoxSolo_assembled.stl">⬇ Download Assembled CardBoxSolo STL (<code>CardBoxSolo_assembled.stl</code>)</a></p>
 
 **Part: CardBoxSolo Body**
 
-.. stl:: ../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=6ad39bd0
+.. stl:: ../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=b27bba15
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=6ad39bd0" download="CardBoxSolo_body.stl">⬇ Download CardBoxSolo Body STL (<code>CardBoxSolo_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/emberleaf/CardBoxSolo_body.stl?v=b27bba15" download="CardBoxSolo_body.stl">⬇ Download CardBoxSolo Body STL (<code>CardBoxSolo_body.stl</code>)</a></p>
 
 **Part: CardBoxSolo Lid**
 

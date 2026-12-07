@@ -445,7 +445,13 @@ for label, text, color_name, logo_file, pos, comp_name, comp_count in material_p
         size=(MATERIAL_BOX_WIDTH, MATERIAL_BOX_LENGTH, MATERIAL_BOX_HEIGHT),
         position=pos,
         lid=_ember_lid(text, color_name, logo_path=str(ASSETS / logo_file), logo_size=15.0),
-    ).compartment("Tokens", cut=FingerCut.SCOOP, component=comp_name, count=comp_count)
+    ).compartment(
+        "Tokens",
+        holds_pieces=True,
+        rounded_corners=wall_thickness,
+        component=comp_name,
+        count=comp_count,
+    )
 
 # ── Column 1: Main Card Boxes (X = 98 .. 196) ─────────────────────
 card_configs = [
@@ -461,7 +467,7 @@ for label, text, color_name, row_idx, comp_name, comp_count in card_configs:
         size=(CARD_BOX_WIDTH, CARD_BOX_LENGTH, CARD_BOX_HEIGHT),
         position=(PLAYER_BOX_WIDTH, CARD_BOX_LENGTH * row_idx, 0.0),
         lid=_ember_lid(text, color_name),
-    ).compartment("Cards", cut=FingerCut.SCOOP, component=comp_name, count=comp_count)
+    ).compartment("Cards", cut=FingerCut.SCOOP, is_card=True, component=comp_name, count=comp_count)
 
 # ── Column 2: 5 Player Card Boxes & Common Box (X = 196 .. 286) ───
 col2_x = PLAYER_BOX_WIDTH + CARD_BOX_WIDTH
@@ -484,6 +490,7 @@ for layer_idx, (label, text, color_name) in enumerate(player_card_configs):
     ).compartment(
         "Cards",
         cut=FingerCut.SCOOP,
+        is_card=True,
         allocates={"Fellowship Deck Cards": 6, "Player Reference Cards": 1},
     )
 
