@@ -23,7 +23,7 @@ This document details the layout, component inventory, sub-box specifications, a
 | Large Animal Cards | 36 Tarot/oversized animal habitat cards (`72 x 123mm`) | `AnimalCardsBox` | Sliding Lid | Framed "Animal Cards" (Maroon) |
 | Wooden Canopies | 20 Extra wooden canopy tree tops | `ExpansionCanopyBox` | Filament Hinge | Icon-only Earth Growth rings (Peru), rounded resource tray (no finger scoop) |
 | Sprout Cubes | 50 Extra green sprout resource cubes | `ExpansionSproutBox` | Cap Lid | Icon-only Earth Sprout cube (Forest Green), rounded resource tray (no finger scoop) |
-| Animal Habitat Tokens | Cutout wooden animal tokens | `AnimalTokensBox_1`, `AnimalTokensBox_2` | Cap Lid | Framed "Animal Tokens" (Goldenrod) |
+| Animal Habitat Tokens | 56 Wooden animeeples across 36 measured species shapes (`11x11mm` Fly up to `16x85mm` Crocodile) | `AnimalTokensBox_1` (26), `AnimalTokensBox_2` (30) | Cap Lid | Framed "Animal Tokens" (Goldenrod), exact stepped pockets from `lib/animal_kingdom_items_layout.scad` |
 | Automatic Spacers | Remaining 3D void volume | Derived automatically | No-Lid Trays | Auto finger scoops |
 
 ---
