@@ -246,3 +246,46 @@ class LabelTests(unittest.TestCase):
             )
         except ImportError:
             self.skipTest("bosl2 not available")
+
+    def test_framed_shapes_with_finial_and_side_logo_never_overlap_frame(self) -> None:
+        """Text, finial, and embedded logo slot stay strictly inside the border for every LabelShape."""
+        from pybosl2 import cuboid
+
+        from pyboxbuilder.enums import LabelFinial
+
+        def _has_volume(solid: object) -> bool:
+            _, faces = solid.shape.mesh()  # type: ignore[attr-defined]
+            return len(faces) > 0
+
+        for shape in LabelShape:
+            for w, length in ((78.0, 58.0), (98.0, 71.25), (110.0, 50.0)):
+                with self.subTest(shape=shape.value, lid=(w, length)):
+                    lbl = build_label(
+                        width=w,
+                        length=length,
+                        thickness=2.0,
+                        text="Honey",
+                        label_mode=LabelMode.FRAMED,
+                        label_shape=shape,
+                        label_finial=LabelFinial.FLEURON,
+                        logo_position="left",
+                        logo_size_mm=15.0,
+                    )
+                    if lbl is None or lbl.frame is None:
+                        continue
+                    self.assertFalse(
+                        _has_volume(lbl.text & lbl.frame),
+                        f"{shape.value} ({w}x{length}): text overlaps border frame",
+                    )
+                    if lbl.finial is not None:
+                        self.assertFalse(
+                            _has_volume(lbl.finial & lbl.frame),
+                            f"{shape.value} ({w}x{length}): finial overlaps border frame",
+                        )
+                    if lbl.image_slot is not None:
+                        sx, sy, sw, sh = lbl.image_slot
+                        slot_box = cuboid([sw, sh, 2.0]).translate([sx, sy, 0.0])
+                        self.assertFalse(
+                            _has_volume(slot_box & lbl.frame),
+                            f"{shape.value} ({w}x{length}): logo slot overlaps border frame",
+                        )

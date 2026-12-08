@@ -194,7 +194,7 @@ def _shape_text_budget(
         return max(target_w - 23.0, 0.0), max(target_l - 2.5, 0.0)
 
     if shape is LabelShape.SHIELD:
-        return target_w * 0.72, target_l * 0.62
+        return target_w * 0.72, target_l * 0.48
 
     if shape is LabelShape.SCROLL:
         return max(target_w - 16.0, 0.0), max(target_l - 4.0, 0.0)
@@ -854,10 +854,10 @@ def _build_shape_parts(
         return plate, plate, None, rw, rl
 
     if shape is LabelShape.SHIELD:
-        rl = min(max(base_rl * 1.52, base_rl + 10.0), avail_rl)
-        rw = min(max(base_rw * 1.28, rl * 0.82), avail_rw)
-        # Shift shield slightly downward so text sits in the broad upper chest
-        shield_dy = -rl * 0.08
+        rl = min(max(base_rl * 1.85, base_rl + 12.0), avail_rl)
+        rw = min(max(base_rw * 1.28, rl * 0.78), avail_rw)
+        # Shift shield downward so text + side logo sit inside the broad straight upper chest
+        shield_dy = -rl * 0.16
         plate = _shield_prism(rw, rl, h).translate([0.0, shield_dy, 0.0])
         iw, il = rw - 2.0 * border, rl - 2.0 * border * 1.15
         if iw > 1.5 and il > 1.5:
@@ -1364,6 +1364,9 @@ def _build_decorative_label(
     rtw, rtl = (tl, tw) if is_vertical else (tw, tl)
     avail_rw, avail_rl = (label_l, label_w) if is_vertical else (label_w, label_l)
     pad = border + gap
+    inner_w = max(0.0, avail_rw - 2.0 * pad)
+    inner_l = max(0.0, avail_rl - 2.0 * pad)
+    safe_rw, safe_rl = _shape_text_budget(shape, inner_w, inner_l, border, gap)
 
     # 1. Compute text + optional finial block in local reading coordinates
     tf_w, tf_h = rtw, rtl
@@ -1372,7 +1375,7 @@ def _build_decorative_label(
     if finial is not LabelFinial.NONE:
         finial_h = max(3.2, min(4.8, rtl * 0.34))
         finial_gap = max(1.4, gap * 0.9)
-        finial_w = min(max(rtw * 0.88, 16.0), max(10.0, avail_rw - 2.0 * pad))
+        finial_w = min(max(rtw * 0.88, 16.0), max(10.0, safe_rw))
         if shape is LabelShape.SHIELD:
             finial_w = min(finial_w, max(12.0, rtw * 0.45))
         raw_finial = _build_finial_solid(finial, finial_w, finial_h, BACKING_HEIGHT_MM)
@@ -1389,13 +1392,13 @@ def _build_decorative_label(
     if logo_position in ("top", "bottom", "left", "right"):
         slot_gap = max(2.2, gap * 1.4)
         if logo_position in ("top", "bottom"):
-            max_slot_h = avail_rl - 2.0 * pad - tf_h - slot_gap
+            max_slot_h = safe_rl - tf_h - slot_gap
             if max_slot_h >= 6.0:
                 slot_h = min(
                     logo_size_mm if logo_size_mm is not None else max(10.0, rtl * 1.25),
                     max_slot_h,
                 )
-                slot_w = min(max(tf_w * 0.75, slot_h), max(6.0, avail_rw - 2.0 * pad))
+                slot_w = min(max(tf_w * 0.75, slot_h), max(6.0, safe_rw))
                 content_w = max(tf_w, slot_w)
                 content_h = tf_h + slot_gap + slot_h
                 if logo_position == "top":
@@ -1409,11 +1412,11 @@ def _build_decorative_label(
                     finial_local = finial_local.translate([0.0, tf_shift_y, 0.0])
                 slot_local = (0.0, slot_cy, slot_w, slot_h)
         else:
-            max_slot_w = avail_rw - 2.0 * pad - tf_w - slot_gap
+            max_slot_w = safe_rw - tf_w - slot_gap
             if max_slot_w >= 6.0:
                 slot_h = min(
                     logo_size_mm if logo_size_mm is not None else max(tf_h * 1.15, 12.0),
-                    max(6.0, avail_rl - 2.0 * pad),
+                    max(6.0, safe_rl),
                 )
                 slot_w = min(slot_h, max_slot_w)
                 content_w = tf_w + slot_gap + slot_w
@@ -1428,6 +1431,25 @@ def _build_decorative_label(
                 if finial_local is not None:
                     finial_local = finial_local.translate([tf_shift_x, 0.0, 0.0])
                 slot_local = (slot_cx, 0.0, slot_w, slot_h)
+
+    # Guarantee combined (text + finial + logo) always fits strictly inside the shape's safe interior.
+    if safe_rw > 0.0 and safe_rl > 0.0 and content_w > 0.0 and content_h > 0.0:
+        fit_scale = min(1.0, safe_rw / content_w, safe_rl / content_h)
+        if fit_scale < 1.0 - 1e-6:
+            text_solid = (
+                text_solid.translate([-tcx, -tcy, 0.0])
+                .scale([fit_scale, fit_scale, 1.0])
+                .translate([tcx, tcy, 0.0])
+            )
+            if finial_local is not None:
+                finial_local = finial_local.scale([fit_scale, fit_scale, 1.0])
+            text_dx_local *= fit_scale
+            text_dy_local *= fit_scale
+            if slot_local is not None:
+                scx, scy, sw, sh = slot_local
+                slot_local = (scx * fit_scale, scy * fit_scale, sw * fit_scale, sh * fit_scale)
+            content_w *= fit_scale
+            content_h *= fit_scale
 
     # Shift text_solid in lid coordinates to match local reading-frame shift
     if text_dx_local != 0.0 or text_dy_local != 0.0:
