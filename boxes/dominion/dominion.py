@@ -105,6 +105,7 @@ base_box = project.box(
 )
 base_box.compartment(
     "KingdomDecks",
+    is_card=True,
     cut=FingerCut.SCOOP,
     component="Base Kingdom Cards",
     count=260,
@@ -132,6 +133,7 @@ treasure_box = project.box(
 )
 treasure_box.compartment(
     "TreasuresAndVictory",
+    is_card=True,
     cut=FingerCut.SCOOP,
     component="Treasure & Victory Supply Cards",
     count=250,
@@ -159,6 +161,7 @@ alchemy_box = project.box(
 )
 alchemy_box.compartment(
     "AlchemyCards",
+    is_card=True,
     cut=FingerCut.SCOOP,
     component="Alchemy & Expansion Kingdom Cards",
     count=120,
@@ -169,10 +172,10 @@ token_box_width = card_box_width
 token_tray_len = (money_victory_len + alchemy_cards_len) / 2.0  # 140.0mm
 token_tray_height = all_boxes_height / 2.0                     # 37.5mm
 
-for idx, (label, svg_name, left_item, right_item) in enumerate(
+for idx, (label, lid_title, svg_name, left_item, right_item) in enumerate(
     [
-        ("CoinAndDebtTokens", "debt.svg", ("Metal Coin Tokens", 50), ("Debt Tokens", 50)),
-        ("MatsAndSpecialTokens", "guilds.svg", ("Player Mats", 12), ("Special Tokens", 30)),
+        ("CoinAndDebtTokens", "Coins & Debt", "debt.svg", ("Metal Coin Tokens", 50), ("Debt Tokens", 50)),
+        ("MatsAndSpecialTokens", "Mats & Tokens", "guilds.svg", ("Player Mats", 12), ("Special Tokens", 30)),
     ],
     start=1,
 ):
@@ -181,7 +184,7 @@ for idx, (label, svg_name, left_item, right_item) in enumerate(
         f"TokenTray{idx}_{label}",
         size=(token_box_width, token_tray_len, token_tray_height),
         lid=LidBuilder(
-            text=label,
+            text=lid_title,
             label_mode=LabelMode.FRAMED,
             label_shape=LabelShape.SCROLL,
             label_finial=LabelFinial.FLEURON,
@@ -198,14 +201,16 @@ for idx, (label, svg_name, left_item, right_item) in enumerate(
     tray.compartment(
         "Tokens_Left",
         width_ratio=0.5,
-        cut=FingerCut.SCOOP,
+        holds_pieces=True,
+        rounded_corners=wall_thickness,
         component=left_item[0],
         count=left_item[1],
     )
     tray.compartment(
         "Tokens_Right",
         width_ratio=0.5,
-        cut=FingerCut.SCOOP,
+        holds_pieces=True,
+        rounded_corners=wall_thickness,
         component=right_item[0],
         count=right_item[1],
     )

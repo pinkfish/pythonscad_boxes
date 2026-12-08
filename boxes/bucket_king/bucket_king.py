@@ -102,7 +102,7 @@ def _player_bucket_elements(
                 )
             )
             # Top & bottom smooth spherical finger-pinch bowls for easy tile retrieval
-            finger_d = 12.0
+            finger_d = 16.0
             for side_idx, fy in enumerate((by, by + bucket_length)):
                 clamped_y = max(finger_d / 2.0, min(inner_length - finger_d / 2.0, fy))
                 elements.append(
@@ -139,6 +139,7 @@ project.define_tile(
     90,
     size=(bucket_top_width, bucket_length, tile_thickness),
     svg=BUCKET_SVG,
+    bulk=True,
 )
 
 BUCKET_PATTERN = PatternBuilder(PatternType.CIRCLE)
@@ -150,7 +151,7 @@ c_box = project.box(
     "CardBox",
     size=(card_box_width, card_box_length, card_box_height),
     position=(0.0, 0.0, 0.0),
-    wall_thickness=2.5,
+    wall_thickness=2.0,
     lid_slide_axis="x",
     lid=LidBuilder(
         text="Bucket King",

@@ -217,7 +217,7 @@ for _bulk_name, _bulk_qty in [
 
 project.board(
     "Player & Island Boards",
-    size=(player_board_width, player_board_width, total_board_reserve),
+    size=(player_board_width, box_length, total_board_reserve),
     position=(0.0, 0.0, usable_height),
     count=8,
     notes="6 player boards + 2 middle boards on top",
@@ -606,7 +606,7 @@ for idx, color_name in enumerate(player_colors):
         wall_thickness=2.5,
         catch_size=0.5,
         lid=_lid(
-            f"Player ({color_name.title()})",
+            "Player",
             color_name,
             text_color="black" if color_name in ("yellow", "pink") else "white",
             shape=LabelShape.OVAL,
