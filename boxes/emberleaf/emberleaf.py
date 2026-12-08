@@ -480,6 +480,11 @@ player_card_configs = [
     ("CardBoxPlayerRed", "Player", "darkred"),
 ]
 
+player_card_inner_width = PLAYER_CARD_BOX_WIDTH - wall_thickness * 2.0  # 84.0mm
+player_card_slot_width = card_width + 1.0  # 67.0mm
+player_card_slot_length = card_length + 1.0  # 92.0mm
+player_card_slot_x = (player_card_inner_width - player_card_slot_width) / 2.0  # 8.5mm
+
 for layer_idx, (label, text, color_name) in enumerate(player_card_configs):
     project.box(
         BoxType.SLIDING,
@@ -489,7 +494,9 @@ for layer_idx, (label, text, color_name) in enumerate(player_card_configs):
         lid=_ember_lid(text, color_name),
     ).compartment(
         "Cards",
-        cut=FingerCut.SCOOP,
+        size=(player_card_slot_width, player_card_slot_length),
+        position=(player_card_slot_x, 0.0),
+        cut=FingerCut.THROUGH_FLOOR,
         is_card=True,
         allocates={"Fellowship Deck Cards": 6, "Player Reference Cards": 1},
     )
