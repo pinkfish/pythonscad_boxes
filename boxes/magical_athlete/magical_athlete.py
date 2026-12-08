@@ -119,7 +119,7 @@ project.define_piece(
     svg=ASSETS / "silver_medal.svg",
 )
 project.define_piece("Athlete Standees", 35, size=(piece_width, piece_length, piece_thickness), bulk=True)
-project.define_piece("Big Baby Standee", 1, size=(big_baby_width, big_baby_length, piece_thickness))
+project.define_piece("Big Baby Standee", 1, size=(big_baby_width, big_baby_length, 32.0))
 project.define_piece("1-Point Award Tokens", 16, thickness=cardboard_thickness, bulk=True)
 project.define_piece("3-Point Award Tokens", 9, thickness=cardboard_thickness, bulk=True)
 project.component("Race Track Board", 1, kind="board")
@@ -154,6 +154,7 @@ project.box(
     expandable=False,
 ).compartment(
     "Cards",
+    is_card=True,
     cut=FingerCut.SCOOP,
     component="Athlete Cards",
     count=36,
@@ -382,7 +383,7 @@ for i, standee_count in enumerate((21, 14)):
         f"AthletePiecesBox_{i + 1}",
         size=(piece_box_width, piece_box_length, piece_box_height),
         lid=LidBuilder(
-            text=f"Athletes {i + 1}",
+            text="Athletes",
             label_mode=LabelMode.FRAMED,
             label_shape=LabelShape.PILL,
             label_finial=LabelFinial.TRIPLE_DOT,
@@ -401,6 +402,9 @@ for i, standee_count in enumerate((21, 14)):
     )
 
 # ── 4. Big Baby Standee Box ───────────────────────────────────────
+big_baby_inner_w = big_baby_box_width - wall_thickness * 2.0  # 55.5mm
+big_baby_inner_l = big_baby_box_length - wall_thickness * 2.0  # 40.0mm
+big_baby_inner_h = usable_height - floor_thickness - lid_thickness  # 34.0mm
 project.box(
     BoxType.CAP,
     "BigBabyBox",
@@ -417,9 +421,30 @@ project.box(
     ),
 ).compartment(
     "BigBaby",
-    cut=FingerCut.SCOOP,
+    size=(big_baby_inner_w, big_baby_inner_l),
+    position=(0.0, 0.0),
     component="Big Baby Standee",
     count=1,
+    elements=(
+        CompartmentElement(
+            shape=ElementShape.ROUNDED_RECT,
+            size=(big_baby_inner_w, big_baby_inner_l),
+            offset=(0.0, 0.0),
+            depth=big_baby_inner_h / 2.0,
+            corner_radius=8.0,
+            pull_out=False,
+            label="BigBabyUpperBasin",
+        ),
+        CompartmentElement(
+            shape=ElementShape.ROUNDED_RECT,
+            size=(big_baby_length, big_baby_width),
+            offset=((big_baby_inner_w - big_baby_length) / 2.0, (big_baby_inner_l - big_baby_width) / 2.0),
+            depth=32.0,
+            corner_radius=1.0,
+            pull_out=False,
+            label="BigBabyPocket",
+        ),
+    ),
 )
 
 # ── 5. Award Tokens Boxes (2 stacked: "1" and "3") ────────────────
@@ -432,7 +457,7 @@ for token_val, token_comp, token_count in (
         f"AwardTokensBox_{token_val}",
         size=(award_tokens_width, award_tokens_length, award_tokens_height),
         lid=LidBuilder(
-            text=f"Awards {token_val}",
+            text=token_val,
             label_mode=LabelMode.FRAMED,
             label_shape=LabelShape.PILL,
             label_finial=LabelFinial.TRIPLE_DOT,
@@ -447,7 +472,8 @@ for token_val, token_comp, token_count in (
         ),
     ).compartment(
         f"Tokens_{token_val}",
-        cut=FingerCut.SCOOP,
+        holds_pieces=True,
+        rounded_corners=5.0,
         component=token_comp,
         count=token_count,
     )

@@ -139,6 +139,7 @@ for slot, denom_name in enumerate(("$1 Banknotes", "$5 Banknotes", "$20 Banknote
     money_box.compartment(
         f"Denom_{slot + 1}",
         width_ratio=1.0 / 3.0,
+        is_card=True,
         cut=FingerCut.SCOOP,
         component=denom_name,
         count=30,
@@ -155,7 +156,7 @@ for i, card_alloc in enumerate(company_card_allocs):
         f"CompanyCardsBox_{i + 1}",
         size=(company_box_width, company_box_length, company_box_height),
         lid=LidBuilder(
-            text=f"Companies {i + 1}",
+            text="Companies",
             label_mode=LabelMode.FRAMED,
             label_shape=LabelShape.CHAMFERED,
             label_finial=LabelFinial.SPEAR,
@@ -167,6 +168,7 @@ for i, card_alloc in enumerate(company_card_allocs):
     )
     c_box.compartment(
         "Cards",
+        is_card=True,
         cut=FingerCut.SCOOP,
         allocates=card_alloc,
     )

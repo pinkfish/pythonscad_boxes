@@ -211,6 +211,14 @@ project.box(
             label="DestinationTiles",
         ),
         CompartmentElement(
+            shape=ElementShape.CIRCLE,
+            size=(24.0, 24.0),
+            offset=(dest_inner_w / 2.0 - 12.0, -12.0),
+            depth=dest_tile_depth,
+            pull_out=False,
+            label="DestinationTilesFingerNotch",
+        ),
+        CompartmentElement(
             shape=ElementShape.RECT,
             size=(track_tile_length, track_tile_width),
             offset=(track_x0, track_y0),
@@ -242,7 +250,8 @@ project.box(
 
 vic_inner_w = destination_box_width - wall_thickness * 2.0  # 123.0mm
 vic_inner_l = destination_box_length - wall_thickness * 2.0  # 39.5mm
-vic_inner_h = victory_box_height - floor_thickness - lid_thickness  # 17.0mm
+vic_lid_thickness = 1.0
+vic_inner_h = victory_box_height - floor_thickness - vic_lid_thickness  # 18.0mm
 _cos30 = math.cos(math.radians(30.0))
 
 one_diam = (victory_hex_one_width + 0.5) / _cos30
@@ -266,6 +275,7 @@ project.box(
     BoxType.CAP,
     "VictoryBox",
     size=(destination_box_width, destination_box_length, victory_box_height),
+    lid_thickness=vic_lid_thickness,
     lid=_lid(
         "Victory",
         "gold",
@@ -385,7 +395,8 @@ mid_box = project.box(
 )
 mid_box.compartment(
     "Tokens",
-    cut=FingerCut.SCOOP,
+    holds_pieces=True,
+    rounded_corners=wall_thickness,
     component="Passenger Meeples",
     count=18,
 )
@@ -400,6 +411,7 @@ card_box = project.box(
 )
 card_box.compartment(
     "Cards",
+    is_card=True,
     cut=FingerCut.SCOOP,
     allocates={"Island Cards": 7, "Train Cards": 71},
 )

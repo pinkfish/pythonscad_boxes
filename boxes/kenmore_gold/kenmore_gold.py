@@ -156,7 +156,8 @@ project.box(
     ),
 ).compartment(
     "LootTokens",
-    cut=FingerCut.SCOOP,
+    holds_pieces=True,
+    rounded_corners=10.0,
     component="Loot & Gold Tokens",
     count=40,
 )

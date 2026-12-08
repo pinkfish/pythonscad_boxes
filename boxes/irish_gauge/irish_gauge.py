@@ -138,7 +138,7 @@ def _company_box_elements(shares: int) -> tuple[CompartmentElement, ...]:
         CompartmentElement(
             shape=ElementShape.CIRCLE,
             size=(card_notch_d, card_notch_d),
-            offset=(card_well_w / 2.0 - card_notch_d / 2.0, 0.0),
+            offset=(card_well_w / 2.0 - card_notch_d / 2.0, -card_notch_d / 2.0),
             depth=min(share_depth + 4.0, company_inner_height),
             bottom_rounding=2.0,
             pull_out=False,
@@ -273,19 +273,29 @@ m_box = project.box(
         label_logo_size_mm=16.0,
     ),
 )
-money_slots: list[tuple[str, dict[str, int]]] = [
-    ("Money_1", {"£1 Currency Cards": 30}),
-    ("Money_5", {"£5 Currency Cards": 20}),
-    ("Money_10", {"£10 Currency Cards": 20}),
-    ("DividendCubes", {"Dividend Cubes": 30, "Cloth Bag": 1}),
+money_slots: list[tuple[str, dict[str, int], bool]] = [
+    ("Money_1", {"£1 Currency Cards": 30}, True),
+    ("Money_5", {"£5 Currency Cards": 20}, True),
+    ("Money_10", {"£10 Currency Cards": 20}, True),
+    ("DividendCubes", {"Dividend Cubes": 30, "Cloth Bag": 1}, False),
 ]
-for name, slot_alloc in money_slots:
-    m_box.compartment(
-        name,
-        width_ratio=0.25,
-        cut=FingerCut.SCOOP,
-        allocates=slot_alloc,
-    )
+for name, slot_alloc, is_money in money_slots:
+    if is_money:
+        m_box.compartment(
+            name,
+            width_ratio=0.25,
+            is_card=True,
+            cut=FingerCut.SCOOP,
+            allocates=slot_alloc,
+        )
+    else:
+        m_box.compartment(
+            name,
+            width_ratio=0.25,
+            holds_pieces=True,
+            rounded_corners=wall_thickness,
+            allocates=slot_alloc,
+        )
 
 # ── Export ────────────────────────────────────────────────────────
 if __name__ == "__main__":
