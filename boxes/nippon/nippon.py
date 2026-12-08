@@ -429,7 +429,7 @@ for i, color_name in enumerate(player_colors):
             player_box_height + player_box_bits_height * layer,
         ),
         lid=LidBuilder(
-            text=f"Player ({color_name.title()})",
+            text="Player",
             label_mode=LabelMode.FRAMED,
             label_shape=LabelShape.ORNATE_FRAME,
             label_finial=LabelFinial.DIAMOND,
@@ -479,7 +479,7 @@ for idx, text in enumerate(["Factories I", "Factories II"], start=1):
             logo_position="left",
             label_logo_size_mm=14.0,
         ),
-    ).compartment("Tiles", cut=FingerCut.SCOOP, component="Factory Tiles", count=12)
+    ).compartment("Tiles", cut=FingerCut.THROUGH_FLOOR, component="Factory Tiles", count=12)
     row2_x += factory_tile_box_width
 
 project.box(
@@ -497,7 +497,7 @@ project.box(
         text_color=Color("white"),
         frame_color=Color("navy"),
     ),
-).compartment("Tiles", cut=FingerCut.SCOOP, component="Demand Tiles", count=12)
+).compartment("Tiles", cut=FingerCut.THROUGH_FLOOR, component="Demand Tiles", count=12)
 row2_x += demand_tile_box_width
 
 project.box(
@@ -517,7 +517,7 @@ project.box(
     ),
 ).compartment(
     "Tiles",
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     allocates={"Starting Tiles": 4, "Old Factory Tiles": 8},
 )
 row2_x += starting_tile_box_width
@@ -602,7 +602,7 @@ project.box(
         logo_position="left",
         label_logo_size_mm=15.0,
     ),
-).compartment("Money", cut=FingerCut.SCOOP, component="Money Tokens", count=50)
+).compartment("Money", holds_pieces=True, rounded_corners=5.0, component="Money Tokens", count=50)
 
 # ── Row 3: Solo, Late Game, Round Marker & 6 Worker Boxes (Y = 152.5 .. 213.0) ──
 row3_y = row2_y + factory_tile_box_length
@@ -688,7 +688,7 @@ project.box(
         logo_position="left",
         label_logo_size_mm=14.0,
     ),
-).compartment("LateGameFactories", cut=FingerCut.SCOOP, component="Late-Game Factory Tiles", count=6)
+).compartment("LateGameFactories", cut=FingerCut.THROUGH_FLOOR, component="Late-Game Factory Tiles", count=6)
 
 rm_inner_width = round_marker_box_width - wall_thickness * 2.0  # 32.5mm
 rm_inner_length = round_marker_box_length - wall_thickness * 2.0  # 56.5mm

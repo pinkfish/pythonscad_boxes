@@ -157,7 +157,7 @@ for deck_id, title, color_name, deck_height, icon_file, comp_name, card_qty in c
             logo=str(ASSETS / icon_file),
         ),
     )
-    c_box.compartment("Cards", cut=FingerCut.SCOOP, component=comp_name, count=card_qty)
+    c_box.compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component=comp_name, count=card_qty)
 
 # ── 2. Hazard Dice & Tokens Tray ──────────────────────────────────
 dice_box = project.box(
@@ -172,7 +172,8 @@ dice_box = project.box(
 )
 dice_box.compartment(
     "Dice",
-    cut=FingerCut.SCOOP,
+    holds_pieces=True,
+    rounded_corners=wall_thickness,
     allocates={
         "Hazard Dice": 4,
         "Credit Coins": 50,

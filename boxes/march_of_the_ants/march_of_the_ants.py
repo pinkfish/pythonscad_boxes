@@ -267,7 +267,7 @@ project.box(
     size=(card_box_width, card_box_length, card_box_height),
     position=(0.0, row1_y, 0.0),
     lid=_ant_lid("Cards", "royalblue"),
-).compartment("Cards", cut=FingerCut.SCOOP, component="Base Evolution Cards", count=total_cards)
+).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component="Base Evolution Cards", count=total_cards)
 
 project.box(
     BoxType.CAP,
@@ -275,7 +275,7 @@ project.box(
     size=(card_box_width, card_box_length, mm_card_box_height),
     position=(0.0, row1_y, card_box_height),
     lid=_ant_lid("Minions Cards", "purple"),
-).compartment("Cards", cut=FingerCut.SCOOP, component="Minions Expansion Cards", count=num_mm_cards)
+).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component="Minions Expansion Cards", count=num_mm_cards)
 
 mm_inner_width = mm_box_width - wall_thickness * 2.0  # 115.0mm
 mm_inner_length = mm_box_length - wall_thickness * 2.0  # 92.0mm
@@ -632,7 +632,7 @@ for p_name, color_name, x_pos, layer in player_placements:
         size=(player_box_width, player_box_length, player_box_height),
         position=(x_pos, row2_y, player_box_height * layer),
         lid=_ant_lid(
-            f"Player ({p_name})",
+            "Player",
             color_name,
             logo_file="major_worker.svg",
             logo_size=15.0,
