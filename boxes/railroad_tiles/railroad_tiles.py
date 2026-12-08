@@ -97,7 +97,7 @@ project.define_tile(
     "Two-Player Tile", 1, size=(railroad_tile_two_player, railroad_tile_two_player, cardboard_thickness)
 )
 project.define_tile("Starting Clock Tiles", 7, diameter=clock_diameter, thickness=cardboard_thickness, bulk=True)
-project.define_tile("Objective Tiles", 50, size=(railroad_tile, railroad_tile, cardboard_thickness))
+project.define_tile("Objective Tiles", 50, size=(railroad_tile, railroad_tile, cardboard_thickness), bulk=True)
 project.component("Rulebook", 1, kind="board")
 
 project.board(
