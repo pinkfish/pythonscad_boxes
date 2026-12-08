@@ -53,8 +53,8 @@ board_thickness = total_board_thickness + box_hexes  # 46.0mm
 usable_height = box_height - board_thickness         # 22.0mm (rest_height in .scad)
 
 wall_thickness = 1.5
-floor_thickness = 1.0
-lid_thickness = 1.0
+floor_thickness = 0.8
+lid_thickness = 0.8
 
 # ── Card & Token Dimensions ───────────────────────────────────────
 train_card_width = 40.0
@@ -175,6 +175,7 @@ for i in range(2):
         m_box.compartment(
             f"Denom_{slot + 1}",
             width_ratio=0.25,
+            is_card=True,
             cut=FingerCut.SCOOP,
             component="Paper Banknotes",
             count=25,
@@ -609,6 +610,7 @@ for slot in range(5):
     t_box.compartment(
         f"{'Train' if is_train else 'Wagon'}Slot_{slot + 1}",
         width_ratio=0.2,
+        is_card=True,
         cut=FingerCut.SCOOP,
         elements=_train_slot_elements(slot),
         component="Train Cards" if is_train else "Wagon Cards",
@@ -646,6 +648,7 @@ for i in range(2):
         s_box.compartment(
             f"ShareSlot_{slot + 1}",
             width_ratio=0.2,
+            is_card=True,
             cut=FingerCut.SCOOP,
             component=comp_name,
             count=qty,

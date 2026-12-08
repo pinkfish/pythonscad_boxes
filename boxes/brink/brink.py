@@ -470,15 +470,15 @@ for _res_name, _res_qty in [
 ]:
     project.define_piece(_res_name, _res_qty, bulk=True)
 
-project.define_cards("Action Cards", 52, size=(card_width, card_length), thickness=single_card_thickness)
-project.define_cards("Rider Cards", 20, size=(card_width, card_length), thickness=single_card_thickness)
+project.define_cards("Action Cards", 52, size=(small_card_width, small_card_length), thickness=single_card_thickness)
+project.define_cards("Rider Cards", 20, size=(small_card_width, small_card_length), thickness=single_card_thickness)
 project.define_cards(
-    "Ambassador Cards", 25, size=(small_card_width, small_card_length), thickness=single_card_thickness
+    "Ambassador Cards", 25, size=(card_width, card_length), thickness=single_card_thickness
 )
-project.define_cards("Faction Cards", 5, size=(small_card_width, small_card_length), thickness=single_card_thickness)
-project.define_cards("Rival Cards", 4, size=(small_card_width, small_card_length), thickness=single_card_thickness)
-project.define_cards("Community Cards", 15, size=(small_card_width, small_card_length), thickness=single_card_thickness)
-project.define_cards("Holo Cards", 15, size=(small_card_width, small_card_length), thickness=single_card_thickness)
+project.define_cards("Faction Cards", 5, size=(card_width, card_length), thickness=single_card_thickness)
+project.define_cards("Rival Cards", 4, size=(card_width, card_length), thickness=single_card_thickness)
+project.define_cards("Community Cards", 15, size=(card_width, card_length), thickness=single_card_thickness)
+project.define_cards("Holo Cards", 15, size=(card_width, card_length), thickness=single_card_thickness)
 project.component("Player Screens", 5, kind="board")
 project.component("Main Board & Rulebooks", 1, kind="board")
 
@@ -664,8 +664,12 @@ for deck_id, title, color_name, h, card_comp, half_qty in [
             frame_color=Color(color_name),
         ),
     )
-    c_box.compartment("CardsLeft", width_ratio=0.5, cut=FingerCut.SCOOP, component=card_comp, count=half_qty)
-    c_box.compartment("CardsRight", width_ratio=0.5, cut=FingerCut.SCOOP, component=card_comp, count=half_qty)
+    c_box.compartment(
+        "CardsLeft", width_ratio=0.5, is_card=True, cut=FingerCut.SCOOP, component=card_comp, count=half_qty
+    )
+    c_box.compartment(
+        "CardsRight", width_ratio=0.5, is_card=True, cut=FingerCut.SCOOP, component=card_comp, count=half_qty
+    )
 
 # Single-column standard-card decks (Ambassadors, Factions, Rivals, Community, Holo)
 for deck_id, title, color_name, h, card_comp, qty in [
@@ -691,7 +695,7 @@ for deck_id, title, color_name, h, card_comp, qty in [
             frame_color=Color(color_name),
         ),
     )
-    c_box.compartment("Cards", cut=FingerCut.SCOOP, component=card_comp, count=qty)
+    c_box.compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component=card_comp, count=qty)
 
 # ── Export ────────────────────────────────────────────────────────
 if __name__ == "__main__":
