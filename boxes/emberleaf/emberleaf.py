@@ -265,7 +265,7 @@ def _player_box_elements(hero_svg: str, hero_rot: float = 0.0) -> tuple[Compartm
         CompartmentElement(
             shape=ElementShape.SVG,
             shape_file=str(SVG_DIR / hero_svg),
-            size=(28.0, 22.0) if hero_rot == 0.0 else (22.0, 28.0),
+            size=(28.0, 22.0),
             rotation=hero_rot,
             offset=(25.0 - hero_w / 2.0, 78.0 - hero_l / 2.0),
             depth=token_thickness,
