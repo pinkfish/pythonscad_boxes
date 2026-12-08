@@ -84,8 +84,8 @@ core_scenario_cards = [
 total_player_cards = sum(c[1] for c in core_player_cards)
 total_scenario_cards = sum(c[1] for c in core_scenario_cards)
 
-player_box_len = 140.0
-scenario_box_len = 140.0
+player_box_len = 152.0
+scenario_box_len = 128.0
 
 project = Project(
     "ArkhamHorrorLCG",
@@ -155,6 +155,7 @@ player_box = project.box(
 )
 player_box.compartment(
     "Investigators",
+    is_card=True,
     cut=FingerCut.SCOOP,
     component="Player & Investigator Cards",
     count=total_player_cards,
@@ -174,6 +175,7 @@ scenario_box = project.box(
 )
 scenario_box.compartment(
     "Encounters",
+    is_card=True,
     cut=FingerCut.SCOOP,
     component="Campaign Scenario Cards",
     count=total_scenario_cards,
@@ -183,19 +185,22 @@ scenario_box.compartment(
 token_box_width = box_width - card_box_width - 2.0  # 140.0mm
 token_tray_height = all_boxes_height / 3.0          # ~24.3mm
 
-token_trays: list[tuple[str, str, tuple[tuple[str, int], ...]]] = [
+token_trays: list[tuple[str, str, str, tuple[tuple[str, int], ...]]] = [
     (
         "ChaosTokens",
+        "Chaos Tokens",
         "elder_sign.svg",
         (("Chaos Tokens", 11), ("Chaos Tokens", 11), ("Chaos Tokens", 11), ("Chaos Tokens", 11)),
     ),
     (
         "DamageAndHorror",
+        "Damage & Horror",
         "skull.svg",
         (("Damage Tokens", 15), ("Damage Tokens", 15), ("Horror Tokens", 14), ("Horror Tokens", 13)),
     ),
     (
         "CluesAndResources",
+        "Clues & Resources",
         "magnifying_glass.svg",
         (
             ("Clue / Doom Tokens", 15),
@@ -206,13 +211,13 @@ token_trays: list[tuple[str, str, tuple[tuple[str, int], ...]]] = [
     ),
 ]
 
-for idx, (label, icon_file, pocket_allocs) in enumerate(token_trays, start=1):
+for idx, (label, lid_title, icon_file, pocket_allocs) in enumerate(token_trays, start=1):
     tray = project.box(
         BoxType.CAP,
         f"TokenTray{idx}_{label}",
         size=(token_box_width, player_box_len, token_tray_height),
         lid=ARKHAM_LID.titled(
-            label,
+            lid_title,
             frame_color=Color("darkred"),
             logo=str(ASSETS / icon_file),
         ),
@@ -221,7 +226,8 @@ for idx, (label, icon_file, pocket_allocs) in enumerate(token_trays, start=1):
         tray.compartment(
             f"Pocket_{c_idx + 1}",
             width_ratio=0.25,
-            cut=FingerCut.SCOOP,
+            holds_pieces=True,
+            rounded_corners=wall_thickness,
             component=comp_name,
             count=qty,
         )
@@ -240,14 +246,16 @@ accessory_box = project.box(
 accessory_box.compartment(
     "MinisAndDials",
     width_ratio=0.5,
-    cut=FingerCut.SCOOP,
+    holds_pieces=True,
+    rounded_corners=wall_thickness,
     component="Investigator Mini Cards & Dials",
     count=7,
 )
 accessory_box.compartment(
     "StandsAndMarkers",
     width_ratio=0.5,
-    cut=FingerCut.SCOOP,
+    holds_pieces=True,
+    rounded_corners=wall_thickness,
     component="Lead Investigator & Standee Markers",
     count=6,
 )

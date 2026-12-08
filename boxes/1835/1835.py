@@ -164,13 +164,13 @@ def _lid(
     )
 
 
-# ── 1. Bank Money Trays (2 stacked slipover-lid trays, 4 denoms each)
+# ── 1. Bank Money Trays (2 stacked cap-lid trays, 4 denoms each)
 for idx, (m_h, denom_label) in enumerate(
     [(money_box_height_1, "1-5-10-20"), (money_box_height_2, "50-100-200-500")],
     start=1,
 ):
     m_box = project.box(
-        BoxType.SLIPOVER,
+        BoxType.CAP,
         f"MoneyBox_{idx}",
         size=(money_box_width, money_box_length, m_h),
         color=Color("#2d6a4f"),
@@ -188,6 +188,7 @@ for idx, (m_h, denom_label) in enumerate(
         m_box.compartment(
             f"Denom_{slot + 1}",
             width_ratio=0.25,
+            is_card=True,
             cut=FingerCut.SCOOP,
             component="Banknotes",
             count=25,
@@ -614,6 +615,7 @@ for tier, (pair_label, icon_file, (comp_1, count_1), (comp_2, count_2)) in enume
     s_box.compartment(
         comp_1,
         width_ratio=0.5,
+        is_card=True,
         cut=FingerCut.SCOOP,
         component="Company Share Certificates",
         count=count_1,
@@ -621,6 +623,7 @@ for tier, (pair_label, icon_file, (comp_1, count_1), (comp_2, count_2)) in enume
     s_box.compartment(
         comp_2,
         width_ratio=0.5,
+        is_card=True,
         cut=FingerCut.SCOOP,
         component="Company Share Certificates",
         count=count_2,

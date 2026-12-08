@@ -131,7 +131,7 @@ project.define_cards("Extra Plant & Animal Cards", 40, size=(card_width, card_le
 project.define_cards("Big Biome Cards", 70, size=(card_width, card_length), thickness=single_card_thickness)
 project.define_piece("Climate Spinner", 1, thickness=spinner_thickness)
 project.define_piece("Phase & Year Cubes", 2, size=(9.0, 9.0, 9.0))
-project.define_piece("Metal Coin", 1, diameter=19.0, thickness=3.0)
+project.define_piece("Metal Coin", 1, diameter=22.0, thickness=3.0)
 project.define_piece("Season Crescent Token", 1, size=(16.0, 12.05, 6.5), svg=ASSETS / "crescent.svg")
 project.define_piece("Start-Player Leaf Token", 1, size=(11.0, 29.5, 6.5), svg=ASSETS / "leaf.svg")
 project.define_piece("Custom Die", 1, size=(17.0, 17.0, 17.0))
@@ -181,12 +181,12 @@ def _biome_lid(
 # ── Column 0: Player & Resource Trays (4x3 stack at X = 0 .. 57) ──
 col0_layers: list[list[tuple[str, str, str, str | None, dict[str, int]]]] = [
     [
-        ("PlayerBox_Red", "Red", "darkred", "kangaroo.svg", {"Player Wooden Cubes": 16, "Player Point Trackers": 1}),
-        ("PlayerBox_Blue", "Blue", "navy", "koala.svg", {"Player Wooden Cubes": 16, "Player Point Trackers": 1}),
-        ("PlayerBox_Green", "Green", "green", "penguin.svg", {"Player Wooden Cubes": 16, "Player Point Trackers": 1}),
+        ("PlayerBox_Red", "Player", "darkred", "kangaroo.svg", {"Player Wooden Cubes": 16, "Player Point Trackers": 1}),
+        ("PlayerBox_Blue", "Player", "navy", "koala.svg", {"Player Wooden Cubes": 16, "Player Point Trackers": 1}),
+        ("PlayerBox_Green", "Player", "green", "penguin.svg", {"Player Wooden Cubes": 16, "Player Point Trackers": 1}),
         (
             "PlayerBox_Yellow",
-            "Yellow",
+            "Player",
             "goldenrod",
             "giraffe.svg",
             {"Player Wooden Cubes": 16, "Player Point Trackers": 1},
@@ -291,17 +291,59 @@ project.box(
 ).compartment("Cards", cut=FingerCut.SCOOP, is_card=True, component="Big Biome Cards", count=70)
 
 # SpinnerHolder sits atop the card boxes and ExtraBitsBox at Z = 41mm
+spinner_inner_w = spinner_box_width - wall_thickness * 2.0  # 168.0mm
+spinner_inner_l = spinner_box_length - wall_thickness * 2.0  # 179.0mm
+spinner_inner_h = spinner_box_height - floor_thickness  # 9.0mm
+spinner_d = 133.0
+spinner_bite_d = 24.0
 project.box(
     BoxType.NO_LID,
     "SpinnerHolder",
     size=(spinner_box_width, spinner_box_length, spinner_box_height),
     position=(cards_x0, 0.0, card_box_height),
-).compartment("Spinner", cut=FingerCut.SCOOP, component="Climate Spinner", count=1)
+).compartment(
+    "Spinner",
+    size=(spinner_inner_w, spinner_inner_l),
+    position=(0.0, 0.0),
+    elements=(
+        CompartmentElement(
+            shape=ElementShape.CIRCLE,
+            size=(spinner_d, spinner_d),
+            offset=((spinner_inner_w - spinner_d) / 2.0, (spinner_inner_l - spinner_d) / 2.0),
+            depth=spinner_inner_h,
+            pull_out=False,
+            label="ClimateSpinnerWell",
+        ),
+        CompartmentElement(
+            shape=ElementShape.CIRCLE,
+            size=(spinner_bite_d, spinner_bite_d),
+            offset=(
+                (spinner_inner_w - spinner_bite_d) / 2.0,
+                (spinner_inner_l - spinner_d) / 2.0 - spinner_bite_d / 2.0,
+            ),
+            depth=spinner_inner_h,
+            pull_out=False,
+            label="SpinnerBiteFront",
+        ),
+        CompartmentElement(
+            shape=ElementShape.CIRCLE,
+            size=(spinner_bite_d, spinner_bite_d),
+            offset=(
+                (spinner_inner_w - spinner_bite_d) / 2.0,
+                (spinner_inner_l + spinner_d) / 2.0 - spinner_bite_d / 2.0,
+            ),
+            depth=spinner_inner_h,
+            pull_out=False,
+            label="SpinnerBiteBack",
+        ),
+    ),
+    component="Climate Spinner",
+    count=1,
+)
 
 # ── Column 4: Extra Bits Box (X = 255 .. 284) ─────────────────────
-# SlipoverBox interior is reduced by outer slipover lid wall + clearance (9.4mm total)
-extra_bits_inner_width = 19.6
-extra_bits_inner_length = 274.6
+extra_bits_inner_width = extra_bits_box_width - wall_thickness * 2.0  # 23.0mm
+extra_bits_inner_length = extra_bits_box_length - wall_thickness * 2.0  # 278.0mm
 
 player_cube = 9.0
 other_token_thickness = 6.5
@@ -310,7 +352,7 @@ crescent_height = 12.05
 leaf_well_width = 11.0
 leaf_well_length = 29.5
 die_size = 17.0
-coin_well_diameter = min(26.0, extra_bits_inner_width - 0.6)  # 19.0mm (clamped to slipover interior)
+coin_well_diameter = 22.0  # fits inside 23.0mm CAP interior
 coin_thickness = 3.0
 
 
@@ -443,7 +485,7 @@ def _extra_bits_elements() -> tuple[CompartmentElement, ...]:
 
 
 extra_bits = project.box(
-    BoxType.SLIPOVER,
+    BoxType.CAP,
     "ExtraBitsBox",
     size=(extra_bits_box_width, extra_bits_box_length, extra_bits_box_height),
     position=(board_width, 0.0, 0.0),

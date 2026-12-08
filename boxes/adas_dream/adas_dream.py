@@ -636,15 +636,16 @@ player_specs = [
     ("PlayerBox_Green", "Green", "forestgreen", "green", (0.0, 0.0, player_box_height)),
     ("PlayerBox_Purple", "Purple", "purple", "purple", (card_box_width, 0.0, player_box_height)),
 ]
-for label, text, color, variant, pos in player_specs:
-    project.box(
+for label, _text, color, variant, pos in player_specs:
+    p_box = project.box(
         BoxType.SLIDING,
         label,
         size=(card_box_width, card_box_length, player_box_height),
         position=pos,
-        lid=_lid(text, color, shape=LabelShape.ORNATE_FRAME),
+        lid=_lid("Player", color, shape=LabelShape.ORNATE_FRAME),
         stackable=StackableMode.PYRAMIDS,
-    ).compartment(
+    )
+    p_box.compartment(
         "PlayerBits",
         size=(player_inner_width, player_inner_length),
         position=(0.0, 0.0),
@@ -657,6 +658,11 @@ for label, text, color, variant, pos in player_specs:
             "Steam Cloud Tokens": 1,
             "Character Meeples": 1,
         },
+    )
+    p_box.finger_hole(
+        ScoopSide.BACK,
+        width=22.0,
+        depth=single_card_thickness * starting_player_card_num + 2.0,
     )
 
 scoring_box = project.box(
@@ -800,7 +806,7 @@ project.box(
     size=(money_box_width, money_box_length, money_box_height),
     position=(card_box_width, 0.0, player_box_height * 2.0),
     lid=_lid("Money", "silver"),
-).compartment("Money", cut=FingerCut.SCOOP, component="Silver Coins", count=40)
+).compartment("Money", holds_pieces=True, rounded_corners=5.0, component="Silver Coins", count=40)
 
 # ── 2. Card Boxes (Other, Tier, Assignment) ──────────────────────
 project.box(
@@ -812,6 +818,7 @@ project.box(
     stackable=StackableMode.PYRAMIDS,
 ).compartment(
     "OtherCards",
+    is_card=True,
     cut=FingerCut.SCOOP,
     component="Exhibitor & Other Cards",
     count=other_card_num,
@@ -826,6 +833,7 @@ project.box(
     stackable=StackableMode.PYRAMIDS,
 ).compartment(
     "TierCards",
+    is_card=True,
     cut=FingerCut.SCOOP,
     allocates={
         "Tier 1 Partner Cards": tier_1_partner_card_num,
@@ -845,6 +853,7 @@ project.box(
     lid=_lid("Assign", "purple", shape=LabelShape.ORNATE_FRAME),
 ).compartment(
     "AssignmentCards",
+    is_card=True,
     cut=FingerCut.SCOOP,
     component="Assignment Cards",
     count=assignment_card_num,
