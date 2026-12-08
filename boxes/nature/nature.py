@@ -154,7 +154,7 @@ project.box(
     size=(card_box_width, card_box_length, card_box_height),
     position=(0.0, 0.0, 0.0),
     lid=_nature_lid("Nature Cards", "forestgreen"),
-).compartment("Cards", cut=FingerCut.SCOOP, component="Nature Cards", count=99)
+).compartment("Cards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component="Nature Cards", count=99)
 
 # ── 2. Small Decks (Hunter & Solo) ────────────────────────────────
 project.box(
@@ -164,7 +164,7 @@ project.box(
     position=(card_box_width, 0.0, 0.0),
     lid=_nature_lid("Hunters", "darkred"),
     stackable=StackableMode.PYRAMIDS,
-).compartment("Cards", cut=FingerCut.SCOOP, component="Hunter Cards", count=10)
+).compartment("Cards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component="Hunter Cards", count=10)
 
 project.box(
     BoxType.SLIDING,
@@ -173,7 +173,7 @@ project.box(
     position=(card_box_width, 0.0, hunter_card_box_height),
     lid=_nature_lid("Solo / Event", "royalblue"),
     stackable=StackableMode.PYRAMIDS,
-).compartment("Cards", cut=FingerCut.SCOOP, component="Solo / Event Cards", count=6)
+).compartment("Cards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component="Solo / Event Cards", count=6)
 
 # ── 3. Population Dials (x2) & Leopard Box ────────────────────────
 dial_inner_width = dial_box_width - wall_thickness * 2.0      # 101.0mm
@@ -243,7 +243,7 @@ project.box(
     size=(resource_box_width, resource_box_length, resource_box_height),
     position=(0.0, card_box_length, resource_box_height),
     lid=_nature_lid("Grass", "green", logo_file="grass.svg", logo_size=16.0),
-).compartment("GrassTokens", cut=FingerCut.SCOOP, component="Grass Food Tokens", count=60)
+).compartment("GrassTokens", holds_pieces=True, rounded_corners=5.0, component="Grass Food Tokens", count=60)
 
 project.box(
     BoxType.CAP,
@@ -251,7 +251,7 @@ project.box(
     size=(resource_box_width, resource_box_length, resource_box_height),
     position=(0.0, card_box_length + resource_box_length, resource_box_height),
     lid=_nature_lid("Meat", "firebrick", logo_file="meat.svg", logo_size=16.0),
-).compartment("MeatTokens", cut=FingerCut.SCOOP, component="Meat Food Tokens", count=30)
+).compartment("MeatTokens", holds_pieces=True, rounded_corners=5.0, component="Meat Food Tokens", count=30)
 
 project.box(
     BoxType.CAP,
@@ -259,7 +259,7 @@ project.box(
     size=(resource_box_width, resource_box_double_length, resource_box_height),
     position=(0.0, card_box_length, 0.0),
     lid=_nature_lid("Population", "darkgoldenrod", logo_file="population.svg", logo_size=18.0),
-).compartment("PopulationTokens", cut=FingerCut.SCOOP, component="Population Tokens", count=40)
+).compartment("PopulationTokens", holds_pieces=True, rounded_corners=5.0, component="Population Tokens", count=40)
 
 project.stack_order("HunterCardsBox", "SoloCardsBox")
 

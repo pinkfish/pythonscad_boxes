@@ -63,12 +63,12 @@ eraser_thickness = 10.0
 dealer_token_diameter = 41.0
 token_thickness = 3.0
 
-card_box_width = usable_height                        # 22.0mm (cards stored on edge)
+card_box_width = card_width + wall_thickness * 2.0    # 72.5mm
 card_box_length = card_length + wall_thickness * 2.0  # 96.0mm
 card_box_height = usable_height                       # 22.0mm
 
 pencil_box_length = pencil_length + eraser_width + wall_thickness * 3.0 + 1.0  # 120.0mm
-pencil_box_width = 60.0
+pencil_box_width = box_width - card_box_width * 2.0 - 1.0                      # 63.0mm
 pencil_box_height = usable_height
 
 pencil_inner_width = pencil_box_width - wall_thickness * 2.0    # 54.0mm
@@ -229,9 +229,9 @@ for deck_id, title, color_name, comp_name, card_qty in decks:
         size=(card_box_width, card_box_length, card_box_height),
         lid=LidBuilder(
             text=title,
-            label_mode=LabelMode.FRAMELESS,
+            label_mode=LabelMode.FRAMED,
             label_shape=LabelShape.BRACKET,
-            label_finial=LabelFinial.NONE,
+            label_finial=LabelFinial.SPEAR,
             font=PIONEER_FONT,
             pattern=PIONEER_PATTERN,
             text_color=Color("white"),
@@ -241,7 +241,8 @@ for deck_id, title, color_name, comp_name, card_qty in decks:
     )
     c_box.compartment(
         "Cards",
-        cut=FingerCut.SCOOP,
+        is_card=True,
+        cut=FingerCut.THROUGH_FLOOR,
         component=comp_name,
         count=card_qty,
     )

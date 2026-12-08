@@ -243,7 +243,7 @@ project.box(
     size=(card_box_width, card_box_length, card_box_height),
     position=(upgrade_box_width, extra_hex_boxes_length, 0.0),
     lid=_lid("Maps 2", "darkorange"),
-).compartment("Cards", cut=FingerCut.SCOOP, component="Expansion Cards", count=16)
+).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component="Expansion Cards", count=16)
 
 project.box(
     BoxType.NO_LID,
@@ -284,7 +284,7 @@ for label, color_name, idx, comp_name in robot_specs:
         size=(robot_box_width, robot_box_length, robot_box_height),
         position=(robot_box_width * idx, player_board_length, card_box_height),
         lid=_lid("Robots", color_name, image=str(ASSETS / "robot.svg"), logo_size_mm=15.0),
-    ).compartment("Robots", cut=FingerCut.SCOOP, component=comp_name, count=18)
+    ).compartment("Robots", holds_pieces=True, rounded_corners=wall_thickness, component=comp_name, count=18)
 
 nanobot_specs = [
     ("NanobotBox_1", "darkorange", 0),
@@ -298,7 +298,7 @@ for label, color_name, idx in nanobot_specs:
         size=(nanobot_box_width, nanobot_box_length, nanobot_box_height),
         position=(nanobot_box_width * idx, player_board_length + robot_box_length, card_box_height),
         lid=_lid("Nanobots", color_name, image=str(ASSETS / "robot.svg"), logo_size_mm=14.0),
-    ).compartment("Nanobots", cut=FingerCut.SCOOP, component="Nanobots", count=16)
+    ).compartment("Nanobots", holds_pieces=True, rounded_corners=wall_thickness, component="Nanobots", count=16)
 
 # ── 3. Right Column: Outback & Ghost Hexes + Metro Tokens ────────
 t_box = project.box(
@@ -316,7 +316,7 @@ project.box(
     size=(metro_token_box_width, metro_token_box_length, metro_token_box_height),
     position=(extra_hex_boxes_width, outback_ghost_tiles_box_length, 0.0),
     lid=_lid("Metro", "royalblue"),
-).compartment("MetroTickets", cut=FingerCut.SCOOP, component="Metro Tickets", count=24)
+).compartment("MetroTickets", holds_pieces=True, rounded_corners=10.0, component="Metro Tickets", count=24)
 
 # ── 4. Side-of-Board Strip: 4 Commuter Boxes (X=0..44, Z=31..48) ─
 commuter_specs = [
@@ -332,7 +332,7 @@ for label, color_name, idx, comp_name, qty in commuter_specs:
         size=(commuter_box_width, commuter_box_length, commuter_box_height),
         position=(0.0, commuter_box_length * idx, usable_height),
         lid=_lid("Commuter", color_name, image=str(ASSETS / "commuter.svg"), logo_size_mm=14.0),
-    ).compartment("Commuters", cut=FingerCut.SCOOP, component=comp_name, count=qty)
+    ).compartment("Commuters", holds_pieces=True, rounded_corners=wall_thickness, component=comp_name, count=qty)
 
 # ── Export ────────────────────────────────────────────────────────
 if __name__ == "__main__":
