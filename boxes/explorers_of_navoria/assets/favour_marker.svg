@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 23.5 26.5" width="23.5mm" height="26.5mm">
+  <!-- Favour Marker token silhouette (23.5mm x 26.5mm, from explorers_of_navoria_shared.scad) -->
+  <path fill="#000000" d="
+    M 11.75,0.2
+    A 11.55,11.55 0 1,1 3.75,20.2
+    L 3.75,26.3
+    L 19.75,26.3
+    L 19.75,20.2
+    A 11.55,11.55 0 0,1 11.75,0.2
+    Z"/>
+</svg>
