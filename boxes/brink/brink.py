@@ -473,10 +473,10 @@ for _res_name, _res_qty in [
 project.define_cards("Action Cards", 52, size=(small_card_width, small_card_length), thickness=single_card_thickness)
 project.define_cards("Rider Cards", 20, size=(small_card_width, small_card_length), thickness=single_card_thickness)
 project.define_cards(
-    "Ambassador Cards", 25, size=(card_width, card_length), thickness=single_card_thickness
+    "Ambassador Cards", 25, size=(small_card_width, small_card_length), thickness=single_card_thickness
 )
-project.define_cards("Faction Cards", 5, size=(card_width, card_length), thickness=single_card_thickness)
-project.define_cards("Rival Cards", 4, size=(card_width, card_length), thickness=single_card_thickness)
+project.define_cards("Faction Cards", 5, size=(small_card_width, small_card_length), thickness=single_card_thickness)
+project.define_cards("Rival Cards", 4, size=(small_card_width, small_card_length), thickness=single_card_thickness)
 project.define_cards("Community Cards", 15, size=(card_width, card_length), thickness=single_card_thickness)
 project.define_cards("Holo Cards", 15, size=(card_width, card_length), thickness=single_card_thickness)
 project.component("Player Screens", 5, kind="board")
@@ -671,11 +671,42 @@ for deck_id, title, color_name, h, card_comp, half_qty in [
         "CardsRight", width_ratio=0.5, is_card=True, cut=FingerCut.THROUGH_FLOOR, component=card_comp, count=half_qty
     )
 
-# Single-column standard-card decks (Ambassadors, Factions, Rivals, Community, Holo)
+# Single-column small-card decks (Ambassadors, Factions, Rivals)
+card_box_inner_width = card_box_width - wall_thickness * 2.0
+small_card_slot_x = (card_box_inner_width - small_card_width) / 2.0
 for deck_id, title, color_name, h, card_comp, qty in [
     ("Ambassadors", "Ambassadors", "navy", ambassador_card_box_height, "Ambassador Cards", 25),
     ("Factions", "Factions", "forestgreen", faction_card_box_height, "Faction Cards", 5),
     ("Rivals", "Rivals", "darkorange", rival_card_box_height, "Rival Cards", 4),
+]:
+    c_box = project.box(
+        BoxType.SLIDING,
+        f"CardBox_{deck_id}",
+        size=(card_box_width, card_box_length, h),
+        lid_slide_axis="y",
+        lid=LidBuilder(
+            text=title.upper(),
+            label_mode=LabelMode.FRAMED,
+            label_shape=LabelShape.HEX_BRACKET,
+            font=BRINK_FONT,
+            text_spacing=BRINK_TEXT_SPACING,
+            pattern=BRINK_PATTERN,
+            text_color=Color("white"),
+            frame_color=Color(color_name),
+        ),
+    )
+    c_box.compartment(
+        "Cards",
+        size=(small_card_width, small_card_length),
+        position=(small_card_slot_x, 0.0),
+        is_card=True,
+        cut=FingerCut.THROUGH_FLOOR,
+        component=card_comp,
+        count=qty,
+    )
+
+# Single-column standard-card decks (Community, Holo)
+for deck_id, title, color_name, h, card_comp, qty in [
     ("Community", "Community", "teal", bonus_card_box_height, "Community Cards", 15),
     ("Holo", "Holo", "purple", bonus_card_box_height, "Holo Cards", 15),
 ]:

@@ -464,13 +464,13 @@ for _res_name, _res_qty in [
 project.define_cards("Action Cards", 52, size=(small_card_width, small_card_length), thickness=single_card_thickness)
 project.define_cards("Rider Cards", 20, size=(small_card_width, small_card_length), thickness=single_card_thickness)
 project.define_cards(
-    "Ambassador Cards", 25, size=(card_width, card_length), thickness=single_card_thickness
+    "Ambassador Cards", 25, size=(small_card_width, small_card_length), thickness=single_card_thickness
 )
 project.define_cards(
-    "Faction Objective Cards", 5, size=(card_width, card_length), thickness=single_card_thickness
+    "Faction Objective Cards", 5, size=(small_card_width, small_card_length), thickness=single_card_thickness
 )
 project.define_cards(
-    "Rival & Guide Cards", 4, size=(card_width, card_length), thickness=single_card_thickness
+    "Rival & Guide Cards", 4, size=(small_card_width, small_card_length), thickness=single_card_thickness
 )
 
 project.define_tile("Sector Hex Tiles", 25, size=(hex_width, hex_width, cardboard_token_thickness), bulk=True)
@@ -691,7 +691,7 @@ for deck_id, title, color_name, h, pos, card_comp, card_count in [
         position=pos,
         floor_thickness=card_floor_lid,
         lid_thickness=card_floor_lid,
-        lid_slide_axis="x",
+        lid_slide_axis="y",
         lid=LidBuilder(
             text=title.upper(),
             label_mode=LabelMode.FRAMED,
@@ -703,7 +703,15 @@ for deck_id, title, color_name, h, pos, card_comp, card_count in [
             frame_color=Color(color_name),
         ),
     )
-    c_box.compartment("Cards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component=card_comp, count=card_count)
+    c_box.compartment(
+        "Cards",
+        size=(small_card_width, small_card_length),
+        position=((card_box_width - 2.0 * wall_thickness - small_card_width) / 2.0, 0.0),
+        is_card=True,
+        cut=FingerCut.THROUGH_FLOOR,
+        component=card_comp,
+        count=card_count,
+    )
 
 # ── 4. Full-Width 3-Stack Sector Hex Box ──────────────────────────
 hex_inner_w = hex_box_width - 2.0 * wall_thickness
