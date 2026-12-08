@@ -210,6 +210,7 @@ def sleeved_card_box(
     label: str,
     sleeve,
     *,
+    lid_text: str | None = None,
     box_width: float | None = None,
     box_height: float = CARD_BOX_HEIGHT,
     logo: str | None = None,
@@ -227,12 +228,13 @@ def sleeved_card_box(
         BoxType.SLIDING,
         label,
         size=(well_w + 2 * WALL, well_l + 2 * WALL, box_height),
-        lid=CREW_LID.titled(label, logo=logo),
+        lid=CREW_LID.titled(lid_text or label, logo=logo),
     )
     box.compartment(
         label,
         size=(well_w, well_l),
         depth=None,  # the well runs the full height of the box
+        is_card=True,
         cut=FingerCut.THROUGH_FLOOR,
         allocates=allocates,
     )
@@ -249,6 +251,7 @@ for i in range(2):
     sleeved_card_box(
         f"Tasks{i + 1}",
         SMALL_SLEEVE,
+        lid_text="Tasks",
         box_width=TASK_BOX_WIDTH,
         logo=f"{SVG}/the crew - distress.svg",
         allocates={"Task Cards": SMALL_COUNT // 2},

@@ -56,7 +56,7 @@ player_board_num = 4
 full_usable_height = box_height - board_thickness  # 36.0mm
 usable_height = full_usable_height - player_board_num * player_board_thickness  # 28.0mm
 
-wall_thickness = 3.0
+wall_thickness = 2.0
 floor_thickness = 2.0
 lid_thickness = 2.0
 
@@ -407,7 +407,7 @@ for label, color_name, pos in player_specs:
         size=(player_box_width, player_box_length, player_box_height),
         position=pos,
         lid=_lid(
-            f"Player ({color_name.title()})",
+            "Player",
             color_name,
             text_color="black" if color_name == "yellow" else "white",
         ),
@@ -433,7 +433,7 @@ project.box(
     hollow=True,
 )
 
-# ── 2. Row 1 (Y = 108..181): Station, Objective, Route Cards & Tourist Tiles
+# ── 2. Row 1 (Y = 108..179): Station, Objective, Route Cards & Tourist Tiles
 y_row1 = player_box_length  # 108.0mm
 project.box(
     BoxType.SLIDING,
@@ -441,7 +441,7 @@ project.box(
     size=(card_box_width, card_box_length, station_card_box_height),
     position=(0.0, y_row1, 0.0),
     lid=_lid("Stations", "navy"),
-).compartment("StationCards", cut=FingerCut.SCOOP, component="Station Cards", count=36)
+).compartment("StationCards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component="Station Cards", count=36)
 
 project.box(
     BoxType.SLIDING,
@@ -449,7 +449,9 @@ project.box(
     size=(card_box_width, card_box_length, objective_card_box_height),
     position=(card_box_width, y_row1, 0.0),
     lid=_lid("Objectives", "darkorange"),
-).compartment("ObjectiveCards", cut=FingerCut.SCOOP, component="Objective Cards", count=objective_cards)
+).compartment(
+    "ObjectiveCards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component="Objective Cards", count=objective_cards
+)
 
 project.box(
     BoxType.SLIDING,
@@ -457,7 +459,7 @@ project.box(
     size=(card_box_width, card_box_length, route_card_box_height),
     position=(card_box_width, y_row1, objective_card_box_height),
     lid=_lid("Routes", "teal"),
-).compartment("RouteCards", cut=FingerCut.SCOOP, component="Route Cards", count=7)
+).compartment("RouteCards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component="Route Cards", count=7)
 
 tourist_inner_w = tourist_tile_box_width - 1.5 * 2.0  # 10.0mm
 tourist_inner_l = tourist_tile_box_length - 1.5 * 2.0  # 70.0mm
@@ -498,15 +500,15 @@ project.box(
     count=14,
 )
 
-# ── 3. Row 2 (Y = 181..233): Carriages, Locomotives, City Tiles & Front Spacer
-y_row2 = y_row1 + card_box_length  # 181.0mm
+# ── 3. Row 2 (Y = 179..229): Carriages, Locomotives, City Tiles & Front Spacer
+y_row2 = y_row1 + card_box_length
 project.box(
     BoxType.SLIDING,
     "SmallCardBox_Carriages",
     size=(small_card_box_width, small_card_box_length, usable_height),
     position=(0.0, y_row2, 0.0),
     lid=_lid("Carriages", "peru"),
-).compartment("Cards", cut=FingerCut.SCOOP, component="Carriage Cards", count=30)
+).compartment("Cards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component="Carriage Cards", count=30)
 
 project.box(
     BoxType.SLIDING,
@@ -514,7 +516,7 @@ project.box(
     size=(small_card_box_width, small_card_box_length, usable_height),
     position=(small_card_box_width, y_row2, 0.0),
     lid=_lid("Locomotives", "darkred"),
-).compartment("Cards", cut=FingerCut.SCOOP, component="Locomotive Cards", count=26)
+).compartment("Cards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component="Locomotive Cards", count=26)
 
 city_inner_w = city_tile_box_width - wall_thickness * 2.0  # 46.0mm
 city_inner_l = city_tile_box_length - wall_thickness * 2.0  # 46.0mm
@@ -593,15 +595,15 @@ project.box(
     hollow=True,
 )
 
-# ── 4. Row 3 (Y = 233..300): Development Cards (x2) & 4 Resource Boxes
-y_row3 = y_row2 + small_card_box_length  # 233.0mm
+# ── 4. Row 3: Development Cards (x2) & 4 Resource Boxes
+y_row3 = y_row2 + small_card_box_length
 project.box(
     BoxType.SLIDING,
     "DevelopmentCardBox_1",
     size=(small_card_box_width, small_card_box_length, development_card_box_height),
     position=(0.0, y_row3, 0.0),
     lid=_lid("Development", "royalblue"),
-).compartment("DevelopmentCards", cut=FingerCut.SCOOP, component="Development Cards", count=37)
+).compartment("DevelopmentCards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component="Development Cards", count=37)
 
 project.box(
     BoxType.SLIDING,
@@ -609,7 +611,7 @@ project.box(
     size=(small_card_box_width, small_card_box_length, development_card_box_height),
     position=(small_card_box_width, y_row3, 0.0),
     lid=_lid("Development", "royalblue"),
-).compartment("DevelopmentCards", cut=FingerCut.SCOOP, component="Development Cards", count=37)
+).compartment("DevelopmentCards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component="Development Cards", count=37)
 
 resource_specs = [
     (
@@ -655,8 +657,9 @@ for label, title, color_name, icon_file, pos, comp_name, comp_qty in resource_sp
         label,
         size=(resource_box_width, resource_box_length, resource_box_height),
         position=pos,
+        wall_thickness=3.0,
         lid=_lid(title, color_name, image=str(ASSETS / icon_file), logo_size_mm=14.0),
-    ).compartment(title, cut=FingerCut.SCOOP, component=comp_name, count=comp_qty)
+    ).compartment(title, holds_pieces=True, rounded_corners=5.0, component=comp_name, count=comp_qty)
 
 # ── 5. Row 4 (Y = 285..299): Indicator Box & Money Box ───────────
 y_row4 = y_row3 + small_card_box_length  # 285.0mm
@@ -703,13 +706,13 @@ project.box(
 )
 
 project.box(
-    BoxType.SLIPOVER,
+    BoxType.CAP,
     "ResourceBox_Money",
     size=(money_box_width, money_box_length, money_box_height),
     position=(indicator_box_width, y_row4, 0.0),
     wall_thickness=1.5,
     lid=_lid("Money", "darkorange", finial=LabelFinial.NONE),
-).compartment("Money", cut=FingerCut.SCOOP, component="Money Tokens", count=40)
+).compartment("Money", holds_pieces=True, rounded_corners=5.0, component="Money Tokens", count=40)
 
 # ── Export ────────────────────────────────────────────────────────
 if __name__ == "__main__":

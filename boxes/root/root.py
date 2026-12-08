@@ -947,8 +947,23 @@ def _populate_root_boxes(project: Project) -> None:
         )
         return (pocket, stamp)
 
+    def _grab_terrace(
+        box_size: tuple[float, float, float],
+        *,
+        depth: float = 5.0,
+    ) -> CompartmentElement:
+        return CompartmentElement(
+            shape=ElementShape.ROUNDED_RECT,
+            size=(box_size[0] - 4.0, box_size[1] - 4.0),
+            offset=(0.0, 0.0),
+            corner_radius=2.0,
+            depth=depth,
+            pull_out=False,
+            label="GrabTerrace",
+        )
+
     # Marquis Box Bottom
-    marquis_bottom_size = (106.5, 59.833, 24.5)
+    marquis_bottom_size = (106.5, 59.833, 26.5)
     project.box(
         BoxType.CAP,
         "MarquisBoxBottom",
@@ -957,26 +972,29 @@ def _populate_root_boxes(project: Project) -> None:
         color=Color("orange"),
     ).compartment(
         "Warriors",
-        elements=_pack_pockets(
-            marquis_bottom_size,
-            [
-                # 3 horizontal channels for 25 cat meeples (8 + 8 + 9)
-                _pocket_with_inlay(
-                    (width, 14.5),
-                    depth=18.0,
-                    inlay=str(SVG_DIR / "marquis_warrior.svg"),
-                    pull_out_width=p_w,
-                    pull_out_depth=9.0,
-                )
-                for width, p_w in ((73.0, 65.0), (73.0, 65.0), (82.0, 75.0))
-            ],
+        elements=(
+            _grab_terrace(marquis_bottom_size),
+            *_pack_pockets(
+                marquis_bottom_size,
+                [
+                    # 3 horizontal channels for 25 cat meeples (8 + 8 + 9)
+                    _pocket_with_inlay(
+                        (width, 14.5),
+                        depth=20.0,
+                        inlay=str(SVG_DIR / "marquis_warrior.svg"),
+                        pull_out_width=p_w,
+                        pull_out_depth=10.0,
+                    )
+                    for width, p_w in ((73.0, 65.0), (73.0, 65.0), (82.0, 75.0))
+                ],
+            ),
         ),
         component="Marquise Warriors",
         count=25,
     )
 
     # Marquis Box Top
-    marquis_top_size = (106.5, 59.833, 14.5)
+    marquis_top_size = (106.5, 59.833, 12.5)
     project.box(
         BoxType.SLIDING,
         "MarquisBoxTop",
@@ -990,10 +1008,10 @@ def _populate_root_boxes(project: Project) -> None:
             [
                 # Balanced 2x5 rows: deep logs & buildings on left/mid, shallow tokens at right end
                 _pocket_with_inlay(
-                    (15.0, 15.0),
+                    (20.0, 20.0),
                     depth=8.0,
                     inlay=str(SVG_DIR / "log.svg"),
-                    inlay_size=(15.0 * 0.35, 15.0 * 0.35),
+                    inlay_size=(20.0 * 0.35, 20.0 * 0.35),
                     shape=ElementShape.CIRCLE,
                     cardboard=True,
                 ),
@@ -1019,18 +1037,18 @@ def _populate_root_boxes(project: Project) -> None:
                     cardboard=True,
                 ),
                 _pocket_with_inlay(
-                    (18.5, 18.5),
+                    (20.0, 20.0),
                     depth=2.0,
                     inlay=str(SVG_DIR / "keep.svg"),
-                    inlay_size=(18.5 * 0.35, 18.5 * 0.35),
+                    inlay_size=(20.0 * 0.35, 20.0 * 0.35),
                     shape=ElementShape.CIRCLE,
                     cardboard=True,
                 ),
                 _pocket_with_inlay(
-                    (15.0, 15.0),
+                    (20.0, 20.0),
                     depth=8.0,
                     inlay=str(SVG_DIR / "log.svg"),
-                    inlay_size=(15.0 * 0.35, 15.0 * 0.35),
+                    inlay_size=(20.0 * 0.35, 20.0 * 0.35),
                     shape=ElementShape.CIRCLE,
                     cardboard=True,
                 ),
@@ -1063,6 +1081,7 @@ def _populate_root_boxes(project: Project) -> None:
                     cardboard=True,
                 ),
             ],
+            min_spacing=1.0,
         ),
         allocates={
             "Marquise Wood Tokens": 8,
@@ -1084,19 +1103,22 @@ def _populate_root_boxes(project: Project) -> None:
         color=Color("blue"),
     ).compartment(
         "Warriors",
-        elements=_pack_pockets(
-            erie_bottom_size,
-            [
-                # 2 horizontal channels for 20 bird meeples (10 + 10)
-                _pocket_with_inlay(
-                    (91.0, 21.0),
-                    depth=18.0,
-                    inlay=str(SVG_DIR / "erie_warrior.svg"),
-                    pull_out_width=80.0,
-                    pull_out_depth=9.0,
-                )
-                for _ in range(2)
-            ],
+        elements=(
+            _grab_terrace(erie_bottom_size),
+            *_pack_pockets(
+                erie_bottom_size,
+                [
+                    # 2 horizontal channels for 20 bird meeples (10 + 10)
+                    _pocket_with_inlay(
+                        (91.0, 21.0),
+                        depth=18.0,
+                        inlay=str(SVG_DIR / "erie_warrior.svg"),
+                        pull_out_width=80.0,
+                        pull_out_depth=9.0,
+                    )
+                    for _ in range(2)
+                ],
+            ),
         ),
         component="Eyrie Warriors",
         count=20,
@@ -1150,19 +1172,22 @@ def _populate_root_boxes(project: Project) -> None:
         color=Color("green"),
     ).compartment(
         "Warriors",
-        elements=_pack_pockets(
-            alliance_bottom_size,
-            [
-                # 2 horizontal channels for 10 alliance meeples (5 + 5)
-                _pocket_with_inlay(
-                    (46.0, 19.5),
-                    depth=18.0,
-                    inlay=str(SVG_DIR / "alliance_warrior.svg"),
-                    pull_out_width=40.0,
-                    pull_out_depth=9.0,
-                )
-                for _ in range(2)
-            ],
+        elements=(
+            _grab_terrace(alliance_bottom_size),
+            *_pack_pockets(
+                alliance_bottom_size,
+                [
+                    # 2 horizontal channels for 10 alliance meeples (5 + 5)
+                    _pocket_with_inlay(
+                        (46.0, 19.5),
+                        depth=18.0,
+                        inlay=str(SVG_DIR / "alliance_warrior.svg"),
+                        pull_out_width=40.0,
+                        pull_out_depth=9.0,
+                    )
+                    for _ in range(2)
+                ],
+            ),
         ),
         component="Woodland Alliance Warriors",
         count=10,
@@ -1183,7 +1208,7 @@ def _populate_root_boxes(project: Project) -> None:
             [
                 *[
                     _pocket_with_inlay(
-                        (18.5, 18.5),
+                        (20.0, 20.0),
                         depth=10.5,
                         inlay=str(SVG_DIR / "fist.svg"),
                         shape=ElementShape.CIRCLE,
@@ -1222,20 +1247,23 @@ def _populate_root_boxes(project: Project) -> None:
         color=Color("yellow"),
     ).compartment(
         "Warriors",
-        elements=_pack_pockets(
-            lizard_bottom_size,
-            [
-                # 5 rows of 5 individual lizard warrior slots (25 total)
-                centered(
-                    None,
-                    (0.0, 0.0),
-                    (18.0, 9.0),
-                    depth=20.0,
-                    pull_out=True,
-                    pull_out_depth=10.0,
-                )
-                for _ in range(25)
-            ],
+        elements=(
+            _grab_terrace(lizard_bottom_size),
+            *_pack_pockets(
+                lizard_bottom_size,
+                [
+                    # 5 rows of 5 individual lizard warrior slots (25 total)
+                    centered(
+                        None,
+                        (0.0, 0.0),
+                        (18.0, 9.0),
+                        depth=20.0,
+                        pull_out=True,
+                        pull_out_depth=10.0,
+                    )
+                    for _ in range(25)
+                ],
+            ),
         ),
         component="Lizard Cult Warriors",
         count=25,
@@ -1304,19 +1332,22 @@ def _populate_root_boxes(project: Project) -> None:
         color=Color("teal"),
     ).compartment(
         "Warriors",
-        elements=_pack_pockets(
-            riverfolk_bottom_size,
-            [
-                # 3 horizontal channels for 15 otter meeples (5 + 5 + 5)
-                _pocket_with_inlay(
-                    (46.0, 15.0),
-                    depth=18.0,
-                    inlay=str(SVG_DIR / "riverfolk_warrior.svg"),
-                    pull_out_width=40.0,
-                    pull_out_depth=9.0,
-                )
-                for _ in range(3)
-            ],
+        elements=(
+            _grab_terrace(riverfolk_bottom_size),
+            *_pack_pockets(
+                riverfolk_bottom_size,
+                [
+                    # 3 horizontal channels for 15 otter meeples (5 + 5 + 5)
+                    _pocket_with_inlay(
+                        (46.0, 15.0),
+                        depth=18.0,
+                        inlay=str(SVG_DIR / "riverfolk_warrior.svg"),
+                        pull_out_width=40.0,
+                        pull_out_depth=9.0,
+                    )
+                    for _ in range(3)
+                ],
+            ),
         ),
         component="Riverfolk Warriors",
         count=15,
@@ -1353,7 +1384,7 @@ def _populate_root_boxes(project: Project) -> None:
                 ),
                 *[
                     _pocket_with_inlay(
-                        (18.5, 18.5),
+                        (20.5, 20.5),
                         depth=7.0,
                         inlay=str(SVG_DIR / "sign.svg"),
                         shape=ElementShape.CIRCLE,
@@ -1433,19 +1464,22 @@ def _populate_root_boxes(project: Project) -> None:
         lid=LID_BASE.titled("Dice"),
     ).compartment(
         "Dice",
-        elements=_pack_pockets(
-            dice_box_size,
-            [
-                centered(
-                    None,
-                    (0.0, 0.0),
-                    (22.0, 22.0),
-                    shape=ElementShape.CIRCLE,
-                    depth=22.0,
-                    pull_out=True,
-                )
-                for _ in range(2)
-            ],
+        elements=(
+            _grab_terrace(dice_box_size, depth=10.0),
+            *_pack_pockets(
+                dice_box_size,
+                [
+                    centered(
+                        None,
+                        (0.0, 0.0),
+                        (22.0, 22.0),
+                        shape=ElementShape.CIRCLE,
+                        depth=22.0,
+                        pull_out=True,
+                    )
+                    for _ in range(2)
+                ],
+            ),
         ),
         component="Combat Dice",
         count=2,
@@ -1538,14 +1572,14 @@ _ROOT_COMPONENT_SPECS: dict[str, tuple[str, dict[str, Any]]] = {
     "Marquise Warriors": ("piece", {"svg": SVG_DIR / "marquis_warrior.svg"}),
     "Marquise Wood Tokens": (
         "tile",
-        {"diameter": 15.0, "thickness": _ROOT_TOKEN_THICKNESS, "svg": SVG_DIR / "log.svg"},
+        {"diameter": 20.0, "thickness": _ROOT_TOKEN_THICKNESS, "svg": SVG_DIR / "log.svg"},
     ),
     "Marquise Sawmills": ("tile", {"size": (18.5, 18.5, _ROOT_TOKEN_THICKNESS), "svg": SVG_DIR / "saw.svg"}),
     "Marquise Workshops": ("tile", {"size": (18.5, 18.5, _ROOT_TOKEN_THICKNESS), "svg": SVG_DIR / "anvil.svg"}),
     "Marquise Recruiters": ("tile", {"size": (18.5, 18.5, _ROOT_TOKEN_THICKNESS), "svg": SVG_DIR / "handshake.svg"}),
     "Marquise Keep Token": (
         "tile",
-        {"diameter": 18.5, "thickness": _ROOT_TOKEN_THICKNESS, "svg": SVG_DIR / "keep.svg"},
+        {"diameter": 20.0, "thickness": _ROOT_TOKEN_THICKNESS, "svg": SVG_DIR / "keep.svg"},
     ),
     "Marquise Score Marker": (
         "tile",
@@ -1560,7 +1594,7 @@ _ROOT_COMPONENT_SPECS: dict[str, tuple[str, dict[str, Any]]] = {
     "Woodland Alliance Warriors": ("piece", {"svg": SVG_DIR / "alliance_warrior.svg"}),
     "Woodland Alliance Sympathy Tokens": (
         "tile",
-        {"diameter": 18.5, "thickness": _ROOT_TOKEN_THICKNESS, "svg": SVG_DIR / "fist.svg"},
+        {"diameter": 20.0, "thickness": _ROOT_TOKEN_THICKNESS, "svg": SVG_DIR / "fist.svg"},
     ),
     "Woodland Alliance Bases": ("tile", {"size": (18.5, 18.5, _ROOT_TOKEN_THICKNESS), "svg": SVG_DIR / "camp.svg"}),
     "Woodland Alliance Score Marker": (
@@ -1590,7 +1624,7 @@ _ROOT_COMPONENT_SPECS: dict[str, tuple[str, dict[str, Any]]] = {
     "Riverfolk Warriors": ("piece", {"svg": SVG_DIR / "riverfolk_warrior.svg"}),
     "Riverfolk Trade Posts": (
         "tile",
-        {"diameter": 18.5, "thickness": _ROOT_TOKEN_THICKNESS, "svg": SVG_DIR / "sign.svg"},
+        {"diameter": 20.5, "thickness": _ROOT_TOKEN_THICKNESS, "svg": SVG_DIR / "sign.svg"},
     ),
     "Riverfolk Glass Gems": ("piece", {"diameter": 17.0, "thickness": 8.0, "svg": SVG_DIR / "gem.svg"}),
     "Riverfolk Score Marker": (
