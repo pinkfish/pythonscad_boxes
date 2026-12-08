@@ -176,7 +176,7 @@ for i in range(2):
             f"Denom_{slot + 1}",
             width_ratio=0.25,
             is_card=True,
-            cut=FingerCut.SCOOP,
+            cut=FingerCut.THROUGH_FLOOR,
             component="Paper Banknotes",
             count=25,
         )
@@ -611,7 +611,7 @@ for slot in range(5):
         f"{'Train' if is_train else 'Wagon'}Slot_{slot + 1}",
         width_ratio=0.2,
         is_card=True,
-        cut=FingerCut.SCOOP,
+        cut=FingerCut.THROUGH_FLOOR,
         elements=_train_slot_elements(slot),
         component="Train Cards" if is_train else "Wagon Cards",
         count=12 if is_train else 9,
@@ -649,7 +649,7 @@ for i in range(2):
             f"ShareSlot_{slot + 1}",
             width_ratio=0.2,
             is_card=True,
-            cut=FingerCut.SCOOP,
+            cut=FingerCut.THROUGH_FLOOR,
             component=comp_name,
             count=qty,
         )

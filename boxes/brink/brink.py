@@ -665,10 +665,10 @@ for deck_id, title, color_name, h, card_comp, half_qty in [
         ),
     )
     c_box.compartment(
-        "CardsLeft", width_ratio=0.5, is_card=True, cut=FingerCut.SCOOP, component=card_comp, count=half_qty
+        "CardsLeft", width_ratio=0.5, is_card=True, cut=FingerCut.THROUGH_FLOOR, component=card_comp, count=half_qty
     )
     c_box.compartment(
-        "CardsRight", width_ratio=0.5, is_card=True, cut=FingerCut.SCOOP, component=card_comp, count=half_qty
+        "CardsRight", width_ratio=0.5, is_card=True, cut=FingerCut.THROUGH_FLOOR, component=card_comp, count=half_qty
     )
 
 # Single-column standard-card decks (Ambassadors, Factions, Rivals, Community, Holo)
@@ -695,7 +695,7 @@ for deck_id, title, color_name, h, card_comp, qty in [
             frame_color=Color(color_name),
         ),
     )
-    c_box.compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component=card_comp, count=qty)
+    c_box.compartment("Cards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component=card_comp, count=qty)
 
 # ── Export ────────────────────────────────────────────────────────
 if __name__ == "__main__":

@@ -140,7 +140,7 @@ for slot, denom_name in enumerate(("$1 Banknotes", "$5 Banknotes", "$20 Banknote
         f"Denom_{slot + 1}",
         width_ratio=1.0 / 3.0,
         is_card=True,
-        cut=FingerCut.SCOOP,
+        cut=FingerCut.THROUGH_FLOOR,
         component=denom_name,
         count=30,
     )
@@ -169,7 +169,7 @@ for i, card_alloc in enumerate(company_card_allocs):
     c_box.compartment(
         "Cards",
         is_card=True,
-        cut=FingerCut.SCOOP,
+        cut=FingerCut.THROUGH_FLOOR,
         allocates=card_alloc,
     )
 

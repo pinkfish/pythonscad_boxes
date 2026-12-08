@@ -148,7 +148,7 @@ project.box(
     expandable=False,
 ).compartment(
     "Cards",
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     is_card=True,
     component="Large Animal Cards",
     count=36,

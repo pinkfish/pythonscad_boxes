@@ -470,7 +470,7 @@ for label, text, color_name, row_idx, comp_name, comp_count in card_configs:
         size=(CARD_BOX_WIDTH, CARD_BOX_LENGTH, CARD_BOX_HEIGHT),
         position=(PLAYER_BOX_WIDTH, CARD_BOX_LENGTH * row_idx, 0.0),
         lid=_ember_lid(text, color_name),
-    ).compartment("Cards", cut=FingerCut.SCOOP, is_card=True, component=comp_name, count=comp_count)
+    ).compartment("Cards", cut=FingerCut.THROUGH_FLOOR, is_card=True, component=comp_name, count=comp_count)
 
 # ── Column 2: 5 Player Card Boxes & Common Box (X = 196 .. 286) ───
 col2_x = PLAYER_BOX_WIDTH + CARD_BOX_WIDTH

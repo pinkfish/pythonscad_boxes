@@ -286,6 +286,39 @@ class TestPartialBoardsAndInventory(unittest.TestCase):
                     f"{game} inventory mismatch: {ver.format_errors()}",
                 )
 
+    def test_every_example_game_card_compartment_uses_through_floor_cut(self) -> None:
+        """Every is_card=True compartment in boxes/ uses FingerCut.THROUGH_FLOOR."""
+        import importlib.util
+
+        from pyboxbuilder import FingerCut
+
+        repo_root = Path(__file__).resolve().parents[2]
+        game_files = sorted(
+            p
+            for p in (repo_root / "boxes").glob("*/*.py")
+            if not p.parent.name.startswith("_") and p.stem == p.parent.name
+        )
+        self.assertGreaterEqual(len(game_files), 39)
+
+        for path in game_files:
+            game = path.parent.name
+            with self.subTest(game=game):
+                spec = importlib.util.spec_from_file_location(f"_card_cut_check_{game}", path)
+                assert spec is not None and spec.loader is not None
+                mod = importlib.util.module_from_spec(spec)
+                spec.loader.exec_module(mod)
+                proj = mod.project
+                for box in proj.boxes:
+                    for comp in box.compartments:
+                        if comp.is_card:
+                            cut_kind = getattr(comp.cut, "kind", comp.cut)
+                            self.assertIs(
+                                cut_kind,
+                                FingerCut.THROUGH_FLOOR,
+                                f"{game} :: {box.label}.{comp.label} is a card compartment "
+                                f"with cut={cut_kind!r} instead of FingerCut.THROUGH_FLOOR",
+                            )
+
     def test_loose_item_location_passes_strict_inventory_and_appears_in_checklist(self) -> None:
         """Loose items with an explicit location (e.g. inside a spacer) satisfy strict inventory."""
         proj = Project(

@@ -122,7 +122,7 @@ c_box.compartment(
     "Paintings_1",
     width_ratio=0.5,
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Painting Cards",
     count=35,
 )
@@ -130,7 +130,7 @@ c_box.compartment(
     "Paintings_2",
     width_ratio=0.5,
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Painting Cards",
     count=35,
 )

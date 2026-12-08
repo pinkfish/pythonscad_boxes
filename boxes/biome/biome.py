@@ -239,7 +239,7 @@ for deck_id, title, x_pos, color_name in [
         size=(card_box_width, card_box_length, card_box_height),
         position=(x_pos, 0.0, 0.0),
         lid=_biome_lid(title, color_name),
-    ).compartment("Cards", cut=FingerCut.SCOOP, is_card=True, component="Main Plant & Animal Cards", count=60)
+    ).compartment("Cards", cut=FingerCut.THROUGH_FLOOR, is_card=True, component="Main Plant & Animal Cards", count=60)
 
 project.box(
     BoxType.SLIDING,
@@ -247,7 +247,7 @@ project.box(
     size=(card_box_width, card_box_length, starting_card_box_height),
     position=(cards_x0, card_box_length, 0.0),
     lid=_biome_lid("Starting", "teal"),
-).compartment("Cards", cut=FingerCut.SCOOP, is_card=True, component="Starting Cards", count=14)
+).compartment("Cards", cut=FingerCut.THROUGH_FLOOR, is_card=True, component="Starting Cards", count=14)
 
 project.box(
     BoxType.SLIDING,
@@ -255,7 +255,7 @@ project.box(
     size=(card_box_width, card_box_length, achievement_card_box_height),
     position=(cards_x0, card_box_length, starting_card_box_height),
     lid=_biome_lid("Achievement", "darkgoldenrod"),
-).compartment("Cards", cut=FingerCut.SCOOP, is_card=True, component="Achievement Cards", count=13)
+).compartment("Cards", cut=FingerCut.THROUGH_FLOOR, is_card=True, component="Achievement Cards", count=13)
 
 project.box(
     BoxType.SLIDING,
@@ -263,7 +263,7 @@ project.box(
     size=(card_box_width, card_box_length, changing_condition_card_box_height),
     position=(cards_x0, card_box_length, starting_card_box_height + achievement_card_box_height),
     lid=_biome_lid("Change", "sienna"),
-).compartment("Cards", cut=FingerCut.SCOOP, is_card=True, component="Changing Condition Cards", count=11)
+).compartment("Cards", cut=FingerCut.THROUGH_FLOOR, is_card=True, component="Changing Condition Cards", count=11)
 
 project.box(
     BoxType.SLIDING,
@@ -271,7 +271,7 @@ project.box(
     size=(card_box_width, card_box_length, legend_card_box_height),
     position=(cards_x1, card_box_length, 0.0),
     lid=_biome_lid("Legend", "indigo"),
-).compartment("Cards", cut=FingerCut.SCOOP, is_card=True, component="Legend Cards", count=9)
+).compartment("Cards", cut=FingerCut.THROUGH_FLOOR, is_card=True, component="Legend Cards", count=9)
 
 project.box(
     BoxType.SLIDING,
@@ -279,7 +279,7 @@ project.box(
     size=(card_box_width, card_box_length, plant_animal_extra_card_box_height),
     position=(cards_x1, card_box_length, legend_card_box_height),
     lid=_biome_lid("Play Extra", "seagreen"),
-).compartment("Cards", cut=FingerCut.SCOOP, is_card=True, component="Extra Plant & Animal Cards", count=40)
+).compartment("Cards", cut=FingerCut.THROUGH_FLOOR, is_card=True, component="Extra Plant & Animal Cards", count=40)
 
 # BigCardBox is rotated 90 deg in biome.scad (98mm wide x 73mm long x 52mm tall)
 project.box(
@@ -288,7 +288,7 @@ project.box(
     size=(card_box_length, card_box_width, big_card_box_height),
     position=(cards_x0, card_box_length * 2.0, 0.0),
     lid=_biome_lid("Biome", "darkgreen"),
-).compartment("Cards", cut=FingerCut.SCOOP, is_card=True, component="Big Biome Cards", count=70)
+).compartment("Cards", cut=FingerCut.THROUGH_FLOOR, is_card=True, component="Big Biome Cards", count=70)
 
 # SpinnerHolder sits atop the card boxes and ExtraBitsBox at Z = 41mm
 spinner_inner_w = spinner_box_width - wall_thickness * 2.0  # 168.0mm

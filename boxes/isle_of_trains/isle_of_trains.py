@@ -412,7 +412,7 @@ card_box = project.box(
 card_box.compartment(
     "Cards",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     allocates={"Island Cards": 7, "Train Cards": 71},
 )
 

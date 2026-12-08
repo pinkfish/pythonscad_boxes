@@ -155,7 +155,7 @@ project.box(
 ).compartment(
     "Cards",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Athlete Cards",
     count=36,
 )

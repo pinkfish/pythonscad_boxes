@@ -44,7 +44,7 @@ This document details the layout, component inventory, sub-box specifications, a
 ### 3.3 Train Card & Shares Row (`TrainBox`, `SharesBox_1`)
 * **Dimensions**: `224.0mm x 66.0mm x 11.0mm` each.
 * **Arrangement**: Stacked 2-high (`Z = 0.0..11.0mm` and `Z = 11.0..22.0mm`) at `Y = 181.0..247.0mm`.
-* **Compartments**: 5 pockets each (3 train + 2 wagon pockets in `TrainBox` with front-wall `FingerCut.SCOOP` and floor train/wagon icon inlays; 5 company share pockets in `SharesBox_1`).
+* **Compartments**: 5 pockets each (3 train + 2 wagon pockets in `TrainBox` with front-wall `FingerCut.THROUGH_FLOOR` and floor train/wagon icon inlays; 5 company share pockets in `SharesBox_1`).
 
 ### 3.4 Shares & Machine/Minor Row (`SharesBox_2`, `LastBox`)
 * **Dimensions**: `224.0mm x 66.0mm x 11.0mm` each.

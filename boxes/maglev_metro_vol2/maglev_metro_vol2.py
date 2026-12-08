@@ -243,7 +243,7 @@ project.box(
     size=(card_box_width, card_box_length, card_box_height),
     position=(upgrade_box_width, extra_hex_boxes_length, 0.0),
     lid=_lid("Maps 2", "darkorange"),
-).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component="Expansion Cards", count=16)
+).compartment("Cards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component="Expansion Cards", count=16)
 
 project.box(
     BoxType.NO_LID,

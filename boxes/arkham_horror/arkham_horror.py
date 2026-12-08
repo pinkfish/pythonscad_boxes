@@ -156,7 +156,7 @@ player_box = project.box(
 player_box.compartment(
     "Investigators",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Player & Investigator Cards",
     count=total_player_cards,
 )
@@ -176,7 +176,7 @@ scenario_box = project.box(
 scenario_box.compartment(
     "Encounters",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Campaign Scenario Cards",
     count=total_scenario_cards,
 )
