@@ -341,10 +341,13 @@ def _player_box_elements(hero_svg: str, hero_rot: float = 0.0) -> tuple[Compartm
                 pull_out=False,
                 label="VictoryTokenSmall",
             ),
+            # Continuous rounded finger channel from the left edge of the hex well straight
+            # into both stepped victory tokens so the bottom token can be tipped out easily
             CompartmentElement(
-                shape=ElementShape.CIRCLE,
-                size=(14.0, 14.0),
+                shape=ElementShape.ROUNDED_RECT,
+                size=(18.5, 14.0),
                 offset=(0.0, hex_cy - 7.0),
+                corner_radius=7.0,
                 depth=cardboard_token_thickness * 3.0 + 1.1,
                 pull_out=False,
                 label="HexLeftBite",
