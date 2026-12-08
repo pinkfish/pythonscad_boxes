@@ -160,7 +160,13 @@ class TestBrinkLong(unittest.TestCase):
             if not box.label.startswith("CardBox_"):
                 continue
             resolved = project._pipeline._resolve_box(project._manifest, box)
-            if box.label in ("CardBox_Actions", "CardBox_Riders"):
+            if box.label in (
+                "CardBox_Actions",
+                "CardBox_Riders",
+                "CardBox_Ambassadors",
+                "CardBox_Factions",
+                "CardBox_Rivals",
+            ):
                 self.assertEqual(resolved.spec.lid_slide_axis, "y")
                 self.assertIs(resolved.box.preferred_scoop_side(resolved.spec), ScoopSide.BACK)
             else:
