@@ -503,7 +503,7 @@ def _common_box_elements() -> tuple[CompartmentElement, ...]:
     elems: list[CompartmentElement] = []
     hex_y_span = hex_size / math.cos(math.radians(30.0))  # 44.456mm
     hex_depth = cardboard_token_thickness * 10.0 - 0.5  # 19.5mm
-    bite_d = 14.0
+    bite_d = 20.0
     for i in range(2):
         cx = 21.0 + 42.0 * i
         for j in range(3):
@@ -550,8 +550,8 @@ def _common_box_elements() -> tuple[CompartmentElement, ...]:
         elems.append(
             CompartmentElement(
                 shape=ElementShape.CIRCLE,
-                size=(16.0, 16.0),
-                offset=(tm_cx + bdx - 8.0, tm_cy - 8.0),
+                size=(18.0, 18.0),
+                offset=(tm_cx + bdx - 9.0, tm_cy - 9.0),
                 depth=tm_depth,
                 pull_out=False,
                 label=f"TrophyMarkerBite_{s_idx + 1}",
