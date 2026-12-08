@@ -23,7 +23,6 @@ from pyboxbuilder import (
     Color,
     CompartmentElement,
     ElementShape,
-    FingerCut,
     LabelFinial,
     LabelMode,
     LabelShape,
@@ -146,11 +145,12 @@ for label in token_labels:
             BoxType.CAP,
             f"{label}_Tier{tier + 1}",
             size=(token_box_width, token_box_length, token_box_height),
-            lid=_lid(label, "navy"),
+            lid=_lid("Tokens", "navy"),
         )
         t_box.compartment(
             "Tokens",
-            cut=FingerCut.SCOOP,
+            holds_pieces=True,
+            rounded_corners=5.0,
             component="Game Tokens",
             count=12,
         )
@@ -209,7 +209,7 @@ def _player_markers_elements() -> tuple[CompartmentElement, ...]:
             label="TwoPlayerTile",
         )
     )
-    bite_d = 14.0
+    bite_d = 20.0
     for idx, sign in enumerate((-1.0, 1.0), start=1):
         bite_cx = tile_cx + sign * (railroad_tile_two_player / 2.0)
         elems.append(
@@ -231,7 +231,7 @@ def _starting_clocks_elements() -> tuple[CompartmentElement, ...]:
     """Build 3 circular clock tile wells with stepped depths and 0/180-deg finger bites."""
     elems: list[CompartmentElement] = []
     cy = player_inner_length / 2.0  # 16.0mm
-    bite_d = 14.0
+    bite_d = 20.0
     bite_r = bite_d / 2.0
 
     for i in range(3):
@@ -305,26 +305,57 @@ project.box(
 )
 
 # ── 3. Objective Tile Boxes (5 trays) ─────────────────────────────
+obj_inner_w = objective_box_width - wall_thickness * 2.0   # 108.0mm
+obj_inner_l = objective_box_length - wall_thickness * 2.0  # 46.0mm
+obj_inner_h = objective_box_height - floor_thickness - lid_thickness  # 8.1mm
+
+
+def _objective_tile_elements() -> tuple[CompartmentElement, ...]:
+    """Two 46x46mm objective tile wells with internal opposing finger bites (no outer wall cuts)."""
+    elems: list[CompartmentElement] = []
+    bite_d = 20.0
+    gap = (obj_inner_w - railroad_tile * 2.0) / 3.0  # 5.33mm
+    for idx in range(2):
+        ox = gap + idx * (railroad_tile + gap)
+        elems.append(
+            CompartmentElement(
+                shape=ElementShape.RECT,
+                size=(railroad_tile, railroad_tile),
+                offset=(ox, 0.0),
+                depth=obj_inner_h,
+                pull_out=False,
+                label=f"ObjectiveWell_{idx + 1}",
+            )
+        )
+        for b_idx, bx in enumerate((ox, ox + railroad_tile), start=1):
+            clamped_x = max(bite_d / 2.0, min(obj_inner_w - bite_d / 2.0, bx))
+            elems.append(
+                CompartmentElement(
+                    shape=ElementShape.CIRCLE,
+                    size=(bite_d, bite_d),
+                    offset=(clamped_x - bite_d / 2.0, obj_inner_l / 2.0 - bite_d / 2.0),
+                    depth=obj_inner_h,
+                    pull_out=False,
+                    label=f"ObjectiveBite_{idx + 1}_{b_idx}",
+                )
+            )
+    return tuple(elems)
+
+
 for i in range(5):
     obj_box = project.box(
         BoxType.CAP,
         f"ObjectiveBox_{i + 1}",
         size=(objective_box_width, objective_box_length, objective_box_height),
-        lid=_lid(f"Objectives {i + 1}", "darkorange"),
+        lid=_lid("Objectives", "darkorange"),
     )
     obj_box.compartment(
-        "ObjectiveTiles_Left",
-        width_ratio=0.5,
-        cut=FingerCut.SCOOP,
+        "ObjectiveTiles",
+        size=(obj_inner_w, obj_inner_l),
+        position=(0.0, 0.0),
+        elements=_objective_tile_elements(),
         component="Objective Tiles",
-        count=5,
-    )
-    obj_box.compartment(
-        "ObjectiveTiles_Right",
-        width_ratio=0.5,
-        cut=FingerCut.SCOOP,
-        component="Objective Tiles",
-        count=5,
+        count=10,
     )
 
 # ── Export ────────────────────────────────────────────────────────

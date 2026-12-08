@@ -364,18 +364,18 @@ def _extra_tokens_elements() -> tuple[CompartmentElement, ...]:
     return tuple(elems)
 
 
-for name, title, color_name in (
-    ("PlayerBox_Red", "Red", "red"),
-    ("PlayerBox_Blue", "Blue", "navy"),
-    ("PlayerBox_Green", "Green", "forestgreen"),
-    ("PlayerBox_Yellow", "Yellow", "gold"),
+for name, color_name in (
+    ("PlayerBox_Red", "red"),
+    ("PlayerBox_Blue", "navy"),
+    ("PlayerBox_Green", "forestgreen"),
+    ("PlayerBox_Yellow", "gold"),
 ):
     project.box(
         BoxType.CAP,
         name,
         size=(player_box_width, player_box_length, player_box_height),
         lid=_lid(
-            title,
+            "Player",
             color_name,
             text_color="black" if color_name in ("gold", "yellow") else "white",
             logo=str(ASSETS / "pawn.svg"),
@@ -423,7 +423,7 @@ project.box(
         logo=str(ASSETS / "coin.svg"),
         logo_size_mm=15.0,
     ),
-).compartment("Rubels", cut=FingerCut.SCOOP, component="Ruble Coins", count=21)
+).compartment("Rubels", holds_pieces=True, rounded_corners=6.0, component="Ruble Coins", count=21)
 
 # ── 2. Train, Engineer, Track & Card Section ──────────────────────
 project.box(
@@ -433,6 +433,7 @@ project.box(
     lid=_lid("Cards", "peru", finial=LabelFinial.NONE),
 ).compartment(
     "Cards",
+    is_card=True,
     cut=FingerCut.SCOOP,
     component="End-Game Bonus Cards",
     count=15,
@@ -675,7 +676,7 @@ project.define_tile(
     bulk=True,
 )
 project.define_piece("Ruble Coins", 21, bulk=True)
-project.define_cards("End-Game Bonus Cards", 15, size=(50.0, 95.0), thickness=0.6)
+project.define_cards("End-Game Bonus Cards", 15, size=(44.0, 68.0), thickness=0.6)
 project.define_tile(
     "Train Tiles",
     34,

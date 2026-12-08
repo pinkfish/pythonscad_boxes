@@ -65,11 +65,19 @@ def stackable_hex(
             box.compartment(
                 f"div{i + 1}",
                 width_ratio=1 / divisions,
+                holds_pieces=True,
+                rounded_corners=wall_thickness,
                 component="Hex Tiles",
                 count=per_div,
             )
     else:
-        box.allocate("Hex Tiles", 12)
+        box.compartment(
+            "Main",
+            holds_pieces=True,
+            rounded_corners=wall_thickness,
+            component="Hex Tiles",
+            count=12,
+        )
 
 
 # Standalone project (no game box → each box exports independently)

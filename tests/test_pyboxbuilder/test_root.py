@@ -273,6 +273,7 @@ class TestRoot(unittest.TestCase):
                 el
                 for el in elements
                 if el.depth > 1.0
+                and el.label != "GrabTerrace"
                 and not (
                     el.shape is ElementShape.CIRCLE
                     and el.footprint == (12.0, 12.0)

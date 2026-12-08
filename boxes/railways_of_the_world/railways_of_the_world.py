@@ -140,13 +140,13 @@ player_box_trains_length = box_width - empty_city_width - player_box_plastic_ext
 
 expansion_area_box_width = (
     box_width - card_box_width_calc(portugal_cards) - money_section_width - 1.0 - new_city_extra_length
-)  # 47.0
+)  # 206.45mm
 
-sweden_box_width = empty_city_width                              # 47.0
+sweden_box_width = expansion_area_box_width                      # 206.45mm
 sweden_box_length = empty_city_length                            # 142.5
 
-australia_box_width = empty_city_width                          # 47.0
-australia_box_length = empty_city_length - 0.5                  # 142.0
+australia_box_width = expansion_area_box_width                   # 206.45mm
+australia_box_length = empty_city_length - 0.5                   # 142.0
 
 # ── Project Definition ─────────────────────────────────────────────
 project = Project(
@@ -359,6 +359,7 @@ project.box(
     color=Color("purple"),
 ).compartment(
     "Cards",
+    is_card=True,
     cut=FingerCut.SCOOP,
     component="Australia Expansion Cards",
     count=australia_cards,
@@ -377,6 +378,7 @@ project.box(
     color=Color("purple"),
 ).compartment(
     "Cards",
+    is_card=True,
     cut=FingerCut.SCOOP,
     component="Sweden Expansion Cards",
     count=sweden_cards,
@@ -392,6 +394,7 @@ project.box(
     color=Color("purple"),
 ).compartment(
     "Cards",
+    is_card=True,
     cut=FingerCut.SCOOP,
     component="Mexico Expansion Cards",
     count=mexico_cards,
@@ -410,6 +413,7 @@ project.box(
     color=Color("purple"),
 ).compartment(
     "Cards",
+    is_card=True,
     cut=FingerCut.SCOOP,
     component="Portugal Expansion Cards",
     count=portugal_cards,
@@ -425,7 +429,8 @@ for idx in (1, 2):
         color=Color("purple"),
     ).compartment(
         "Markers",
-        cut=FingerCut.SCOOP,
+        holds_pieces=True,
+        rounded_corners=wall_thickness,
         component="Empty City Markers",
         count=15,
     )
@@ -439,12 +444,13 @@ for color_name in PLAYER_COLORS:
         BoxType.SLIDING,
         f"PlayerBoxTrains_{color_name}",
         size=(player_box_trains_length, player_box_width, player_box_height),
-        lid=_lid(f"Trains ({color_name.title()})"),
+        lid=_lid("Trains"),
         color=Color(color_name if color_name != "black" else "gray"),
         stackable=StackableMode.PYRAMIDS,
     ).compartment(
         "Trains",
-        cut=FingerCut.SCOOP,
+        holds_pieces=True,
+        rounded_corners=wall_thickness,
         component="Player Train Miniatures",
         count=25,
     )
@@ -456,7 +462,7 @@ for color_name in PLAYER_COLORS:
         BoxType.CAP,
         f"PlayerBox_{color_name}",
         size=player_box_size,
-        lid=_lid(f"Player ({color_name.title()})"),
+        lid=_lid("Player"),
         color=Color(color_name if color_name != "black" else "gray"),
     ).compartment(
         "CardsAndMarker",
@@ -518,7 +524,8 @@ project.box(
     color=Color("purple"),
 ).compartment(
     "Money",
-    cut=FingerCut.SCOOP,
+    is_card=True,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Paper Currency Bills",
     count=100,
 )
