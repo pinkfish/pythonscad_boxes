@@ -247,7 +247,7 @@ for label, title, pos, comp_name in card_specs:
         lid_thickness=4.0,
         lid=_lid(title, "royalblue"),
         stackable=StackableMode.PYRAMIDS,
-    ).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component=comp_name, count=13)
+    ).compartment("Cards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component=comp_name, count=13)
 
 # ── 2. Robot & Commuter Boxes (X=10..73, Y=192..286) ─────────────
 robot_specs = [

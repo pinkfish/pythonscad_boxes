@@ -819,7 +819,7 @@ project.box(
 ).compartment(
     "OtherCards",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Exhibitor & Other Cards",
     count=other_card_num,
 )
@@ -834,7 +834,7 @@ project.box(
 ).compartment(
     "TierCards",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     allocates={
         "Tier 1 Partner Cards": tier_1_partner_card_num,
         "Tier 2 Partner Cards": tier_2_partner_card_num,
@@ -854,7 +854,7 @@ project.box(
 ).compartment(
     "AssignmentCards",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Assignment Cards",
     count=assignment_card_num,
 )

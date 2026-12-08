@@ -360,7 +360,7 @@ project.box(
 ).compartment(
     "Cards",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Australia Expansion Cards",
     count=australia_cards,
 )
@@ -379,7 +379,7 @@ project.box(
 ).compartment(
     "Cards",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Sweden Expansion Cards",
     count=sweden_cards,
 )
@@ -395,7 +395,7 @@ project.box(
 ).compartment(
     "Cards",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Mexico Expansion Cards",
     count=mexico_cards,
 )
@@ -414,7 +414,7 @@ project.box(
 ).compartment(
     "Cards",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Portugal Expansion Cards",
     count=portugal_cards,
 )

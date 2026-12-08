@@ -644,10 +644,10 @@ for deck_id, title, color_name, h, pos, card_comp, half_count in [
         ),
     )
     c_box.compartment(
-        "CardsLeft", width_ratio=0.5, is_card=True, cut=FingerCut.SCOOP, component=card_comp, count=half_count
+        "CardsLeft", width_ratio=0.5, is_card=True, cut=FingerCut.THROUGH_FLOOR, component=card_comp, count=half_count
     )
     c_box.compartment(
-        "CardsRight", width_ratio=0.5, is_card=True, cut=FingerCut.SCOOP, component=card_comp, count=half_count
+        "CardsRight", width_ratio=0.5, is_card=True, cut=FingerCut.THROUGH_FLOOR, component=card_comp, count=half_count
     )
 
 y_right_cards2 = hex_box_length + card_box_length          # 197.0mm
@@ -703,7 +703,7 @@ for deck_id, title, color_name, h, pos, card_comp, card_count in [
             frame_color=Color(color_name),
         ),
     )
-    c_box.compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component=card_comp, count=card_count)
+    c_box.compartment("Cards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component=card_comp, count=card_count)
 
 # ── 4. Full-Width 3-Stack Sector Hex Box ──────────────────────────
 hex_inner_w = hex_box_width - 2.0 * wall_thickness

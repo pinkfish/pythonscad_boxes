@@ -189,7 +189,7 @@ for idx, (m_h, denom_label) in enumerate(
             f"Denom_{slot + 1}",
             width_ratio=0.25,
             is_card=True,
-            cut=FingerCut.SCOOP,
+            cut=FingerCut.THROUGH_FLOOR,
             component="Banknotes",
             count=25,
         )
@@ -616,7 +616,7 @@ for tier, (pair_label, icon_file, (comp_1, count_1), (comp_2, count_2)) in enume
         comp_1,
         width_ratio=0.5,
         is_card=True,
-        cut=FingerCut.SCOOP,
+        cut=FingerCut.THROUGH_FLOOR,
         component="Company Share Certificates",
         count=count_1,
     )
@@ -624,7 +624,7 @@ for tier, (pair_label, icon_file, (comp_1, count_1), (comp_2, count_2)) in enume
         comp_2,
         width_ratio=0.5,
         is_card=True,
-        cut=FingerCut.SCOOP,
+        cut=FingerCut.THROUGH_FLOOR,
         component="Company Share Certificates",
         count=count_2,
     )

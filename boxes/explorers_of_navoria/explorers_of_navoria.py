@@ -527,7 +527,7 @@ project.box(
     ),
 ).compartment(
     "AdventureCards",
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     is_card=True,
     allocates={"Adventure Cards": 60, "Player Reference Cards": 4},
 )

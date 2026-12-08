@@ -267,7 +267,7 @@ project.box(
     size=(card_box_width, card_box_length, card_box_height),
     position=(0.0, row1_y, 0.0),
     lid=_ant_lid("Cards", "royalblue"),
-).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component="Base Evolution Cards", count=total_cards)
+).compartment("Cards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component="Base Evolution Cards", count=total_cards)
 
 project.box(
     BoxType.CAP,
@@ -275,7 +275,13 @@ project.box(
     size=(card_box_width, card_box_length, mm_card_box_height),
     position=(0.0, row1_y, card_box_height),
     lid=_ant_lid("Minions Cards", "purple"),
-).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component="Minions Expansion Cards", count=num_mm_cards)
+).compartment(
+    "Cards",
+    is_card=True,
+    cut=FingerCut.THROUGH_FLOOR,
+    component="Minions Expansion Cards",
+    count=num_mm_cards,
+)
 
 mm_inner_width = mm_box_width - wall_thickness * 2.0  # 115.0mm
 mm_inner_length = mm_box_length - wall_thickness * 2.0  # 92.0mm

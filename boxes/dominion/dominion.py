@@ -106,7 +106,7 @@ base_box = project.box(
 base_box.compartment(
     "KingdomDecks",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Base Kingdom Cards",
     count=260,
 )
@@ -134,7 +134,7 @@ treasure_box = project.box(
 treasure_box.compartment(
     "TreasuresAndVictory",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Treasure & Victory Supply Cards",
     count=250,
 )
@@ -162,7 +162,7 @@ alchemy_box = project.box(
 alchemy_box.compartment(
     "AlchemyCards",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Alchemy & Expansion Kingdom Cards",
     count=120,
 )

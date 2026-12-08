@@ -157,7 +157,7 @@ for deck_id, title, color_name, deck_height, icon_file, comp_name, card_qty in c
             logo=str(ASSETS / icon_file),
         ),
     )
-    c_box.compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component=comp_name, count=card_qty)
+    c_box.compartment("Cards", is_card=True, cut=FingerCut.THROUGH_FLOOR, component=comp_name, count=card_qty)
 
 # ── 2. Hazard Dice & Tokens Tray ──────────────────────────────────
 dice_box = project.box(

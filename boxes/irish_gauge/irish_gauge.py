@@ -285,7 +285,7 @@ for name, slot_alloc, is_money in money_slots:
             name,
             width_ratio=0.25,
             is_card=True,
-            cut=FingerCut.SCOOP,
+            cut=FingerCut.THROUGH_FLOOR,
             allocates=slot_alloc,
         )
     else:

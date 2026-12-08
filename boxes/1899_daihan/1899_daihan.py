@@ -456,7 +456,7 @@ for i in range(2):
             f"Slot_{slot + 1}",
             length_ratio=0.25,
             is_card=True,
-            cut=FingerCut.SCOOP,
+            cut=FingerCut.THROUGH_FLOOR,
             component="Corporate Share Certificates",
             count=9,
         )
@@ -478,7 +478,7 @@ for slot, bill_qty in enumerate(_money_counts):
         f"Denom_{slot + 1}",
         length_ratio=0.2,
         is_card=True,
-        cut=FingerCut.SCOOP,
+        cut=FingerCut.THROUGH_FLOOR,
         component="Paper Banknotes",
         count=bill_qty,
     )
@@ -535,7 +535,7 @@ project.box(
 ).compartment(
     "Cards",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Private Company Cards",
     count=7,
 )
@@ -573,7 +573,7 @@ project.box(
     "TrainCards",
     depth=min(train_card_box_height, usable_height) - floor_thickness - lid_thickness,
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="Train Cards",
     count=28,
 )

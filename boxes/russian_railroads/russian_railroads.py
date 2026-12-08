@@ -434,7 +434,7 @@ project.box(
 ).compartment(
     "Cards",
     is_card=True,
-    cut=FingerCut.SCOOP,
+    cut=FingerCut.THROUGH_FLOOR,
     component="End-Game Bonus Cards",
     count=15,
 )
