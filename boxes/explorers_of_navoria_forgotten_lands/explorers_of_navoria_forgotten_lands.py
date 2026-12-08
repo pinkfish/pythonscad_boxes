@@ -177,7 +177,6 @@ def _white_player_one_elements() -> tuple[CompartmentElement, ...]:
     """PlayerBoxOneBase: 5mm sunken grab terrace + King + Turn-Order Bird + all 9 Trading Posts."""
     svg_path = str(ASSETS / "trading_post_white.svg")
     post_w, post_h = 16.0, 15.0
-    bite_depth = 7.5
     elems: list[CompartmentElement] = [
         CompartmentElement(
             shape=ElementShape.ROUNDED_RECT,
@@ -190,9 +189,8 @@ def _white_player_one_elements() -> tuple[CompartmentElement, ...]:
         ),
     ]
 
-    # 1. King / Crown marker (20.5 x 20.5mm) + left/right finger bites
+    # 1. King / Crown marker (20.5 x 20.5mm)
     king_x = (player_inner_w - king_marker) / 2.0
-    king_cy = king_marker / 2.0
     elems.append(
         CompartmentElement(
             shape=ElementShape.ROUNDED_RECT,
@@ -204,22 +202,10 @@ def _white_player_one_elements() -> tuple[CompartmentElement, ...]:
             label="CrownMarker",
         )
     )
-    for b_idx, bx in enumerate((king_x, king_x + king_marker), start=1):
-        elems.append(
-            CompartmentElement(
-                shape=ElementShape.CIRCLE,
-                size=(16.0, 16.0),
-                offset=(bx - 8.0, king_cy - 8.0),
-                depth=bite_depth,
-                pull_out=False,
-                label=f"CrownBite_{b_idx}",
-            )
-        )
 
-    # 2. Turn-Order Bird marker (25.0 x 21.5mm) + left/right finger bites
+    # 2. Turn-Order Bird marker (25.0 x 21.5mm)
     bird_x = (player_inner_w - bird_length) / 2.0
     bird_y = king_marker + 1.5
-    bird_cy = bird_y + bird_diameter / 2.0
     elems.append(
         CompartmentElement(
             shape=ElementShape.SVG,
@@ -231,19 +217,8 @@ def _white_player_one_elements() -> tuple[CompartmentElement, ...]:
             label="BirdTurnOrder",
         )
     )
-    for b_idx, bx in enumerate((bird_x, bird_x + bird_length), start=1):
-        elems.append(
-            CompartmentElement(
-                shape=ElementShape.CIRCLE,
-                size=(16.0, 16.0),
-                offset=(bx - 8.0, bird_cy - 8.0),
-                depth=bite_depth,
-                pull_out=False,
-                label=f"BirdBite_{b_idx}",
-            )
-        )
 
-    # 3. 8 White Trading Posts in 4 rows x 2 opposing columns + central 20mm finger bites
+    # 3. 8 White Trading Posts in 4 rows x 2 opposing columns
     for row in range(4):
         cy = 44.0 + row * 17.75 + post_w / 2.0
         for col, (cx, rot) in enumerate(((10.0, 90.0), (46.0, -90.0))):
@@ -259,18 +234,8 @@ def _white_player_one_elements() -> tuple[CompartmentElement, ...]:
                     label=f"WhitePost_{row}_{col}",
                 )
             )
-        elems.append(
-            CompartmentElement(
-                shape=ElementShape.CIRCLE,
-                size=(20.0, 20.0),
-                offset=(player_inner_w / 2.0 - 10.0, cy - 10.0),
-                depth=bite_depth,
-                pull_out=False,
-                label=f"WhitePostBite_{row}",
-            )
-        )
 
-    # 4. 9th White Trading Post centered at the back + front finger bite
+    # 4. 9th White Trading Post centered at the back
     p9_cx = player_inner_w / 2.0
     p9_y = player_inner_l - post_h - 0.5
     elems.append(
@@ -285,16 +250,6 @@ def _white_player_one_elements() -> tuple[CompartmentElement, ...]:
             label="WhitePost_9",
         )
     )
-    elems.append(
-        CompartmentElement(
-            shape=ElementShape.CIRCLE,
-            size=(18.0, 18.0),
-            offset=(p9_cx - 9.0, p9_y - 9.0),
-            depth=bite_depth,
-            pull_out=False,
-            label="WhitePostBite_9",
-        )
-    )
     return tuple(elems)
 
 
@@ -303,7 +258,6 @@ def _white_player_two_elements() -> tuple[CompartmentElement, ...]:
     exp_svg = str(ASSETS / "explorer_white.svg")
     fav_svg = str(BASE_ASSETS / "favour_marker.svg")
     exp_w, exp_h = 18.5, 21.5
-    bite_depth = 7.5
     elems: list[CompartmentElement] = [
         CompartmentElement(
             shape=ElementShape.ROUNDED_RECT,
@@ -316,7 +270,7 @@ def _white_player_two_elements() -> tuple[CompartmentElement, ...]:
         ),
     ]
 
-    # 1. 4 Favour Markers in 2x2 grid at front + spherical finger bites
+    # 1. 4 Favour Markers in 2x2 grid at front
     fav_cxs = (15.25, 40.75)
     fav_cys = (15.0, 48.0)
     for r_idx, cy in enumerate(fav_cys):
@@ -333,20 +287,8 @@ def _white_player_two_elements() -> tuple[CompartmentElement, ...]:
                     label=f"FavourMarker_{r_idx}_{c_idx}",
                 )
             )
-            for b_idx, dy in enumerate((-favour_marker_length / 2.0 + 2.0, favour_marker_length / 2.0), start=1):
-                by = max(9.0, min(player_inner_l - 9.0, cy + dy))
-                elems.append(
-                    CompartmentElement(
-                        shape=ElementShape.CIRCLE,
-                        size=(18.0, 18.0),
-                        offset=(cx - 9.0, by - 9.0),
-                        depth=bite_depth,
-                        pull_out=False,
-                        label=f"FavourBite_{r_idx}_{c_idx}_{b_idx}",
-                    )
-                )
 
-    # 2. 3 White Explorer Markers (rotated 90 deg -> 21.5 x 18.5mm) + left/right bites
+    # 2. 3 White Explorer Markers (rotated 90 deg -> 21.5 x 18.5mm)
     exp_cx = player_inner_w / 2.0
     for idx, cy in enumerate((74.0, 95.0, 116.0)):
         elems.append(
@@ -361,17 +303,6 @@ def _white_player_two_elements() -> tuple[CompartmentElement, ...]:
                 label=f"WhiteExplorer_{idx + 1}",
             )
         )
-        for b_idx, bx in enumerate((exp_cx - exp_h / 2.0, exp_cx + exp_h / 2.0), start=1):
-            elems.append(
-                CompartmentElement(
-                    shape=ElementShape.CIRCLE,
-                    size=(16.0, 16.0),
-                    offset=(bx - 8.0, cy - 8.0),
-                    depth=bite_depth,
-                    pull_out=False,
-                    label=f"WhiteExplorerBite_{idx + 1}_{b_idx}",
-                )
-            )
     return tuple(elems)
 
 

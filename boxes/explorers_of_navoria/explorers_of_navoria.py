@@ -199,7 +199,6 @@ def _player_one_elements(faction_key: str) -> tuple[CompartmentElement, ...]:
     svg_path = str(ASSETS / f"trading_post_{faction_key}.svg")
     post_w = 17.5 if faction_key in ("yellow", "purple") else 17.0
     post_h = 16.0
-    bite_depth = 7.5
     elems: list[CompartmentElement] = [
         # Sunken 5mm upper grab terrace across entire tray so pieces protrude halfway for easy pickup
         CompartmentElement(
@@ -213,9 +212,8 @@ def _player_one_elements(faction_key: str) -> tuple[CompartmentElement, ...]:
         ),
     ]
 
-    # 1. King / Crown marker (20.5 x 20.5mm) + left/right spherical finger bites
+    # 1. King / Crown marker (20.5 x 20.5mm)
     king_x = (player_inner_w - king_marker) / 2.0  # 17.75mm
-    king_cy = king_marker / 2.0  # 10.25mm
     elems.append(
         CompartmentElement(
             shape=ElementShape.ROUNDED_RECT,
@@ -227,22 +225,10 @@ def _player_one_elements(faction_key: str) -> tuple[CompartmentElement, ...]:
             label="CrownMarker",
         )
     )
-    for b_idx, bx in enumerate((king_x, king_x + king_marker), start=1):
-        elems.append(
-            CompartmentElement(
-                shape=ElementShape.CIRCLE,
-                size=(16.0, 16.0),
-                offset=(bx - 8.0, king_cy - 8.0),
-                depth=bite_depth,
-                pull_out=False,
-                label=f"CrownBite_{b_idx}",
-            )
-        )
 
-    # 2. Turn-Order Bird marker (25.0 x 21.5mm) + left/right spherical finger bites
+    # 2. Turn-Order Bird marker (25.0 x 21.5mm)
     bird_x = (player_inner_w - bird_length) / 2.0  # 15.5mm
     bird_y = king_marker + 1.5  # 22.0mm
-    bird_cy = bird_y + bird_diameter / 2.0  # 32.75mm
     elems.append(
         CompartmentElement(
             shape=ElementShape.SVG,
@@ -254,20 +240,8 @@ def _player_one_elements(faction_key: str) -> tuple[CompartmentElement, ...]:
             label="BirdTurnOrder",
         )
     )
-    for b_idx, bx in enumerate((bird_x, bird_x + bird_length), start=1):
-        elems.append(
-            CompartmentElement(
-                shape=ElementShape.CIRCLE,
-                size=(16.0, 16.0),
-                offset=(bx - 8.0, bird_cy - 8.0),
-                depth=bite_depth,
-                pull_out=False,
-                label=f"BirdBite_{b_idx}",
-            )
-        )
 
     # 3. 8 Trading Posts in 4 rows x 2 opposing columns (rotated ±90 deg -> 16.0 x post_w)
-    #    + shared central 20mm spherical finger bites between each row pair
     rot_left = 90.0 if faction_key == "green" else -90.0
     rot_right = -rot_left
     for row in range(4):
@@ -285,18 +259,8 @@ def _player_one_elements(faction_key: str) -> tuple[CompartmentElement, ...]:
                     label=f"TradingPost_{row}_{col}",
                 )
             )
-        elems.append(
-            CompartmentElement(
-                shape=ElementShape.CIRCLE,
-                size=(20.0, 20.0),
-                offset=(player_inner_w / 2.0 - 10.0, cy - 10.0),
-                depth=bite_depth,
-                pull_out=False,
-                label=f"PostBite_{row}",
-            )
-        )
 
-    # 4. 9th Trading Post centered horizontally at the back + front spherical finger bite
+    # 4. 9th Trading Post centered horizontally at the back
     p9_cx = player_inner_w / 2.0  # 28.0mm
     p9_y = player_inner_l - post_h - 0.5  # 110.5mm
     elems.append(
@@ -311,16 +275,6 @@ def _player_one_elements(faction_key: str) -> tuple[CompartmentElement, ...]:
             label="TradingPost_9",
         )
     )
-    elems.append(
-        CompartmentElement(
-            shape=ElementShape.CIRCLE,
-            size=(18.0, 18.0),
-            offset=(p9_cx - 9.0, p9_y - 9.0),
-            depth=bite_depth,
-            pull_out=False,
-            label="PostBite_9",
-        )
-    )
     return tuple(elems)
 
 
@@ -328,7 +282,6 @@ def _player_two_elements(faction_key: str) -> tuple[CompartmentElement, ...]:
     """PlayerBoxTwoBase: 5mm sunken grab terrace + 4 Favour Markers + 3 Explorer Markers."""
     exp_svg = str(ASSETS / f"explorer_{faction_key}.svg")
     fav_svg = str(ASSETS / "favour_marker.svg")
-    bite_depth = 7.5
     elems: list[CompartmentElement] = [
         # Sunken 5mm upper grab terrace across entire tray
         CompartmentElement(
@@ -342,7 +295,7 @@ def _player_two_elements(faction_key: str) -> tuple[CompartmentElement, ...]:
         ),
     ]
 
-    # 1. 4 Favour Markers (23.5 x 26.5mm) in a 2x2 grid at the front + spherical finger bites
+    # 1. 4 Favour Markers (23.5 x 26.5mm) in a 2x2 grid at the front
     fav_cxs = (15.25, 40.75)
     fav_cys = (15.0, 48.0)
     for r_idx, cy in enumerate(fav_cys):
@@ -359,20 +312,8 @@ def _player_two_elements(faction_key: str) -> tuple[CompartmentElement, ...]:
                     label=f"FavourMarker_{r_idx}_{c_idx}",
                 )
             )
-            for b_idx, dy in enumerate((-favour_marker_length / 2.0 + 2.0, favour_marker_length / 2.0), start=1):
-                by = max(9.0, min(player_inner_l - 9.0, cy + dy))
-                elems.append(
-                    CompartmentElement(
-                        shape=ElementShape.CIRCLE,
-                        size=(18.0, 18.0),
-                        offset=(cx - 9.0, by - 9.0),
-                        depth=bite_depth,
-                        pull_out=False,
-                        label=f"FavourBite_{r_idx}_{c_idx}_{b_idx}",
-                    )
-                )
 
-    # 2. 3 Explorer Markers (rotated 90 deg -> 21.5 x 18.5mm) in a centered column + left/right bites
+    # 2. 3 Explorer Markers (rotated 90 deg -> 21.5 x 18.5mm) in a centered column
     exp_cx = player_inner_w / 2.0  # 28.0mm
     for idx, cy in enumerate((74.0, 95.0, 116.0)):
         elems.append(
@@ -387,17 +328,6 @@ def _player_two_elements(faction_key: str) -> tuple[CompartmentElement, ...]:
                 label=f"Explorer_{idx + 1}",
             )
         )
-        for b_idx, dx in enumerate((-explorer_marker_height / 2.0, explorer_marker_height / 2.0), start=1):
-            elems.append(
-                CompartmentElement(
-                    shape=ElementShape.CIRCLE,
-                    size=(18.0, 18.0),
-                    offset=(exp_cx + dx - 9.0, cy - 9.0),
-                    depth=bite_depth,
-                    pull_out=False,
-                    label=f"ExplorerBite_{idx + 1}_{b_idx}",
-                )
-            )
     return tuple(elems)
 
 
