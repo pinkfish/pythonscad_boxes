@@ -36,8 +36,21 @@ def _release() -> str:
         return "dev"
 
 
+def _header_version(rel: str) -> str:
+    """Format the version label displayed in the docs header.
+
+    Dev builds (``"dev"`` or ``setuptools_scm`` ``*.dev*`` strings) render as
+    ``"dev"``; release builds render with a leading ``"v"`` (e.g. ``"v1.2.3"``).
+    """
+    cleaned = rel.strip()
+    if not cleaned or "dev" in cleaned.lower():
+        return "dev"
+    return cleaned if cleaned.startswith("v") else f"v{cleaned}"
+
+
 release = _release()
 version = release.split("+")[0]
+_header_ver = _header_version(release)
 
 extensions = [
     "sphinx.ext.autodoc",
@@ -59,7 +72,7 @@ exclude_patterns = ["_build", "Thumbs.db", ".DS_Store", "_extra"]
 
 # The Material-for-MkDocs-style theme: left nav + right "on this page".
 html_theme = "sphinx_immaterial"
-html_title = "pyboxbuilder"
+html_title = f"pyboxbuilder ({_header_ver})"
 html_static_path = ["_static"]
 # The exported STL meshes live in _extra/_stl/; listing the parent copies the
 # whole _stl/ subdir verbatim to the output root, keeping `_stl/<hash>.stl` URIs valid.
