@@ -247,7 +247,7 @@ for label, title, pos, comp_name in card_specs:
         lid_thickness=4.0,
         lid=_lid(title, "royalblue"),
         stackable=StackableMode.PYRAMIDS,
-    ).compartment("Cards", cut=FingerCut.SCOOP, component=comp_name, count=13)
+    ).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component=comp_name, count=13)
 
 # ── 2. Robot & Commuter Boxes (X=10..73, Y=192..286) ─────────────
 robot_specs = [
@@ -262,7 +262,7 @@ for label, color_name, idx, comp_name in robot_specs:
         size=(robot_box_width, robot_box_length, robot_box_height),
         position=(start_token_box_width, card_box_length * 2.0, robot_box_height * idx),
         lid=_lid("Robots", color_name, image=str(ASSETS / "robot.svg"), logo_size_mm=16.0),
-    ).compartment("Robots", cut=FingerCut.SCOOP, component=comp_name, count=18)
+    ).compartment("Robots", holds_pieces=True, rounded_corners=wall_thickness, component=comp_name, count=18)
 
 commuter_specs = [
     ("CommuterBox_Pink", "pink", 0, "Pink Commuters"),
@@ -279,7 +279,7 @@ for label, color_name, idx, comp_name in commuter_specs:
             robot_box_height * 3.0,
         ),
         lid=_lid("Commuter", color_name, image=str(ASSETS / "commuter.svg"), logo_size_mm=14.0),
-    ).compartment("Commuters", cut=FingerCut.SCOOP, component=comp_name, count=14)
+    ).compartment("Commuters", holds_pieces=True, rounded_corners=wall_thickness, component=comp_name, count=14)
 
 # ── 3. Side-of-Board Strip (X=0..45, Z=47.8..65.0) + StartTokenBox
 project.box(
@@ -288,7 +288,7 @@ project.box(
     size=(commuter_box_small_width, commuter_box_small_length, commuter_box_small_height),
     position=(0.0, 0.0, card_box_height * 2.0),
     lid=_lid("Commuter", "purple", image=str(ASSETS / "commuter.svg"), logo_size_mm=14.0),
-).compartment("Commuters", cut=FingerCut.SCOOP, component="Purple Commuters", count=11)
+).compartment("Commuters", holds_pieces=True, rounded_corners=wall_thickness, component="Purple Commuters", count=11)
 
 project.box(
     BoxType.CAP,
@@ -296,7 +296,7 @@ project.box(
     size=(commuter_box_small_width, commuter_box_small_length, commuter_box_small_height),
     position=(0.0, commuter_box_small_length, card_box_height * 2.0),
     lid=_lid("Commuter", "coral", image=str(ASSETS / "commuter.svg"), logo_size_mm=14.0),
-).compartment("Commuters", cut=FingerCut.SCOOP, component="Coral Commuters", count=11)
+).compartment("Commuters", holds_pieces=True, rounded_corners=wall_thickness, component="Coral Commuters", count=11)
 
 project.box(
     BoxType.NO_LID,
@@ -306,13 +306,31 @@ project.box(
     hollow=True,
 )
 
+start_tok_inner_w = start_token_box_width - 4.0  # 6.0mm
+start_tok_inner_l = start_token_box_length - 4.0  # 90.0mm
 project.box(
     BoxType.NO_LID,
     "StartTokenBox",
     size=(start_token_box_width, start_token_box_length, start_token_box_height),
     position=(0.0, card_box_length * 2.0, 0.0),
     wall_thickness=2.0,
-).compartment("StartToken", cut=FingerCut.SCOOP, component="Start Token", count=1)
+).compartment(
+    "StartToken",
+    size=(start_tok_inner_w, start_tok_inner_l),
+    position=(0.0, 0.0),
+    component="Start Token",
+    count=1,
+    elements=(
+        CompartmentElement(
+            shape=ElementShape.DISC_CRADLE,
+            size=(start_tok_inner_w, 45.5),
+            offset=(0.0, (start_tok_inner_l - 45.5) / 2.0),
+            depth=45.5,
+            pull_out=False,
+            label="StartTokenCradle",
+        ),
+    ),
+)
 
 # ── 4. Player Boxes (4, X=73..134.5, Z=0..39.4) ──────────────────
 player_inner_w = player_box_width - wall_thickness * 2.0  # 55.5mm
@@ -330,6 +348,14 @@ player_elements: tuple[CompartmentElement, ...] = (
         label="TrackHexFront",
     ),
     CompartmentElement(
+        shape=ElementShape.CIRCLE,
+        size=(20.0, 20.0),
+        offset=(player_inner_w / 2.0 - 10.0, -10.0),
+        depth=player_hex_depth,
+        pull_out=False,
+        label="TrackHexFrontBite",
+    ),
+    CompartmentElement(
         shape=ElementShape.HEXAGON,
         size=(player_overlay_hex_width, player_overlay_hex_width),
         rotation=90.0,
@@ -337,6 +363,14 @@ player_elements: tuple[CompartmentElement, ...] = (
         depth=player_hex_depth,
         pull_out=False,
         label="TrackHexBack",
+    ),
+    CompartmentElement(
+        shape=ElementShape.CIRCLE,
+        size=(20.0, 20.0),
+        offset=(player_inner_w / 2.0 - 10.0, player_inner_l - 10.0),
+        depth=player_hex_depth,
+        pull_out=False,
+        label="TrackHexBackBite",
     ),
     CompartmentElement(
         shape=ElementShape.ROUNDED_RECT,
@@ -372,7 +406,7 @@ for label, color_name, pos in player_specs:
         label,
         size=(player_box_width, player_box_length, player_box_height),
         position=pos,
-        lid=_lid(f"Player ({color_name.title()})", color_name),
+        lid=_lid("Player", color_name),
         stackable=StackableMode.PYRAMIDS,
     ).compartment(
         "PlayerBits",

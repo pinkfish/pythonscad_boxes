@@ -272,7 +272,7 @@ for color_name, pos in player_positions:
         size=(player_box_width, player_box_length, player_box_height),
         position=pos,
         lid=_lid(
-            f"Player ({color_name.title()})",
+            "Player",
             color_name,
             text_color="black" if color_name == "yellow" else "white",
             shape=LabelShape.ORNATE_FRAME,
@@ -299,7 +299,7 @@ project.box(
         logo=str(ASSETS / "coin.svg"),
         logo_size_mm=15.0,
     ),
-).compartment("Coins", cut=FingerCut.SCOOP, component="Coins", count=48)
+).compartment("Coins", holds_pieces=True, rounded_corners=5.0, component="Coins", count=48)
 
 project.box(
     BoxType.SLIDING,
@@ -307,7 +307,7 @@ project.box(
     size=(player_box_width, player_box_length, player_box_height),
     position=(player_box_width, 0.0, player_box_height * 2.0),
     lid=_lid("Evidence", "lightsalmon", text_color="black"),
-).compartment("Tokens", cut=FingerCut.SCOOP, component="Evidence Tokens", count=26)
+).compartment("Tokens", holds_pieces=True, rounded_corners=5.0, component="Evidence Tokens", count=26)
 
 # ── Row 2: Module, Base/Mail/Evidence, Railroad & Whodunit Cards (Y = 53 .. 129) ──
 row2_y = player_box_length
@@ -330,7 +330,7 @@ for deck_id, label_text, col, layer, comp_name, comp_count in module_decks:
         size=(card_box_width, card_box_length, module_box_height),
         position=(card_box_width * col, row2_y, module_box_height * layer),
         lid=_lid(label_text, "darkblue"),
-    ).compartment("Cards", cut=FingerCut.SCOOP, component=comp_name, count=comp_count)
+    ).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component=comp_name, count=comp_count)
 
 project.box(
     BoxType.SLIDING,
@@ -338,7 +338,7 @@ project.box(
     size=(card_box_width, card_box_length, railroad_7_12_height),
     position=(card_box_width * 2.0, row2_y, module_box_height * 2.0),
     lid=_lid("7-12", "cyan", text_color="black"),
-).compartment("Cards", cut=FingerCut.SCOOP, component="Railroad 7-12 Cards", count=20)
+).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component="Railroad 7-12 Cards", count=20)
 
 project.box(
     BoxType.SLIDING,
@@ -346,7 +346,7 @@ project.box(
     size=(card_box_width, card_box_length, railroad_0_1_height),
     position=(card_box_width * 3.0, row2_y, 0.0),
     lid=_lid("0-1", "cyan", text_color="black"),
-).compartment("Cards", cut=FingerCut.SCOOP, component="Railroad 0-1 Cards", count=50)
+).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component="Railroad 0-1 Cards", count=50)
 
 project.box(
     BoxType.SLIDING,
@@ -354,7 +354,7 @@ project.box(
     size=(card_box_width, card_box_length, railroad_2_4_height),
     position=(card_box_width * 3.0, row2_y, railroad_0_1_height),
     lid=_lid("2-4", "cyan", text_color="black"),
-).compartment("Cards", cut=FingerCut.SCOOP, component="Railroad 2-4 Cards", count=24)
+).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component="Railroad 2-4 Cards", count=24)
 
 project.box(
     BoxType.SLIDING,
@@ -362,7 +362,7 @@ project.box(
     size=(card_box_width, card_box_length, whodunit_card_box_height),
     position=(card_box_width * 3.0, row2_y, railroad_0_1_height + railroad_2_4_height),
     lid=_lid("Whodunit", "darkred"),
-).compartment("Cards", cut=FingerCut.SCOOP, component="Whodunit Cards", count=4)
+).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component="Whodunit Cards", count=4)
 
 # ── Row 3: Game End, Start Tile & Locomotive Tile Boxes (Y = 129 .. 205) ──
 row3_y = row2_y + card_box_length
@@ -373,7 +373,7 @@ project.box(
     size=(card_box_width, card_box_length, game_end_card_box_height),
     position=(0.0, row3_y, 0.0),
     lid=_lid("End", "deepskyblue"),
-).compartment("Cards", cut=FingerCut.SCOOP, component="Game End Cards", count=21)
+).compartment("Cards", is_card=True, cut=FingerCut.SCOOP, component="Game End Cards", count=21)
 
 project.box(
     BoxType.SLIDING,
