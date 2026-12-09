@@ -16,19 +16,19 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=d3a69cec,../_stl/boxes/russian_railroads/PlayerBox_Red_lid.stl?v=0363f638,../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=ba262923,../_stl/boxes/russian_railroads/PlayerBox_Blue_lid.stl?v=67c66d56,../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=4a0fb8a5,../_stl/boxes/russian_railroads/PlayerBox_Green_lid.stl?v=fc27c36c,../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=2341cffd,../_stl/boxes/russian_railroads/PlayerBox_Yellow_lid.stl?v=0dca0dd5,../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=88209f4d,../_stl/boxes/russian_railroads/ExtraTokensBox_lid.stl?v=ba41d44e,../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=ce59b452,../_stl/boxes/russian_railroads/MoneyBox_lid.stl?v=64bf85da,../_stl/boxes/russian_railroads/CardBox_body.stl?v=9cd5f41b,../_stl/boxes/russian_railroads/CardBox_lid.stl?v=99710fa6,../_stl/boxes/russian_railroads/TrainBox_body.stl?v=7aaa8bde,../_stl/boxes/russian_railroads/TrainBox_lid.stl?v=349af262,../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=d315a0b1,../_stl/boxes/russian_railroads/EngineerBox_lid.stl?v=734ec5d1,../_stl/boxes/russian_railroads/TrackBox_body.stl?v=5677711c,../_stl/boxes/russian_railroads/TrackBox_lid.stl?v=0edc0887,../_stl/boxes/russian_railroads/spacer_1.stl?v=4c2ecabe
+.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=60ac2353,../_stl/boxes/russian_railroads/PlayerBox_Red_lid.stl?v=1c76005c,../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=75d8f188,../_stl/boxes/russian_railroads/PlayerBox_Blue_lid.stl?v=4e5b6da3,../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=fc620840,../_stl/boxes/russian_railroads/PlayerBox_Green_lid.stl?v=051e181f,../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=9445b787,../_stl/boxes/russian_railroads/PlayerBox_Yellow_lid.stl?v=10382c86,../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=03a97d04,../_stl/boxes/russian_railroads/ExtraTokensBox_lid.stl?v=04270099,../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=6ee4ad7e,../_stl/boxes/russian_railroads/MoneyBox_lid.stl?v=9739e078,../_stl/boxes/russian_railroads/CardBox_body.stl?v=48a64cd9,../_stl/boxes/russian_railroads/CardBox_lid.stl?v=99710fa6,../_stl/boxes/russian_railroads/TrainBox_body.stl?v=29c2a0ec,../_stl/boxes/russian_railroads/TrainBox_lid.stl?v=c12c29d2,../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=1252d66a,../_stl/boxes/russian_railroads/EngineerBox_lid.stl?v=ffab5c24,../_stl/boxes/russian_railroads/TrackBox_body.stl?v=8caa1dcc,../_stl/boxes/russian_railroads/TrackBox_lid.stl?v=7bae8cf6,../_stl/boxes/russian_railroads/spacer_1.stl?v=4c2ecabe
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=d3a69cec" data-stl-combine="../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=d3a69cec,../_stl/boxes/russian_railroads/PlayerBox_Red_lid.stl?v=0363f638,../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=ba262923,../_stl/boxes/russian_railroads/PlayerBox_Blue_lid.stl?v=67c66d56,../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=4a0fb8a5,../_stl/boxes/russian_railroads/PlayerBox_Green_lid.stl?v=fc27c36c,../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=2341cffd,../_stl/boxes/russian_railroads/PlayerBox_Yellow_lid.stl?v=0dca0dd5,../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=88209f4d,../_stl/boxes/russian_railroads/ExtraTokensBox_lid.stl?v=ba41d44e,../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=ce59b452,../_stl/boxes/russian_railroads/MoneyBox_lid.stl?v=64bf85da,../_stl/boxes/russian_railroads/CardBox_body.stl?v=9cd5f41b,../_stl/boxes/russian_railroads/CardBox_lid.stl?v=99710fa6,../_stl/boxes/russian_railroads/TrainBox_body.stl?v=7aaa8bde,../_stl/boxes/russian_railroads/TrainBox_lid.stl?v=349af262,../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=d315a0b1,../_stl/boxes/russian_railroads/EngineerBox_lid.stl?v=734ec5d1,../_stl/boxes/russian_railroads/TrackBox_body.stl?v=5677711c,../_stl/boxes/russian_railroads/TrackBox_lid.stl?v=0edc0887,../_stl/boxes/russian_railroads/spacer_1.stl?v=4c2ecabe" download="RussianRailroads_full_packing.stl">⬇ Download Full Box Packing STL (<code>RussianRailroads_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=60ac2353" data-stl-combine="../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=60ac2353,../_stl/boxes/russian_railroads/PlayerBox_Red_lid.stl?v=1c76005c,../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=75d8f188,../_stl/boxes/russian_railroads/PlayerBox_Blue_lid.stl?v=4e5b6da3,../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=fc620840,../_stl/boxes/russian_railroads/PlayerBox_Green_lid.stl?v=051e181f,../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=9445b787,../_stl/boxes/russian_railroads/PlayerBox_Yellow_lid.stl?v=10382c86,../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=03a97d04,../_stl/boxes/russian_railroads/ExtraTokensBox_lid.stl?v=04270099,../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=6ee4ad7e,../_stl/boxes/russian_railroads/MoneyBox_lid.stl?v=9739e078,../_stl/boxes/russian_railroads/CardBox_body.stl?v=48a64cd9,../_stl/boxes/russian_railroads/CardBox_lid.stl?v=99710fa6,../_stl/boxes/russian_railroads/TrainBox_body.stl?v=29c2a0ec,../_stl/boxes/russian_railroads/TrainBox_lid.stl?v=c12c29d2,../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=1252d66a,../_stl/boxes/russian_railroads/EngineerBox_lid.stl?v=ffab5c24,../_stl/boxes/russian_railroads/TrackBox_body.stl?v=8caa1dcc,../_stl/boxes/russian_railroads/TrackBox_lid.stl?v=7bae8cf6,../_stl/boxes/russian_railroads/spacer_1.stl?v=4c2ecabe" download="RussianRailroads_full_packing.stl">⬇ Download Full Box Packing STL (<code>RussianRailroads_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
-   <p><a href="../_pdf/boxes/russian_railroads/RussianRailroads_packing_guide.pdf?v=ddeba12e" download="RussianRailroads_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>RussianRailroads_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/russian_railroads/RussianRailroads_packing_guide.pdf?v=ddeba12e" target="_blank" rel="noopener">📄 Open in new tab</a></p>
+   <p><a href="../_pdf/boxes/russian_railroads/RussianRailroads_packing_guide.pdf?v=d84b9c7b" download="RussianRailroads_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>RussianRailroads_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/russian_railroads/RussianRailroads_packing_guide.pdf?v=d84b9c7b" target="_blank" rel="noopener">📄 Open in new tab</a></p>
    <details style="margin-bottom:1.2em">
      <summary style="cursor:pointer;font-weight:600">Preview Packing Guide PDF</summary>
-     <iframe src="../_pdf/boxes/russian_railroads/RussianRailroads_packing_guide.pdf?v=ddeba12e" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
+     <iframe src="../_pdf/boxes/russian_railroads/RussianRailroads_packing_guide.pdf?v=d84b9c7b" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
    </details>
 
 Parts Overview
@@ -200,30 +200,30 @@ PlayerBox_Red
 
 **Assembled Box (PlayerBox_Red — Body + Lid)**
 
-.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=d3a69cec,../_stl/boxes/russian_railroads/PlayerBox_Red_lid.stl?v=0363f638
+.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=60ac2353,../_stl/boxes/russian_railroads/PlayerBox_Red_lid.stl?v=1c76005c
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=d3a69cec" data-stl-combine="../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=d3a69cec,../_stl/boxes/russian_railroads/PlayerBox_Red_lid.stl?v=0363f638" download="PlayerBox_Red_assembled.stl">⬇ Download Assembled PlayerBox_Red STL (<code>PlayerBox_Red_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=60ac2353" data-stl-combine="../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=60ac2353,../_stl/boxes/russian_railroads/PlayerBox_Red_lid.stl?v=1c76005c" download="PlayerBox_Red_assembled.stl">⬇ Download Assembled PlayerBox_Red STL (<code>PlayerBox_Red_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Red Body**
 
-.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=d3a69cec
+.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=60ac2353
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=d3a69cec" download="PlayerBox_Red_body.stl">⬇ Download PlayerBox_Red Body STL (<code>PlayerBox_Red_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Red_body.stl?v=60ac2353" download="PlayerBox_Red_body.stl">⬇ Download PlayerBox_Red Body STL (<code>PlayerBox_Red_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Red Lid**
 
-.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Red_lid.stl?v=0363f638
+.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Red_lid.stl?v=1c76005c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Red_lid.stl?v=0363f638" download="PlayerBox_Red_lid.stl">⬇ Download PlayerBox_Red Lid STL (<code>PlayerBox_Red_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Red_lid.stl?v=1c76005c" download="PlayerBox_Red_lid.stl">⬇ Download PlayerBox_Red Lid STL (<code>PlayerBox_Red_lid.stl</code>)</a></p>
 
 .. _box-russian_railroads-playerbox_blue:
 
@@ -238,30 +238,30 @@ PlayerBox_Blue
 
 **Assembled Box (PlayerBox_Blue — Body + Lid)**
 
-.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=ba262923,../_stl/boxes/russian_railroads/PlayerBox_Blue_lid.stl?v=67c66d56
+.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=75d8f188,../_stl/boxes/russian_railroads/PlayerBox_Blue_lid.stl?v=4e5b6da3
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=ba262923" data-stl-combine="../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=ba262923,../_stl/boxes/russian_railroads/PlayerBox_Blue_lid.stl?v=67c66d56" download="PlayerBox_Blue_assembled.stl">⬇ Download Assembled PlayerBox_Blue STL (<code>PlayerBox_Blue_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=75d8f188" data-stl-combine="../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=75d8f188,../_stl/boxes/russian_railroads/PlayerBox_Blue_lid.stl?v=4e5b6da3" download="PlayerBox_Blue_assembled.stl">⬇ Download Assembled PlayerBox_Blue STL (<code>PlayerBox_Blue_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Blue Body**
 
-.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=ba262923
+.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=75d8f188
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=ba262923" download="PlayerBox_Blue_body.stl">⬇ Download PlayerBox_Blue Body STL (<code>PlayerBox_Blue_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Blue_body.stl?v=75d8f188" download="PlayerBox_Blue_body.stl">⬇ Download PlayerBox_Blue Body STL (<code>PlayerBox_Blue_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Blue Lid**
 
-.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Blue_lid.stl?v=67c66d56
+.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Blue_lid.stl?v=4e5b6da3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Blue_lid.stl?v=67c66d56" download="PlayerBox_Blue_lid.stl">⬇ Download PlayerBox_Blue Lid STL (<code>PlayerBox_Blue_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Blue_lid.stl?v=4e5b6da3" download="PlayerBox_Blue_lid.stl">⬇ Download PlayerBox_Blue Lid STL (<code>PlayerBox_Blue_lid.stl</code>)</a></p>
 
 .. _box-russian_railroads-playerbox_green:
 
@@ -276,30 +276,30 @@ PlayerBox_Green
 
 **Assembled Box (PlayerBox_Green — Body + Lid)**
 
-.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=4a0fb8a5,../_stl/boxes/russian_railroads/PlayerBox_Green_lid.stl?v=fc27c36c
+.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=fc620840,../_stl/boxes/russian_railroads/PlayerBox_Green_lid.stl?v=051e181f
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=4a0fb8a5" data-stl-combine="../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=4a0fb8a5,../_stl/boxes/russian_railroads/PlayerBox_Green_lid.stl?v=fc27c36c" download="PlayerBox_Green_assembled.stl">⬇ Download Assembled PlayerBox_Green STL (<code>PlayerBox_Green_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=fc620840" data-stl-combine="../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=fc620840,../_stl/boxes/russian_railroads/PlayerBox_Green_lid.stl?v=051e181f" download="PlayerBox_Green_assembled.stl">⬇ Download Assembled PlayerBox_Green STL (<code>PlayerBox_Green_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Green Body**
 
-.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=4a0fb8a5
+.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=fc620840
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=4a0fb8a5" download="PlayerBox_Green_body.stl">⬇ Download PlayerBox_Green Body STL (<code>PlayerBox_Green_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Green_body.stl?v=fc620840" download="PlayerBox_Green_body.stl">⬇ Download PlayerBox_Green Body STL (<code>PlayerBox_Green_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Green Lid**
 
-.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Green_lid.stl?v=fc27c36c
+.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Green_lid.stl?v=051e181f
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Green_lid.stl?v=fc27c36c" download="PlayerBox_Green_lid.stl">⬇ Download PlayerBox_Green Lid STL (<code>PlayerBox_Green_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Green_lid.stl?v=051e181f" download="PlayerBox_Green_lid.stl">⬇ Download PlayerBox_Green Lid STL (<code>PlayerBox_Green_lid.stl</code>)</a></p>
 
 .. _box-russian_railroads-playerbox_yellow:
 
@@ -314,30 +314,30 @@ PlayerBox_Yellow
 
 **Assembled Box (PlayerBox_Yellow — Body + Lid)**
 
-.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=2341cffd,../_stl/boxes/russian_railroads/PlayerBox_Yellow_lid.stl?v=0dca0dd5
+.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=9445b787,../_stl/boxes/russian_railroads/PlayerBox_Yellow_lid.stl?v=10382c86
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=2341cffd" data-stl-combine="../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=2341cffd,../_stl/boxes/russian_railroads/PlayerBox_Yellow_lid.stl?v=0dca0dd5" download="PlayerBox_Yellow_assembled.stl">⬇ Download Assembled PlayerBox_Yellow STL (<code>PlayerBox_Yellow_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=9445b787" data-stl-combine="../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=9445b787,../_stl/boxes/russian_railroads/PlayerBox_Yellow_lid.stl?v=10382c86" download="PlayerBox_Yellow_assembled.stl">⬇ Download Assembled PlayerBox_Yellow STL (<code>PlayerBox_Yellow_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Yellow Body**
 
-.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=2341cffd
+.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=9445b787
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=2341cffd" download="PlayerBox_Yellow_body.stl">⬇ Download PlayerBox_Yellow Body STL (<code>PlayerBox_Yellow_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Yellow_body.stl?v=9445b787" download="PlayerBox_Yellow_body.stl">⬇ Download PlayerBox_Yellow Body STL (<code>PlayerBox_Yellow_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Yellow Lid**
 
-.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Yellow_lid.stl?v=0dca0dd5
+.. stl:: ../_stl/boxes/russian_railroads/PlayerBox_Yellow_lid.stl?v=10382c86
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Yellow_lid.stl?v=0dca0dd5" download="PlayerBox_Yellow_lid.stl">⬇ Download PlayerBox_Yellow Lid STL (<code>PlayerBox_Yellow_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/PlayerBox_Yellow_lid.stl?v=10382c86" download="PlayerBox_Yellow_lid.stl">⬇ Download PlayerBox_Yellow Lid STL (<code>PlayerBox_Yellow_lid.stl</code>)</a></p>
 
 .. _box-russian_railroads-extratokensbox:
 
@@ -352,30 +352,30 @@ ExtraTokensBox
 
 **Assembled Box (ExtraTokensBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=88209f4d,../_stl/boxes/russian_railroads/ExtraTokensBox_lid.stl?v=ba41d44e
+.. stl:: ../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=03a97d04,../_stl/boxes/russian_railroads/ExtraTokensBox_lid.stl?v=04270099
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=88209f4d" data-stl-combine="../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=88209f4d,../_stl/boxes/russian_railroads/ExtraTokensBox_lid.stl?v=ba41d44e" download="ExtraTokensBox_assembled.stl">⬇ Download Assembled ExtraTokensBox STL (<code>ExtraTokensBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=03a97d04" data-stl-combine="../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=03a97d04,../_stl/boxes/russian_railroads/ExtraTokensBox_lid.stl?v=04270099" download="ExtraTokensBox_assembled.stl">⬇ Download Assembled ExtraTokensBox STL (<code>ExtraTokensBox_assembled.stl</code>)</a></p>
 
 **Part: ExtraTokensBox Body**
 
-.. stl:: ../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=88209f4d
+.. stl:: ../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=03a97d04
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=88209f4d" download="ExtraTokensBox_body.stl">⬇ Download ExtraTokensBox Body STL (<code>ExtraTokensBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/ExtraTokensBox_body.stl?v=03a97d04" download="ExtraTokensBox_body.stl">⬇ Download ExtraTokensBox Body STL (<code>ExtraTokensBox_body.stl</code>)</a></p>
 
 **Part: ExtraTokensBox Lid**
 
-.. stl:: ../_stl/boxes/russian_railroads/ExtraTokensBox_lid.stl?v=ba41d44e
+.. stl:: ../_stl/boxes/russian_railroads/ExtraTokensBox_lid.stl?v=04270099
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/ExtraTokensBox_lid.stl?v=ba41d44e" download="ExtraTokensBox_lid.stl">⬇ Download ExtraTokensBox Lid STL (<code>ExtraTokensBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/ExtraTokensBox_lid.stl?v=04270099" download="ExtraTokensBox_lid.stl">⬇ Download ExtraTokensBox Lid STL (<code>ExtraTokensBox_lid.stl</code>)</a></p>
 
 .. _box-russian_railroads-moneybox:
 
@@ -390,30 +390,30 @@ MoneyBox
 
 **Assembled Box (MoneyBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=ce59b452,../_stl/boxes/russian_railroads/MoneyBox_lid.stl?v=64bf85da
+.. stl:: ../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=6ee4ad7e,../_stl/boxes/russian_railroads/MoneyBox_lid.stl?v=9739e078
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=ce59b452" data-stl-combine="../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=ce59b452,../_stl/boxes/russian_railroads/MoneyBox_lid.stl?v=64bf85da" download="MoneyBox_assembled.stl">⬇ Download Assembled MoneyBox STL (<code>MoneyBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=6ee4ad7e" data-stl-combine="../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=6ee4ad7e,../_stl/boxes/russian_railroads/MoneyBox_lid.stl?v=9739e078" download="MoneyBox_assembled.stl">⬇ Download Assembled MoneyBox STL (<code>MoneyBox_assembled.stl</code>)</a></p>
 
 **Part: MoneyBox Body**
 
-.. stl:: ../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=ce59b452
+.. stl:: ../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=6ee4ad7e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=ce59b452" download="MoneyBox_body.stl">⬇ Download MoneyBox Body STL (<code>MoneyBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/MoneyBox_body.stl?v=6ee4ad7e" download="MoneyBox_body.stl">⬇ Download MoneyBox Body STL (<code>MoneyBox_body.stl</code>)</a></p>
 
 **Part: MoneyBox Lid**
 
-.. stl:: ../_stl/boxes/russian_railroads/MoneyBox_lid.stl?v=64bf85da
+.. stl:: ../_stl/boxes/russian_railroads/MoneyBox_lid.stl?v=9739e078
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/MoneyBox_lid.stl?v=64bf85da" download="MoneyBox_lid.stl">⬇ Download MoneyBox Lid STL (<code>MoneyBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/MoneyBox_lid.stl?v=9739e078" download="MoneyBox_lid.stl">⬇ Download MoneyBox Lid STL (<code>MoneyBox_lid.stl</code>)</a></p>
 
 .. _box-russian_railroads-cardbox:
 
@@ -428,21 +428,21 @@ CardBox
 
 **Assembled Box (CardBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/russian_railroads/CardBox_body.stl?v=9cd5f41b,../_stl/boxes/russian_railroads/CardBox_lid.stl?v=99710fa6
+.. stl:: ../_stl/boxes/russian_railroads/CardBox_body.stl?v=48a64cd9,../_stl/boxes/russian_railroads/CardBox_lid.stl?v=99710fa6
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/CardBox_body.stl?v=9cd5f41b" data-stl-combine="../_stl/boxes/russian_railroads/CardBox_body.stl?v=9cd5f41b,../_stl/boxes/russian_railroads/CardBox_lid.stl?v=99710fa6" download="CardBox_assembled.stl">⬇ Download Assembled CardBox STL (<code>CardBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/CardBox_body.stl?v=48a64cd9" data-stl-combine="../_stl/boxes/russian_railroads/CardBox_body.stl?v=48a64cd9,../_stl/boxes/russian_railroads/CardBox_lid.stl?v=99710fa6" download="CardBox_assembled.stl">⬇ Download Assembled CardBox STL (<code>CardBox_assembled.stl</code>)</a></p>
 
 **Part: CardBox Body**
 
-.. stl:: ../_stl/boxes/russian_railroads/CardBox_body.stl?v=9cd5f41b
+.. stl:: ../_stl/boxes/russian_railroads/CardBox_body.stl?v=48a64cd9
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/CardBox_body.stl?v=9cd5f41b" download="CardBox_body.stl">⬇ Download CardBox Body STL (<code>CardBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/CardBox_body.stl?v=48a64cd9" download="CardBox_body.stl">⬇ Download CardBox Body STL (<code>CardBox_body.stl</code>)</a></p>
 
 **Part: CardBox Lid**
 
@@ -466,30 +466,30 @@ TrainBox
 
 **Assembled Box (TrainBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/russian_railroads/TrainBox_body.stl?v=7aaa8bde,../_stl/boxes/russian_railroads/TrainBox_lid.stl?v=349af262
+.. stl:: ../_stl/boxes/russian_railroads/TrainBox_body.stl?v=29c2a0ec,../_stl/boxes/russian_railroads/TrainBox_lid.stl?v=c12c29d2
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/TrainBox_body.stl?v=7aaa8bde" data-stl-combine="../_stl/boxes/russian_railroads/TrainBox_body.stl?v=7aaa8bde,../_stl/boxes/russian_railroads/TrainBox_lid.stl?v=349af262" download="TrainBox_assembled.stl">⬇ Download Assembled TrainBox STL (<code>TrainBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/TrainBox_body.stl?v=29c2a0ec" data-stl-combine="../_stl/boxes/russian_railroads/TrainBox_body.stl?v=29c2a0ec,../_stl/boxes/russian_railroads/TrainBox_lid.stl?v=c12c29d2" download="TrainBox_assembled.stl">⬇ Download Assembled TrainBox STL (<code>TrainBox_assembled.stl</code>)</a></p>
 
 **Part: TrainBox Body**
 
-.. stl:: ../_stl/boxes/russian_railroads/TrainBox_body.stl?v=7aaa8bde
+.. stl:: ../_stl/boxes/russian_railroads/TrainBox_body.stl?v=29c2a0ec
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/TrainBox_body.stl?v=7aaa8bde" download="TrainBox_body.stl">⬇ Download TrainBox Body STL (<code>TrainBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/TrainBox_body.stl?v=29c2a0ec" download="TrainBox_body.stl">⬇ Download TrainBox Body STL (<code>TrainBox_body.stl</code>)</a></p>
 
 **Part: TrainBox Lid**
 
-.. stl:: ../_stl/boxes/russian_railroads/TrainBox_lid.stl?v=349af262
+.. stl:: ../_stl/boxes/russian_railroads/TrainBox_lid.stl?v=c12c29d2
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/TrainBox_lid.stl?v=349af262" download="TrainBox_lid.stl">⬇ Download TrainBox Lid STL (<code>TrainBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/TrainBox_lid.stl?v=c12c29d2" download="TrainBox_lid.stl">⬇ Download TrainBox Lid STL (<code>TrainBox_lid.stl</code>)</a></p>
 
 .. _box-russian_railroads-engineerbox:
 
@@ -504,30 +504,30 @@ EngineerBox
 
 **Assembled Box (EngineerBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=d315a0b1,../_stl/boxes/russian_railroads/EngineerBox_lid.stl?v=734ec5d1
+.. stl:: ../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=1252d66a,../_stl/boxes/russian_railroads/EngineerBox_lid.stl?v=ffab5c24
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=d315a0b1" data-stl-combine="../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=d315a0b1,../_stl/boxes/russian_railroads/EngineerBox_lid.stl?v=734ec5d1" download="EngineerBox_assembled.stl">⬇ Download Assembled EngineerBox STL (<code>EngineerBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=1252d66a" data-stl-combine="../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=1252d66a,../_stl/boxes/russian_railroads/EngineerBox_lid.stl?v=ffab5c24" download="EngineerBox_assembled.stl">⬇ Download Assembled EngineerBox STL (<code>EngineerBox_assembled.stl</code>)</a></p>
 
 **Part: EngineerBox Body**
 
-.. stl:: ../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=d315a0b1
+.. stl:: ../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=1252d66a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=d315a0b1" download="EngineerBox_body.stl">⬇ Download EngineerBox Body STL (<code>EngineerBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/EngineerBox_body.stl?v=1252d66a" download="EngineerBox_body.stl">⬇ Download EngineerBox Body STL (<code>EngineerBox_body.stl</code>)</a></p>
 
 **Part: EngineerBox Lid**
 
-.. stl:: ../_stl/boxes/russian_railroads/EngineerBox_lid.stl?v=734ec5d1
+.. stl:: ../_stl/boxes/russian_railroads/EngineerBox_lid.stl?v=ffab5c24
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/EngineerBox_lid.stl?v=734ec5d1" download="EngineerBox_lid.stl">⬇ Download EngineerBox Lid STL (<code>EngineerBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/EngineerBox_lid.stl?v=ffab5c24" download="EngineerBox_lid.stl">⬇ Download EngineerBox Lid STL (<code>EngineerBox_lid.stl</code>)</a></p>
 
 .. _box-russian_railroads-trackbox:
 
@@ -542,30 +542,30 @@ TrackBox
 
 **Assembled Box (TrackBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/russian_railroads/TrackBox_body.stl?v=5677711c,../_stl/boxes/russian_railroads/TrackBox_lid.stl?v=0edc0887
+.. stl:: ../_stl/boxes/russian_railroads/TrackBox_body.stl?v=8caa1dcc,../_stl/boxes/russian_railroads/TrackBox_lid.stl?v=7bae8cf6
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/TrackBox_body.stl?v=5677711c" data-stl-combine="../_stl/boxes/russian_railroads/TrackBox_body.stl?v=5677711c,../_stl/boxes/russian_railroads/TrackBox_lid.stl?v=0edc0887" download="TrackBox_assembled.stl">⬇ Download Assembled TrackBox STL (<code>TrackBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/TrackBox_body.stl?v=8caa1dcc" data-stl-combine="../_stl/boxes/russian_railroads/TrackBox_body.stl?v=8caa1dcc,../_stl/boxes/russian_railroads/TrackBox_lid.stl?v=7bae8cf6" download="TrackBox_assembled.stl">⬇ Download Assembled TrackBox STL (<code>TrackBox_assembled.stl</code>)</a></p>
 
 **Part: TrackBox Body**
 
-.. stl:: ../_stl/boxes/russian_railroads/TrackBox_body.stl?v=5677711c
+.. stl:: ../_stl/boxes/russian_railroads/TrackBox_body.stl?v=8caa1dcc
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/TrackBox_body.stl?v=5677711c" download="TrackBox_body.stl">⬇ Download TrackBox Body STL (<code>TrackBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/TrackBox_body.stl?v=8caa1dcc" download="TrackBox_body.stl">⬇ Download TrackBox Body STL (<code>TrackBox_body.stl</code>)</a></p>
 
 **Part: TrackBox Lid**
 
-.. stl:: ../_stl/boxes/russian_railroads/TrackBox_lid.stl?v=0edc0887
+.. stl:: ../_stl/boxes/russian_railroads/TrackBox_lid.stl?v=7bae8cf6
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/russian_railroads/TrackBox_lid.stl?v=0edc0887" download="TrackBox_lid.stl">⬇ Download TrackBox Lid STL (<code>TrackBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/russian_railroads/TrackBox_lid.stl?v=7bae8cf6" download="TrackBox_lid.stl">⬇ Download TrackBox Lid STL (<code>TrackBox_lid.stl</code>)</a></p>
 
 Spacer Trays
 ------------

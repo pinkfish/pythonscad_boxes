@@ -16,19 +16,19 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=7c6e4a02,../_stl/boxes/nippon/PlayerBox_purple_lid.stl?v=45e06c4c,../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=98e9659f,../_stl/boxes/nippon/PlayerBox_yellow_lid.stl?v=bc74a0d9,../_stl/boxes/nippon/PlayerBox_green_body.stl?v=47e4d8a3,../_stl/boxes/nippon/PlayerBox_green_lid.stl?v=e8ff087f,../_stl/boxes/nippon/PlayerBox_red_body.stl?v=c64bc999,../_stl/boxes/nippon/PlayerBox_red_lid.stl?v=ae3e05cd,../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=0602b694,../_stl/boxes/nippon/PlayerBoxBits_purple_lid.stl?v=bd081189,../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=5d34a5d9,../_stl/boxes/nippon/PlayerBoxBits_yellow_lid.stl?v=1ac6f608,../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=69fea97f,../_stl/boxes/nippon/PlayerBoxBits_green_lid.stl?v=7b7f57e1,../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=c2df1de9,../_stl/boxes/nippon/PlayerBoxBits_red_lid.stl?v=1c2d130c,../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=f4e49eca,../_stl/boxes/nippon/FactoryTiles_1_lid.stl?v=e21eb246,../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=721d5fc0,../_stl/boxes/nippon/FactoryTiles_2_lid.stl?v=a18e9017,../_stl/boxes/nippon/DemandTiles_body.stl?v=2c90e2d6,../_stl/boxes/nippon/DemandTiles_lid.stl?v=dd663e48,../_stl/boxes/nippon/StartingTiles_body.stl?v=749eabb9,../_stl/boxes/nippon/StartingTiles_lid.stl?v=49e94a6c,../_stl/boxes/nippon/UpgradeTiles_body.stl?v=c9f1cd2c,../_stl/boxes/nippon/UpgradeTiles_lid.stl?v=1cafa25e,../_stl/boxes/nippon/MoneyBox_body.stl?v=40bd7bb8,../_stl/boxes/nippon/MoneyBox_lid.stl?v=1f21d4f7,../_stl/boxes/nippon/SoloBox_body.stl?v=97583c3d,../_stl/boxes/nippon/SoloBox_lid.stl?v=2721445a,../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=5e4a8e44,../_stl/boxes/nippon/LateGameFactoryBox_lid.stl?v=b5caf6ea,../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=df6fa827,../_stl/boxes/nippon/RoundMarkerBox_lid.stl?v=34af7989,../_stl/boxes/nippon/WorkerBox_white_body.stl?v=6f67f385,../_stl/boxes/nippon/WorkerBox_white_lid.stl?v=d4c86abf,../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=147023d3,../_stl/boxes/nippon/WorkerBox_blue_lid.stl?v=f36e2b3c,../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=5fc219a4,../_stl/boxes/nippon/WorkerBox_grey_lid.stl?v=7efc1198,../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=08b8e172,../_stl/boxes/nippon/WorkerBox_yellow_lid.stl?v=5281144b,../_stl/boxes/nippon/WorkerBox_red_body.stl?v=2ed335a1,../_stl/boxes/nippon/WorkerBox_red_lid.stl?v=5fd06d4c,../_stl/boxes/nippon/WorkerBox_black_body.stl?v=875a79e7,../_stl/boxes/nippon/WorkerBox_black_lid.stl?v=c200b0f1,../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=e712e574,../_stl/boxes/nippon/ResourceBox_silk_lid.stl?v=9ee68eaa,../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=20551741,../_stl/boxes/nippon/ResourceBox_paper_lid.stl?v=a14cb0d0,../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=303ba21c,../_stl/boxes/nippon/ResourceDoubleBox_coal_lid.stl?v=7da29156,../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=57389808,../_stl/boxes/nippon/ResourceDoubleBox_copper_lid.stl?v=726d95fa,../_stl/boxes/nippon/spacer_1.stl?v=08094da5
+.. stl:: ../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=67e0ca6f,../_stl/boxes/nippon/PlayerBox_purple_lid.stl?v=0bd9f255,../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=45f10778,../_stl/boxes/nippon/PlayerBox_yellow_lid.stl?v=742c2217,../_stl/boxes/nippon/PlayerBox_green_body.stl?v=44155151,../_stl/boxes/nippon/PlayerBox_green_lid.stl?v=754c1adb,../_stl/boxes/nippon/PlayerBox_red_body.stl?v=1d477482,../_stl/boxes/nippon/PlayerBox_red_lid.stl?v=6a8fae20,../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=385a01eb,../_stl/boxes/nippon/PlayerBoxBits_purple_lid.stl?v=fa648f2f,../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=bd63ae8d,../_stl/boxes/nippon/PlayerBoxBits_yellow_lid.stl?v=ba2afb07,../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=2002a064,../_stl/boxes/nippon/PlayerBoxBits_green_lid.stl?v=d3043b4c,../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=e3511ab8,../_stl/boxes/nippon/PlayerBoxBits_red_lid.stl?v=5720790e,../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=14f9ed88,../_stl/boxes/nippon/FactoryTiles_1_lid.stl?v=c21bf515,../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=eabfe83c,../_stl/boxes/nippon/FactoryTiles_2_lid.stl?v=b11d5ea4,../_stl/boxes/nippon/DemandTiles_body.stl?v=69493d9d,../_stl/boxes/nippon/DemandTiles_lid.stl?v=6b12e28a,../_stl/boxes/nippon/StartingTiles_body.stl?v=a5af8161,../_stl/boxes/nippon/StartingTiles_lid.stl?v=2bbdaae0,../_stl/boxes/nippon/UpgradeTiles_body.stl?v=82f11304,../_stl/boxes/nippon/UpgradeTiles_lid.stl?v=b8738df4,../_stl/boxes/nippon/MoneyBox_body.stl?v=546912a3,../_stl/boxes/nippon/MoneyBox_lid.stl?v=75a7c40a,../_stl/boxes/nippon/SoloBox_body.stl?v=062af172,../_stl/boxes/nippon/SoloBox_lid.stl?v=226928fb,../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=adaf8ca1,../_stl/boxes/nippon/LateGameFactoryBox_lid.stl?v=e3a107e5,../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=de9d3cb8,../_stl/boxes/nippon/RoundMarkerBox_lid.stl?v=e1be4429,../_stl/boxes/nippon/WorkerBox_white_body.stl?v=a5541424,../_stl/boxes/nippon/WorkerBox_white_lid.stl?v=d8b11112,../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=02e15837,../_stl/boxes/nippon/WorkerBox_blue_lid.stl?v=cb562f25,../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=ce13cecf,../_stl/boxes/nippon/WorkerBox_grey_lid.stl?v=acbfdba7,../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=9e5b0652,../_stl/boxes/nippon/WorkerBox_yellow_lid.stl?v=9d213860,../_stl/boxes/nippon/WorkerBox_red_body.stl?v=d3c2072f,../_stl/boxes/nippon/WorkerBox_red_lid.stl?v=29574096,../_stl/boxes/nippon/WorkerBox_black_body.stl?v=c34ed0e8,../_stl/boxes/nippon/WorkerBox_black_lid.stl?v=175f0a55,../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=5265217f,../_stl/boxes/nippon/ResourceBox_silk_lid.stl?v=4f5dbf8f,../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=02bd04be,../_stl/boxes/nippon/ResourceBox_paper_lid.stl?v=89e0c220,../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=ee71d610,../_stl/boxes/nippon/ResourceDoubleBox_coal_lid.stl?v=629e4ac0,../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=249bf80f,../_stl/boxes/nippon/ResourceDoubleBox_copper_lid.stl?v=04c940ca,../_stl/boxes/nippon/spacer_1.stl?v=08094da5
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=7c6e4a02" data-stl-combine="../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=7c6e4a02,../_stl/boxes/nippon/PlayerBox_purple_lid.stl?v=45e06c4c,../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=98e9659f,../_stl/boxes/nippon/PlayerBox_yellow_lid.stl?v=bc74a0d9,../_stl/boxes/nippon/PlayerBox_green_body.stl?v=47e4d8a3,../_stl/boxes/nippon/PlayerBox_green_lid.stl?v=e8ff087f,../_stl/boxes/nippon/PlayerBox_red_body.stl?v=c64bc999,../_stl/boxes/nippon/PlayerBox_red_lid.stl?v=ae3e05cd,../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=0602b694,../_stl/boxes/nippon/PlayerBoxBits_purple_lid.stl?v=bd081189,../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=5d34a5d9,../_stl/boxes/nippon/PlayerBoxBits_yellow_lid.stl?v=1ac6f608,../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=69fea97f,../_stl/boxes/nippon/PlayerBoxBits_green_lid.stl?v=7b7f57e1,../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=c2df1de9,../_stl/boxes/nippon/PlayerBoxBits_red_lid.stl?v=1c2d130c,../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=f4e49eca,../_stl/boxes/nippon/FactoryTiles_1_lid.stl?v=e21eb246,../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=721d5fc0,../_stl/boxes/nippon/FactoryTiles_2_lid.stl?v=a18e9017,../_stl/boxes/nippon/DemandTiles_body.stl?v=2c90e2d6,../_stl/boxes/nippon/DemandTiles_lid.stl?v=dd663e48,../_stl/boxes/nippon/StartingTiles_body.stl?v=749eabb9,../_stl/boxes/nippon/StartingTiles_lid.stl?v=49e94a6c,../_stl/boxes/nippon/UpgradeTiles_body.stl?v=c9f1cd2c,../_stl/boxes/nippon/UpgradeTiles_lid.stl?v=1cafa25e,../_stl/boxes/nippon/MoneyBox_body.stl?v=40bd7bb8,../_stl/boxes/nippon/MoneyBox_lid.stl?v=1f21d4f7,../_stl/boxes/nippon/SoloBox_body.stl?v=97583c3d,../_stl/boxes/nippon/SoloBox_lid.stl?v=2721445a,../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=5e4a8e44,../_stl/boxes/nippon/LateGameFactoryBox_lid.stl?v=b5caf6ea,../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=df6fa827,../_stl/boxes/nippon/RoundMarkerBox_lid.stl?v=34af7989,../_stl/boxes/nippon/WorkerBox_white_body.stl?v=6f67f385,../_stl/boxes/nippon/WorkerBox_white_lid.stl?v=d4c86abf,../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=147023d3,../_stl/boxes/nippon/WorkerBox_blue_lid.stl?v=f36e2b3c,../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=5fc219a4,../_stl/boxes/nippon/WorkerBox_grey_lid.stl?v=7efc1198,../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=08b8e172,../_stl/boxes/nippon/WorkerBox_yellow_lid.stl?v=5281144b,../_stl/boxes/nippon/WorkerBox_red_body.stl?v=2ed335a1,../_stl/boxes/nippon/WorkerBox_red_lid.stl?v=5fd06d4c,../_stl/boxes/nippon/WorkerBox_black_body.stl?v=875a79e7,../_stl/boxes/nippon/WorkerBox_black_lid.stl?v=c200b0f1,../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=e712e574,../_stl/boxes/nippon/ResourceBox_silk_lid.stl?v=9ee68eaa,../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=20551741,../_stl/boxes/nippon/ResourceBox_paper_lid.stl?v=a14cb0d0,../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=303ba21c,../_stl/boxes/nippon/ResourceDoubleBox_coal_lid.stl?v=7da29156,../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=57389808,../_stl/boxes/nippon/ResourceDoubleBox_copper_lid.stl?v=726d95fa,../_stl/boxes/nippon/spacer_1.stl?v=08094da5" download="Nippon_full_packing.stl">⬇ Download Full Box Packing STL (<code>Nippon_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=67e0ca6f" data-stl-combine="../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=67e0ca6f,../_stl/boxes/nippon/PlayerBox_purple_lid.stl?v=0bd9f255,../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=45f10778,../_stl/boxes/nippon/PlayerBox_yellow_lid.stl?v=742c2217,../_stl/boxes/nippon/PlayerBox_green_body.stl?v=44155151,../_stl/boxes/nippon/PlayerBox_green_lid.stl?v=754c1adb,../_stl/boxes/nippon/PlayerBox_red_body.stl?v=1d477482,../_stl/boxes/nippon/PlayerBox_red_lid.stl?v=6a8fae20,../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=385a01eb,../_stl/boxes/nippon/PlayerBoxBits_purple_lid.stl?v=fa648f2f,../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=bd63ae8d,../_stl/boxes/nippon/PlayerBoxBits_yellow_lid.stl?v=ba2afb07,../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=2002a064,../_stl/boxes/nippon/PlayerBoxBits_green_lid.stl?v=d3043b4c,../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=e3511ab8,../_stl/boxes/nippon/PlayerBoxBits_red_lid.stl?v=5720790e,../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=14f9ed88,../_stl/boxes/nippon/FactoryTiles_1_lid.stl?v=c21bf515,../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=eabfe83c,../_stl/boxes/nippon/FactoryTiles_2_lid.stl?v=b11d5ea4,../_stl/boxes/nippon/DemandTiles_body.stl?v=69493d9d,../_stl/boxes/nippon/DemandTiles_lid.stl?v=6b12e28a,../_stl/boxes/nippon/StartingTiles_body.stl?v=a5af8161,../_stl/boxes/nippon/StartingTiles_lid.stl?v=2bbdaae0,../_stl/boxes/nippon/UpgradeTiles_body.stl?v=82f11304,../_stl/boxes/nippon/UpgradeTiles_lid.stl?v=b8738df4,../_stl/boxes/nippon/MoneyBox_body.stl?v=546912a3,../_stl/boxes/nippon/MoneyBox_lid.stl?v=75a7c40a,../_stl/boxes/nippon/SoloBox_body.stl?v=062af172,../_stl/boxes/nippon/SoloBox_lid.stl?v=226928fb,../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=adaf8ca1,../_stl/boxes/nippon/LateGameFactoryBox_lid.stl?v=e3a107e5,../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=de9d3cb8,../_stl/boxes/nippon/RoundMarkerBox_lid.stl?v=e1be4429,../_stl/boxes/nippon/WorkerBox_white_body.stl?v=a5541424,../_stl/boxes/nippon/WorkerBox_white_lid.stl?v=d8b11112,../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=02e15837,../_stl/boxes/nippon/WorkerBox_blue_lid.stl?v=cb562f25,../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=ce13cecf,../_stl/boxes/nippon/WorkerBox_grey_lid.stl?v=acbfdba7,../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=9e5b0652,../_stl/boxes/nippon/WorkerBox_yellow_lid.stl?v=9d213860,../_stl/boxes/nippon/WorkerBox_red_body.stl?v=d3c2072f,../_stl/boxes/nippon/WorkerBox_red_lid.stl?v=29574096,../_stl/boxes/nippon/WorkerBox_black_body.stl?v=c34ed0e8,../_stl/boxes/nippon/WorkerBox_black_lid.stl?v=175f0a55,../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=5265217f,../_stl/boxes/nippon/ResourceBox_silk_lid.stl?v=4f5dbf8f,../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=02bd04be,../_stl/boxes/nippon/ResourceBox_paper_lid.stl?v=89e0c220,../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=ee71d610,../_stl/boxes/nippon/ResourceDoubleBox_coal_lid.stl?v=629e4ac0,../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=249bf80f,../_stl/boxes/nippon/ResourceDoubleBox_copper_lid.stl?v=04c940ca,../_stl/boxes/nippon/spacer_1.stl?v=08094da5" download="Nippon_full_packing.stl">⬇ Download Full Box Packing STL (<code>Nippon_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
-   <p><a href="../_pdf/boxes/nippon/Nippon_packing_guide.pdf?v=2b6e0875" download="Nippon_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>Nippon_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/nippon/Nippon_packing_guide.pdf?v=2b6e0875" target="_blank" rel="noopener">📄 Open in new tab</a></p>
+   <p><a href="../_pdf/boxes/nippon/Nippon_packing_guide.pdf?v=681940a4" download="Nippon_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>Nippon_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/nippon/Nippon_packing_guide.pdf?v=681940a4" target="_blank" rel="noopener">📄 Open in new tab</a></p>
    <details style="margin-bottom:1.2em">
      <summary style="cursor:pointer;font-weight:600">Preview Packing Guide PDF</summary>
-     <iframe src="../_pdf/boxes/nippon/Nippon_packing_guide.pdf?v=2b6e0875" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
+     <iframe src="../_pdf/boxes/nippon/Nippon_packing_guide.pdf?v=681940a4" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
    </details>
 
 Parts Overview
@@ -300,30 +300,30 @@ PlayerBox_purple
 
 **Assembled Box (PlayerBox_purple — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=7c6e4a02,../_stl/boxes/nippon/PlayerBox_purple_lid.stl?v=45e06c4c
+.. stl:: ../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=67e0ca6f,../_stl/boxes/nippon/PlayerBox_purple_lid.stl?v=0bd9f255
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=7c6e4a02" data-stl-combine="../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=7c6e4a02,../_stl/boxes/nippon/PlayerBox_purple_lid.stl?v=45e06c4c" download="PlayerBox_purple_assembled.stl">⬇ Download Assembled PlayerBox_purple STL (<code>PlayerBox_purple_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=67e0ca6f" data-stl-combine="../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=67e0ca6f,../_stl/boxes/nippon/PlayerBox_purple_lid.stl?v=0bd9f255" download="PlayerBox_purple_assembled.stl">⬇ Download Assembled PlayerBox_purple STL (<code>PlayerBox_purple_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_purple Body**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=7c6e4a02
+.. stl:: ../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=67e0ca6f
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=7c6e4a02" download="PlayerBox_purple_body.stl">⬇ Download PlayerBox_purple Body STL (<code>PlayerBox_purple_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBox_purple_body.stl?v=67e0ca6f" download="PlayerBox_purple_body.stl">⬇ Download PlayerBox_purple Body STL (<code>PlayerBox_purple_body.stl</code>)</a></p>
 
 **Part: PlayerBox_purple Lid**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBox_purple_lid.stl?v=45e06c4c
+.. stl:: ../_stl/boxes/nippon/PlayerBox_purple_lid.stl?v=0bd9f255
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBox_purple_lid.stl?v=45e06c4c" download="PlayerBox_purple_lid.stl">⬇ Download PlayerBox_purple Lid STL (<code>PlayerBox_purple_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBox_purple_lid.stl?v=0bd9f255" download="PlayerBox_purple_lid.stl">⬇ Download PlayerBox_purple Lid STL (<code>PlayerBox_purple_lid.stl</code>)</a></p>
 
 .. _box-nippon-playerbox_yellow:
 
@@ -338,30 +338,30 @@ PlayerBox_yellow
 
 **Assembled Box (PlayerBox_yellow — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=98e9659f,../_stl/boxes/nippon/PlayerBox_yellow_lid.stl?v=bc74a0d9
+.. stl:: ../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=45f10778,../_stl/boxes/nippon/PlayerBox_yellow_lid.stl?v=742c2217
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=98e9659f" data-stl-combine="../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=98e9659f,../_stl/boxes/nippon/PlayerBox_yellow_lid.stl?v=bc74a0d9" download="PlayerBox_yellow_assembled.stl">⬇ Download Assembled PlayerBox_yellow STL (<code>PlayerBox_yellow_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=45f10778" data-stl-combine="../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=45f10778,../_stl/boxes/nippon/PlayerBox_yellow_lid.stl?v=742c2217" download="PlayerBox_yellow_assembled.stl">⬇ Download Assembled PlayerBox_yellow STL (<code>PlayerBox_yellow_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_yellow Body**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=98e9659f
+.. stl:: ../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=45f10778
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=98e9659f" download="PlayerBox_yellow_body.stl">⬇ Download PlayerBox_yellow Body STL (<code>PlayerBox_yellow_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBox_yellow_body.stl?v=45f10778" download="PlayerBox_yellow_body.stl">⬇ Download PlayerBox_yellow Body STL (<code>PlayerBox_yellow_body.stl</code>)</a></p>
 
 **Part: PlayerBox_yellow Lid**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBox_yellow_lid.stl?v=bc74a0d9
+.. stl:: ../_stl/boxes/nippon/PlayerBox_yellow_lid.stl?v=742c2217
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBox_yellow_lid.stl?v=bc74a0d9" download="PlayerBox_yellow_lid.stl">⬇ Download PlayerBox_yellow Lid STL (<code>PlayerBox_yellow_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBox_yellow_lid.stl?v=742c2217" download="PlayerBox_yellow_lid.stl">⬇ Download PlayerBox_yellow Lid STL (<code>PlayerBox_yellow_lid.stl</code>)</a></p>
 
 .. _box-nippon-playerbox_green:
 
@@ -376,30 +376,30 @@ PlayerBox_green
 
 **Assembled Box (PlayerBox_green — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBox_green_body.stl?v=47e4d8a3,../_stl/boxes/nippon/PlayerBox_green_lid.stl?v=e8ff087f
+.. stl:: ../_stl/boxes/nippon/PlayerBox_green_body.stl?v=44155151,../_stl/boxes/nippon/PlayerBox_green_lid.stl?v=754c1adb
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBox_green_body.stl?v=47e4d8a3" data-stl-combine="../_stl/boxes/nippon/PlayerBox_green_body.stl?v=47e4d8a3,../_stl/boxes/nippon/PlayerBox_green_lid.stl?v=e8ff087f" download="PlayerBox_green_assembled.stl">⬇ Download Assembled PlayerBox_green STL (<code>PlayerBox_green_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBox_green_body.stl?v=44155151" data-stl-combine="../_stl/boxes/nippon/PlayerBox_green_body.stl?v=44155151,../_stl/boxes/nippon/PlayerBox_green_lid.stl?v=754c1adb" download="PlayerBox_green_assembled.stl">⬇ Download Assembled PlayerBox_green STL (<code>PlayerBox_green_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_green Body**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBox_green_body.stl?v=47e4d8a3
+.. stl:: ../_stl/boxes/nippon/PlayerBox_green_body.stl?v=44155151
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBox_green_body.stl?v=47e4d8a3" download="PlayerBox_green_body.stl">⬇ Download PlayerBox_green Body STL (<code>PlayerBox_green_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBox_green_body.stl?v=44155151" download="PlayerBox_green_body.stl">⬇ Download PlayerBox_green Body STL (<code>PlayerBox_green_body.stl</code>)</a></p>
 
 **Part: PlayerBox_green Lid**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBox_green_lid.stl?v=e8ff087f
+.. stl:: ../_stl/boxes/nippon/PlayerBox_green_lid.stl?v=754c1adb
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBox_green_lid.stl?v=e8ff087f" download="PlayerBox_green_lid.stl">⬇ Download PlayerBox_green Lid STL (<code>PlayerBox_green_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBox_green_lid.stl?v=754c1adb" download="PlayerBox_green_lid.stl">⬇ Download PlayerBox_green Lid STL (<code>PlayerBox_green_lid.stl</code>)</a></p>
 
 .. _box-nippon-playerbox_red:
 
@@ -414,30 +414,30 @@ PlayerBox_red
 
 **Assembled Box (PlayerBox_red — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBox_red_body.stl?v=c64bc999,../_stl/boxes/nippon/PlayerBox_red_lid.stl?v=ae3e05cd
+.. stl:: ../_stl/boxes/nippon/PlayerBox_red_body.stl?v=1d477482,../_stl/boxes/nippon/PlayerBox_red_lid.stl?v=6a8fae20
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBox_red_body.stl?v=c64bc999" data-stl-combine="../_stl/boxes/nippon/PlayerBox_red_body.stl?v=c64bc999,../_stl/boxes/nippon/PlayerBox_red_lid.stl?v=ae3e05cd" download="PlayerBox_red_assembled.stl">⬇ Download Assembled PlayerBox_red STL (<code>PlayerBox_red_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBox_red_body.stl?v=1d477482" data-stl-combine="../_stl/boxes/nippon/PlayerBox_red_body.stl?v=1d477482,../_stl/boxes/nippon/PlayerBox_red_lid.stl?v=6a8fae20" download="PlayerBox_red_assembled.stl">⬇ Download Assembled PlayerBox_red STL (<code>PlayerBox_red_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_red Body**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBox_red_body.stl?v=c64bc999
+.. stl:: ../_stl/boxes/nippon/PlayerBox_red_body.stl?v=1d477482
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBox_red_body.stl?v=c64bc999" download="PlayerBox_red_body.stl">⬇ Download PlayerBox_red Body STL (<code>PlayerBox_red_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBox_red_body.stl?v=1d477482" download="PlayerBox_red_body.stl">⬇ Download PlayerBox_red Body STL (<code>PlayerBox_red_body.stl</code>)</a></p>
 
 **Part: PlayerBox_red Lid**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBox_red_lid.stl?v=ae3e05cd
+.. stl:: ../_stl/boxes/nippon/PlayerBox_red_lid.stl?v=6a8fae20
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBox_red_lid.stl?v=ae3e05cd" download="PlayerBox_red_lid.stl">⬇ Download PlayerBox_red Lid STL (<code>PlayerBox_red_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBox_red_lid.stl?v=6a8fae20" download="PlayerBox_red_lid.stl">⬇ Download PlayerBox_red Lid STL (<code>PlayerBox_red_lid.stl</code>)</a></p>
 
 .. _box-nippon-playerboxbits_purple:
 
@@ -452,30 +452,30 @@ PlayerBoxBits_purple
 
 **Assembled Box (PlayerBoxBits_purple — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=0602b694,../_stl/boxes/nippon/PlayerBoxBits_purple_lid.stl?v=bd081189
+.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=385a01eb,../_stl/boxes/nippon/PlayerBoxBits_purple_lid.stl?v=fa648f2f
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=0602b694" data-stl-combine="../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=0602b694,../_stl/boxes/nippon/PlayerBoxBits_purple_lid.stl?v=bd081189" download="PlayerBoxBits_purple_assembled.stl">⬇ Download Assembled PlayerBoxBits_purple STL (<code>PlayerBoxBits_purple_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=385a01eb" data-stl-combine="../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=385a01eb,../_stl/boxes/nippon/PlayerBoxBits_purple_lid.stl?v=fa648f2f" download="PlayerBoxBits_purple_assembled.stl">⬇ Download Assembled PlayerBoxBits_purple STL (<code>PlayerBoxBits_purple_assembled.stl</code>)</a></p>
 
 **Part: PlayerBoxBits_purple Body**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=0602b694
+.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=385a01eb
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=0602b694" download="PlayerBoxBits_purple_body.stl">⬇ Download PlayerBoxBits_purple Body STL (<code>PlayerBoxBits_purple_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_purple_body.stl?v=385a01eb" download="PlayerBoxBits_purple_body.stl">⬇ Download PlayerBoxBits_purple Body STL (<code>PlayerBoxBits_purple_body.stl</code>)</a></p>
 
 **Part: PlayerBoxBits_purple Lid**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_purple_lid.stl?v=bd081189
+.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_purple_lid.stl?v=fa648f2f
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_purple_lid.stl?v=bd081189" download="PlayerBoxBits_purple_lid.stl">⬇ Download PlayerBoxBits_purple Lid STL (<code>PlayerBoxBits_purple_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_purple_lid.stl?v=fa648f2f" download="PlayerBoxBits_purple_lid.stl">⬇ Download PlayerBoxBits_purple Lid STL (<code>PlayerBoxBits_purple_lid.stl</code>)</a></p>
 
 .. _box-nippon-playerboxbits_yellow:
 
@@ -490,30 +490,30 @@ PlayerBoxBits_yellow
 
 **Assembled Box (PlayerBoxBits_yellow — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=5d34a5d9,../_stl/boxes/nippon/PlayerBoxBits_yellow_lid.stl?v=1ac6f608
+.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=bd63ae8d,../_stl/boxes/nippon/PlayerBoxBits_yellow_lid.stl?v=ba2afb07
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=5d34a5d9" data-stl-combine="../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=5d34a5d9,../_stl/boxes/nippon/PlayerBoxBits_yellow_lid.stl?v=1ac6f608" download="PlayerBoxBits_yellow_assembled.stl">⬇ Download Assembled PlayerBoxBits_yellow STL (<code>PlayerBoxBits_yellow_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=bd63ae8d" data-stl-combine="../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=bd63ae8d,../_stl/boxes/nippon/PlayerBoxBits_yellow_lid.stl?v=ba2afb07" download="PlayerBoxBits_yellow_assembled.stl">⬇ Download Assembled PlayerBoxBits_yellow STL (<code>PlayerBoxBits_yellow_assembled.stl</code>)</a></p>
 
 **Part: PlayerBoxBits_yellow Body**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=5d34a5d9
+.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=bd63ae8d
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=5d34a5d9" download="PlayerBoxBits_yellow_body.stl">⬇ Download PlayerBoxBits_yellow Body STL (<code>PlayerBoxBits_yellow_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_yellow_body.stl?v=bd63ae8d" download="PlayerBoxBits_yellow_body.stl">⬇ Download PlayerBoxBits_yellow Body STL (<code>PlayerBoxBits_yellow_body.stl</code>)</a></p>
 
 **Part: PlayerBoxBits_yellow Lid**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_yellow_lid.stl?v=1ac6f608
+.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_yellow_lid.stl?v=ba2afb07
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_yellow_lid.stl?v=1ac6f608" download="PlayerBoxBits_yellow_lid.stl">⬇ Download PlayerBoxBits_yellow Lid STL (<code>PlayerBoxBits_yellow_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_yellow_lid.stl?v=ba2afb07" download="PlayerBoxBits_yellow_lid.stl">⬇ Download PlayerBoxBits_yellow Lid STL (<code>PlayerBoxBits_yellow_lid.stl</code>)</a></p>
 
 .. _box-nippon-playerboxbits_green:
 
@@ -528,30 +528,30 @@ PlayerBoxBits_green
 
 **Assembled Box (PlayerBoxBits_green — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=69fea97f,../_stl/boxes/nippon/PlayerBoxBits_green_lid.stl?v=7b7f57e1
+.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=2002a064,../_stl/boxes/nippon/PlayerBoxBits_green_lid.stl?v=d3043b4c
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=69fea97f" data-stl-combine="../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=69fea97f,../_stl/boxes/nippon/PlayerBoxBits_green_lid.stl?v=7b7f57e1" download="PlayerBoxBits_green_assembled.stl">⬇ Download Assembled PlayerBoxBits_green STL (<code>PlayerBoxBits_green_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=2002a064" data-stl-combine="../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=2002a064,../_stl/boxes/nippon/PlayerBoxBits_green_lid.stl?v=d3043b4c" download="PlayerBoxBits_green_assembled.stl">⬇ Download Assembled PlayerBoxBits_green STL (<code>PlayerBoxBits_green_assembled.stl</code>)</a></p>
 
 **Part: PlayerBoxBits_green Body**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=69fea97f
+.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=2002a064
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=69fea97f" download="PlayerBoxBits_green_body.stl">⬇ Download PlayerBoxBits_green Body STL (<code>PlayerBoxBits_green_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_green_body.stl?v=2002a064" download="PlayerBoxBits_green_body.stl">⬇ Download PlayerBoxBits_green Body STL (<code>PlayerBoxBits_green_body.stl</code>)</a></p>
 
 **Part: PlayerBoxBits_green Lid**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_green_lid.stl?v=7b7f57e1
+.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_green_lid.stl?v=d3043b4c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_green_lid.stl?v=7b7f57e1" download="PlayerBoxBits_green_lid.stl">⬇ Download PlayerBoxBits_green Lid STL (<code>PlayerBoxBits_green_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_green_lid.stl?v=d3043b4c" download="PlayerBoxBits_green_lid.stl">⬇ Download PlayerBoxBits_green Lid STL (<code>PlayerBoxBits_green_lid.stl</code>)</a></p>
 
 .. _box-nippon-playerboxbits_red:
 
@@ -566,30 +566,30 @@ PlayerBoxBits_red
 
 **Assembled Box (PlayerBoxBits_red — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=c2df1de9,../_stl/boxes/nippon/PlayerBoxBits_red_lid.stl?v=1c2d130c
+.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=e3511ab8,../_stl/boxes/nippon/PlayerBoxBits_red_lid.stl?v=5720790e
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=c2df1de9" data-stl-combine="../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=c2df1de9,../_stl/boxes/nippon/PlayerBoxBits_red_lid.stl?v=1c2d130c" download="PlayerBoxBits_red_assembled.stl">⬇ Download Assembled PlayerBoxBits_red STL (<code>PlayerBoxBits_red_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=e3511ab8" data-stl-combine="../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=e3511ab8,../_stl/boxes/nippon/PlayerBoxBits_red_lid.stl?v=5720790e" download="PlayerBoxBits_red_assembled.stl">⬇ Download Assembled PlayerBoxBits_red STL (<code>PlayerBoxBits_red_assembled.stl</code>)</a></p>
 
 **Part: PlayerBoxBits_red Body**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=c2df1de9
+.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=e3511ab8
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=c2df1de9" download="PlayerBoxBits_red_body.stl">⬇ Download PlayerBoxBits_red Body STL (<code>PlayerBoxBits_red_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_red_body.stl?v=e3511ab8" download="PlayerBoxBits_red_body.stl">⬇ Download PlayerBoxBits_red Body STL (<code>PlayerBoxBits_red_body.stl</code>)</a></p>
 
 **Part: PlayerBoxBits_red Lid**
 
-.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_red_lid.stl?v=1c2d130c
+.. stl:: ../_stl/boxes/nippon/PlayerBoxBits_red_lid.stl?v=5720790e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_red_lid.stl?v=1c2d130c" download="PlayerBoxBits_red_lid.stl">⬇ Download PlayerBoxBits_red Lid STL (<code>PlayerBoxBits_red_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/PlayerBoxBits_red_lid.stl?v=5720790e" download="PlayerBoxBits_red_lid.stl">⬇ Download PlayerBoxBits_red Lid STL (<code>PlayerBoxBits_red_lid.stl</code>)</a></p>
 
 .. _box-nippon-factorytiles_1:
 
@@ -604,30 +604,30 @@ FactoryTiles_1
 
 **Assembled Box (FactoryTiles_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=f4e49eca,../_stl/boxes/nippon/FactoryTiles_1_lid.stl?v=e21eb246
+.. stl:: ../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=14f9ed88,../_stl/boxes/nippon/FactoryTiles_1_lid.stl?v=c21bf515
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=f4e49eca" data-stl-combine="../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=f4e49eca,../_stl/boxes/nippon/FactoryTiles_1_lid.stl?v=e21eb246" download="FactoryTiles_1_assembled.stl">⬇ Download Assembled FactoryTiles_1 STL (<code>FactoryTiles_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=14f9ed88" data-stl-combine="../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=14f9ed88,../_stl/boxes/nippon/FactoryTiles_1_lid.stl?v=c21bf515" download="FactoryTiles_1_assembled.stl">⬇ Download Assembled FactoryTiles_1 STL (<code>FactoryTiles_1_assembled.stl</code>)</a></p>
 
 **Part: FactoryTiles_1 Body**
 
-.. stl:: ../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=f4e49eca
+.. stl:: ../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=14f9ed88
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=f4e49eca" download="FactoryTiles_1_body.stl">⬇ Download FactoryTiles_1 Body STL (<code>FactoryTiles_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/FactoryTiles_1_body.stl?v=14f9ed88" download="FactoryTiles_1_body.stl">⬇ Download FactoryTiles_1 Body STL (<code>FactoryTiles_1_body.stl</code>)</a></p>
 
 **Part: FactoryTiles_1 Lid**
 
-.. stl:: ../_stl/boxes/nippon/FactoryTiles_1_lid.stl?v=e21eb246
+.. stl:: ../_stl/boxes/nippon/FactoryTiles_1_lid.stl?v=c21bf515
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/FactoryTiles_1_lid.stl?v=e21eb246" download="FactoryTiles_1_lid.stl">⬇ Download FactoryTiles_1 Lid STL (<code>FactoryTiles_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/FactoryTiles_1_lid.stl?v=c21bf515" download="FactoryTiles_1_lid.stl">⬇ Download FactoryTiles_1 Lid STL (<code>FactoryTiles_1_lid.stl</code>)</a></p>
 
 .. _box-nippon-factorytiles_2:
 
@@ -642,30 +642,30 @@ FactoryTiles_2
 
 **Assembled Box (FactoryTiles_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=721d5fc0,../_stl/boxes/nippon/FactoryTiles_2_lid.stl?v=a18e9017
+.. stl:: ../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=eabfe83c,../_stl/boxes/nippon/FactoryTiles_2_lid.stl?v=b11d5ea4
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=721d5fc0" data-stl-combine="../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=721d5fc0,../_stl/boxes/nippon/FactoryTiles_2_lid.stl?v=a18e9017" download="FactoryTiles_2_assembled.stl">⬇ Download Assembled FactoryTiles_2 STL (<code>FactoryTiles_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=eabfe83c" data-stl-combine="../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=eabfe83c,../_stl/boxes/nippon/FactoryTiles_2_lid.stl?v=b11d5ea4" download="FactoryTiles_2_assembled.stl">⬇ Download Assembled FactoryTiles_2 STL (<code>FactoryTiles_2_assembled.stl</code>)</a></p>
 
 **Part: FactoryTiles_2 Body**
 
-.. stl:: ../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=721d5fc0
+.. stl:: ../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=eabfe83c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=721d5fc0" download="FactoryTiles_2_body.stl">⬇ Download FactoryTiles_2 Body STL (<code>FactoryTiles_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/FactoryTiles_2_body.stl?v=eabfe83c" download="FactoryTiles_2_body.stl">⬇ Download FactoryTiles_2 Body STL (<code>FactoryTiles_2_body.stl</code>)</a></p>
 
 **Part: FactoryTiles_2 Lid**
 
-.. stl:: ../_stl/boxes/nippon/FactoryTiles_2_lid.stl?v=a18e9017
+.. stl:: ../_stl/boxes/nippon/FactoryTiles_2_lid.stl?v=b11d5ea4
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/FactoryTiles_2_lid.stl?v=a18e9017" download="FactoryTiles_2_lid.stl">⬇ Download FactoryTiles_2 Lid STL (<code>FactoryTiles_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/FactoryTiles_2_lid.stl?v=b11d5ea4" download="FactoryTiles_2_lid.stl">⬇ Download FactoryTiles_2 Lid STL (<code>FactoryTiles_2_lid.stl</code>)</a></p>
 
 .. _box-nippon-demandtiles:
 
@@ -680,30 +680,30 @@ DemandTiles
 
 **Assembled Box (DemandTiles — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/DemandTiles_body.stl?v=2c90e2d6,../_stl/boxes/nippon/DemandTiles_lid.stl?v=dd663e48
+.. stl:: ../_stl/boxes/nippon/DemandTiles_body.stl?v=69493d9d,../_stl/boxes/nippon/DemandTiles_lid.stl?v=6b12e28a
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/DemandTiles_body.stl?v=2c90e2d6" data-stl-combine="../_stl/boxes/nippon/DemandTiles_body.stl?v=2c90e2d6,../_stl/boxes/nippon/DemandTiles_lid.stl?v=dd663e48" download="DemandTiles_assembled.stl">⬇ Download Assembled DemandTiles STL (<code>DemandTiles_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/DemandTiles_body.stl?v=69493d9d" data-stl-combine="../_stl/boxes/nippon/DemandTiles_body.stl?v=69493d9d,../_stl/boxes/nippon/DemandTiles_lid.stl?v=6b12e28a" download="DemandTiles_assembled.stl">⬇ Download Assembled DemandTiles STL (<code>DemandTiles_assembled.stl</code>)</a></p>
 
 **Part: DemandTiles Body**
 
-.. stl:: ../_stl/boxes/nippon/DemandTiles_body.stl?v=2c90e2d6
+.. stl:: ../_stl/boxes/nippon/DemandTiles_body.stl?v=69493d9d
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/DemandTiles_body.stl?v=2c90e2d6" download="DemandTiles_body.stl">⬇ Download DemandTiles Body STL (<code>DemandTiles_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/DemandTiles_body.stl?v=69493d9d" download="DemandTiles_body.stl">⬇ Download DemandTiles Body STL (<code>DemandTiles_body.stl</code>)</a></p>
 
 **Part: DemandTiles Lid**
 
-.. stl:: ../_stl/boxes/nippon/DemandTiles_lid.stl?v=dd663e48
+.. stl:: ../_stl/boxes/nippon/DemandTiles_lid.stl?v=6b12e28a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/DemandTiles_lid.stl?v=dd663e48" download="DemandTiles_lid.stl">⬇ Download DemandTiles Lid STL (<code>DemandTiles_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/DemandTiles_lid.stl?v=6b12e28a" download="DemandTiles_lid.stl">⬇ Download DemandTiles Lid STL (<code>DemandTiles_lid.stl</code>)</a></p>
 
 .. _box-nippon-startingtiles:
 
@@ -718,30 +718,30 @@ StartingTiles
 
 **Assembled Box (StartingTiles — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/StartingTiles_body.stl?v=749eabb9,../_stl/boxes/nippon/StartingTiles_lid.stl?v=49e94a6c
+.. stl:: ../_stl/boxes/nippon/StartingTiles_body.stl?v=a5af8161,../_stl/boxes/nippon/StartingTiles_lid.stl?v=2bbdaae0
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/StartingTiles_body.stl?v=749eabb9" data-stl-combine="../_stl/boxes/nippon/StartingTiles_body.stl?v=749eabb9,../_stl/boxes/nippon/StartingTiles_lid.stl?v=49e94a6c" download="StartingTiles_assembled.stl">⬇ Download Assembled StartingTiles STL (<code>StartingTiles_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/StartingTiles_body.stl?v=a5af8161" data-stl-combine="../_stl/boxes/nippon/StartingTiles_body.stl?v=a5af8161,../_stl/boxes/nippon/StartingTiles_lid.stl?v=2bbdaae0" download="StartingTiles_assembled.stl">⬇ Download Assembled StartingTiles STL (<code>StartingTiles_assembled.stl</code>)</a></p>
 
 **Part: StartingTiles Body**
 
-.. stl:: ../_stl/boxes/nippon/StartingTiles_body.stl?v=749eabb9
+.. stl:: ../_stl/boxes/nippon/StartingTiles_body.stl?v=a5af8161
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/StartingTiles_body.stl?v=749eabb9" download="StartingTiles_body.stl">⬇ Download StartingTiles Body STL (<code>StartingTiles_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/StartingTiles_body.stl?v=a5af8161" download="StartingTiles_body.stl">⬇ Download StartingTiles Body STL (<code>StartingTiles_body.stl</code>)</a></p>
 
 **Part: StartingTiles Lid**
 
-.. stl:: ../_stl/boxes/nippon/StartingTiles_lid.stl?v=49e94a6c
+.. stl:: ../_stl/boxes/nippon/StartingTiles_lid.stl?v=2bbdaae0
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/StartingTiles_lid.stl?v=49e94a6c" download="StartingTiles_lid.stl">⬇ Download StartingTiles Lid STL (<code>StartingTiles_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/StartingTiles_lid.stl?v=2bbdaae0" download="StartingTiles_lid.stl">⬇ Download StartingTiles Lid STL (<code>StartingTiles_lid.stl</code>)</a></p>
 
 .. _box-nippon-upgradetiles:
 
@@ -756,30 +756,30 @@ UpgradeTiles
 
 **Assembled Box (UpgradeTiles — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/UpgradeTiles_body.stl?v=c9f1cd2c,../_stl/boxes/nippon/UpgradeTiles_lid.stl?v=1cafa25e
+.. stl:: ../_stl/boxes/nippon/UpgradeTiles_body.stl?v=82f11304,../_stl/boxes/nippon/UpgradeTiles_lid.stl?v=b8738df4
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/UpgradeTiles_body.stl?v=c9f1cd2c" data-stl-combine="../_stl/boxes/nippon/UpgradeTiles_body.stl?v=c9f1cd2c,../_stl/boxes/nippon/UpgradeTiles_lid.stl?v=1cafa25e" download="UpgradeTiles_assembled.stl">⬇ Download Assembled UpgradeTiles STL (<code>UpgradeTiles_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/UpgradeTiles_body.stl?v=82f11304" data-stl-combine="../_stl/boxes/nippon/UpgradeTiles_body.stl?v=82f11304,../_stl/boxes/nippon/UpgradeTiles_lid.stl?v=b8738df4" download="UpgradeTiles_assembled.stl">⬇ Download Assembled UpgradeTiles STL (<code>UpgradeTiles_assembled.stl</code>)</a></p>
 
 **Part: UpgradeTiles Body**
 
-.. stl:: ../_stl/boxes/nippon/UpgradeTiles_body.stl?v=c9f1cd2c
+.. stl:: ../_stl/boxes/nippon/UpgradeTiles_body.stl?v=82f11304
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/UpgradeTiles_body.stl?v=c9f1cd2c" download="UpgradeTiles_body.stl">⬇ Download UpgradeTiles Body STL (<code>UpgradeTiles_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/UpgradeTiles_body.stl?v=82f11304" download="UpgradeTiles_body.stl">⬇ Download UpgradeTiles Body STL (<code>UpgradeTiles_body.stl</code>)</a></p>
 
 **Part: UpgradeTiles Lid**
 
-.. stl:: ../_stl/boxes/nippon/UpgradeTiles_lid.stl?v=1cafa25e
+.. stl:: ../_stl/boxes/nippon/UpgradeTiles_lid.stl?v=b8738df4
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/UpgradeTiles_lid.stl?v=1cafa25e" download="UpgradeTiles_lid.stl">⬇ Download UpgradeTiles Lid STL (<code>UpgradeTiles_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/UpgradeTiles_lid.stl?v=b8738df4" download="UpgradeTiles_lid.stl">⬇ Download UpgradeTiles Lid STL (<code>UpgradeTiles_lid.stl</code>)</a></p>
 
 .. _box-nippon-moneybox:
 
@@ -794,30 +794,30 @@ MoneyBox
 
 **Assembled Box (MoneyBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/MoneyBox_body.stl?v=40bd7bb8,../_stl/boxes/nippon/MoneyBox_lid.stl?v=1f21d4f7
+.. stl:: ../_stl/boxes/nippon/MoneyBox_body.stl?v=546912a3,../_stl/boxes/nippon/MoneyBox_lid.stl?v=75a7c40a
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/MoneyBox_body.stl?v=40bd7bb8" data-stl-combine="../_stl/boxes/nippon/MoneyBox_body.stl?v=40bd7bb8,../_stl/boxes/nippon/MoneyBox_lid.stl?v=1f21d4f7" download="MoneyBox_assembled.stl">⬇ Download Assembled MoneyBox STL (<code>MoneyBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/MoneyBox_body.stl?v=546912a3" data-stl-combine="../_stl/boxes/nippon/MoneyBox_body.stl?v=546912a3,../_stl/boxes/nippon/MoneyBox_lid.stl?v=75a7c40a" download="MoneyBox_assembled.stl">⬇ Download Assembled MoneyBox STL (<code>MoneyBox_assembled.stl</code>)</a></p>
 
 **Part: MoneyBox Body**
 
-.. stl:: ../_stl/boxes/nippon/MoneyBox_body.stl?v=40bd7bb8
+.. stl:: ../_stl/boxes/nippon/MoneyBox_body.stl?v=546912a3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/MoneyBox_body.stl?v=40bd7bb8" download="MoneyBox_body.stl">⬇ Download MoneyBox Body STL (<code>MoneyBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/MoneyBox_body.stl?v=546912a3" download="MoneyBox_body.stl">⬇ Download MoneyBox Body STL (<code>MoneyBox_body.stl</code>)</a></p>
 
 **Part: MoneyBox Lid**
 
-.. stl:: ../_stl/boxes/nippon/MoneyBox_lid.stl?v=1f21d4f7
+.. stl:: ../_stl/boxes/nippon/MoneyBox_lid.stl?v=75a7c40a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/MoneyBox_lid.stl?v=1f21d4f7" download="MoneyBox_lid.stl">⬇ Download MoneyBox Lid STL (<code>MoneyBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/MoneyBox_lid.stl?v=75a7c40a" download="MoneyBox_lid.stl">⬇ Download MoneyBox Lid STL (<code>MoneyBox_lid.stl</code>)</a></p>
 
 .. _box-nippon-solobox:
 
@@ -832,30 +832,30 @@ SoloBox
 
 **Assembled Box (SoloBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/SoloBox_body.stl?v=97583c3d,../_stl/boxes/nippon/SoloBox_lid.stl?v=2721445a
+.. stl:: ../_stl/boxes/nippon/SoloBox_body.stl?v=062af172,../_stl/boxes/nippon/SoloBox_lid.stl?v=226928fb
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/SoloBox_body.stl?v=97583c3d" data-stl-combine="../_stl/boxes/nippon/SoloBox_body.stl?v=97583c3d,../_stl/boxes/nippon/SoloBox_lid.stl?v=2721445a" download="SoloBox_assembled.stl">⬇ Download Assembled SoloBox STL (<code>SoloBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/SoloBox_body.stl?v=062af172" data-stl-combine="../_stl/boxes/nippon/SoloBox_body.stl?v=062af172,../_stl/boxes/nippon/SoloBox_lid.stl?v=226928fb" download="SoloBox_assembled.stl">⬇ Download Assembled SoloBox STL (<code>SoloBox_assembled.stl</code>)</a></p>
 
 **Part: SoloBox Body**
 
-.. stl:: ../_stl/boxes/nippon/SoloBox_body.stl?v=97583c3d
+.. stl:: ../_stl/boxes/nippon/SoloBox_body.stl?v=062af172
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/SoloBox_body.stl?v=97583c3d" download="SoloBox_body.stl">⬇ Download SoloBox Body STL (<code>SoloBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/SoloBox_body.stl?v=062af172" download="SoloBox_body.stl">⬇ Download SoloBox Body STL (<code>SoloBox_body.stl</code>)</a></p>
 
 **Part: SoloBox Lid**
 
-.. stl:: ../_stl/boxes/nippon/SoloBox_lid.stl?v=2721445a
+.. stl:: ../_stl/boxes/nippon/SoloBox_lid.stl?v=226928fb
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/SoloBox_lid.stl?v=2721445a" download="SoloBox_lid.stl">⬇ Download SoloBox Lid STL (<code>SoloBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/SoloBox_lid.stl?v=226928fb" download="SoloBox_lid.stl">⬇ Download SoloBox Lid STL (<code>SoloBox_lid.stl</code>)</a></p>
 
 .. _box-nippon-lategamefactorybox:
 
@@ -870,30 +870,30 @@ LateGameFactoryBox
 
 **Assembled Box (LateGameFactoryBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=5e4a8e44,../_stl/boxes/nippon/LateGameFactoryBox_lid.stl?v=b5caf6ea
+.. stl:: ../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=adaf8ca1,../_stl/boxes/nippon/LateGameFactoryBox_lid.stl?v=e3a107e5
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=5e4a8e44" data-stl-combine="../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=5e4a8e44,../_stl/boxes/nippon/LateGameFactoryBox_lid.stl?v=b5caf6ea" download="LateGameFactoryBox_assembled.stl">⬇ Download Assembled LateGameFactoryBox STL (<code>LateGameFactoryBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=adaf8ca1" data-stl-combine="../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=adaf8ca1,../_stl/boxes/nippon/LateGameFactoryBox_lid.stl?v=e3a107e5" download="LateGameFactoryBox_assembled.stl">⬇ Download Assembled LateGameFactoryBox STL (<code>LateGameFactoryBox_assembled.stl</code>)</a></p>
 
 **Part: LateGameFactoryBox Body**
 
-.. stl:: ../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=5e4a8e44
+.. stl:: ../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=adaf8ca1
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=5e4a8e44" download="LateGameFactoryBox_body.stl">⬇ Download LateGameFactoryBox Body STL (<code>LateGameFactoryBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/LateGameFactoryBox_body.stl?v=adaf8ca1" download="LateGameFactoryBox_body.stl">⬇ Download LateGameFactoryBox Body STL (<code>LateGameFactoryBox_body.stl</code>)</a></p>
 
 **Part: LateGameFactoryBox Lid**
 
-.. stl:: ../_stl/boxes/nippon/LateGameFactoryBox_lid.stl?v=b5caf6ea
+.. stl:: ../_stl/boxes/nippon/LateGameFactoryBox_lid.stl?v=e3a107e5
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/LateGameFactoryBox_lid.stl?v=b5caf6ea" download="LateGameFactoryBox_lid.stl">⬇ Download LateGameFactoryBox Lid STL (<code>LateGameFactoryBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/LateGameFactoryBox_lid.stl?v=e3a107e5" download="LateGameFactoryBox_lid.stl">⬇ Download LateGameFactoryBox Lid STL (<code>LateGameFactoryBox_lid.stl</code>)</a></p>
 
 .. _box-nippon-roundmarkerbox:
 
@@ -908,30 +908,30 @@ RoundMarkerBox
 
 **Assembled Box (RoundMarkerBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=df6fa827,../_stl/boxes/nippon/RoundMarkerBox_lid.stl?v=34af7989
+.. stl:: ../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=de9d3cb8,../_stl/boxes/nippon/RoundMarkerBox_lid.stl?v=e1be4429
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=df6fa827" data-stl-combine="../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=df6fa827,../_stl/boxes/nippon/RoundMarkerBox_lid.stl?v=34af7989" download="RoundMarkerBox_assembled.stl">⬇ Download Assembled RoundMarkerBox STL (<code>RoundMarkerBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=de9d3cb8" data-stl-combine="../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=de9d3cb8,../_stl/boxes/nippon/RoundMarkerBox_lid.stl?v=e1be4429" download="RoundMarkerBox_assembled.stl">⬇ Download Assembled RoundMarkerBox STL (<code>RoundMarkerBox_assembled.stl</code>)</a></p>
 
 **Part: RoundMarkerBox Body**
 
-.. stl:: ../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=df6fa827
+.. stl:: ../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=de9d3cb8
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=df6fa827" download="RoundMarkerBox_body.stl">⬇ Download RoundMarkerBox Body STL (<code>RoundMarkerBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/RoundMarkerBox_body.stl?v=de9d3cb8" download="RoundMarkerBox_body.stl">⬇ Download RoundMarkerBox Body STL (<code>RoundMarkerBox_body.stl</code>)</a></p>
 
 **Part: RoundMarkerBox Lid**
 
-.. stl:: ../_stl/boxes/nippon/RoundMarkerBox_lid.stl?v=34af7989
+.. stl:: ../_stl/boxes/nippon/RoundMarkerBox_lid.stl?v=e1be4429
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/RoundMarkerBox_lid.stl?v=34af7989" download="RoundMarkerBox_lid.stl">⬇ Download RoundMarkerBox Lid STL (<code>RoundMarkerBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/RoundMarkerBox_lid.stl?v=e1be4429" download="RoundMarkerBox_lid.stl">⬇ Download RoundMarkerBox Lid STL (<code>RoundMarkerBox_lid.stl</code>)</a></p>
 
 .. _box-nippon-workerbox_white:
 
@@ -946,30 +946,30 @@ WorkerBox_white
 
 **Assembled Box (WorkerBox_white — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_white_body.stl?v=6f67f385,../_stl/boxes/nippon/WorkerBox_white_lid.stl?v=d4c86abf
+.. stl:: ../_stl/boxes/nippon/WorkerBox_white_body.stl?v=a5541424,../_stl/boxes/nippon/WorkerBox_white_lid.stl?v=d8b11112
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_white_body.stl?v=6f67f385" data-stl-combine="../_stl/boxes/nippon/WorkerBox_white_body.stl?v=6f67f385,../_stl/boxes/nippon/WorkerBox_white_lid.stl?v=d4c86abf" download="WorkerBox_white_assembled.stl">⬇ Download Assembled WorkerBox_white STL (<code>WorkerBox_white_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_white_body.stl?v=a5541424" data-stl-combine="../_stl/boxes/nippon/WorkerBox_white_body.stl?v=a5541424,../_stl/boxes/nippon/WorkerBox_white_lid.stl?v=d8b11112" download="WorkerBox_white_assembled.stl">⬇ Download Assembled WorkerBox_white STL (<code>WorkerBox_white_assembled.stl</code>)</a></p>
 
 **Part: WorkerBox_white Body**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_white_body.stl?v=6f67f385
+.. stl:: ../_stl/boxes/nippon/WorkerBox_white_body.stl?v=a5541424
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_white_body.stl?v=6f67f385" download="WorkerBox_white_body.stl">⬇ Download WorkerBox_white Body STL (<code>WorkerBox_white_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_white_body.stl?v=a5541424" download="WorkerBox_white_body.stl">⬇ Download WorkerBox_white Body STL (<code>WorkerBox_white_body.stl</code>)</a></p>
 
 **Part: WorkerBox_white Lid**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_white_lid.stl?v=d4c86abf
+.. stl:: ../_stl/boxes/nippon/WorkerBox_white_lid.stl?v=d8b11112
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_white_lid.stl?v=d4c86abf" download="WorkerBox_white_lid.stl">⬇ Download WorkerBox_white Lid STL (<code>WorkerBox_white_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_white_lid.stl?v=d8b11112" download="WorkerBox_white_lid.stl">⬇ Download WorkerBox_white Lid STL (<code>WorkerBox_white_lid.stl</code>)</a></p>
 
 .. _box-nippon-workerbox_blue:
 
@@ -984,30 +984,30 @@ WorkerBox_blue
 
 **Assembled Box (WorkerBox_blue — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=147023d3,../_stl/boxes/nippon/WorkerBox_blue_lid.stl?v=f36e2b3c
+.. stl:: ../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=02e15837,../_stl/boxes/nippon/WorkerBox_blue_lid.stl?v=cb562f25
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=147023d3" data-stl-combine="../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=147023d3,../_stl/boxes/nippon/WorkerBox_blue_lid.stl?v=f36e2b3c" download="WorkerBox_blue_assembled.stl">⬇ Download Assembled WorkerBox_blue STL (<code>WorkerBox_blue_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=02e15837" data-stl-combine="../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=02e15837,../_stl/boxes/nippon/WorkerBox_blue_lid.stl?v=cb562f25" download="WorkerBox_blue_assembled.stl">⬇ Download Assembled WorkerBox_blue STL (<code>WorkerBox_blue_assembled.stl</code>)</a></p>
 
 **Part: WorkerBox_blue Body**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=147023d3
+.. stl:: ../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=02e15837
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=147023d3" download="WorkerBox_blue_body.stl">⬇ Download WorkerBox_blue Body STL (<code>WorkerBox_blue_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_blue_body.stl?v=02e15837" download="WorkerBox_blue_body.stl">⬇ Download WorkerBox_blue Body STL (<code>WorkerBox_blue_body.stl</code>)</a></p>
 
 **Part: WorkerBox_blue Lid**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_blue_lid.stl?v=f36e2b3c
+.. stl:: ../_stl/boxes/nippon/WorkerBox_blue_lid.stl?v=cb562f25
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_blue_lid.stl?v=f36e2b3c" download="WorkerBox_blue_lid.stl">⬇ Download WorkerBox_blue Lid STL (<code>WorkerBox_blue_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_blue_lid.stl?v=cb562f25" download="WorkerBox_blue_lid.stl">⬇ Download WorkerBox_blue Lid STL (<code>WorkerBox_blue_lid.stl</code>)</a></p>
 
 .. _box-nippon-workerbox_grey:
 
@@ -1022,30 +1022,30 @@ WorkerBox_grey
 
 **Assembled Box (WorkerBox_grey — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=5fc219a4,../_stl/boxes/nippon/WorkerBox_grey_lid.stl?v=7efc1198
+.. stl:: ../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=ce13cecf,../_stl/boxes/nippon/WorkerBox_grey_lid.stl?v=acbfdba7
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=5fc219a4" data-stl-combine="../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=5fc219a4,../_stl/boxes/nippon/WorkerBox_grey_lid.stl?v=7efc1198" download="WorkerBox_grey_assembled.stl">⬇ Download Assembled WorkerBox_grey STL (<code>WorkerBox_grey_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=ce13cecf" data-stl-combine="../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=ce13cecf,../_stl/boxes/nippon/WorkerBox_grey_lid.stl?v=acbfdba7" download="WorkerBox_grey_assembled.stl">⬇ Download Assembled WorkerBox_grey STL (<code>WorkerBox_grey_assembled.stl</code>)</a></p>
 
 **Part: WorkerBox_grey Body**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=5fc219a4
+.. stl:: ../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=ce13cecf
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=5fc219a4" download="WorkerBox_grey_body.stl">⬇ Download WorkerBox_grey Body STL (<code>WorkerBox_grey_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_grey_body.stl?v=ce13cecf" download="WorkerBox_grey_body.stl">⬇ Download WorkerBox_grey Body STL (<code>WorkerBox_grey_body.stl</code>)</a></p>
 
 **Part: WorkerBox_grey Lid**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_grey_lid.stl?v=7efc1198
+.. stl:: ../_stl/boxes/nippon/WorkerBox_grey_lid.stl?v=acbfdba7
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_grey_lid.stl?v=7efc1198" download="WorkerBox_grey_lid.stl">⬇ Download WorkerBox_grey Lid STL (<code>WorkerBox_grey_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_grey_lid.stl?v=acbfdba7" download="WorkerBox_grey_lid.stl">⬇ Download WorkerBox_grey Lid STL (<code>WorkerBox_grey_lid.stl</code>)</a></p>
 
 .. _box-nippon-workerbox_yellow:
 
@@ -1060,30 +1060,30 @@ WorkerBox_yellow
 
 **Assembled Box (WorkerBox_yellow — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=08b8e172,../_stl/boxes/nippon/WorkerBox_yellow_lid.stl?v=5281144b
+.. stl:: ../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=9e5b0652,../_stl/boxes/nippon/WorkerBox_yellow_lid.stl?v=9d213860
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=08b8e172" data-stl-combine="../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=08b8e172,../_stl/boxes/nippon/WorkerBox_yellow_lid.stl?v=5281144b" download="WorkerBox_yellow_assembled.stl">⬇ Download Assembled WorkerBox_yellow STL (<code>WorkerBox_yellow_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=9e5b0652" data-stl-combine="../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=9e5b0652,../_stl/boxes/nippon/WorkerBox_yellow_lid.stl?v=9d213860" download="WorkerBox_yellow_assembled.stl">⬇ Download Assembled WorkerBox_yellow STL (<code>WorkerBox_yellow_assembled.stl</code>)</a></p>
 
 **Part: WorkerBox_yellow Body**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=08b8e172
+.. stl:: ../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=9e5b0652
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=08b8e172" download="WorkerBox_yellow_body.stl">⬇ Download WorkerBox_yellow Body STL (<code>WorkerBox_yellow_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_yellow_body.stl?v=9e5b0652" download="WorkerBox_yellow_body.stl">⬇ Download WorkerBox_yellow Body STL (<code>WorkerBox_yellow_body.stl</code>)</a></p>
 
 **Part: WorkerBox_yellow Lid**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_yellow_lid.stl?v=5281144b
+.. stl:: ../_stl/boxes/nippon/WorkerBox_yellow_lid.stl?v=9d213860
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_yellow_lid.stl?v=5281144b" download="WorkerBox_yellow_lid.stl">⬇ Download WorkerBox_yellow Lid STL (<code>WorkerBox_yellow_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_yellow_lid.stl?v=9d213860" download="WorkerBox_yellow_lid.stl">⬇ Download WorkerBox_yellow Lid STL (<code>WorkerBox_yellow_lid.stl</code>)</a></p>
 
 .. _box-nippon-workerbox_red:
 
@@ -1098,30 +1098,30 @@ WorkerBox_red
 
 **Assembled Box (WorkerBox_red — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_red_body.stl?v=2ed335a1,../_stl/boxes/nippon/WorkerBox_red_lid.stl?v=5fd06d4c
+.. stl:: ../_stl/boxes/nippon/WorkerBox_red_body.stl?v=d3c2072f,../_stl/boxes/nippon/WorkerBox_red_lid.stl?v=29574096
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_red_body.stl?v=2ed335a1" data-stl-combine="../_stl/boxes/nippon/WorkerBox_red_body.stl?v=2ed335a1,../_stl/boxes/nippon/WorkerBox_red_lid.stl?v=5fd06d4c" download="WorkerBox_red_assembled.stl">⬇ Download Assembled WorkerBox_red STL (<code>WorkerBox_red_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_red_body.stl?v=d3c2072f" data-stl-combine="../_stl/boxes/nippon/WorkerBox_red_body.stl?v=d3c2072f,../_stl/boxes/nippon/WorkerBox_red_lid.stl?v=29574096" download="WorkerBox_red_assembled.stl">⬇ Download Assembled WorkerBox_red STL (<code>WorkerBox_red_assembled.stl</code>)</a></p>
 
 **Part: WorkerBox_red Body**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_red_body.stl?v=2ed335a1
+.. stl:: ../_stl/boxes/nippon/WorkerBox_red_body.stl?v=d3c2072f
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_red_body.stl?v=2ed335a1" download="WorkerBox_red_body.stl">⬇ Download WorkerBox_red Body STL (<code>WorkerBox_red_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_red_body.stl?v=d3c2072f" download="WorkerBox_red_body.stl">⬇ Download WorkerBox_red Body STL (<code>WorkerBox_red_body.stl</code>)</a></p>
 
 **Part: WorkerBox_red Lid**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_red_lid.stl?v=5fd06d4c
+.. stl:: ../_stl/boxes/nippon/WorkerBox_red_lid.stl?v=29574096
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_red_lid.stl?v=5fd06d4c" download="WorkerBox_red_lid.stl">⬇ Download WorkerBox_red Lid STL (<code>WorkerBox_red_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_red_lid.stl?v=29574096" download="WorkerBox_red_lid.stl">⬇ Download WorkerBox_red Lid STL (<code>WorkerBox_red_lid.stl</code>)</a></p>
 
 .. _box-nippon-workerbox_black:
 
@@ -1136,30 +1136,30 @@ WorkerBox_black
 
 **Assembled Box (WorkerBox_black — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_black_body.stl?v=875a79e7,../_stl/boxes/nippon/WorkerBox_black_lid.stl?v=c200b0f1
+.. stl:: ../_stl/boxes/nippon/WorkerBox_black_body.stl?v=c34ed0e8,../_stl/boxes/nippon/WorkerBox_black_lid.stl?v=175f0a55
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_black_body.stl?v=875a79e7" data-stl-combine="../_stl/boxes/nippon/WorkerBox_black_body.stl?v=875a79e7,../_stl/boxes/nippon/WorkerBox_black_lid.stl?v=c200b0f1" download="WorkerBox_black_assembled.stl">⬇ Download Assembled WorkerBox_black STL (<code>WorkerBox_black_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_black_body.stl?v=c34ed0e8" data-stl-combine="../_stl/boxes/nippon/WorkerBox_black_body.stl?v=c34ed0e8,../_stl/boxes/nippon/WorkerBox_black_lid.stl?v=175f0a55" download="WorkerBox_black_assembled.stl">⬇ Download Assembled WorkerBox_black STL (<code>WorkerBox_black_assembled.stl</code>)</a></p>
 
 **Part: WorkerBox_black Body**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_black_body.stl?v=875a79e7
+.. stl:: ../_stl/boxes/nippon/WorkerBox_black_body.stl?v=c34ed0e8
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_black_body.stl?v=875a79e7" download="WorkerBox_black_body.stl">⬇ Download WorkerBox_black Body STL (<code>WorkerBox_black_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_black_body.stl?v=c34ed0e8" download="WorkerBox_black_body.stl">⬇ Download WorkerBox_black Body STL (<code>WorkerBox_black_body.stl</code>)</a></p>
 
 **Part: WorkerBox_black Lid**
 
-.. stl:: ../_stl/boxes/nippon/WorkerBox_black_lid.stl?v=c200b0f1
+.. stl:: ../_stl/boxes/nippon/WorkerBox_black_lid.stl?v=175f0a55
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/WorkerBox_black_lid.stl?v=c200b0f1" download="WorkerBox_black_lid.stl">⬇ Download WorkerBox_black Lid STL (<code>WorkerBox_black_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/WorkerBox_black_lid.stl?v=175f0a55" download="WorkerBox_black_lid.stl">⬇ Download WorkerBox_black Lid STL (<code>WorkerBox_black_lid.stl</code>)</a></p>
 
 .. _box-nippon-resourcebox_silk:
 
@@ -1174,30 +1174,30 @@ ResourceBox_silk
 
 **Assembled Box (ResourceBox_silk — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=e712e574,../_stl/boxes/nippon/ResourceBox_silk_lid.stl?v=9ee68eaa
+.. stl:: ../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=5265217f,../_stl/boxes/nippon/ResourceBox_silk_lid.stl?v=4f5dbf8f
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=e712e574" data-stl-combine="../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=e712e574,../_stl/boxes/nippon/ResourceBox_silk_lid.stl?v=9ee68eaa" download="ResourceBox_silk_assembled.stl">⬇ Download Assembled ResourceBox_silk STL (<code>ResourceBox_silk_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=5265217f" data-stl-combine="../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=5265217f,../_stl/boxes/nippon/ResourceBox_silk_lid.stl?v=4f5dbf8f" download="ResourceBox_silk_assembled.stl">⬇ Download Assembled ResourceBox_silk STL (<code>ResourceBox_silk_assembled.stl</code>)</a></p>
 
 **Part: ResourceBox_silk Body**
 
-.. stl:: ../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=e712e574
+.. stl:: ../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=5265217f
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=e712e574" download="ResourceBox_silk_body.stl">⬇ Download ResourceBox_silk Body STL (<code>ResourceBox_silk_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/ResourceBox_silk_body.stl?v=5265217f" download="ResourceBox_silk_body.stl">⬇ Download ResourceBox_silk Body STL (<code>ResourceBox_silk_body.stl</code>)</a></p>
 
 **Part: ResourceBox_silk Lid**
 
-.. stl:: ../_stl/boxes/nippon/ResourceBox_silk_lid.stl?v=9ee68eaa
+.. stl:: ../_stl/boxes/nippon/ResourceBox_silk_lid.stl?v=4f5dbf8f
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/ResourceBox_silk_lid.stl?v=9ee68eaa" download="ResourceBox_silk_lid.stl">⬇ Download ResourceBox_silk Lid STL (<code>ResourceBox_silk_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/ResourceBox_silk_lid.stl?v=4f5dbf8f" download="ResourceBox_silk_lid.stl">⬇ Download ResourceBox_silk Lid STL (<code>ResourceBox_silk_lid.stl</code>)</a></p>
 
 .. _box-nippon-resourcebox_paper:
 
@@ -1212,30 +1212,30 @@ ResourceBox_paper
 
 **Assembled Box (ResourceBox_paper — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=20551741,../_stl/boxes/nippon/ResourceBox_paper_lid.stl?v=a14cb0d0
+.. stl:: ../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=02bd04be,../_stl/boxes/nippon/ResourceBox_paper_lid.stl?v=89e0c220
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=20551741" data-stl-combine="../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=20551741,../_stl/boxes/nippon/ResourceBox_paper_lid.stl?v=a14cb0d0" download="ResourceBox_paper_assembled.stl">⬇ Download Assembled ResourceBox_paper STL (<code>ResourceBox_paper_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=02bd04be" data-stl-combine="../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=02bd04be,../_stl/boxes/nippon/ResourceBox_paper_lid.stl?v=89e0c220" download="ResourceBox_paper_assembled.stl">⬇ Download Assembled ResourceBox_paper STL (<code>ResourceBox_paper_assembled.stl</code>)</a></p>
 
 **Part: ResourceBox_paper Body**
 
-.. stl:: ../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=20551741
+.. stl:: ../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=02bd04be
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=20551741" download="ResourceBox_paper_body.stl">⬇ Download ResourceBox_paper Body STL (<code>ResourceBox_paper_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/ResourceBox_paper_body.stl?v=02bd04be" download="ResourceBox_paper_body.stl">⬇ Download ResourceBox_paper Body STL (<code>ResourceBox_paper_body.stl</code>)</a></p>
 
 **Part: ResourceBox_paper Lid**
 
-.. stl:: ../_stl/boxes/nippon/ResourceBox_paper_lid.stl?v=a14cb0d0
+.. stl:: ../_stl/boxes/nippon/ResourceBox_paper_lid.stl?v=89e0c220
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/ResourceBox_paper_lid.stl?v=a14cb0d0" download="ResourceBox_paper_lid.stl">⬇ Download ResourceBox_paper Lid STL (<code>ResourceBox_paper_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/ResourceBox_paper_lid.stl?v=89e0c220" download="ResourceBox_paper_lid.stl">⬇ Download ResourceBox_paper Lid STL (<code>ResourceBox_paper_lid.stl</code>)</a></p>
 
 .. _box-nippon-resourcedoublebox_coal:
 
@@ -1250,30 +1250,30 @@ ResourceDoubleBox_coal
 
 **Assembled Box (ResourceDoubleBox_coal — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=303ba21c,../_stl/boxes/nippon/ResourceDoubleBox_coal_lid.stl?v=7da29156
+.. stl:: ../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=ee71d610,../_stl/boxes/nippon/ResourceDoubleBox_coal_lid.stl?v=629e4ac0
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=303ba21c" data-stl-combine="../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=303ba21c,../_stl/boxes/nippon/ResourceDoubleBox_coal_lid.stl?v=7da29156" download="ResourceDoubleBox_coal_assembled.stl">⬇ Download Assembled ResourceDoubleBox_coal STL (<code>ResourceDoubleBox_coal_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=ee71d610" data-stl-combine="../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=ee71d610,../_stl/boxes/nippon/ResourceDoubleBox_coal_lid.stl?v=629e4ac0" download="ResourceDoubleBox_coal_assembled.stl">⬇ Download Assembled ResourceDoubleBox_coal STL (<code>ResourceDoubleBox_coal_assembled.stl</code>)</a></p>
 
 **Part: ResourceDoubleBox_coal Body**
 
-.. stl:: ../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=303ba21c
+.. stl:: ../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=ee71d610
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=303ba21c" download="ResourceDoubleBox_coal_body.stl">⬇ Download ResourceDoubleBox_coal Body STL (<code>ResourceDoubleBox_coal_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/ResourceDoubleBox_coal_body.stl?v=ee71d610" download="ResourceDoubleBox_coal_body.stl">⬇ Download ResourceDoubleBox_coal Body STL (<code>ResourceDoubleBox_coal_body.stl</code>)</a></p>
 
 **Part: ResourceDoubleBox_coal Lid**
 
-.. stl:: ../_stl/boxes/nippon/ResourceDoubleBox_coal_lid.stl?v=7da29156
+.. stl:: ../_stl/boxes/nippon/ResourceDoubleBox_coal_lid.stl?v=629e4ac0
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/ResourceDoubleBox_coal_lid.stl?v=7da29156" download="ResourceDoubleBox_coal_lid.stl">⬇ Download ResourceDoubleBox_coal Lid STL (<code>ResourceDoubleBox_coal_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/ResourceDoubleBox_coal_lid.stl?v=629e4ac0" download="ResourceDoubleBox_coal_lid.stl">⬇ Download ResourceDoubleBox_coal Lid STL (<code>ResourceDoubleBox_coal_lid.stl</code>)</a></p>
 
 .. _box-nippon-resourcedoublebox_copper:
 
@@ -1288,30 +1288,30 @@ ResourceDoubleBox_copper
 
 **Assembled Box (ResourceDoubleBox_copper — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=57389808,../_stl/boxes/nippon/ResourceDoubleBox_copper_lid.stl?v=726d95fa
+.. stl:: ../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=249bf80f,../_stl/boxes/nippon/ResourceDoubleBox_copper_lid.stl?v=04c940ca
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=57389808" data-stl-combine="../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=57389808,../_stl/boxes/nippon/ResourceDoubleBox_copper_lid.stl?v=726d95fa" download="ResourceDoubleBox_copper_assembled.stl">⬇ Download Assembled ResourceDoubleBox_copper STL (<code>ResourceDoubleBox_copper_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=249bf80f" data-stl-combine="../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=249bf80f,../_stl/boxes/nippon/ResourceDoubleBox_copper_lid.stl?v=04c940ca" download="ResourceDoubleBox_copper_assembled.stl">⬇ Download Assembled ResourceDoubleBox_copper STL (<code>ResourceDoubleBox_copper_assembled.stl</code>)</a></p>
 
 **Part: ResourceDoubleBox_copper Body**
 
-.. stl:: ../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=57389808
+.. stl:: ../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=249bf80f
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=57389808" download="ResourceDoubleBox_copper_body.stl">⬇ Download ResourceDoubleBox_copper Body STL (<code>ResourceDoubleBox_copper_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/ResourceDoubleBox_copper_body.stl?v=249bf80f" download="ResourceDoubleBox_copper_body.stl">⬇ Download ResourceDoubleBox_copper Body STL (<code>ResourceDoubleBox_copper_body.stl</code>)</a></p>
 
 **Part: ResourceDoubleBox_copper Lid**
 
-.. stl:: ../_stl/boxes/nippon/ResourceDoubleBox_copper_lid.stl?v=726d95fa
+.. stl:: ../_stl/boxes/nippon/ResourceDoubleBox_copper_lid.stl?v=04c940ca
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nippon/ResourceDoubleBox_copper_lid.stl?v=726d95fa" download="ResourceDoubleBox_copper_lid.stl">⬇ Download ResourceDoubleBox_copper Lid STL (<code>ResourceDoubleBox_copper_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nippon/ResourceDoubleBox_copper_lid.stl?v=04c940ca" download="ResourceDoubleBox_copper_lid.stl">⬇ Download ResourceDoubleBox_copper Lid STL (<code>ResourceDoubleBox_copper_lid.stl</code>)</a></p>
 
 Spacer Trays
 ------------

@@ -17,19 +17,19 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856,../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=298d06f9,../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=5b6432a1,../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=7e1dd204,../_stl/boxes/18_cuba/TrainBox_body.stl?v=c5ee5a4b,../_stl/boxes/18_cuba/TrainBox_lid.stl?v=feee3781,../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=c0eff2f5,../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=ad237fd3,../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=94a8a6cd,../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=1f098d0d,../_stl/boxes/18_cuba/LastBox_body.stl?v=216d6fb4,../_stl/boxes/18_cuba/LastBox_lid.stl?v=0da8722c,../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=4b01e36e,../_stl/boxes/18_cuba/InsideTokenTray_body.stl?v=fd953a7b
+.. stl:: ../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=75f16f0f,../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=c6413b3c,../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=e7e8e242,../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=f25c5af1,../_stl/boxes/18_cuba/TrainBox_body.stl?v=dad8e7d4,../_stl/boxes/18_cuba/TrainBox_lid.stl?v=e9dc3ee4,../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=8fc7dad8,../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=a0a1a269,../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=571cc6f7,../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=913c8136,../_stl/boxes/18_cuba/LastBox_body.stl?v=f973d466,../_stl/boxes/18_cuba/LastBox_lid.stl?v=ee9b6853,../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=48da34f3,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=977daea3,../_stl/boxes/18_cuba/InsideTokenTray_body.stl?v=fd953a7b
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856" data-stl-combine="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856,../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=298d06f9,../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=5b6432a1,../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=7e1dd204,../_stl/boxes/18_cuba/TrainBox_body.stl?v=c5ee5a4b,../_stl/boxes/18_cuba/TrainBox_lid.stl?v=feee3781,../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=c0eff2f5,../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=ad237fd3,../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=94a8a6cd,../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=1f098d0d,../_stl/boxes/18_cuba/LastBox_body.stl?v=216d6fb4,../_stl/boxes/18_cuba/LastBox_lid.stl?v=0da8722c,../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=4b01e36e,../_stl/boxes/18_cuba/InsideTokenTray_body.stl?v=fd953a7b" download="18Cuba_full_packing.stl">⬇ Download Full Box Packing STL (<code>18Cuba_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=75f16f0f" data-stl-combine="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=75f16f0f,../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=c6413b3c,../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=e7e8e242,../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=f25c5af1,../_stl/boxes/18_cuba/TrainBox_body.stl?v=dad8e7d4,../_stl/boxes/18_cuba/TrainBox_lid.stl?v=e9dc3ee4,../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=8fc7dad8,../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=a0a1a269,../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=571cc6f7,../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=913c8136,../_stl/boxes/18_cuba/LastBox_body.stl?v=f973d466,../_stl/boxes/18_cuba/LastBox_lid.stl?v=ee9b6853,../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=48da34f3,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=977daea3,../_stl/boxes/18_cuba/InsideTokenTray_body.stl?v=fd953a7b" download="18Cuba_full_packing.stl">⬇ Download Full Box Packing STL (<code>18Cuba_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
-   <p><a href="../_pdf/boxes/18_cuba/18Cuba_packing_guide.pdf?v=58e359c0" download="18Cuba_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>18Cuba_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/18_cuba/18Cuba_packing_guide.pdf?v=58e359c0" target="_blank" rel="noopener">📄 Open in new tab</a></p>
+   <p><a href="../_pdf/boxes/18_cuba/18Cuba_packing_guide.pdf?v=2145539c" download="18Cuba_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>18Cuba_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/18_cuba/18Cuba_packing_guide.pdf?v=2145539c" target="_blank" rel="noopener">📄 Open in new tab</a></p>
    <details style="margin-bottom:1.2em">
      <summary style="cursor:pointer;font-weight:600">Preview Packing Guide PDF</summary>
-     <iframe src="../_pdf/boxes/18_cuba/18Cuba_packing_guide.pdf?v=58e359c0" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
+     <iframe src="../_pdf/boxes/18_cuba/18Cuba_packing_guide.pdf?v=2145539c" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
    </details>
 
 Parts Overview
@@ -171,30 +171,30 @@ MoneyBox_1
 
 **Assembled Box (MoneyBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856,../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=298d06f9
+.. stl:: ../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=75f16f0f,../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=c6413b3c
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856" data-stl-combine="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856,../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=298d06f9" download="MoneyBox_1_assembled.stl">⬇ Download Assembled MoneyBox_1 STL (<code>MoneyBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=75f16f0f" data-stl-combine="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=75f16f0f,../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=c6413b3c" download="MoneyBox_1_assembled.stl">⬇ Download Assembled MoneyBox_1 STL (<code>MoneyBox_1_assembled.stl</code>)</a></p>
 
 **Part: MoneyBox_1 Body**
 
-.. stl:: ../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856
+.. stl:: ../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=75f16f0f
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=d8047856" download="MoneyBox_1_body.stl">⬇ Download MoneyBox_1 Body STL (<code>MoneyBox_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/MoneyBox_1_body.stl?v=75f16f0f" download="MoneyBox_1_body.stl">⬇ Download MoneyBox_1 Body STL (<code>MoneyBox_1_body.stl</code>)</a></p>
 
 **Part: MoneyBox_1 Lid**
 
-.. stl:: ../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=298d06f9
+.. stl:: ../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=c6413b3c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=298d06f9" download="MoneyBox_1_lid.stl">⬇ Download MoneyBox_1 Lid STL (<code>MoneyBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/MoneyBox_1_lid.stl?v=c6413b3c" download="MoneyBox_1_lid.stl">⬇ Download MoneyBox_1 Lid STL (<code>MoneyBox_1_lid.stl</code>)</a></p>
 
 .. _box-18_cuba-moneybox_2:
 
@@ -209,30 +209,30 @@ MoneyBox_2
 
 **Assembled Box (MoneyBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=5b6432a1,../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=7e1dd204
+.. stl:: ../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=e7e8e242,../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=f25c5af1
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=5b6432a1" data-stl-combine="../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=5b6432a1,../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=7e1dd204" download="MoneyBox_2_assembled.stl">⬇ Download Assembled MoneyBox_2 STL (<code>MoneyBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=e7e8e242" data-stl-combine="../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=e7e8e242,../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=f25c5af1" download="MoneyBox_2_assembled.stl">⬇ Download Assembled MoneyBox_2 STL (<code>MoneyBox_2_assembled.stl</code>)</a></p>
 
 **Part: MoneyBox_2 Body**
 
-.. stl:: ../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=5b6432a1
+.. stl:: ../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=e7e8e242
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=5b6432a1" download="MoneyBox_2_body.stl">⬇ Download MoneyBox_2 Body STL (<code>MoneyBox_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/MoneyBox_2_body.stl?v=e7e8e242" download="MoneyBox_2_body.stl">⬇ Download MoneyBox_2 Body STL (<code>MoneyBox_2_body.stl</code>)</a></p>
 
 **Part: MoneyBox_2 Lid**
 
-.. stl:: ../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=7e1dd204
+.. stl:: ../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=f25c5af1
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=7e1dd204" download="MoneyBox_2_lid.stl">⬇ Download MoneyBox_2 Lid STL (<code>MoneyBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/MoneyBox_2_lid.stl?v=f25c5af1" download="MoneyBox_2_lid.stl">⬇ Download MoneyBox_2 Lid STL (<code>MoneyBox_2_lid.stl</code>)</a></p>
 
 .. _box-18_cuba-trainbox:
 
@@ -247,30 +247,30 @@ TrainBox
 
 **Assembled Box (TrainBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/18_cuba/TrainBox_body.stl?v=c5ee5a4b,../_stl/boxes/18_cuba/TrainBox_lid.stl?v=feee3781
+.. stl:: ../_stl/boxes/18_cuba/TrainBox_body.stl?v=dad8e7d4,../_stl/boxes/18_cuba/TrainBox_lid.stl?v=e9dc3ee4
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/TrainBox_body.stl?v=c5ee5a4b" data-stl-combine="../_stl/boxes/18_cuba/TrainBox_body.stl?v=c5ee5a4b,../_stl/boxes/18_cuba/TrainBox_lid.stl?v=feee3781" download="TrainBox_assembled.stl">⬇ Download Assembled TrainBox STL (<code>TrainBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/TrainBox_body.stl?v=dad8e7d4" data-stl-combine="../_stl/boxes/18_cuba/TrainBox_body.stl?v=dad8e7d4,../_stl/boxes/18_cuba/TrainBox_lid.stl?v=e9dc3ee4" download="TrainBox_assembled.stl">⬇ Download Assembled TrainBox STL (<code>TrainBox_assembled.stl</code>)</a></p>
 
 **Part: TrainBox Body**
 
-.. stl:: ../_stl/boxes/18_cuba/TrainBox_body.stl?v=c5ee5a4b
+.. stl:: ../_stl/boxes/18_cuba/TrainBox_body.stl?v=dad8e7d4
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/TrainBox_body.stl?v=c5ee5a4b" download="TrainBox_body.stl">⬇ Download TrainBox Body STL (<code>TrainBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/TrainBox_body.stl?v=dad8e7d4" download="TrainBox_body.stl">⬇ Download TrainBox Body STL (<code>TrainBox_body.stl</code>)</a></p>
 
 **Part: TrainBox Lid**
 
-.. stl:: ../_stl/boxes/18_cuba/TrainBox_lid.stl?v=feee3781
+.. stl:: ../_stl/boxes/18_cuba/TrainBox_lid.stl?v=e9dc3ee4
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/TrainBox_lid.stl?v=feee3781" download="TrainBox_lid.stl">⬇ Download TrainBox Lid STL (<code>TrainBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/TrainBox_lid.stl?v=e9dc3ee4" download="TrainBox_lid.stl">⬇ Download TrainBox Lid STL (<code>TrainBox_lid.stl</code>)</a></p>
 
 .. _box-18_cuba-sharesbox_1:
 
@@ -285,30 +285,30 @@ SharesBox_1
 
 **Assembled Box (SharesBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=c0eff2f5,../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=ad237fd3
+.. stl:: ../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=8fc7dad8,../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=a0a1a269
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=c0eff2f5" data-stl-combine="../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=c0eff2f5,../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=ad237fd3" download="SharesBox_1_assembled.stl">⬇ Download Assembled SharesBox_1 STL (<code>SharesBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=8fc7dad8" data-stl-combine="../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=8fc7dad8,../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=a0a1a269" download="SharesBox_1_assembled.stl">⬇ Download Assembled SharesBox_1 STL (<code>SharesBox_1_assembled.stl</code>)</a></p>
 
 **Part: SharesBox_1 Body**
 
-.. stl:: ../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=c0eff2f5
+.. stl:: ../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=8fc7dad8
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=c0eff2f5" download="SharesBox_1_body.stl">⬇ Download SharesBox_1 Body STL (<code>SharesBox_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/SharesBox_1_body.stl?v=8fc7dad8" download="SharesBox_1_body.stl">⬇ Download SharesBox_1 Body STL (<code>SharesBox_1_body.stl</code>)</a></p>
 
 **Part: SharesBox_1 Lid**
 
-.. stl:: ../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=ad237fd3
+.. stl:: ../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=a0a1a269
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=ad237fd3" download="SharesBox_1_lid.stl">⬇ Download SharesBox_1 Lid STL (<code>SharesBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/SharesBox_1_lid.stl?v=a0a1a269" download="SharesBox_1_lid.stl">⬇ Download SharesBox_1 Lid STL (<code>SharesBox_1_lid.stl</code>)</a></p>
 
 .. _box-18_cuba-sharesbox_2:
 
@@ -323,30 +323,30 @@ SharesBox_2
 
 **Assembled Box (SharesBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=94a8a6cd,../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=1f098d0d
+.. stl:: ../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=571cc6f7,../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=913c8136
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=94a8a6cd" data-stl-combine="../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=94a8a6cd,../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=1f098d0d" download="SharesBox_2_assembled.stl">⬇ Download Assembled SharesBox_2 STL (<code>SharesBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=571cc6f7" data-stl-combine="../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=571cc6f7,../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=913c8136" download="SharesBox_2_assembled.stl">⬇ Download Assembled SharesBox_2 STL (<code>SharesBox_2_assembled.stl</code>)</a></p>
 
 **Part: SharesBox_2 Body**
 
-.. stl:: ../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=94a8a6cd
+.. stl:: ../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=571cc6f7
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=94a8a6cd" download="SharesBox_2_body.stl">⬇ Download SharesBox_2 Body STL (<code>SharesBox_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/SharesBox_2_body.stl?v=571cc6f7" download="SharesBox_2_body.stl">⬇ Download SharesBox_2 Body STL (<code>SharesBox_2_body.stl</code>)</a></p>
 
 **Part: SharesBox_2 Lid**
 
-.. stl:: ../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=1f098d0d
+.. stl:: ../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=913c8136
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=1f098d0d" download="SharesBox_2_lid.stl">⬇ Download SharesBox_2 Lid STL (<code>SharesBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/SharesBox_2_lid.stl?v=913c8136" download="SharesBox_2_lid.stl">⬇ Download SharesBox_2 Lid STL (<code>SharesBox_2_lid.stl</code>)</a></p>
 
 .. _box-18_cuba-lastbox:
 
@@ -361,30 +361,30 @@ LastBox
 
 **Assembled Box (LastBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/18_cuba/LastBox_body.stl?v=216d6fb4,../_stl/boxes/18_cuba/LastBox_lid.stl?v=0da8722c
+.. stl:: ../_stl/boxes/18_cuba/LastBox_body.stl?v=f973d466,../_stl/boxes/18_cuba/LastBox_lid.stl?v=ee9b6853
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/LastBox_body.stl?v=216d6fb4" data-stl-combine="../_stl/boxes/18_cuba/LastBox_body.stl?v=216d6fb4,../_stl/boxes/18_cuba/LastBox_lid.stl?v=0da8722c" download="LastBox_assembled.stl">⬇ Download Assembled LastBox STL (<code>LastBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/LastBox_body.stl?v=f973d466" data-stl-combine="../_stl/boxes/18_cuba/LastBox_body.stl?v=f973d466,../_stl/boxes/18_cuba/LastBox_lid.stl?v=ee9b6853" download="LastBox_assembled.stl">⬇ Download Assembled LastBox STL (<code>LastBox_assembled.stl</code>)</a></p>
 
 **Part: LastBox Body**
 
-.. stl:: ../_stl/boxes/18_cuba/LastBox_body.stl?v=216d6fb4
+.. stl:: ../_stl/boxes/18_cuba/LastBox_body.stl?v=f973d466
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/LastBox_body.stl?v=216d6fb4" download="LastBox_body.stl">⬇ Download LastBox Body STL (<code>LastBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/LastBox_body.stl?v=f973d466" download="LastBox_body.stl">⬇ Download LastBox Body STL (<code>LastBox_body.stl</code>)</a></p>
 
 **Part: LastBox Lid**
 
-.. stl:: ../_stl/boxes/18_cuba/LastBox_lid.stl?v=0da8722c
+.. stl:: ../_stl/boxes/18_cuba/LastBox_lid.stl?v=ee9b6853
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/LastBox_lid.stl?v=0da8722c" download="LastBox_lid.stl">⬇ Download LastBox Lid STL (<code>LastBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/LastBox_lid.stl?v=ee9b6853" download="LastBox_lid.stl">⬇ Download LastBox Lid STL (<code>LastBox_lid.stl</code>)</a></p>
 
 .. _box-18_cuba-largetokensbox:
 
@@ -399,30 +399,30 @@ LargeTokensBox
 
 **Assembled Box (LargeTokensBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=4b01e36e
+.. stl:: ../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=48da34f3,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=977daea3
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296" data-stl-combine="../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=4b01e36e" download="LargeTokensBox_assembled.stl">⬇ Download Assembled LargeTokensBox STL (<code>LargeTokensBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=48da34f3" data-stl-combine="../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=48da34f3,../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=977daea3" download="LargeTokensBox_assembled.stl">⬇ Download Assembled LargeTokensBox STL (<code>LargeTokensBox_assembled.stl</code>)</a></p>
 
 **Part: LargeTokensBox Body**
 
-.. stl:: ../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296
+.. stl:: ../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=48da34f3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=8c84a296" download="LargeTokensBox_body.stl">⬇ Download LargeTokensBox Body STL (<code>LargeTokensBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/LargeTokensBox_body.stl?v=48da34f3" download="LargeTokensBox_body.stl">⬇ Download LargeTokensBox Body STL (<code>LargeTokensBox_body.stl</code>)</a></p>
 
 **Part: LargeTokensBox Lid**
 
-.. stl:: ../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=4b01e36e
+.. stl:: ../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=977daea3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=4b01e36e" download="LargeTokensBox_lid.stl">⬇ Download LargeTokensBox Lid STL (<code>LargeTokensBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/18_cuba/LargeTokensBox_lid.stl?v=977daea3" download="LargeTokensBox_lid.stl">⬇ Download LargeTokensBox Lid STL (<code>LargeTokensBox_lid.stl</code>)</a></p>
 
 .. _box-18_cuba-insidetokentray:
 

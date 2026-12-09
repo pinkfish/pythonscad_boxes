@@ -17,19 +17,19 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=9d7c00f9,../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=5f977ed0,../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=9aaccb82,../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=3b432bc4,../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=46e64c55,../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=fb6caf93,../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=0bd2a510,../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=5f69c73e,../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=14a06814,../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=77bb1605,../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=6d389e89,../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=16fd57c9,../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=0c081d30,../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=0fb6445a,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=f7a43347,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=36b81932,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=e7ca840a,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=8bff662c,../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=5011cfe5,../_stl/boxes/1899_daihan/PrivateCompanyCards_lid.stl?v=79ee4707,../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=09b5caf0,../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=54c5843f,../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=861254aa,../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=43595bb8,../_stl/boxes/1899_daihan/spacer_1.stl?v=bd72c383,../_stl/boxes/1899_daihan/spacer_2.stl?v=97bf6c73
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=2f9136e6,../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=9a334b1e,../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=0fa88a45,../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=eb705b74,../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=c1e91412,../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=5233dbed,../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=03cf39d2,../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=a6a893e1,../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=80e8048f,../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=66d05d6d,../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=687aa0ec,../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=7e720b57,../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=e0c7a679,../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=a71e2403,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=d90bf851,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=740ec2ef,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=5bcbf611,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=82e71d43,../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=109c690a,../_stl/boxes/1899_daihan/PrivateCompanyCards_lid.stl?v=79ee4707,../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=43802ccf,../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=053f8a65,../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=c9c5c3ae,../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=3ad19172,../_stl/boxes/1899_daihan/spacer_1.stl?v=bd72c383,../_stl/boxes/1899_daihan/spacer_2.stl?v=97bf6c73
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=9d7c00f9" data-stl-combine="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=9d7c00f9,../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=5f977ed0,../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=9aaccb82,../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=3b432bc4,../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=46e64c55,../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=fb6caf93,../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=0bd2a510,../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=5f69c73e,../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=14a06814,../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=77bb1605,../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=6d389e89,../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=16fd57c9,../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=0c081d30,../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=0fb6445a,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=f7a43347,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=36b81932,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=e7ca840a,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=8bff662c,../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=5011cfe5,../_stl/boxes/1899_daihan/PrivateCompanyCards_lid.stl?v=79ee4707,../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=09b5caf0,../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=54c5843f,../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=861254aa,../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=43595bb8,../_stl/boxes/1899_daihan/spacer_1.stl?v=bd72c383,../_stl/boxes/1899_daihan/spacer_2.stl?v=97bf6c73" download="1899Daihan_full_packing.stl">⬇ Download Full Box Packing STL (<code>1899Daihan_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=2f9136e6" data-stl-combine="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=2f9136e6,../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=9a334b1e,../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=0fa88a45,../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=eb705b74,../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=c1e91412,../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=5233dbed,../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=03cf39d2,../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=a6a893e1,../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=80e8048f,../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=66d05d6d,../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=687aa0ec,../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=7e720b57,../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=e0c7a679,../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=a71e2403,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=d90bf851,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=740ec2ef,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=5bcbf611,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=82e71d43,../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=109c690a,../_stl/boxes/1899_daihan/PrivateCompanyCards_lid.stl?v=79ee4707,../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=43802ccf,../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=053f8a65,../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=c9c5c3ae,../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=3ad19172,../_stl/boxes/1899_daihan/spacer_1.stl?v=bd72c383,../_stl/boxes/1899_daihan/spacer_2.stl?v=97bf6c73" download="1899Daihan_full_packing.stl">⬇ Download Full Box Packing STL (<code>1899Daihan_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
-   <p><a href="../_pdf/boxes/1899_daihan/1899Daihan_packing_guide.pdf?v=a785b7c0" download="1899Daihan_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>1899Daihan_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/1899_daihan/1899Daihan_packing_guide.pdf?v=a785b7c0" target="_blank" rel="noopener">📄 Open in new tab</a></p>
+   <p><a href="../_pdf/boxes/1899_daihan/1899Daihan_packing_guide.pdf?v=8c2c710c" download="1899Daihan_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>1899Daihan_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/1899_daihan/1899Daihan_packing_guide.pdf?v=8c2c710c" target="_blank" rel="noopener">📄 Open in new tab</a></p>
    <details style="margin-bottom:1.2em">
      <summary style="cursor:pointer;font-weight:600">Preview Packing Guide PDF</summary>
-     <iframe src="../_pdf/boxes/1899_daihan/1899Daihan_packing_guide.pdf?v=a785b7c0" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
+     <iframe src="../_pdf/boxes/1899_daihan/1899Daihan_packing_guide.pdf?v=8c2c710c" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
    </details>
 
 Parts Overview
@@ -198,30 +198,30 @@ HexBox_1
 
 **Assembled Box (HexBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=9d7c00f9,../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=5f977ed0
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=2f9136e6,../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=9a334b1e
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=9d7c00f9" data-stl-combine="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=9d7c00f9,../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=5f977ed0" download="HexBox_1_assembled.stl">⬇ Download Assembled HexBox_1 STL (<code>HexBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=2f9136e6" data-stl-combine="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=2f9136e6,../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=9a334b1e" download="HexBox_1_assembled.stl">⬇ Download Assembled HexBox_1 STL (<code>HexBox_1_assembled.stl</code>)</a></p>
 
 **Part: HexBox_1 Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=9d7c00f9
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=2f9136e6
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=9d7c00f9" download="HexBox_1_body.stl">⬇ Download HexBox_1 Body STL (<code>HexBox_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_1_body.stl?v=2f9136e6" download="HexBox_1_body.stl">⬇ Download HexBox_1 Body STL (<code>HexBox_1_body.stl</code>)</a></p>
 
 **Part: HexBox_1 Lid**
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=5f977ed0
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=9a334b1e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=5f977ed0" download="HexBox_1_lid.stl">⬇ Download HexBox_1 Lid STL (<code>HexBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_1_lid.stl?v=9a334b1e" download="HexBox_1_lid.stl">⬇ Download HexBox_1 Lid STL (<code>HexBox_1_lid.stl</code>)</a></p>
 
 .. _box-1899_daihan-hexbox_2:
 
@@ -236,30 +236,30 @@ HexBox_2
 
 **Assembled Box (HexBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=9aaccb82,../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=3b432bc4
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=0fa88a45,../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=eb705b74
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=9aaccb82" data-stl-combine="../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=9aaccb82,../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=3b432bc4" download="HexBox_2_assembled.stl">⬇ Download Assembled HexBox_2 STL (<code>HexBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=0fa88a45" data-stl-combine="../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=0fa88a45,../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=eb705b74" download="HexBox_2_assembled.stl">⬇ Download Assembled HexBox_2 STL (<code>HexBox_2_assembled.stl</code>)</a></p>
 
 **Part: HexBox_2 Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=9aaccb82
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=0fa88a45
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=9aaccb82" download="HexBox_2_body.stl">⬇ Download HexBox_2 Body STL (<code>HexBox_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_2_body.stl?v=0fa88a45" download="HexBox_2_body.stl">⬇ Download HexBox_2 Body STL (<code>HexBox_2_body.stl</code>)</a></p>
 
 **Part: HexBox_2 Lid**
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=3b432bc4
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=eb705b74
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=3b432bc4" download="HexBox_2_lid.stl">⬇ Download HexBox_2 Lid STL (<code>HexBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_2_lid.stl?v=eb705b74" download="HexBox_2_lid.stl">⬇ Download HexBox_2 Lid STL (<code>HexBox_2_lid.stl</code>)</a></p>
 
 .. _box-1899_daihan-hexbox_3:
 
@@ -274,30 +274,30 @@ HexBox_3
 
 **Assembled Box (HexBox_3 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=46e64c55,../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=fb6caf93
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=c1e91412,../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=5233dbed
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=46e64c55" data-stl-combine="../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=46e64c55,../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=fb6caf93" download="HexBox_3_assembled.stl">⬇ Download Assembled HexBox_3 STL (<code>HexBox_3_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=c1e91412" data-stl-combine="../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=c1e91412,../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=5233dbed" download="HexBox_3_assembled.stl">⬇ Download Assembled HexBox_3 STL (<code>HexBox_3_assembled.stl</code>)</a></p>
 
 **Part: HexBox_3 Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=46e64c55
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=c1e91412
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=46e64c55" download="HexBox_3_body.stl">⬇ Download HexBox_3 Body STL (<code>HexBox_3_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_3_body.stl?v=c1e91412" download="HexBox_3_body.stl">⬇ Download HexBox_3 Body STL (<code>HexBox_3_body.stl</code>)</a></p>
 
 **Part: HexBox_3 Lid**
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=fb6caf93
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=5233dbed
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=fb6caf93" download="HexBox_3_lid.stl">⬇ Download HexBox_3 Lid STL (<code>HexBox_3_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_3_lid.stl?v=5233dbed" download="HexBox_3_lid.stl">⬇ Download HexBox_3 Lid STL (<code>HexBox_3_lid.stl</code>)</a></p>
 
 .. _box-1899_daihan-hexbox_4:
 
@@ -312,30 +312,30 @@ HexBox_4
 
 **Assembled Box (HexBox_4 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=0bd2a510,../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=5f69c73e
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=03cf39d2,../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=a6a893e1
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=0bd2a510" data-stl-combine="../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=0bd2a510,../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=5f69c73e" download="HexBox_4_assembled.stl">⬇ Download Assembled HexBox_4 STL (<code>HexBox_4_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=03cf39d2" data-stl-combine="../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=03cf39d2,../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=a6a893e1" download="HexBox_4_assembled.stl">⬇ Download Assembled HexBox_4 STL (<code>HexBox_4_assembled.stl</code>)</a></p>
 
 **Part: HexBox_4 Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=0bd2a510
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=03cf39d2
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=0bd2a510" download="HexBox_4_body.stl">⬇ Download HexBox_4 Body STL (<code>HexBox_4_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_4_body.stl?v=03cf39d2" download="HexBox_4_body.stl">⬇ Download HexBox_4 Body STL (<code>HexBox_4_body.stl</code>)</a></p>
 
 **Part: HexBox_4 Lid**
 
-.. stl:: ../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=5f69c73e
+.. stl:: ../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=a6a893e1
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=5f69c73e" download="HexBox_4_lid.stl">⬇ Download HexBox_4 Lid STL (<code>HexBox_4_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/HexBox_4_lid.stl?v=a6a893e1" download="HexBox_4_lid.stl">⬇ Download HexBox_4 Lid STL (<code>HexBox_4_lid.stl</code>)</a></p>
 
 .. _box-1899_daihan-sharebox_1:
 
@@ -350,30 +350,30 @@ ShareBox_1
 
 **Assembled Box (ShareBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=14a06814,../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=77bb1605
+.. stl:: ../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=80e8048f,../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=66d05d6d
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=14a06814" data-stl-combine="../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=14a06814,../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=77bb1605" download="ShareBox_1_assembled.stl">⬇ Download Assembled ShareBox_1 STL (<code>ShareBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=80e8048f" data-stl-combine="../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=80e8048f,../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=66d05d6d" download="ShareBox_1_assembled.stl">⬇ Download Assembled ShareBox_1 STL (<code>ShareBox_1_assembled.stl</code>)</a></p>
 
 **Part: ShareBox_1 Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=14a06814
+.. stl:: ../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=80e8048f
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=14a06814" download="ShareBox_1_body.stl">⬇ Download ShareBox_1 Body STL (<code>ShareBox_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/ShareBox_1_body.stl?v=80e8048f" download="ShareBox_1_body.stl">⬇ Download ShareBox_1 Body STL (<code>ShareBox_1_body.stl</code>)</a></p>
 
 **Part: ShareBox_1 Lid**
 
-.. stl:: ../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=77bb1605
+.. stl:: ../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=66d05d6d
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=77bb1605" download="ShareBox_1_lid.stl">⬇ Download ShareBox_1 Lid STL (<code>ShareBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/ShareBox_1_lid.stl?v=66d05d6d" download="ShareBox_1_lid.stl">⬇ Download ShareBox_1 Lid STL (<code>ShareBox_1_lid.stl</code>)</a></p>
 
 .. _box-1899_daihan-sharebox_2:
 
@@ -388,30 +388,30 @@ ShareBox_2
 
 **Assembled Box (ShareBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=6d389e89,../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=16fd57c9
+.. stl:: ../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=687aa0ec,../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=7e720b57
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=6d389e89" data-stl-combine="../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=6d389e89,../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=16fd57c9" download="ShareBox_2_assembled.stl">⬇ Download Assembled ShareBox_2 STL (<code>ShareBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=687aa0ec" data-stl-combine="../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=687aa0ec,../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=7e720b57" download="ShareBox_2_assembled.stl">⬇ Download Assembled ShareBox_2 STL (<code>ShareBox_2_assembled.stl</code>)</a></p>
 
 **Part: ShareBox_2 Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=6d389e89
+.. stl:: ../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=687aa0ec
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=6d389e89" download="ShareBox_2_body.stl">⬇ Download ShareBox_2 Body STL (<code>ShareBox_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/ShareBox_2_body.stl?v=687aa0ec" download="ShareBox_2_body.stl">⬇ Download ShareBox_2 Body STL (<code>ShareBox_2_body.stl</code>)</a></p>
 
 **Part: ShareBox_2 Lid**
 
-.. stl:: ../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=16fd57c9
+.. stl:: ../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=7e720b57
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=16fd57c9" download="ShareBox_2_lid.stl">⬇ Download ShareBox_2 Lid STL (<code>ShareBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/ShareBox_2_lid.stl?v=7e720b57" download="ShareBox_2_lid.stl">⬇ Download ShareBox_2 Lid STL (<code>ShareBox_2_lid.stl</code>)</a></p>
 
 .. _box-1899_daihan-moneybox:
 
@@ -426,30 +426,30 @@ MoneyBox
 
 **Assembled Box (MoneyBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=0c081d30,../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=0fb6445a
+.. stl:: ../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=e0c7a679,../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=a71e2403
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=0c081d30" data-stl-combine="../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=0c081d30,../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=0fb6445a" download="MoneyBox_assembled.stl">⬇ Download Assembled MoneyBox STL (<code>MoneyBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=e0c7a679" data-stl-combine="../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=e0c7a679,../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=a71e2403" download="MoneyBox_assembled.stl">⬇ Download Assembled MoneyBox STL (<code>MoneyBox_assembled.stl</code>)</a></p>
 
 **Part: MoneyBox Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=0c081d30
+.. stl:: ../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=e0c7a679
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=0c081d30" download="MoneyBox_body.stl">⬇ Download MoneyBox Body STL (<code>MoneyBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/MoneyBox_body.stl?v=e0c7a679" download="MoneyBox_body.stl">⬇ Download MoneyBox Body STL (<code>MoneyBox_body.stl</code>)</a></p>
 
 **Part: MoneyBox Lid**
 
-.. stl:: ../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=0fb6445a
+.. stl:: ../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=a71e2403
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=0fb6445a" download="MoneyBox_lid.stl">⬇ Download MoneyBox Lid STL (<code>MoneyBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/MoneyBox_lid.stl?v=a71e2403" download="MoneyBox_lid.stl">⬇ Download MoneyBox Lid STL (<code>MoneyBox_lid.stl</code>)</a></p>
 
 .. _box-1899_daihan-companymarkerbox_1:
 
@@ -464,30 +464,30 @@ CompanyMarkerBox_1
 
 **Assembled Box (CompanyMarkerBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=f7a43347,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=36b81932
+.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=d90bf851,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=740ec2ef
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=f7a43347" data-stl-combine="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=f7a43347,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=36b81932" download="CompanyMarkerBox_1_assembled.stl">⬇ Download Assembled CompanyMarkerBox_1 STL (<code>CompanyMarkerBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=d90bf851" data-stl-combine="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=d90bf851,../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=740ec2ef" download="CompanyMarkerBox_1_assembled.stl">⬇ Download Assembled CompanyMarkerBox_1 STL (<code>CompanyMarkerBox_1_assembled.stl</code>)</a></p>
 
 **Part: CompanyMarkerBox_1 Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=f7a43347
+.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=d90bf851
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=f7a43347" download="CompanyMarkerBox_1_body.stl">⬇ Download CompanyMarkerBox_1 Body STL (<code>CompanyMarkerBox_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_body.stl?v=d90bf851" download="CompanyMarkerBox_1_body.stl">⬇ Download CompanyMarkerBox_1 Body STL (<code>CompanyMarkerBox_1_body.stl</code>)</a></p>
 
 **Part: CompanyMarkerBox_1 Lid**
 
-.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=36b81932
+.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=740ec2ef
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=36b81932" download="CompanyMarkerBox_1_lid.stl">⬇ Download CompanyMarkerBox_1 Lid STL (<code>CompanyMarkerBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_1_lid.stl?v=740ec2ef" download="CompanyMarkerBox_1_lid.stl">⬇ Download CompanyMarkerBox_1 Lid STL (<code>CompanyMarkerBox_1_lid.stl</code>)</a></p>
 
 .. _box-1899_daihan-companymarkerbox_2:
 
@@ -502,30 +502,30 @@ CompanyMarkerBox_2
 
 **Assembled Box (CompanyMarkerBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=e7ca840a,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=8bff662c
+.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=5bcbf611,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=82e71d43
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=e7ca840a" data-stl-combine="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=e7ca840a,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=8bff662c" download="CompanyMarkerBox_2_assembled.stl">⬇ Download Assembled CompanyMarkerBox_2 STL (<code>CompanyMarkerBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=5bcbf611" data-stl-combine="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=5bcbf611,../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=82e71d43" download="CompanyMarkerBox_2_assembled.stl">⬇ Download Assembled CompanyMarkerBox_2 STL (<code>CompanyMarkerBox_2_assembled.stl</code>)</a></p>
 
 **Part: CompanyMarkerBox_2 Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=e7ca840a
+.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=5bcbf611
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=e7ca840a" download="CompanyMarkerBox_2_body.stl">⬇ Download CompanyMarkerBox_2 Body STL (<code>CompanyMarkerBox_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_body.stl?v=5bcbf611" download="CompanyMarkerBox_2_body.stl">⬇ Download CompanyMarkerBox_2 Body STL (<code>CompanyMarkerBox_2_body.stl</code>)</a></p>
 
 **Part: CompanyMarkerBox_2 Lid**
 
-.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=8bff662c
+.. stl:: ../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=82e71d43
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=8bff662c" download="CompanyMarkerBox_2_lid.stl">⬇ Download CompanyMarkerBox_2 Lid STL (<code>CompanyMarkerBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/CompanyMarkerBox_2_lid.stl?v=82e71d43" download="CompanyMarkerBox_2_lid.stl">⬇ Download CompanyMarkerBox_2 Lid STL (<code>CompanyMarkerBox_2_lid.stl</code>)</a></p>
 
 .. _box-1899_daihan-privatecompanycards:
 
@@ -540,21 +540,21 @@ PrivateCompanyCards
 
 **Assembled Box (PrivateCompanyCards — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=5011cfe5,../_stl/boxes/1899_daihan/PrivateCompanyCards_lid.stl?v=79ee4707
+.. stl:: ../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=109c690a,../_stl/boxes/1899_daihan/PrivateCompanyCards_lid.stl?v=79ee4707
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=5011cfe5" data-stl-combine="../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=5011cfe5,../_stl/boxes/1899_daihan/PrivateCompanyCards_lid.stl?v=79ee4707" download="PrivateCompanyCards_assembled.stl">⬇ Download Assembled PrivateCompanyCards STL (<code>PrivateCompanyCards_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=109c690a" data-stl-combine="../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=109c690a,../_stl/boxes/1899_daihan/PrivateCompanyCards_lid.stl?v=79ee4707" download="PrivateCompanyCards_assembled.stl">⬇ Download Assembled PrivateCompanyCards STL (<code>PrivateCompanyCards_assembled.stl</code>)</a></p>
 
 **Part: PrivateCompanyCards Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=5011cfe5
+.. stl:: ../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=109c690a
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=5011cfe5" download="PrivateCompanyCards_body.stl">⬇ Download PrivateCompanyCards Body STL (<code>PrivateCompanyCards_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/PrivateCompanyCards_body.stl?v=109c690a" download="PrivateCompanyCards_body.stl">⬇ Download PrivateCompanyCards Body STL (<code>PrivateCompanyCards_body.stl</code>)</a></p>
 
 **Part: PrivateCompanyCards Lid**
 
@@ -578,30 +578,30 @@ ExtraBitsBox
 
 **Assembled Box (ExtraBitsBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=09b5caf0,../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=54c5843f
+.. stl:: ../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=43802ccf,../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=053f8a65
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=09b5caf0" data-stl-combine="../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=09b5caf0,../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=54c5843f" download="ExtraBitsBox_assembled.stl">⬇ Download Assembled ExtraBitsBox STL (<code>ExtraBitsBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=43802ccf" data-stl-combine="../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=43802ccf,../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=053f8a65" download="ExtraBitsBox_assembled.stl">⬇ Download Assembled ExtraBitsBox STL (<code>ExtraBitsBox_assembled.stl</code>)</a></p>
 
 **Part: ExtraBitsBox Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=09b5caf0
+.. stl:: ../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=43802ccf
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=09b5caf0" download="ExtraBitsBox_body.stl">⬇ Download ExtraBitsBox Body STL (<code>ExtraBitsBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/ExtraBitsBox_body.stl?v=43802ccf" download="ExtraBitsBox_body.stl">⬇ Download ExtraBitsBox Body STL (<code>ExtraBitsBox_body.stl</code>)</a></p>
 
 **Part: ExtraBitsBox Lid**
 
-.. stl:: ../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=54c5843f
+.. stl:: ../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=053f8a65
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=54c5843f" download="ExtraBitsBox_lid.stl">⬇ Download ExtraBitsBox Lid STL (<code>ExtraBitsBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/ExtraBitsBox_lid.stl?v=053f8a65" download="ExtraBitsBox_lid.stl">⬇ Download ExtraBitsBox Lid STL (<code>ExtraBitsBox_lid.stl</code>)</a></p>
 
 .. _box-1899_daihan-traincardbox:
 
@@ -612,34 +612,34 @@ TrainCardBox
 - **Outer Dimensions**: ``77 × 54 × 34 mm``
 - **Packed Position**: ``(76.4359, 129, 16)``
 - **Pieces / Contents**: 28x Train Cards
-- **Compartments (1)**: ``TrainCards`` (D=30.8 mm)
+- **Compartments (1)**: ``TrainCards`` (D=28.8 mm)
 
 **Assembled Box (TrainCardBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=861254aa,../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=43595bb8
+.. stl:: ../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=c9c5c3ae,../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=3ad19172
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=861254aa" data-stl-combine="../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=861254aa,../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=43595bb8" download="TrainCardBox_assembled.stl">⬇ Download Assembled TrainCardBox STL (<code>TrainCardBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=c9c5c3ae" data-stl-combine="../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=c9c5c3ae,../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=3ad19172" download="TrainCardBox_assembled.stl">⬇ Download Assembled TrainCardBox STL (<code>TrainCardBox_assembled.stl</code>)</a></p>
 
 **Part: TrainCardBox Body**
 
-.. stl:: ../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=861254aa
+.. stl:: ../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=c9c5c3ae
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=861254aa" download="TrainCardBox_body.stl">⬇ Download TrainCardBox Body STL (<code>TrainCardBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/TrainCardBox_body.stl?v=c9c5c3ae" download="TrainCardBox_body.stl">⬇ Download TrainCardBox Body STL (<code>TrainCardBox_body.stl</code>)</a></p>
 
 **Part: TrainCardBox Lid**
 
-.. stl:: ../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=43595bb8
+.. stl:: ../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=3ad19172
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=43595bb8" download="TrainCardBox_lid.stl">⬇ Download TrainCardBox Lid STL (<code>TrainCardBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/1899_daihan/TrainCardBox_lid.stl?v=3ad19172" download="TrainCardBox_lid.stl">⬇ Download TrainCardBox Lid STL (<code>TrainCardBox_lid.stl</code>)</a></p>
 
 Spacer Trays
 ------------

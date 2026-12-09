@@ -16,19 +16,19 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=0481430f,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_lid.stl?v=e7929302,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=56e05450,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_lid.stl?v=71f73d30,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=23465a77,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_lid.stl?v=74f3d7ee,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=81b7c0e8,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_lid.stl?v=b4310eef,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=80ebd5fc,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_lid.stl?v=b5ff7612,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=2ed2d044,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_lid.stl?v=540313fa,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=55191e8d,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_lid.stl?v=2cee631a,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=00dfe14f,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_lid.stl?v=aa21a3ef,../_stl/boxes/explorers_of_navoria/FavourBox_body.stl?v=315280cd,../_stl/boxes/explorers_of_navoria/FavourBox_lid.stl?v=25f22975,../_stl/boxes/explorers_of_navoria/StuffBox_Swords_body.stl?v=94f3e779,../_stl/boxes/explorers_of_navoria/StuffBox_Swords_lid.stl?v=5b60a310,../_stl/boxes/explorers_of_navoria/StuffBox_Apples_body.stl?v=8040221a,../_stl/boxes/explorers_of_navoria/StuffBox_Apples_lid.stl?v=18eef4f1,../_stl/boxes/explorers_of_navoria/StuffBox_Crystals_body.stl?v=15dd6747,../_stl/boxes/explorers_of_navoria/StuffBox_Crystals_lid.stl?v=914eadfb,../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=b16f902d,../_stl/boxes/explorers_of_navoria/CardBox_lid.stl?v=35374681,../_stl/boxes/explorers_of_navoria/BagBox_body.stl?v=e3ba5b6b
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=eaa16ac4,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_lid.stl?v=e7929302,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=7e94f92c,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_lid.stl?v=71f73d30,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=d937e258,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_lid.stl?v=74f3d7ee,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=4ece1f11,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_lid.stl?v=b4310eef,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=34139f9f,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_lid.stl?v=b5ff7612,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=a02dff0e,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_lid.stl?v=540313fa,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=1cae1c52,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_lid.stl?v=2cee631a,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=2927bde3,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_lid.stl?v=aa21a3ef,../_stl/boxes/explorers_of_navoria/FavourBox_body.stl?v=315280cd,../_stl/boxes/explorers_of_navoria/FavourBox_lid.stl?v=25f22975,../_stl/boxes/explorers_of_navoria/StuffBox_Swords_body.stl?v=94f3e779,../_stl/boxes/explorers_of_navoria/StuffBox_Swords_lid.stl?v=5b60a310,../_stl/boxes/explorers_of_navoria/StuffBox_Apples_body.stl?v=8040221a,../_stl/boxes/explorers_of_navoria/StuffBox_Apples_lid.stl?v=18eef4f1,../_stl/boxes/explorers_of_navoria/StuffBox_Crystals_body.stl?v=15dd6747,../_stl/boxes/explorers_of_navoria/StuffBox_Crystals_lid.stl?v=914eadfb,../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=abf3fade,../_stl/boxes/explorers_of_navoria/CardBox_lid.stl?v=35374681,../_stl/boxes/explorers_of_navoria/BagBox_body.stl?v=e3ba5b6b
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=0481430f" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=0481430f,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_lid.stl?v=e7929302,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=56e05450,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_lid.stl?v=71f73d30,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=23465a77,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_lid.stl?v=74f3d7ee,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=81b7c0e8,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_lid.stl?v=b4310eef,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=80ebd5fc,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_lid.stl?v=b5ff7612,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=2ed2d044,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_lid.stl?v=540313fa,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=55191e8d,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_lid.stl?v=2cee631a,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=00dfe14f,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_lid.stl?v=aa21a3ef,../_stl/boxes/explorers_of_navoria/FavourBox_body.stl?v=315280cd,../_stl/boxes/explorers_of_navoria/FavourBox_lid.stl?v=25f22975,../_stl/boxes/explorers_of_navoria/StuffBox_Swords_body.stl?v=94f3e779,../_stl/boxes/explorers_of_navoria/StuffBox_Swords_lid.stl?v=5b60a310,../_stl/boxes/explorers_of_navoria/StuffBox_Apples_body.stl?v=8040221a,../_stl/boxes/explorers_of_navoria/StuffBox_Apples_lid.stl?v=18eef4f1,../_stl/boxes/explorers_of_navoria/StuffBox_Crystals_body.stl?v=15dd6747,../_stl/boxes/explorers_of_navoria/StuffBox_Crystals_lid.stl?v=914eadfb,../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=b16f902d,../_stl/boxes/explorers_of_navoria/CardBox_lid.stl?v=35374681,../_stl/boxes/explorers_of_navoria/BagBox_body.stl?v=e3ba5b6b" download="ExplorersOfNavoria_full_packing.stl">⬇ Download Full Box Packing STL (<code>ExplorersOfNavoria_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=eaa16ac4" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=eaa16ac4,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_lid.stl?v=e7929302,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=7e94f92c,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_lid.stl?v=71f73d30,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=d937e258,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_lid.stl?v=74f3d7ee,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=4ece1f11,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_lid.stl?v=b4310eef,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=34139f9f,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_lid.stl?v=b5ff7612,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=a02dff0e,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_lid.stl?v=540313fa,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=1cae1c52,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_lid.stl?v=2cee631a,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=2927bde3,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_lid.stl?v=aa21a3ef,../_stl/boxes/explorers_of_navoria/FavourBox_body.stl?v=315280cd,../_stl/boxes/explorers_of_navoria/FavourBox_lid.stl?v=25f22975,../_stl/boxes/explorers_of_navoria/StuffBox_Swords_body.stl?v=94f3e779,../_stl/boxes/explorers_of_navoria/StuffBox_Swords_lid.stl?v=5b60a310,../_stl/boxes/explorers_of_navoria/StuffBox_Apples_body.stl?v=8040221a,../_stl/boxes/explorers_of_navoria/StuffBox_Apples_lid.stl?v=18eef4f1,../_stl/boxes/explorers_of_navoria/StuffBox_Crystals_body.stl?v=15dd6747,../_stl/boxes/explorers_of_navoria/StuffBox_Crystals_lid.stl?v=914eadfb,../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=abf3fade,../_stl/boxes/explorers_of_navoria/CardBox_lid.stl?v=35374681,../_stl/boxes/explorers_of_navoria/BagBox_body.stl?v=e3ba5b6b" download="ExplorersOfNavoria_full_packing.stl">⬇ Download Full Box Packing STL (<code>ExplorersOfNavoria_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
-   <p><a href="../_pdf/boxes/explorers_of_navoria/ExplorersOfNavoria_packing_guide.pdf?v=3e92f366" download="ExplorersOfNavoria_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>ExplorersOfNavoria_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/explorers_of_navoria/ExplorersOfNavoria_packing_guide.pdf?v=3e92f366" target="_blank" rel="noopener">📄 Open in new tab</a></p>
+   <p><a href="../_pdf/boxes/explorers_of_navoria/ExplorersOfNavoria_packing_guide.pdf?v=f6daf9bf" download="ExplorersOfNavoria_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>ExplorersOfNavoria_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/explorers_of_navoria/ExplorersOfNavoria_packing_guide.pdf?v=f6daf9bf" target="_blank" rel="noopener">📄 Open in new tab</a></p>
    <details style="margin-bottom:1.2em">
      <summary style="cursor:pointer;font-weight:600">Preview Packing Guide PDF</summary>
-     <iframe src="../_pdf/boxes/explorers_of_navoria/ExplorersOfNavoria_packing_guide.pdf?v=3e92f366" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
+     <iframe src="../_pdf/boxes/explorers_of_navoria/ExplorersOfNavoria_packing_guide.pdf?v=f6daf9bf" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
    </details>
 
 Parts Overview
@@ -201,25 +201,25 @@ PlayerBox_Green_One
 - **Outer Dimensions**: ``62 × 133 × 14 mm``
 - **Packed Position**: ``(0, 0, 0)``
 - **Pieces / Contents**: 9x Trading Post Tokens, 1x Turn-Order Markers, 1x Crown Markers
-- **Compartments (1)**: ``TradingPosts`` (56 × 127 mm, 21 elements)
+- **Compartments (1)**: ``TradingPosts`` (56 × 127 mm, 12 elements)
 
 **Assembled Box (PlayerBox_Green_One — Body + Lid)**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=0481430f,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_lid.stl?v=e7929302
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=eaa16ac4,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_lid.stl?v=e7929302
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=0481430f" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=0481430f,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_lid.stl?v=e7929302" download="PlayerBox_Green_One_assembled.stl">⬇ Download Assembled PlayerBox_Green_One STL (<code>PlayerBox_Green_One_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=eaa16ac4" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=eaa16ac4,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_lid.stl?v=e7929302" download="PlayerBox_Green_One_assembled.stl">⬇ Download Assembled PlayerBox_Green_One STL (<code>PlayerBox_Green_One_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Green_One Body**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=0481430f
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=eaa16ac4
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=0481430f" download="PlayerBox_Green_One_body.stl">⬇ Download PlayerBox_Green_One Body STL (<code>PlayerBox_Green_One_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_One_body.stl?v=eaa16ac4" download="PlayerBox_Green_One_body.stl">⬇ Download PlayerBox_Green_One Body STL (<code>PlayerBox_Green_One_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Green_One Lid**
 
@@ -239,25 +239,25 @@ PlayerBox_Green_Two
 - **Outer Dimensions**: ``62 × 133 × 14 mm``
 - **Packed Position**: ``(0, 133, 0)``
 - **Pieces / Contents**: 4x Favor Markers, 3x Exploration Markers
-- **Compartments (1)**: ``Explorers`` (56 × 127 mm, 22 elements)
+- **Compartments (1)**: ``Explorers`` (56 × 127 mm, 8 elements)
 
 **Assembled Box (PlayerBox_Green_Two — Body + Lid)**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=56e05450,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_lid.stl?v=71f73d30
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=7e94f92c,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_lid.stl?v=71f73d30
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=56e05450" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=56e05450,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_lid.stl?v=71f73d30" download="PlayerBox_Green_Two_assembled.stl">⬇ Download Assembled PlayerBox_Green_Two STL (<code>PlayerBox_Green_Two_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=7e94f92c" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=7e94f92c,../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_lid.stl?v=71f73d30" download="PlayerBox_Green_Two_assembled.stl">⬇ Download Assembled PlayerBox_Green_Two STL (<code>PlayerBox_Green_Two_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Green_Two Body**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=56e05450
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=7e94f92c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=56e05450" download="PlayerBox_Green_Two_body.stl">⬇ Download PlayerBox_Green_Two Body STL (<code>PlayerBox_Green_Two_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Green_Two_body.stl?v=7e94f92c" download="PlayerBox_Green_Two_body.stl">⬇ Download PlayerBox_Green_Two Body STL (<code>PlayerBox_Green_Two_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Green_Two Lid**
 
@@ -277,25 +277,25 @@ PlayerBox_Yellow_One
 - **Outer Dimensions**: ``62 × 133 × 14 mm``
 - **Packed Position**: ``(0, 0, 14)``
 - **Pieces / Contents**: 9x Trading Post Tokens, 1x Turn-Order Markers, 1x Crown Markers
-- **Compartments (1)**: ``TradingPosts`` (56 × 127 mm, 21 elements)
+- **Compartments (1)**: ``TradingPosts`` (56 × 127 mm, 12 elements)
 
 **Assembled Box (PlayerBox_Yellow_One — Body + Lid)**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=23465a77,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_lid.stl?v=74f3d7ee
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=d937e258,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_lid.stl?v=74f3d7ee
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=23465a77" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=23465a77,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_lid.stl?v=74f3d7ee" download="PlayerBox_Yellow_One_assembled.stl">⬇ Download Assembled PlayerBox_Yellow_One STL (<code>PlayerBox_Yellow_One_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=d937e258" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=d937e258,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_lid.stl?v=74f3d7ee" download="PlayerBox_Yellow_One_assembled.stl">⬇ Download Assembled PlayerBox_Yellow_One STL (<code>PlayerBox_Yellow_One_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Yellow_One Body**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=23465a77
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=d937e258
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=23465a77" download="PlayerBox_Yellow_One_body.stl">⬇ Download PlayerBox_Yellow_One Body STL (<code>PlayerBox_Yellow_One_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_One_body.stl?v=d937e258" download="PlayerBox_Yellow_One_body.stl">⬇ Download PlayerBox_Yellow_One Body STL (<code>PlayerBox_Yellow_One_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Yellow_One Lid**
 
@@ -315,25 +315,25 @@ PlayerBox_Yellow_Two
 - **Outer Dimensions**: ``62 × 133 × 14 mm``
 - **Packed Position**: ``(0, 133, 14)``
 - **Pieces / Contents**: 4x Favor Markers, 3x Exploration Markers
-- **Compartments (1)**: ``Explorers`` (56 × 127 mm, 22 elements)
+- **Compartments (1)**: ``Explorers`` (56 × 127 mm, 8 elements)
 
 **Assembled Box (PlayerBox_Yellow_Two — Body + Lid)**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=81b7c0e8,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_lid.stl?v=b4310eef
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=4ece1f11,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_lid.stl?v=b4310eef
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=81b7c0e8" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=81b7c0e8,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_lid.stl?v=b4310eef" download="PlayerBox_Yellow_Two_assembled.stl">⬇ Download Assembled PlayerBox_Yellow_Two STL (<code>PlayerBox_Yellow_Two_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=4ece1f11" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=4ece1f11,../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_lid.stl?v=b4310eef" download="PlayerBox_Yellow_Two_assembled.stl">⬇ Download Assembled PlayerBox_Yellow_Two STL (<code>PlayerBox_Yellow_Two_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Yellow_Two Body**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=81b7c0e8
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=4ece1f11
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=81b7c0e8" download="PlayerBox_Yellow_Two_body.stl">⬇ Download PlayerBox_Yellow_Two Body STL (<code>PlayerBox_Yellow_Two_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Yellow_Two_body.stl?v=4ece1f11" download="PlayerBox_Yellow_Two_body.stl">⬇ Download PlayerBox_Yellow_Two Body STL (<code>PlayerBox_Yellow_Two_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Yellow_Two Lid**
 
@@ -353,25 +353,25 @@ PlayerBox_Purple_One
 - **Outer Dimensions**: ``62 × 133 × 14 mm``
 - **Packed Position**: ``(0, 0, 28)``
 - **Pieces / Contents**: 9x Trading Post Tokens, 1x Turn-Order Markers, 1x Crown Markers
-- **Compartments (1)**: ``TradingPosts`` (56 × 127 mm, 21 elements)
+- **Compartments (1)**: ``TradingPosts`` (56 × 127 mm, 12 elements)
 
 **Assembled Box (PlayerBox_Purple_One — Body + Lid)**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=80ebd5fc,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_lid.stl?v=b5ff7612
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=34139f9f,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_lid.stl?v=b5ff7612
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=80ebd5fc" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=80ebd5fc,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_lid.stl?v=b5ff7612" download="PlayerBox_Purple_One_assembled.stl">⬇ Download Assembled PlayerBox_Purple_One STL (<code>PlayerBox_Purple_One_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=34139f9f" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=34139f9f,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_lid.stl?v=b5ff7612" download="PlayerBox_Purple_One_assembled.stl">⬇ Download Assembled PlayerBox_Purple_One STL (<code>PlayerBox_Purple_One_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Purple_One Body**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=80ebd5fc
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=34139f9f
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=80ebd5fc" download="PlayerBox_Purple_One_body.stl">⬇ Download PlayerBox_Purple_One Body STL (<code>PlayerBox_Purple_One_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_One_body.stl?v=34139f9f" download="PlayerBox_Purple_One_body.stl">⬇ Download PlayerBox_Purple_One Body STL (<code>PlayerBox_Purple_One_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Purple_One Lid**
 
@@ -391,25 +391,25 @@ PlayerBox_Purple_Two
 - **Outer Dimensions**: ``62 × 133 × 14 mm``
 - **Packed Position**: ``(0, 133, 28)``
 - **Pieces / Contents**: 4x Favor Markers, 3x Exploration Markers
-- **Compartments (1)**: ``Explorers`` (56 × 127 mm, 22 elements)
+- **Compartments (1)**: ``Explorers`` (56 × 127 mm, 8 elements)
 
 **Assembled Box (PlayerBox_Purple_Two — Body + Lid)**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=2ed2d044,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_lid.stl?v=540313fa
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=a02dff0e,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_lid.stl?v=540313fa
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=2ed2d044" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=2ed2d044,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_lid.stl?v=540313fa" download="PlayerBox_Purple_Two_assembled.stl">⬇ Download Assembled PlayerBox_Purple_Two STL (<code>PlayerBox_Purple_Two_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=a02dff0e" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=a02dff0e,../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_lid.stl?v=540313fa" download="PlayerBox_Purple_Two_assembled.stl">⬇ Download Assembled PlayerBox_Purple_Two STL (<code>PlayerBox_Purple_Two_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Purple_Two Body**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=2ed2d044
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=a02dff0e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=2ed2d044" download="PlayerBox_Purple_Two_body.stl">⬇ Download PlayerBox_Purple_Two Body STL (<code>PlayerBox_Purple_Two_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Purple_Two_body.stl?v=a02dff0e" download="PlayerBox_Purple_Two_body.stl">⬇ Download PlayerBox_Purple_Two Body STL (<code>PlayerBox_Purple_Two_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Purple_Two Lid**
 
@@ -429,25 +429,25 @@ PlayerBox_Black_One
 - **Outer Dimensions**: ``62 × 133 × 14 mm``
 - **Packed Position**: ``(0, 0, 42)``
 - **Pieces / Contents**: 9x Trading Post Tokens, 1x Turn-Order Markers, 1x Crown Markers
-- **Compartments (1)**: ``TradingPosts`` (56 × 127 mm, 21 elements)
+- **Compartments (1)**: ``TradingPosts`` (56 × 127 mm, 12 elements)
 
 **Assembled Box (PlayerBox_Black_One — Body + Lid)**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=55191e8d,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_lid.stl?v=2cee631a
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=1cae1c52,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_lid.stl?v=2cee631a
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=55191e8d" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=55191e8d,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_lid.stl?v=2cee631a" download="PlayerBox_Black_One_assembled.stl">⬇ Download Assembled PlayerBox_Black_One STL (<code>PlayerBox_Black_One_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=1cae1c52" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=1cae1c52,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_lid.stl?v=2cee631a" download="PlayerBox_Black_One_assembled.stl">⬇ Download Assembled PlayerBox_Black_One STL (<code>PlayerBox_Black_One_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Black_One Body**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=55191e8d
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=1cae1c52
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=55191e8d" download="PlayerBox_Black_One_body.stl">⬇ Download PlayerBox_Black_One Body STL (<code>PlayerBox_Black_One_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Black_One_body.stl?v=1cae1c52" download="PlayerBox_Black_One_body.stl">⬇ Download PlayerBox_Black_One Body STL (<code>PlayerBox_Black_One_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Black_One Lid**
 
@@ -467,25 +467,25 @@ PlayerBox_Black_Two
 - **Outer Dimensions**: ``62 × 133 × 14 mm``
 - **Packed Position**: ``(0, 133, 42)``
 - **Pieces / Contents**: 4x Favor Markers, 3x Exploration Markers
-- **Compartments (1)**: ``Explorers`` (56 × 127 mm, 22 elements)
+- **Compartments (1)**: ``Explorers`` (56 × 127 mm, 8 elements)
 
 **Assembled Box (PlayerBox_Black_Two — Body + Lid)**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=00dfe14f,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_lid.stl?v=aa21a3ef
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=2927bde3,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_lid.stl?v=aa21a3ef
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=00dfe14f" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=00dfe14f,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_lid.stl?v=aa21a3ef" download="PlayerBox_Black_Two_assembled.stl">⬇ Download Assembled PlayerBox_Black_Two STL (<code>PlayerBox_Black_Two_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=2927bde3" data-stl-combine="../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=2927bde3,../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_lid.stl?v=aa21a3ef" download="PlayerBox_Black_Two_assembled.stl">⬇ Download Assembled PlayerBox_Black_Two STL (<code>PlayerBox_Black_Two_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_Black_Two Body**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=00dfe14f
+.. stl:: ../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=2927bde3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=00dfe14f" download="PlayerBox_Black_Two_body.stl">⬇ Download PlayerBox_Black_Two Body STL (<code>PlayerBox_Black_Two_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/PlayerBox_Black_Two_body.stl?v=2927bde3" download="PlayerBox_Black_Two_body.stl">⬇ Download PlayerBox_Black_Two Body STL (<code>PlayerBox_Black_Two_body.stl</code>)</a></p>
 
 **Part: PlayerBox_Black_Two Lid**
 
@@ -661,21 +661,21 @@ CardBox
 
 **Assembled Box (CardBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=b16f902d,../_stl/boxes/explorers_of_navoria/CardBox_lid.stl?v=35374681
+.. stl:: ../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=abf3fade,../_stl/boxes/explorers_of_navoria/CardBox_lid.stl?v=35374681
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=b16f902d" data-stl-combine="../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=b16f902d,../_stl/boxes/explorers_of_navoria/CardBox_lid.stl?v=35374681" download="CardBox_assembled.stl">⬇ Download Assembled CardBox STL (<code>CardBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=abf3fade" data-stl-combine="../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=abf3fade,../_stl/boxes/explorers_of_navoria/CardBox_lid.stl?v=35374681" download="CardBox_assembled.stl">⬇ Download Assembled CardBox STL (<code>CardBox_assembled.stl</code>)</a></p>
 
 **Part: CardBox Body**
 
-.. stl:: ../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=b16f902d
+.. stl:: ../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=abf3fade
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=b16f902d" download="CardBox_body.stl">⬇ Download CardBox Body STL (<code>CardBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/explorers_of_navoria/CardBox_body.stl?v=abf3fade" download="CardBox_body.stl">⬇ Download CardBox Body STL (<code>CardBox_body.stl</code>)</a></p>
 
 **Part: CardBox Lid**
 
