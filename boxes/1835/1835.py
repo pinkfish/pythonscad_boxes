@@ -170,7 +170,7 @@ for idx, (m_h, denom_label) in enumerate(
     start=1,
 ):
     m_box = project.box(
-        BoxType.CAP,
+        BoxType.SLIPOVER,
         f"MoneyBox_{idx}",
         size=(money_box_width, money_box_length, m_h),
         color=Color("#2d6a4f"),

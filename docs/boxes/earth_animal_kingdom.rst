@@ -17,19 +17,19 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=5462f30a,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=5b617aa8,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_body.stl?v=521d773b,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_lid.stl?v=1b68112e,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=063e2aa6,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=9cb9d748,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=894df051,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=ba996337,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=4dd0e53a,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=71a45e96,../_stl/boxes/earth_animal_kingdom/spacer_1.stl?v=409d0bb9,../_stl/boxes/earth_animal_kingdom/spacer_2.stl?v=e1d9b2e3
+.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=b8579968,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=5b617aa8,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_body.stl?v=521d773b,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_lid.stl?v=1b68112e,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=063e2aa6,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=9cb9d748,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=894df051,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=ba996337,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=4dd0e53a,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=71a45e96,../_stl/boxes/earth_animal_kingdom/spacer_1.stl?v=409d0bb9,../_stl/boxes/earth_animal_kingdom/spacer_2.stl?v=e1d9b2e3
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=5462f30a" data-stl-combine="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=5462f30a,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=5b617aa8,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_body.stl?v=521d773b,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_lid.stl?v=1b68112e,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=063e2aa6,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=9cb9d748,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=894df051,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=ba996337,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=4dd0e53a,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=71a45e96,../_stl/boxes/earth_animal_kingdom/spacer_1.stl?v=409d0bb9,../_stl/boxes/earth_animal_kingdom/spacer_2.stl?v=e1d9b2e3" download="EarthAnimalKingdom_full_packing.stl">⬇ Download Full Box Packing STL (<code>EarthAnimalKingdom_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=b8579968" data-stl-combine="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=b8579968,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=5b617aa8,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_body.stl?v=521d773b,../_stl/boxes/earth_animal_kingdom/ExpansionSproutBox_lid.stl?v=1b68112e,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_body.stl?v=063e2aa6,../_stl/boxes/earth_animal_kingdom/ExpansionCanopyBox_lid.stl?v=9cb9d748,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_body.stl?v=894df051,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_1_lid.stl?v=ba996337,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_body.stl?v=4dd0e53a,../_stl/boxes/earth_animal_kingdom/AnimalTokensBox_2_lid.stl?v=71a45e96,../_stl/boxes/earth_animal_kingdom/spacer_1.stl?v=409d0bb9,../_stl/boxes/earth_animal_kingdom/spacer_2.stl?v=e1d9b2e3" download="EarthAnimalKingdom_full_packing.stl">⬇ Download Full Box Packing STL (<code>EarthAnimalKingdom_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
-   <p><a href="../_pdf/boxes/earth_animal_kingdom/EarthAnimalKingdom_packing_guide.pdf?v=c6a94bb0" download="EarthAnimalKingdom_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>EarthAnimalKingdom_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/earth_animal_kingdom/EarthAnimalKingdom_packing_guide.pdf?v=c6a94bb0" target="_blank" rel="noopener">📄 Open in new tab</a></p>
+   <p><a href="../_pdf/boxes/earth_animal_kingdom/EarthAnimalKingdom_packing_guide.pdf?v=d463f540" download="EarthAnimalKingdom_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>EarthAnimalKingdom_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/earth_animal_kingdom/EarthAnimalKingdom_packing_guide.pdf?v=d463f540" target="_blank" rel="noopener">📄 Open in new tab</a></p>
    <details style="margin-bottom:1.2em">
      <summary style="cursor:pointer;font-weight:600">Preview Packing Guide PDF</summary>
-     <iframe src="../_pdf/boxes/earth_animal_kingdom/EarthAnimalKingdom_packing_guide.pdf?v=c6a94bb0" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
+     <iframe src="../_pdf/boxes/earth_animal_kingdom/EarthAnimalKingdom_packing_guide.pdf?v=d463f540" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
    </details>
 
 Parts Overview
@@ -124,21 +124,21 @@ AnimalCardsBox
 
 **Assembled Box (AnimalCardsBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=5462f30a,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=5b617aa8
+.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=b8579968,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=5b617aa8
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=5462f30a" data-stl-combine="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=5462f30a,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=5b617aa8" download="AnimalCardsBox_assembled.stl">⬇ Download Assembled AnimalCardsBox STL (<code>AnimalCardsBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=b8579968" data-stl-combine="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=b8579968,../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_lid.stl?v=5b617aa8" download="AnimalCardsBox_assembled.stl">⬇ Download Assembled AnimalCardsBox STL (<code>AnimalCardsBox_assembled.stl</code>)</a></p>
 
 **Part: AnimalCardsBox Body**
 
-.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=5462f30a
+.. stl:: ../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=b8579968
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=5462f30a" download="AnimalCardsBox_body.stl">⬇ Download AnimalCardsBox Body STL (<code>AnimalCardsBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/earth_animal_kingdom/AnimalCardsBox_body.stl?v=b8579968" download="AnimalCardsBox_body.stl">⬇ Download AnimalCardsBox Body STL (<code>AnimalCardsBox_body.stl</code>)</a></p>
 
 **Part: AnimalCardsBox Lid**
 
