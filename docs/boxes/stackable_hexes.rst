@@ -15,12 +15,12 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnet_body.stl?v=4eb50f42,../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithTwoPartitions_body.stl?v=ac45fe1c,../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithThreePartitions_body.stl?v=a4f98394,../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithFourPartitions_body.stl?v=1f05fb45,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnet_body.stl?v=dc14eecd,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithTwoPartitions_body.stl?v=bece14ef,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithThreePartitions_body.stl?v=ac9d3dce,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithFourPartitions_body.stl?v=d1ae13c7
+.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnet_body.stl?v=9d36a661,../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithTwoPartitions_body.stl?v=09dbf34b,../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithThreePartitions_body.stl?v=9b14a09c,../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithFourPartitions_body.stl?v=dcbf5e55,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnet_body.stl?v=71c10b67,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithTwoPartitions_body.stl?v=4667dfe3,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithThreePartitions_body.stl?v=9a73675e,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithFourPartitions_body.stl?v=9cb407f3
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnet_body.stl?v=4eb50f42" data-stl-combine="../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnet_body.stl?v=4eb50f42,../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithTwoPartitions_body.stl?v=ac45fe1c,../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithThreePartitions_body.stl?v=a4f98394,../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithFourPartitions_body.stl?v=1f05fb45,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnet_body.stl?v=dc14eecd,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithTwoPartitions_body.stl?v=bece14ef,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithThreePartitions_body.stl?v=ac9d3dce,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithFourPartitions_body.stl?v=d1ae13c7" download="StackableHexes_full_packing.stl">⬇ Download Full Box Packing STL (<code>StackableHexes_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnet_body.stl?v=9d36a661" data-stl-combine="../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnet_body.stl?v=9d36a661,../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithTwoPartitions_body.stl?v=09dbf34b,../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithThreePartitions_body.stl?v=9b14a09c,../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithFourPartitions_body.stl?v=dcbf5e55,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnet_body.stl?v=71c10b67,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithTwoPartitions_body.stl?v=4667dfe3,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithThreePartitions_body.stl?v=9a73675e,../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithFourPartitions_body.stl?v=9cb407f3" download="StackableHexes_full_packing.stl">⬇ Download Full Box Packing STL (<code>StackableHexes_full_packing.stl</code>)</a></p>
 
 Parts Overview
 --------------
@@ -107,15 +107,16 @@ HexBoxSingle6x3RoundMagnet
 - **Packed Position**: ``(0, 0, 0)``
 - **Pieces / Contents**: 12x Hex Tiles
 - **Stackable Mode**: ``StackableMode.INSIDE``
+- **Compartments (1)**: ``Main`` (full interior)
 
 **Part: HexBoxSingle6x3RoundMagnet Body**
 
-.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnet_body.stl?v=4eb50f42
+.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnet_body.stl?v=9d36a661
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnet_body.stl?v=4eb50f42" download="HexBoxSingle6x3RoundMagnet_body.stl">⬇ Download HexBoxSingle6x3RoundMagnet Body STL (<code>HexBoxSingle6x3RoundMagnet_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnet_body.stl?v=9d36a661" download="HexBoxSingle6x3RoundMagnet_body.stl">⬇ Download HexBoxSingle6x3RoundMagnet Body STL (<code>HexBoxSingle6x3RoundMagnet_body.stl</code>)</a></p>
 
 .. _box-stackable_hexes-hexboxsingle6x3roundmagnetwithtwopartitions:
 
@@ -131,12 +132,12 @@ HexBoxSingle6x3RoundMagnetWithTwoPartitions
 
 **Part: HexBoxSingle6x3RoundMagnetWithTwoPartitions Body**
 
-.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithTwoPartitions_body.stl?v=ac45fe1c
+.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithTwoPartitions_body.stl?v=09dbf34b
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithTwoPartitions_body.stl?v=ac45fe1c" download="HexBoxSingle6x3RoundMagnetWithTwoPartitions_body.stl">⬇ Download HexBoxSingle6x3RoundMagnetWithTwoPartitions Body STL (<code>HexBoxSingle6x3RoundMagnetWithTwoPartitions_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithTwoPartitions_body.stl?v=09dbf34b" download="HexBoxSingle6x3RoundMagnetWithTwoPartitions_body.stl">⬇ Download HexBoxSingle6x3RoundMagnetWithTwoPartitions Body STL (<code>HexBoxSingle6x3RoundMagnetWithTwoPartitions_body.stl</code>)</a></p>
 
 .. _box-stackable_hexes-hexboxsingle6x3roundmagnetwiththreepartitions:
 
@@ -152,12 +153,12 @@ HexBoxSingle6x3RoundMagnetWithThreePartitions
 
 **Part: HexBoxSingle6x3RoundMagnetWithThreePartitions Body**
 
-.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithThreePartitions_body.stl?v=a4f98394
+.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithThreePartitions_body.stl?v=9b14a09c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithThreePartitions_body.stl?v=a4f98394" download="HexBoxSingle6x3RoundMagnetWithThreePartitions_body.stl">⬇ Download HexBoxSingle6x3RoundMagnetWithThreePartitions Body STL (<code>HexBoxSingle6x3RoundMagnetWithThreePartitions_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithThreePartitions_body.stl?v=9b14a09c" download="HexBoxSingle6x3RoundMagnetWithThreePartitions_body.stl">⬇ Download HexBoxSingle6x3RoundMagnetWithThreePartitions Body STL (<code>HexBoxSingle6x3RoundMagnetWithThreePartitions_body.stl</code>)</a></p>
 
 .. _box-stackable_hexes-hexboxsingle6x3roundmagnetwithfourpartitions:
 
@@ -173,12 +174,12 @@ HexBoxSingle6x3RoundMagnetWithFourPartitions
 
 **Part: HexBoxSingle6x3RoundMagnetWithFourPartitions Body**
 
-.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithFourPartitions_body.stl?v=1f05fb45
+.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithFourPartitions_body.stl?v=dcbf5e55
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithFourPartitions_body.stl?v=1f05fb45" download="HexBoxSingle6x3RoundMagnetWithFourPartitions_body.stl">⬇ Download HexBoxSingle6x3RoundMagnetWithFourPartitions Body STL (<code>HexBoxSingle6x3RoundMagnetWithFourPartitions_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle6x3RoundMagnetWithFourPartitions_body.stl?v=dcbf5e55" download="HexBoxSingle6x3RoundMagnetWithFourPartitions_body.stl">⬇ Download HexBoxSingle6x3RoundMagnetWithFourPartitions Body STL (<code>HexBoxSingle6x3RoundMagnetWithFourPartitions_body.stl</code>)</a></p>
 
 .. _box-stackable_hexes-hexboxsingle10x5x2rectmagnet:
 
@@ -190,15 +191,16 @@ HexBoxSingle10x5x2RectMagnet
 - **Packed Position**: ``(440, 0, 0)``
 - **Pieces / Contents**: 12x Hex Tiles
 - **Stackable Mode**: ``StackableMode.INSIDE``
+- **Compartments (1)**: ``Main`` (full interior)
 
 **Part: HexBoxSingle10x5x2RectMagnet Body**
 
-.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnet_body.stl?v=dc14eecd
+.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnet_body.stl?v=71c10b67
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnet_body.stl?v=dc14eecd" download="HexBoxSingle10x5x2RectMagnet_body.stl">⬇ Download HexBoxSingle10x5x2RectMagnet Body STL (<code>HexBoxSingle10x5x2RectMagnet_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnet_body.stl?v=71c10b67" download="HexBoxSingle10x5x2RectMagnet_body.stl">⬇ Download HexBoxSingle10x5x2RectMagnet Body STL (<code>HexBoxSingle10x5x2RectMagnet_body.stl</code>)</a></p>
 
 .. _box-stackable_hexes-hexboxsingle10x5x2rectmagnetwithtwopartitions:
 
@@ -214,12 +216,12 @@ HexBoxSingle10x5x2RectMagnetWithTwoPartitions
 
 **Part: HexBoxSingle10x5x2RectMagnetWithTwoPartitions Body**
 
-.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithTwoPartitions_body.stl?v=bece14ef
+.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithTwoPartitions_body.stl?v=4667dfe3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithTwoPartitions_body.stl?v=bece14ef" download="HexBoxSingle10x5x2RectMagnetWithTwoPartitions_body.stl">⬇ Download HexBoxSingle10x5x2RectMagnetWithTwoPartitions Body STL (<code>HexBoxSingle10x5x2RectMagnetWithTwoPartitions_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithTwoPartitions_body.stl?v=4667dfe3" download="HexBoxSingle10x5x2RectMagnetWithTwoPartitions_body.stl">⬇ Download HexBoxSingle10x5x2RectMagnetWithTwoPartitions Body STL (<code>HexBoxSingle10x5x2RectMagnetWithTwoPartitions_body.stl</code>)</a></p>
 
 .. _box-stackable_hexes-hexboxsingle10x5x2rectmagnetwiththreepartitions:
 
@@ -235,12 +237,12 @@ HexBoxSingle10x5x2RectMagnetWithThreePartitions
 
 **Part: HexBoxSingle10x5x2RectMagnetWithThreePartitions Body**
 
-.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithThreePartitions_body.stl?v=ac9d3dce
+.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithThreePartitions_body.stl?v=9a73675e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithThreePartitions_body.stl?v=ac9d3dce" download="HexBoxSingle10x5x2RectMagnetWithThreePartitions_body.stl">⬇ Download HexBoxSingle10x5x2RectMagnetWithThreePartitions Body STL (<code>HexBoxSingle10x5x2RectMagnetWithThreePartitions_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithThreePartitions_body.stl?v=9a73675e" download="HexBoxSingle10x5x2RectMagnetWithThreePartitions_body.stl">⬇ Download HexBoxSingle10x5x2RectMagnetWithThreePartitions Body STL (<code>HexBoxSingle10x5x2RectMagnetWithThreePartitions_body.stl</code>)</a></p>
 
 .. _box-stackable_hexes-hexboxsingle10x5x2rectmagnetwithfourpartitions:
 
@@ -256,9 +258,9 @@ HexBoxSingle10x5x2RectMagnetWithFourPartitions
 
 **Part: HexBoxSingle10x5x2RectMagnetWithFourPartitions Body**
 
-.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithFourPartitions_body.stl?v=d1ae13c7
+.. stl:: ../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithFourPartitions_body.stl?v=9cb407f3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithFourPartitions_body.stl?v=d1ae13c7" download="HexBoxSingle10x5x2RectMagnetWithFourPartitions_body.stl">⬇ Download HexBoxSingle10x5x2RectMagnetWithFourPartitions Body STL (<code>HexBoxSingle10x5x2RectMagnetWithFourPartitions_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/stackable_hexes/HexBoxSingle10x5x2RectMagnetWithFourPartitions_body.stl?v=9cb407f3" download="HexBoxSingle10x5x2RectMagnetWithFourPartitions_body.stl">⬇ Download HexBoxSingle10x5x2RectMagnetWithFourPartitions Body STL (<code>HexBoxSingle10x5x2RectMagnetWithFourPartitions_body.stl</code>)</a></p>

@@ -706,7 +706,7 @@ project.box(
 )
 
 project.box(
-    BoxType.CAP,
+    BoxType.SLIPOVER,
     "ResourceBox_Money",
     size=(money_box_width, money_box_length, money_box_height),
     position=(indicator_box_width, y_row4, 0.0),

@@ -485,10 +485,11 @@ def _extra_bits_elements() -> tuple[CompartmentElement, ...]:
 
 
 extra_bits = project.box(
-    BoxType.CAP,
+    BoxType.SLIDING,
     "ExtraBitsBox",
     size=(extra_bits_box_width, extra_bits_box_length, extra_bits_box_height),
     position=(board_width, 0.0, 0.0),
+    lid_slide_axis="y",
     lid=_biome_lid("Biome", "olivedrab", narrow=True),
 )
 extra_bits.compartment(

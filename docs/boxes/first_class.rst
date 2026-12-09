@@ -16,19 +16,19 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=1661b40b,../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=f8e9ab96,../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=9a9a9a03,../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=1694e75a,../_stl/boxes/first_class/PlayerBox_red_body.stl?v=68b5ead3,../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=68f4e914,../_stl/boxes/first_class/PlayerBox_green_body.stl?v=6a9080cf,../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=a747785f,../_stl/boxes/first_class/MoneyBox_body.stl?v=b8948bb4,../_stl/boxes/first_class/MoneyBox_lid.stl?v=cb8f61b8,../_stl/boxes/first_class/EvidenceBox_body.stl?v=0e187003,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb,../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=f8d6ee13,../_stl/boxes/first_class/CardBox_ModuleA_lid.stl?v=5c202066,../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=99f1967c,../_stl/boxes/first_class/CardBox_ModuleB_lid.stl?v=b518a65a,../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=76287eb5,../_stl/boxes/first_class/CardBox_ModuleC_lid.stl?v=2726b0f8,../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=e524b766,../_stl/boxes/first_class/CardBox_ModuleD_lid.stl?v=d2d9c12e,../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=3760dda9,../_stl/boxes/first_class/CardBox_ModuleE_lid.stl?v=03ff1777,../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=f6c9367d,../_stl/boxes/first_class/CardBox_BaseCards_1_lid.stl?v=0eb33fe5,../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=d4f91ef0,../_stl/boxes/first_class/CardBox_BaseCards_2_lid.stl?v=538f074f,../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=2c9d2bd2,../_stl/boxes/first_class/CardBox_EvidenceAndMail_lid.stl?v=e55ae6ca,../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=8c94be16,../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=9bfd0bf0,../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=1c7607c0,../_stl/boxes/first_class/CardBox_Railroad01_lid.stl?v=b66898af,../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=63a8e0bc,../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=9d0716ba,../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=b2edb0d7,../_stl/boxes/first_class/CardBox_Whodunit_lid.stl?v=44e37fbe,../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=b76d5a8e,../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=97cfac05,../_stl/boxes/first_class/StartTileCardBox_body.stl?v=dfbe57d3,../_stl/boxes/first_class/StartTileCardBox_lid.stl?v=9e1b8dd7,../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c,../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=028a1903,../_stl/boxes/first_class/spacer_1.stl?v=2829c31f,../_stl/boxes/first_class/spacer_2.stl?v=512b6489
+.. stl:: ../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=1661b40b,../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=d90624a2,../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=9a9a9a03,../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=bc8bc518,../_stl/boxes/first_class/PlayerBox_red_body.stl?v=68b5ead3,../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=144bf93c,../_stl/boxes/first_class/PlayerBox_green_body.stl?v=6a9080cf,../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=5e6a3485,../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb,../_stl/boxes/first_class/MoneyBox_lid.stl?v=c99c9ea9,../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb,../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=b708c0b2,../_stl/boxes/first_class/CardBox_ModuleA_lid.stl?v=5c202066,../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=608aaa2f,../_stl/boxes/first_class/CardBox_ModuleB_lid.stl?v=b518a65a,../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=35d78c2d,../_stl/boxes/first_class/CardBox_ModuleC_lid.stl?v=2726b0f8,../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=134a933c,../_stl/boxes/first_class/CardBox_ModuleD_lid.stl?v=d2d9c12e,../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=d504db69,../_stl/boxes/first_class/CardBox_ModuleE_lid.stl?v=03ff1777,../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=eafe6e54,../_stl/boxes/first_class/CardBox_BaseCards_1_lid.stl?v=0eb33fe5,../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=36dfff62,../_stl/boxes/first_class/CardBox_BaseCards_2_lid.stl?v=538f074f,../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=e1243bba,../_stl/boxes/first_class/CardBox_EvidenceAndMail_lid.stl?v=e55ae6ca,../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=d47d086e,../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=f3cb19b1,../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=f5c9f340,../_stl/boxes/first_class/CardBox_Railroad01_lid.stl?v=b66898af,../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=68c187f6,../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=d0fff43c,../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=dc8eece3,../_stl/boxes/first_class/CardBox_Whodunit_lid.stl?v=44e37fbe,../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=be17799f,../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=52e4fb30,../_stl/boxes/first_class/StartTileCardBox_body.stl?v=dfbe57d3,../_stl/boxes/first_class/StartTileCardBox_lid.stl?v=9e1b8dd7,../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c,../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=bf88b44e,../_stl/boxes/first_class/spacer_1.stl?v=2829c31f,../_stl/boxes/first_class/spacer_2.stl?v=512b6489
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=1661b40b" data-stl-combine="../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=1661b40b,../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=f8e9ab96,../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=9a9a9a03,../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=1694e75a,../_stl/boxes/first_class/PlayerBox_red_body.stl?v=68b5ead3,../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=68f4e914,../_stl/boxes/first_class/PlayerBox_green_body.stl?v=6a9080cf,../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=a747785f,../_stl/boxes/first_class/MoneyBox_body.stl?v=b8948bb4,../_stl/boxes/first_class/MoneyBox_lid.stl?v=cb8f61b8,../_stl/boxes/first_class/EvidenceBox_body.stl?v=0e187003,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb,../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=f8d6ee13,../_stl/boxes/first_class/CardBox_ModuleA_lid.stl?v=5c202066,../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=99f1967c,../_stl/boxes/first_class/CardBox_ModuleB_lid.stl?v=b518a65a,../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=76287eb5,../_stl/boxes/first_class/CardBox_ModuleC_lid.stl?v=2726b0f8,../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=e524b766,../_stl/boxes/first_class/CardBox_ModuleD_lid.stl?v=d2d9c12e,../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=3760dda9,../_stl/boxes/first_class/CardBox_ModuleE_lid.stl?v=03ff1777,../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=f6c9367d,../_stl/boxes/first_class/CardBox_BaseCards_1_lid.stl?v=0eb33fe5,../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=d4f91ef0,../_stl/boxes/first_class/CardBox_BaseCards_2_lid.stl?v=538f074f,../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=2c9d2bd2,../_stl/boxes/first_class/CardBox_EvidenceAndMail_lid.stl?v=e55ae6ca,../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=8c94be16,../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=9bfd0bf0,../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=1c7607c0,../_stl/boxes/first_class/CardBox_Railroad01_lid.stl?v=b66898af,../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=63a8e0bc,../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=9d0716ba,../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=b2edb0d7,../_stl/boxes/first_class/CardBox_Whodunit_lid.stl?v=44e37fbe,../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=b76d5a8e,../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=97cfac05,../_stl/boxes/first_class/StartTileCardBox_body.stl?v=dfbe57d3,../_stl/boxes/first_class/StartTileCardBox_lid.stl?v=9e1b8dd7,../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c,../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=028a1903,../_stl/boxes/first_class/spacer_1.stl?v=2829c31f,../_stl/boxes/first_class/spacer_2.stl?v=512b6489" download="FirstClass_full_packing.stl">⬇ Download Full Box Packing STL (<code>FirstClass_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=1661b40b" data-stl-combine="../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=1661b40b,../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=d90624a2,../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=9a9a9a03,../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=bc8bc518,../_stl/boxes/first_class/PlayerBox_red_body.stl?v=68b5ead3,../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=144bf93c,../_stl/boxes/first_class/PlayerBox_green_body.stl?v=6a9080cf,../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=5e6a3485,../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb,../_stl/boxes/first_class/MoneyBox_lid.stl?v=c99c9ea9,../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb,../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=b708c0b2,../_stl/boxes/first_class/CardBox_ModuleA_lid.stl?v=5c202066,../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=608aaa2f,../_stl/boxes/first_class/CardBox_ModuleB_lid.stl?v=b518a65a,../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=35d78c2d,../_stl/boxes/first_class/CardBox_ModuleC_lid.stl?v=2726b0f8,../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=134a933c,../_stl/boxes/first_class/CardBox_ModuleD_lid.stl?v=d2d9c12e,../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=d504db69,../_stl/boxes/first_class/CardBox_ModuleE_lid.stl?v=03ff1777,../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=eafe6e54,../_stl/boxes/first_class/CardBox_BaseCards_1_lid.stl?v=0eb33fe5,../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=36dfff62,../_stl/boxes/first_class/CardBox_BaseCards_2_lid.stl?v=538f074f,../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=e1243bba,../_stl/boxes/first_class/CardBox_EvidenceAndMail_lid.stl?v=e55ae6ca,../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=d47d086e,../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=f3cb19b1,../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=f5c9f340,../_stl/boxes/first_class/CardBox_Railroad01_lid.stl?v=b66898af,../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=68c187f6,../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=d0fff43c,../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=dc8eece3,../_stl/boxes/first_class/CardBox_Whodunit_lid.stl?v=44e37fbe,../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=be17799f,../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=52e4fb30,../_stl/boxes/first_class/StartTileCardBox_body.stl?v=dfbe57d3,../_stl/boxes/first_class/StartTileCardBox_lid.stl?v=9e1b8dd7,../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c,../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=bf88b44e,../_stl/boxes/first_class/spacer_1.stl?v=2829c31f,../_stl/boxes/first_class/spacer_2.stl?v=512b6489" download="FirstClass_full_packing.stl">⬇ Download Full Box Packing STL (<code>FirstClass_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
-   <p><a href="../_pdf/boxes/first_class/FirstClass_packing_guide.pdf?v=66f43538" download="FirstClass_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>FirstClass_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/first_class/FirstClass_packing_guide.pdf?v=66f43538" target="_blank" rel="noopener">📄 Open in new tab</a></p>
+   <p><a href="../_pdf/boxes/first_class/FirstClass_packing_guide.pdf?v=367bd662" download="FirstClass_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>FirstClass_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/first_class/FirstClass_packing_guide.pdf?v=367bd662" target="_blank" rel="noopener">📄 Open in new tab</a></p>
    <details style="margin-bottom:1.2em">
      <summary style="cursor:pointer;font-weight:600">Preview Packing Guide PDF</summary>
-     <iframe src="../_pdf/boxes/first_class/FirstClass_packing_guide.pdf?v=66f43538" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
+     <iframe src="../_pdf/boxes/first_class/FirstClass_packing_guide.pdf?v=367bd662" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
    </details>
 
 Parts Overview
@@ -257,12 +257,12 @@ PlayerBox_yellow
 
 **Assembled Box (PlayerBox_yellow — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=1661b40b,../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=f8e9ab96
+.. stl:: ../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=1661b40b,../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=d90624a2
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=1661b40b" data-stl-combine="../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=1661b40b,../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=f8e9ab96" download="PlayerBox_yellow_assembled.stl">⬇ Download Assembled PlayerBox_yellow STL (<code>PlayerBox_yellow_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=1661b40b" data-stl-combine="../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=1661b40b,../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=d90624a2" download="PlayerBox_yellow_assembled.stl">⬇ Download Assembled PlayerBox_yellow STL (<code>PlayerBox_yellow_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_yellow Body**
 
@@ -275,12 +275,12 @@ PlayerBox_yellow
 
 **Part: PlayerBox_yellow Lid**
 
-.. stl:: ../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=f8e9ab96
+.. stl:: ../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=d90624a2
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=f8e9ab96" download="PlayerBox_yellow_lid.stl">⬇ Download PlayerBox_yellow Lid STL (<code>PlayerBox_yellow_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=d90624a2" download="PlayerBox_yellow_lid.stl">⬇ Download PlayerBox_yellow Lid STL (<code>PlayerBox_yellow_lid.stl</code>)</a></p>
 
 .. _box-first_class-playerbox_blue:
 
@@ -295,12 +295,12 @@ PlayerBox_blue
 
 **Assembled Box (PlayerBox_blue — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=9a9a9a03,../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=1694e75a
+.. stl:: ../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=9a9a9a03,../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=bc8bc518
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=9a9a9a03" data-stl-combine="../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=9a9a9a03,../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=1694e75a" download="PlayerBox_blue_assembled.stl">⬇ Download Assembled PlayerBox_blue STL (<code>PlayerBox_blue_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=9a9a9a03" data-stl-combine="../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=9a9a9a03,../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=bc8bc518" download="PlayerBox_blue_assembled.stl">⬇ Download Assembled PlayerBox_blue STL (<code>PlayerBox_blue_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_blue Body**
 
@@ -313,12 +313,12 @@ PlayerBox_blue
 
 **Part: PlayerBox_blue Lid**
 
-.. stl:: ../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=1694e75a
+.. stl:: ../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=bc8bc518
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=1694e75a" download="PlayerBox_blue_lid.stl">⬇ Download PlayerBox_blue Lid STL (<code>PlayerBox_blue_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=bc8bc518" download="PlayerBox_blue_lid.stl">⬇ Download PlayerBox_blue Lid STL (<code>PlayerBox_blue_lid.stl</code>)</a></p>
 
 .. _box-first_class-playerbox_red:
 
@@ -333,12 +333,12 @@ PlayerBox_red
 
 **Assembled Box (PlayerBox_red — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/PlayerBox_red_body.stl?v=68b5ead3,../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=68f4e914
+.. stl:: ../_stl/boxes/first_class/PlayerBox_red_body.stl?v=68b5ead3,../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=144bf93c
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/PlayerBox_red_body.stl?v=68b5ead3" data-stl-combine="../_stl/boxes/first_class/PlayerBox_red_body.stl?v=68b5ead3,../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=68f4e914" download="PlayerBox_red_assembled.stl">⬇ Download Assembled PlayerBox_red STL (<code>PlayerBox_red_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/PlayerBox_red_body.stl?v=68b5ead3" data-stl-combine="../_stl/boxes/first_class/PlayerBox_red_body.stl?v=68b5ead3,../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=144bf93c" download="PlayerBox_red_assembled.stl">⬇ Download Assembled PlayerBox_red STL (<code>PlayerBox_red_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_red Body**
 
@@ -351,12 +351,12 @@ PlayerBox_red
 
 **Part: PlayerBox_red Lid**
 
-.. stl:: ../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=68f4e914
+.. stl:: ../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=144bf93c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=68f4e914" download="PlayerBox_red_lid.stl">⬇ Download PlayerBox_red Lid STL (<code>PlayerBox_red_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=144bf93c" download="PlayerBox_red_lid.stl">⬇ Download PlayerBox_red Lid STL (<code>PlayerBox_red_lid.stl</code>)</a></p>
 
 .. _box-first_class-playerbox_green:
 
@@ -371,12 +371,12 @@ PlayerBox_green
 
 **Assembled Box (PlayerBox_green — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/PlayerBox_green_body.stl?v=6a9080cf,../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=a747785f
+.. stl:: ../_stl/boxes/first_class/PlayerBox_green_body.stl?v=6a9080cf,../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=5e6a3485
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/PlayerBox_green_body.stl?v=6a9080cf" data-stl-combine="../_stl/boxes/first_class/PlayerBox_green_body.stl?v=6a9080cf,../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=a747785f" download="PlayerBox_green_assembled.stl">⬇ Download Assembled PlayerBox_green STL (<code>PlayerBox_green_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/PlayerBox_green_body.stl?v=6a9080cf" data-stl-combine="../_stl/boxes/first_class/PlayerBox_green_body.stl?v=6a9080cf,../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=5e6a3485" download="PlayerBox_green_assembled.stl">⬇ Download Assembled PlayerBox_green STL (<code>PlayerBox_green_assembled.stl</code>)</a></p>
 
 **Part: PlayerBox_green Body**
 
@@ -389,12 +389,12 @@ PlayerBox_green
 
 **Part: PlayerBox_green Lid**
 
-.. stl:: ../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=a747785f
+.. stl:: ../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=5e6a3485
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=a747785f" download="PlayerBox_green_lid.stl">⬇ Download PlayerBox_green Lid STL (<code>PlayerBox_green_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=5e6a3485" download="PlayerBox_green_lid.stl">⬇ Download PlayerBox_green Lid STL (<code>PlayerBox_green_lid.stl</code>)</a></p>
 
 .. _box-first_class-moneybox:
 
@@ -409,30 +409,30 @@ MoneyBox
 
 **Assembled Box (MoneyBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/MoneyBox_body.stl?v=b8948bb4,../_stl/boxes/first_class/MoneyBox_lid.stl?v=cb8f61b8
+.. stl:: ../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb,../_stl/boxes/first_class/MoneyBox_lid.stl?v=c99c9ea9
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/MoneyBox_body.stl?v=b8948bb4" data-stl-combine="../_stl/boxes/first_class/MoneyBox_body.stl?v=b8948bb4,../_stl/boxes/first_class/MoneyBox_lid.stl?v=cb8f61b8" download="MoneyBox_assembled.stl">⬇ Download Assembled MoneyBox STL (<code>MoneyBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb" data-stl-combine="../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb,../_stl/boxes/first_class/MoneyBox_lid.stl?v=c99c9ea9" download="MoneyBox_assembled.stl">⬇ Download Assembled MoneyBox STL (<code>MoneyBox_assembled.stl</code>)</a></p>
 
 **Part: MoneyBox Body**
 
-.. stl:: ../_stl/boxes/first_class/MoneyBox_body.stl?v=b8948bb4
+.. stl:: ../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/MoneyBox_body.stl?v=b8948bb4" download="MoneyBox_body.stl">⬇ Download MoneyBox Body STL (<code>MoneyBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb" download="MoneyBox_body.stl">⬇ Download MoneyBox Body STL (<code>MoneyBox_body.stl</code>)</a></p>
 
 **Part: MoneyBox Lid**
 
-.. stl:: ../_stl/boxes/first_class/MoneyBox_lid.stl?v=cb8f61b8
+.. stl:: ../_stl/boxes/first_class/MoneyBox_lid.stl?v=c99c9ea9
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/MoneyBox_lid.stl?v=cb8f61b8" download="MoneyBox_lid.stl">⬇ Download MoneyBox Lid STL (<code>MoneyBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/MoneyBox_lid.stl?v=c99c9ea9" download="MoneyBox_lid.stl">⬇ Download MoneyBox Lid STL (<code>MoneyBox_lid.stl</code>)</a></p>
 
 .. _box-first_class-evidencebox:
 
@@ -447,21 +447,21 @@ EvidenceBox
 
 **Assembled Box (EvidenceBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/EvidenceBox_body.stl?v=0e187003,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb
+.. stl:: ../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/EvidenceBox_body.stl?v=0e187003" data-stl-combine="../_stl/boxes/first_class/EvidenceBox_body.stl?v=0e187003,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb" download="EvidenceBox_assembled.stl">⬇ Download Assembled EvidenceBox STL (<code>EvidenceBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37" data-stl-combine="../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb" download="EvidenceBox_assembled.stl">⬇ Download Assembled EvidenceBox STL (<code>EvidenceBox_assembled.stl</code>)</a></p>
 
 **Part: EvidenceBox Body**
 
-.. stl:: ../_stl/boxes/first_class/EvidenceBox_body.stl?v=0e187003
+.. stl:: ../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/EvidenceBox_body.stl?v=0e187003" download="EvidenceBox_body.stl">⬇ Download EvidenceBox Body STL (<code>EvidenceBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37" download="EvidenceBox_body.stl">⬇ Download EvidenceBox Body STL (<code>EvidenceBox_body.stl</code>)</a></p>
 
 **Part: EvidenceBox Lid**
 
@@ -485,21 +485,21 @@ CardBox_ModuleA
 
 **Assembled Box (CardBox_ModuleA — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=f8d6ee13,../_stl/boxes/first_class/CardBox_ModuleA_lid.stl?v=5c202066
+.. stl:: ../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=b708c0b2,../_stl/boxes/first_class/CardBox_ModuleA_lid.stl?v=5c202066
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=f8d6ee13" data-stl-combine="../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=f8d6ee13,../_stl/boxes/first_class/CardBox_ModuleA_lid.stl?v=5c202066" download="CardBox_ModuleA_assembled.stl">⬇ Download Assembled CardBox_ModuleA STL (<code>CardBox_ModuleA_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=b708c0b2" data-stl-combine="../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=b708c0b2,../_stl/boxes/first_class/CardBox_ModuleA_lid.stl?v=5c202066" download="CardBox_ModuleA_assembled.stl">⬇ Download Assembled CardBox_ModuleA STL (<code>CardBox_ModuleA_assembled.stl</code>)</a></p>
 
 **Part: CardBox_ModuleA Body**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=f8d6ee13
+.. stl:: ../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=b708c0b2
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=f8d6ee13" download="CardBox_ModuleA_body.stl">⬇ Download CardBox_ModuleA Body STL (<code>CardBox_ModuleA_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=b708c0b2" download="CardBox_ModuleA_body.stl">⬇ Download CardBox_ModuleA Body STL (<code>CardBox_ModuleA_body.stl</code>)</a></p>
 
 **Part: CardBox_ModuleA Lid**
 
@@ -523,21 +523,21 @@ CardBox_ModuleB
 
 **Assembled Box (CardBox_ModuleB — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=99f1967c,../_stl/boxes/first_class/CardBox_ModuleB_lid.stl?v=b518a65a
+.. stl:: ../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=608aaa2f,../_stl/boxes/first_class/CardBox_ModuleB_lid.stl?v=b518a65a
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=99f1967c" data-stl-combine="../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=99f1967c,../_stl/boxes/first_class/CardBox_ModuleB_lid.stl?v=b518a65a" download="CardBox_ModuleB_assembled.stl">⬇ Download Assembled CardBox_ModuleB STL (<code>CardBox_ModuleB_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=608aaa2f" data-stl-combine="../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=608aaa2f,../_stl/boxes/first_class/CardBox_ModuleB_lid.stl?v=b518a65a" download="CardBox_ModuleB_assembled.stl">⬇ Download Assembled CardBox_ModuleB STL (<code>CardBox_ModuleB_assembled.stl</code>)</a></p>
 
 **Part: CardBox_ModuleB Body**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=99f1967c
+.. stl:: ../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=608aaa2f
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=99f1967c" download="CardBox_ModuleB_body.stl">⬇ Download CardBox_ModuleB Body STL (<code>CardBox_ModuleB_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=608aaa2f" download="CardBox_ModuleB_body.stl">⬇ Download CardBox_ModuleB Body STL (<code>CardBox_ModuleB_body.stl</code>)</a></p>
 
 **Part: CardBox_ModuleB Lid**
 
@@ -561,21 +561,21 @@ CardBox_ModuleC
 
 **Assembled Box (CardBox_ModuleC — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=76287eb5,../_stl/boxes/first_class/CardBox_ModuleC_lid.stl?v=2726b0f8
+.. stl:: ../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=35d78c2d,../_stl/boxes/first_class/CardBox_ModuleC_lid.stl?v=2726b0f8
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=76287eb5" data-stl-combine="../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=76287eb5,../_stl/boxes/first_class/CardBox_ModuleC_lid.stl?v=2726b0f8" download="CardBox_ModuleC_assembled.stl">⬇ Download Assembled CardBox_ModuleC STL (<code>CardBox_ModuleC_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=35d78c2d" data-stl-combine="../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=35d78c2d,../_stl/boxes/first_class/CardBox_ModuleC_lid.stl?v=2726b0f8" download="CardBox_ModuleC_assembled.stl">⬇ Download Assembled CardBox_ModuleC STL (<code>CardBox_ModuleC_assembled.stl</code>)</a></p>
 
 **Part: CardBox_ModuleC Body**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=76287eb5
+.. stl:: ../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=35d78c2d
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=76287eb5" download="CardBox_ModuleC_body.stl">⬇ Download CardBox_ModuleC Body STL (<code>CardBox_ModuleC_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=35d78c2d" download="CardBox_ModuleC_body.stl">⬇ Download CardBox_ModuleC Body STL (<code>CardBox_ModuleC_body.stl</code>)</a></p>
 
 **Part: CardBox_ModuleC Lid**
 
@@ -599,21 +599,21 @@ CardBox_ModuleD
 
 **Assembled Box (CardBox_ModuleD — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=e524b766,../_stl/boxes/first_class/CardBox_ModuleD_lid.stl?v=d2d9c12e
+.. stl:: ../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=134a933c,../_stl/boxes/first_class/CardBox_ModuleD_lid.stl?v=d2d9c12e
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=e524b766" data-stl-combine="../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=e524b766,../_stl/boxes/first_class/CardBox_ModuleD_lid.stl?v=d2d9c12e" download="CardBox_ModuleD_assembled.stl">⬇ Download Assembled CardBox_ModuleD STL (<code>CardBox_ModuleD_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=134a933c" data-stl-combine="../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=134a933c,../_stl/boxes/first_class/CardBox_ModuleD_lid.stl?v=d2d9c12e" download="CardBox_ModuleD_assembled.stl">⬇ Download Assembled CardBox_ModuleD STL (<code>CardBox_ModuleD_assembled.stl</code>)</a></p>
 
 **Part: CardBox_ModuleD Body**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=e524b766
+.. stl:: ../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=134a933c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=e524b766" download="CardBox_ModuleD_body.stl">⬇ Download CardBox_ModuleD Body STL (<code>CardBox_ModuleD_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=134a933c" download="CardBox_ModuleD_body.stl">⬇ Download CardBox_ModuleD Body STL (<code>CardBox_ModuleD_body.stl</code>)</a></p>
 
 **Part: CardBox_ModuleD Lid**
 
@@ -637,21 +637,21 @@ CardBox_ModuleE
 
 **Assembled Box (CardBox_ModuleE — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=3760dda9,../_stl/boxes/first_class/CardBox_ModuleE_lid.stl?v=03ff1777
+.. stl:: ../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=d504db69,../_stl/boxes/first_class/CardBox_ModuleE_lid.stl?v=03ff1777
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=3760dda9" data-stl-combine="../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=3760dda9,../_stl/boxes/first_class/CardBox_ModuleE_lid.stl?v=03ff1777" download="CardBox_ModuleE_assembled.stl">⬇ Download Assembled CardBox_ModuleE STL (<code>CardBox_ModuleE_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=d504db69" data-stl-combine="../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=d504db69,../_stl/boxes/first_class/CardBox_ModuleE_lid.stl?v=03ff1777" download="CardBox_ModuleE_assembled.stl">⬇ Download Assembled CardBox_ModuleE STL (<code>CardBox_ModuleE_assembled.stl</code>)</a></p>
 
 **Part: CardBox_ModuleE Body**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=3760dda9
+.. stl:: ../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=d504db69
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=3760dda9" download="CardBox_ModuleE_body.stl">⬇ Download CardBox_ModuleE Body STL (<code>CardBox_ModuleE_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=d504db69" download="CardBox_ModuleE_body.stl">⬇ Download CardBox_ModuleE Body STL (<code>CardBox_ModuleE_body.stl</code>)</a></p>
 
 **Part: CardBox_ModuleE Lid**
 
@@ -675,21 +675,21 @@ CardBox_BaseCards_1
 
 **Assembled Box (CardBox_BaseCards_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=f6c9367d,../_stl/boxes/first_class/CardBox_BaseCards_1_lid.stl?v=0eb33fe5
+.. stl:: ../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=eafe6e54,../_stl/boxes/first_class/CardBox_BaseCards_1_lid.stl?v=0eb33fe5
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=f6c9367d" data-stl-combine="../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=f6c9367d,../_stl/boxes/first_class/CardBox_BaseCards_1_lid.stl?v=0eb33fe5" download="CardBox_BaseCards_1_assembled.stl">⬇ Download Assembled CardBox_BaseCards_1 STL (<code>CardBox_BaseCards_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=eafe6e54" data-stl-combine="../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=eafe6e54,../_stl/boxes/first_class/CardBox_BaseCards_1_lid.stl?v=0eb33fe5" download="CardBox_BaseCards_1_assembled.stl">⬇ Download Assembled CardBox_BaseCards_1 STL (<code>CardBox_BaseCards_1_assembled.stl</code>)</a></p>
 
 **Part: CardBox_BaseCards_1 Body**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=f6c9367d
+.. stl:: ../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=eafe6e54
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=f6c9367d" download="CardBox_BaseCards_1_body.stl">⬇ Download CardBox_BaseCards_1 Body STL (<code>CardBox_BaseCards_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=eafe6e54" download="CardBox_BaseCards_1_body.stl">⬇ Download CardBox_BaseCards_1 Body STL (<code>CardBox_BaseCards_1_body.stl</code>)</a></p>
 
 **Part: CardBox_BaseCards_1 Lid**
 
@@ -713,21 +713,21 @@ CardBox_BaseCards_2
 
 **Assembled Box (CardBox_BaseCards_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=d4f91ef0,../_stl/boxes/first_class/CardBox_BaseCards_2_lid.stl?v=538f074f
+.. stl:: ../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=36dfff62,../_stl/boxes/first_class/CardBox_BaseCards_2_lid.stl?v=538f074f
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=d4f91ef0" data-stl-combine="../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=d4f91ef0,../_stl/boxes/first_class/CardBox_BaseCards_2_lid.stl?v=538f074f" download="CardBox_BaseCards_2_assembled.stl">⬇ Download Assembled CardBox_BaseCards_2 STL (<code>CardBox_BaseCards_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=36dfff62" data-stl-combine="../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=36dfff62,../_stl/boxes/first_class/CardBox_BaseCards_2_lid.stl?v=538f074f" download="CardBox_BaseCards_2_assembled.stl">⬇ Download Assembled CardBox_BaseCards_2 STL (<code>CardBox_BaseCards_2_assembled.stl</code>)</a></p>
 
 **Part: CardBox_BaseCards_2 Body**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=d4f91ef0
+.. stl:: ../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=36dfff62
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=d4f91ef0" download="CardBox_BaseCards_2_body.stl">⬇ Download CardBox_BaseCards_2 Body STL (<code>CardBox_BaseCards_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=36dfff62" download="CardBox_BaseCards_2_body.stl">⬇ Download CardBox_BaseCards_2 Body STL (<code>CardBox_BaseCards_2_body.stl</code>)</a></p>
 
 **Part: CardBox_BaseCards_2 Lid**
 
@@ -751,21 +751,21 @@ CardBox_EvidenceAndMail
 
 **Assembled Box (CardBox_EvidenceAndMail — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=2c9d2bd2,../_stl/boxes/first_class/CardBox_EvidenceAndMail_lid.stl?v=e55ae6ca
+.. stl:: ../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=e1243bba,../_stl/boxes/first_class/CardBox_EvidenceAndMail_lid.stl?v=e55ae6ca
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=2c9d2bd2" data-stl-combine="../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=2c9d2bd2,../_stl/boxes/first_class/CardBox_EvidenceAndMail_lid.stl?v=e55ae6ca" download="CardBox_EvidenceAndMail_assembled.stl">⬇ Download Assembled CardBox_EvidenceAndMail STL (<code>CardBox_EvidenceAndMail_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=e1243bba" data-stl-combine="../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=e1243bba,../_stl/boxes/first_class/CardBox_EvidenceAndMail_lid.stl?v=e55ae6ca" download="CardBox_EvidenceAndMail_assembled.stl">⬇ Download Assembled CardBox_EvidenceAndMail STL (<code>CardBox_EvidenceAndMail_assembled.stl</code>)</a></p>
 
 **Part: CardBox_EvidenceAndMail Body**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=2c9d2bd2
+.. stl:: ../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=e1243bba
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=2c9d2bd2" download="CardBox_EvidenceAndMail_body.stl">⬇ Download CardBox_EvidenceAndMail Body STL (<code>CardBox_EvidenceAndMail_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=e1243bba" download="CardBox_EvidenceAndMail_body.stl">⬇ Download CardBox_EvidenceAndMail Body STL (<code>CardBox_EvidenceAndMail_body.stl</code>)</a></p>
 
 **Part: CardBox_EvidenceAndMail Lid**
 
@@ -789,30 +789,30 @@ CardBox_Railroad712
 
 **Assembled Box (CardBox_Railroad712 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=8c94be16,../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=9bfd0bf0
+.. stl:: ../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=d47d086e,../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=f3cb19b1
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=8c94be16" data-stl-combine="../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=8c94be16,../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=9bfd0bf0" download="CardBox_Railroad712_assembled.stl">⬇ Download Assembled CardBox_Railroad712 STL (<code>CardBox_Railroad712_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=d47d086e" data-stl-combine="../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=d47d086e,../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=f3cb19b1" download="CardBox_Railroad712_assembled.stl">⬇ Download Assembled CardBox_Railroad712 STL (<code>CardBox_Railroad712_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Railroad712 Body**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=8c94be16
+.. stl:: ../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=d47d086e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=8c94be16" download="CardBox_Railroad712_body.stl">⬇ Download CardBox_Railroad712 Body STL (<code>CardBox_Railroad712_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=d47d086e" download="CardBox_Railroad712_body.stl">⬇ Download CardBox_Railroad712 Body STL (<code>CardBox_Railroad712_body.stl</code>)</a></p>
 
 **Part: CardBox_Railroad712 Lid**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=9bfd0bf0
+.. stl:: ../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=f3cb19b1
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=9bfd0bf0" download="CardBox_Railroad712_lid.stl">⬇ Download CardBox_Railroad712 Lid STL (<code>CardBox_Railroad712_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=f3cb19b1" download="CardBox_Railroad712_lid.stl">⬇ Download CardBox_Railroad712 Lid STL (<code>CardBox_Railroad712_lid.stl</code>)</a></p>
 
 .. _box-first_class-cardbox_railroad01:
 
@@ -827,21 +827,21 @@ CardBox_Railroad01
 
 **Assembled Box (CardBox_Railroad01 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=1c7607c0,../_stl/boxes/first_class/CardBox_Railroad01_lid.stl?v=b66898af
+.. stl:: ../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=f5c9f340,../_stl/boxes/first_class/CardBox_Railroad01_lid.stl?v=b66898af
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=1c7607c0" data-stl-combine="../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=1c7607c0,../_stl/boxes/first_class/CardBox_Railroad01_lid.stl?v=b66898af" download="CardBox_Railroad01_assembled.stl">⬇ Download Assembled CardBox_Railroad01 STL (<code>CardBox_Railroad01_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=f5c9f340" data-stl-combine="../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=f5c9f340,../_stl/boxes/first_class/CardBox_Railroad01_lid.stl?v=b66898af" download="CardBox_Railroad01_assembled.stl">⬇ Download Assembled CardBox_Railroad01 STL (<code>CardBox_Railroad01_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Railroad01 Body**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=1c7607c0
+.. stl:: ../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=f5c9f340
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=1c7607c0" download="CardBox_Railroad01_body.stl">⬇ Download CardBox_Railroad01 Body STL (<code>CardBox_Railroad01_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=f5c9f340" download="CardBox_Railroad01_body.stl">⬇ Download CardBox_Railroad01 Body STL (<code>CardBox_Railroad01_body.stl</code>)</a></p>
 
 **Part: CardBox_Railroad01 Lid**
 
@@ -865,30 +865,30 @@ CardBox_Railroad24
 
 **Assembled Box (CardBox_Railroad24 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=63a8e0bc,../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=9d0716ba
+.. stl:: ../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=68c187f6,../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=d0fff43c
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=63a8e0bc" data-stl-combine="../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=63a8e0bc,../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=9d0716ba" download="CardBox_Railroad24_assembled.stl">⬇ Download Assembled CardBox_Railroad24 STL (<code>CardBox_Railroad24_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=68c187f6" data-stl-combine="../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=68c187f6,../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=d0fff43c" download="CardBox_Railroad24_assembled.stl">⬇ Download Assembled CardBox_Railroad24 STL (<code>CardBox_Railroad24_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Railroad24 Body**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=63a8e0bc
+.. stl:: ../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=68c187f6
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=63a8e0bc" download="CardBox_Railroad24_body.stl">⬇ Download CardBox_Railroad24 Body STL (<code>CardBox_Railroad24_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=68c187f6" download="CardBox_Railroad24_body.stl">⬇ Download CardBox_Railroad24 Body STL (<code>CardBox_Railroad24_body.stl</code>)</a></p>
 
 **Part: CardBox_Railroad24 Lid**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=9d0716ba
+.. stl:: ../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=d0fff43c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=9d0716ba" download="CardBox_Railroad24_lid.stl">⬇ Download CardBox_Railroad24 Lid STL (<code>CardBox_Railroad24_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=d0fff43c" download="CardBox_Railroad24_lid.stl">⬇ Download CardBox_Railroad24 Lid STL (<code>CardBox_Railroad24_lid.stl</code>)</a></p>
 
 .. _box-first_class-cardbox_whodunit:
 
@@ -903,21 +903,21 @@ CardBox_Whodunit
 
 **Assembled Box (CardBox_Whodunit — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=b2edb0d7,../_stl/boxes/first_class/CardBox_Whodunit_lid.stl?v=44e37fbe
+.. stl:: ../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=dc8eece3,../_stl/boxes/first_class/CardBox_Whodunit_lid.stl?v=44e37fbe
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=b2edb0d7" data-stl-combine="../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=b2edb0d7,../_stl/boxes/first_class/CardBox_Whodunit_lid.stl?v=44e37fbe" download="CardBox_Whodunit_assembled.stl">⬇ Download Assembled CardBox_Whodunit STL (<code>CardBox_Whodunit_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=dc8eece3" data-stl-combine="../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=dc8eece3,../_stl/boxes/first_class/CardBox_Whodunit_lid.stl?v=44e37fbe" download="CardBox_Whodunit_assembled.stl">⬇ Download Assembled CardBox_Whodunit STL (<code>CardBox_Whodunit_assembled.stl</code>)</a></p>
 
 **Part: CardBox_Whodunit Body**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=b2edb0d7
+.. stl:: ../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=dc8eece3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=b2edb0d7" download="CardBox_Whodunit_body.stl">⬇ Download CardBox_Whodunit Body STL (<code>CardBox_Whodunit_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=dc8eece3" download="CardBox_Whodunit_body.stl">⬇ Download CardBox_Whodunit Body STL (<code>CardBox_Whodunit_body.stl</code>)</a></p>
 
 **Part: CardBox_Whodunit Lid**
 
@@ -941,30 +941,30 @@ CardBox_GameEnd
 
 **Assembled Box (CardBox_GameEnd — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=b76d5a8e,../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=97cfac05
+.. stl:: ../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=be17799f,../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=52e4fb30
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=b76d5a8e" data-stl-combine="../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=b76d5a8e,../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=97cfac05" download="CardBox_GameEnd_assembled.stl">⬇ Download Assembled CardBox_GameEnd STL (<code>CardBox_GameEnd_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=be17799f" data-stl-combine="../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=be17799f,../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=52e4fb30" download="CardBox_GameEnd_assembled.stl">⬇ Download Assembled CardBox_GameEnd STL (<code>CardBox_GameEnd_assembled.stl</code>)</a></p>
 
 **Part: CardBox_GameEnd Body**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=b76d5a8e
+.. stl:: ../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=be17799f
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=b76d5a8e" download="CardBox_GameEnd_body.stl">⬇ Download CardBox_GameEnd Body STL (<code>CardBox_GameEnd_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=be17799f" download="CardBox_GameEnd_body.stl">⬇ Download CardBox_GameEnd Body STL (<code>CardBox_GameEnd_body.stl</code>)</a></p>
 
 **Part: CardBox_GameEnd Lid**
 
-.. stl:: ../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=97cfac05
+.. stl:: ../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=52e4fb30
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=97cfac05" download="CardBox_GameEnd_lid.stl">⬇ Download CardBox_GameEnd Lid STL (<code>CardBox_GameEnd_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=52e4fb30" download="CardBox_GameEnd_lid.stl">⬇ Download CardBox_GameEnd Lid STL (<code>CardBox_GameEnd_lid.stl</code>)</a></p>
 
 .. _box-first_class-starttilecardbox:
 
@@ -1017,12 +1017,12 @@ LocomotiveTileBox
 
 **Assembled Box (LocomotiveTileBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c,../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=028a1903
+.. stl:: ../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c,../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=bf88b44e
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c" data-stl-combine="../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c,../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=028a1903" download="LocomotiveTileBox_assembled.stl">⬇ Download Assembled LocomotiveTileBox STL (<code>LocomotiveTileBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c" data-stl-combine="../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c,../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=bf88b44e" download="LocomotiveTileBox_assembled.stl">⬇ Download Assembled LocomotiveTileBox STL (<code>LocomotiveTileBox_assembled.stl</code>)</a></p>
 
 **Part: LocomotiveTileBox Body**
 
@@ -1035,12 +1035,12 @@ LocomotiveTileBox
 
 **Part: LocomotiveTileBox Lid**
 
-.. stl:: ../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=028a1903
+.. stl:: ../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=bf88b44e
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=028a1903" download="LocomotiveTileBox_lid.stl">⬇ Download LocomotiveTileBox Lid STL (<code>LocomotiveTileBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=bf88b44e" download="LocomotiveTileBox_lid.stl">⬇ Download LocomotiveTileBox Lid STL (<code>LocomotiveTileBox_lid.stl</code>)</a></p>
 
 Spacer Trays
 ------------

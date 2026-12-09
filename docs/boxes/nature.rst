@@ -16,19 +16,19 @@ Full Box Packing
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/nature/NatureCardsBox_body.stl?v=b5728f00,../_stl/boxes/nature/NatureCardsBox_lid.stl?v=b4c73f92,../_stl/boxes/nature/HunterCardsBox_body.stl?v=ea70e88c,../_stl/boxes/nature/HunterCardsBox_lid.stl?v=03edec66,../_stl/boxes/nature/SoloCardsBox_body.stl?v=aa129d3e,../_stl/boxes/nature/SoloCardsBox_lid.stl?v=96d817ee,../_stl/boxes/nature/DialBox_1_body.stl?v=0ca7c77b,../_stl/boxes/nature/DialBox_1_lid.stl?v=91b9527a,../_stl/boxes/nature/DialBox_2_body.stl?v=be868429,../_stl/boxes/nature/DialBox_2_lid.stl?v=7884eae7,../_stl/boxes/nature/LeopardBox_body.stl?v=a110674e,../_stl/boxes/nature/LeopardBox_lid.stl?v=2780ca44,../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=b5b70adf,../_stl/boxes/nature/ResourceBox_Grass_lid.stl?v=71b14e0e,../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=0cfffc13,../_stl/boxes/nature/ResourceBox_Meat_lid.stl?v=96c7bfca,../_stl/boxes/nature/ResourceBox_Population_body.stl?v=48c162b7,../_stl/boxes/nature/ResourceBox_Population_lid.stl?v=209d4d44,../_stl/boxes/nature/spacer_1.stl?v=76e17111,../_stl/boxes/nature/spacer_2.stl?v=773f887b
+.. stl:: ../_stl/boxes/nature/NatureCardsBox_body.stl?v=7f4c34b2,../_stl/boxes/nature/NatureCardsBox_lid.stl?v=b4c73f92,../_stl/boxes/nature/HunterCardsBox_body.stl?v=3d8f6ae3,../_stl/boxes/nature/HunterCardsBox_lid.stl?v=03edec66,../_stl/boxes/nature/SoloCardsBox_body.stl?v=2f96fef3,../_stl/boxes/nature/SoloCardsBox_lid.stl?v=96d817ee,../_stl/boxes/nature/DialBox_1_body.stl?v=1aec4715,../_stl/boxes/nature/DialBox_1_lid.stl?v=7b8987ce,../_stl/boxes/nature/DialBox_2_body.stl?v=145a81c7,../_stl/boxes/nature/DialBox_2_lid.stl?v=7254cfcc,../_stl/boxes/nature/LeopardBox_body.stl?v=13e82890,../_stl/boxes/nature/LeopardBox_lid.stl?v=2780ca44,../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=3d0e9765,../_stl/boxes/nature/ResourceBox_Grass_lid.stl?v=8cf585fe,../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=14c92c46,../_stl/boxes/nature/ResourceBox_Meat_lid.stl?v=f6d1b266,../_stl/boxes/nature/ResourceBox_Population_body.stl?v=b410c398,../_stl/boxes/nature/ResourceBox_Population_lid.stl?v=13a9d7ab,../_stl/boxes/nature/spacer_1.stl?v=76e17111,../_stl/boxes/nature/spacer_2.stl?v=773f887b
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/NatureCardsBox_body.stl?v=b5728f00" data-stl-combine="../_stl/boxes/nature/NatureCardsBox_body.stl?v=b5728f00,../_stl/boxes/nature/NatureCardsBox_lid.stl?v=b4c73f92,../_stl/boxes/nature/HunterCardsBox_body.stl?v=ea70e88c,../_stl/boxes/nature/HunterCardsBox_lid.stl?v=03edec66,../_stl/boxes/nature/SoloCardsBox_body.stl?v=aa129d3e,../_stl/boxes/nature/SoloCardsBox_lid.stl?v=96d817ee,../_stl/boxes/nature/DialBox_1_body.stl?v=0ca7c77b,../_stl/boxes/nature/DialBox_1_lid.stl?v=91b9527a,../_stl/boxes/nature/DialBox_2_body.stl?v=be868429,../_stl/boxes/nature/DialBox_2_lid.stl?v=7884eae7,../_stl/boxes/nature/LeopardBox_body.stl?v=a110674e,../_stl/boxes/nature/LeopardBox_lid.stl?v=2780ca44,../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=b5b70adf,../_stl/boxes/nature/ResourceBox_Grass_lid.stl?v=71b14e0e,../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=0cfffc13,../_stl/boxes/nature/ResourceBox_Meat_lid.stl?v=96c7bfca,../_stl/boxes/nature/ResourceBox_Population_body.stl?v=48c162b7,../_stl/boxes/nature/ResourceBox_Population_lid.stl?v=209d4d44,../_stl/boxes/nature/spacer_1.stl?v=76e17111,../_stl/boxes/nature/spacer_2.stl?v=773f887b" download="Nature_full_packing.stl">⬇ Download Full Box Packing STL (<code>Nature_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/NatureCardsBox_body.stl?v=7f4c34b2" data-stl-combine="../_stl/boxes/nature/NatureCardsBox_body.stl?v=7f4c34b2,../_stl/boxes/nature/NatureCardsBox_lid.stl?v=b4c73f92,../_stl/boxes/nature/HunterCardsBox_body.stl?v=3d8f6ae3,../_stl/boxes/nature/HunterCardsBox_lid.stl?v=03edec66,../_stl/boxes/nature/SoloCardsBox_body.stl?v=2f96fef3,../_stl/boxes/nature/SoloCardsBox_lid.stl?v=96d817ee,../_stl/boxes/nature/DialBox_1_body.stl?v=1aec4715,../_stl/boxes/nature/DialBox_1_lid.stl?v=7b8987ce,../_stl/boxes/nature/DialBox_2_body.stl?v=145a81c7,../_stl/boxes/nature/DialBox_2_lid.stl?v=7254cfcc,../_stl/boxes/nature/LeopardBox_body.stl?v=13e82890,../_stl/boxes/nature/LeopardBox_lid.stl?v=2780ca44,../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=3d0e9765,../_stl/boxes/nature/ResourceBox_Grass_lid.stl?v=8cf585fe,../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=14c92c46,../_stl/boxes/nature/ResourceBox_Meat_lid.stl?v=f6d1b266,../_stl/boxes/nature/ResourceBox_Population_body.stl?v=b410c398,../_stl/boxes/nature/ResourceBox_Population_lid.stl?v=13a9d7ab,../_stl/boxes/nature/spacer_1.stl?v=76e17111,../_stl/boxes/nature/spacer_2.stl?v=773f887b" download="Nature_full_packing.stl">⬇ Download Full Box Packing STL (<code>Nature_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
-   <p><a href="../_pdf/boxes/nature/Nature_packing_guide.pdf?v=99248161" download="Nature_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>Nature_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/nature/Nature_packing_guide.pdf?v=99248161" target="_blank" rel="noopener">📄 Open in new tab</a></p>
+   <p><a href="../_pdf/boxes/nature/Nature_packing_guide.pdf?v=40b9b069" download="Nature_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>Nature_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/nature/Nature_packing_guide.pdf?v=40b9b069" target="_blank" rel="noopener">📄 Open in new tab</a></p>
    <details style="margin-bottom:1.2em">
      <summary style="cursor:pointer;font-weight:600">Preview Packing Guide PDF</summary>
-     <iframe src="../_pdf/boxes/nature/Nature_packing_guide.pdf?v=99248161" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
+     <iframe src="../_pdf/boxes/nature/Nature_packing_guide.pdf?v=40b9b069" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
    </details>
 
 Parts Overview
@@ -170,21 +170,21 @@ NatureCardsBox
 
 **Assembled Box (NatureCardsBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nature/NatureCardsBox_body.stl?v=b5728f00,../_stl/boxes/nature/NatureCardsBox_lid.stl?v=b4c73f92
+.. stl:: ../_stl/boxes/nature/NatureCardsBox_body.stl?v=7f4c34b2,../_stl/boxes/nature/NatureCardsBox_lid.stl?v=b4c73f92
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/NatureCardsBox_body.stl?v=b5728f00" data-stl-combine="../_stl/boxes/nature/NatureCardsBox_body.stl?v=b5728f00,../_stl/boxes/nature/NatureCardsBox_lid.stl?v=b4c73f92" download="NatureCardsBox_assembled.stl">⬇ Download Assembled NatureCardsBox STL (<code>NatureCardsBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/NatureCardsBox_body.stl?v=7f4c34b2" data-stl-combine="../_stl/boxes/nature/NatureCardsBox_body.stl?v=7f4c34b2,../_stl/boxes/nature/NatureCardsBox_lid.stl?v=b4c73f92" download="NatureCardsBox_assembled.stl">⬇ Download Assembled NatureCardsBox STL (<code>NatureCardsBox_assembled.stl</code>)</a></p>
 
 **Part: NatureCardsBox Body**
 
-.. stl:: ../_stl/boxes/nature/NatureCardsBox_body.stl?v=b5728f00
+.. stl:: ../_stl/boxes/nature/NatureCardsBox_body.stl?v=7f4c34b2
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/NatureCardsBox_body.stl?v=b5728f00" download="NatureCardsBox_body.stl">⬇ Download NatureCardsBox Body STL (<code>NatureCardsBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/NatureCardsBox_body.stl?v=7f4c34b2" download="NatureCardsBox_body.stl">⬇ Download NatureCardsBox Body STL (<code>NatureCardsBox_body.stl</code>)</a></p>
 
 **Part: NatureCardsBox Lid**
 
@@ -210,21 +210,21 @@ HunterCardsBox
 
 **Assembled Box (HunterCardsBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nature/HunterCardsBox_body.stl?v=ea70e88c,../_stl/boxes/nature/HunterCardsBox_lid.stl?v=03edec66
+.. stl:: ../_stl/boxes/nature/HunterCardsBox_body.stl?v=3d8f6ae3,../_stl/boxes/nature/HunterCardsBox_lid.stl?v=03edec66
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/HunterCardsBox_body.stl?v=ea70e88c" data-stl-combine="../_stl/boxes/nature/HunterCardsBox_body.stl?v=ea70e88c,../_stl/boxes/nature/HunterCardsBox_lid.stl?v=03edec66" download="HunterCardsBox_assembled.stl">⬇ Download Assembled HunterCardsBox STL (<code>HunterCardsBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/HunterCardsBox_body.stl?v=3d8f6ae3" data-stl-combine="../_stl/boxes/nature/HunterCardsBox_body.stl?v=3d8f6ae3,../_stl/boxes/nature/HunterCardsBox_lid.stl?v=03edec66" download="HunterCardsBox_assembled.stl">⬇ Download Assembled HunterCardsBox STL (<code>HunterCardsBox_assembled.stl</code>)</a></p>
 
 **Part: HunterCardsBox Body**
 
-.. stl:: ../_stl/boxes/nature/HunterCardsBox_body.stl?v=ea70e88c
+.. stl:: ../_stl/boxes/nature/HunterCardsBox_body.stl?v=3d8f6ae3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/HunterCardsBox_body.stl?v=ea70e88c" download="HunterCardsBox_body.stl">⬇ Download HunterCardsBox Body STL (<code>HunterCardsBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/HunterCardsBox_body.stl?v=3d8f6ae3" download="HunterCardsBox_body.stl">⬇ Download HunterCardsBox Body STL (<code>HunterCardsBox_body.stl</code>)</a></p>
 
 **Part: HunterCardsBox Lid**
 
@@ -250,21 +250,21 @@ SoloCardsBox
 
 **Assembled Box (SoloCardsBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nature/SoloCardsBox_body.stl?v=aa129d3e,../_stl/boxes/nature/SoloCardsBox_lid.stl?v=96d817ee
+.. stl:: ../_stl/boxes/nature/SoloCardsBox_body.stl?v=2f96fef3,../_stl/boxes/nature/SoloCardsBox_lid.stl?v=96d817ee
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/SoloCardsBox_body.stl?v=aa129d3e" data-stl-combine="../_stl/boxes/nature/SoloCardsBox_body.stl?v=aa129d3e,../_stl/boxes/nature/SoloCardsBox_lid.stl?v=96d817ee" download="SoloCardsBox_assembled.stl">⬇ Download Assembled SoloCardsBox STL (<code>SoloCardsBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/SoloCardsBox_body.stl?v=2f96fef3" data-stl-combine="../_stl/boxes/nature/SoloCardsBox_body.stl?v=2f96fef3,../_stl/boxes/nature/SoloCardsBox_lid.stl?v=96d817ee" download="SoloCardsBox_assembled.stl">⬇ Download Assembled SoloCardsBox STL (<code>SoloCardsBox_assembled.stl</code>)</a></p>
 
 **Part: SoloCardsBox Body**
 
-.. stl:: ../_stl/boxes/nature/SoloCardsBox_body.stl?v=aa129d3e
+.. stl:: ../_stl/boxes/nature/SoloCardsBox_body.stl?v=2f96fef3
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/SoloCardsBox_body.stl?v=aa129d3e" download="SoloCardsBox_body.stl">⬇ Download SoloCardsBox Body STL (<code>SoloCardsBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/SoloCardsBox_body.stl?v=2f96fef3" download="SoloCardsBox_body.stl">⬇ Download SoloCardsBox Body STL (<code>SoloCardsBox_body.stl</code>)</a></p>
 
 **Part: SoloCardsBox Lid**
 
@@ -288,30 +288,30 @@ DialBox_1
 
 **Assembled Box (DialBox_1 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nature/DialBox_1_body.stl?v=0ca7c77b,../_stl/boxes/nature/DialBox_1_lid.stl?v=91b9527a
+.. stl:: ../_stl/boxes/nature/DialBox_1_body.stl?v=1aec4715,../_stl/boxes/nature/DialBox_1_lid.stl?v=7b8987ce
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/DialBox_1_body.stl?v=0ca7c77b" data-stl-combine="../_stl/boxes/nature/DialBox_1_body.stl?v=0ca7c77b,../_stl/boxes/nature/DialBox_1_lid.stl?v=91b9527a" download="DialBox_1_assembled.stl">⬇ Download Assembled DialBox_1 STL (<code>DialBox_1_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/DialBox_1_body.stl?v=1aec4715" data-stl-combine="../_stl/boxes/nature/DialBox_1_body.stl?v=1aec4715,../_stl/boxes/nature/DialBox_1_lid.stl?v=7b8987ce" download="DialBox_1_assembled.stl">⬇ Download Assembled DialBox_1 STL (<code>DialBox_1_assembled.stl</code>)</a></p>
 
 **Part: DialBox_1 Body**
 
-.. stl:: ../_stl/boxes/nature/DialBox_1_body.stl?v=0ca7c77b
+.. stl:: ../_stl/boxes/nature/DialBox_1_body.stl?v=1aec4715
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/DialBox_1_body.stl?v=0ca7c77b" download="DialBox_1_body.stl">⬇ Download DialBox_1 Body STL (<code>DialBox_1_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/DialBox_1_body.stl?v=1aec4715" download="DialBox_1_body.stl">⬇ Download DialBox_1 Body STL (<code>DialBox_1_body.stl</code>)</a></p>
 
 **Part: DialBox_1 Lid**
 
-.. stl:: ../_stl/boxes/nature/DialBox_1_lid.stl?v=91b9527a
+.. stl:: ../_stl/boxes/nature/DialBox_1_lid.stl?v=7b8987ce
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/DialBox_1_lid.stl?v=91b9527a" download="DialBox_1_lid.stl">⬇ Download DialBox_1 Lid STL (<code>DialBox_1_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/DialBox_1_lid.stl?v=7b8987ce" download="DialBox_1_lid.stl">⬇ Download DialBox_1 Lid STL (<code>DialBox_1_lid.stl</code>)</a></p>
 
 .. _box-nature-dialbox_2:
 
@@ -326,30 +326,30 @@ DialBox_2
 
 **Assembled Box (DialBox_2 — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nature/DialBox_2_body.stl?v=be868429,../_stl/boxes/nature/DialBox_2_lid.stl?v=7884eae7
+.. stl:: ../_stl/boxes/nature/DialBox_2_body.stl?v=145a81c7,../_stl/boxes/nature/DialBox_2_lid.stl?v=7254cfcc
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/DialBox_2_body.stl?v=be868429" data-stl-combine="../_stl/boxes/nature/DialBox_2_body.stl?v=be868429,../_stl/boxes/nature/DialBox_2_lid.stl?v=7884eae7" download="DialBox_2_assembled.stl">⬇ Download Assembled DialBox_2 STL (<code>DialBox_2_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/DialBox_2_body.stl?v=145a81c7" data-stl-combine="../_stl/boxes/nature/DialBox_2_body.stl?v=145a81c7,../_stl/boxes/nature/DialBox_2_lid.stl?v=7254cfcc" download="DialBox_2_assembled.stl">⬇ Download Assembled DialBox_2 STL (<code>DialBox_2_assembled.stl</code>)</a></p>
 
 **Part: DialBox_2 Body**
 
-.. stl:: ../_stl/boxes/nature/DialBox_2_body.stl?v=be868429
+.. stl:: ../_stl/boxes/nature/DialBox_2_body.stl?v=145a81c7
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/DialBox_2_body.stl?v=be868429" download="DialBox_2_body.stl">⬇ Download DialBox_2 Body STL (<code>DialBox_2_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/DialBox_2_body.stl?v=145a81c7" download="DialBox_2_body.stl">⬇ Download DialBox_2 Body STL (<code>DialBox_2_body.stl</code>)</a></p>
 
 **Part: DialBox_2 Lid**
 
-.. stl:: ../_stl/boxes/nature/DialBox_2_lid.stl?v=7884eae7
+.. stl:: ../_stl/boxes/nature/DialBox_2_lid.stl?v=7254cfcc
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/DialBox_2_lid.stl?v=7884eae7" download="DialBox_2_lid.stl">⬇ Download DialBox_2 Lid STL (<code>DialBox_2_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/DialBox_2_lid.stl?v=7254cfcc" download="DialBox_2_lid.stl">⬇ Download DialBox_2 Lid STL (<code>DialBox_2_lid.stl</code>)</a></p>
 
 .. _box-nature-leopardbox:
 
@@ -364,21 +364,21 @@ LeopardBox
 
 **Assembled Box (LeopardBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nature/LeopardBox_body.stl?v=a110674e,../_stl/boxes/nature/LeopardBox_lid.stl?v=2780ca44
+.. stl:: ../_stl/boxes/nature/LeopardBox_body.stl?v=13e82890,../_stl/boxes/nature/LeopardBox_lid.stl?v=2780ca44
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/LeopardBox_body.stl?v=a110674e" data-stl-combine="../_stl/boxes/nature/LeopardBox_body.stl?v=a110674e,../_stl/boxes/nature/LeopardBox_lid.stl?v=2780ca44" download="LeopardBox_assembled.stl">⬇ Download Assembled LeopardBox STL (<code>LeopardBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/LeopardBox_body.stl?v=13e82890" data-stl-combine="../_stl/boxes/nature/LeopardBox_body.stl?v=13e82890,../_stl/boxes/nature/LeopardBox_lid.stl?v=2780ca44" download="LeopardBox_assembled.stl">⬇ Download Assembled LeopardBox STL (<code>LeopardBox_assembled.stl</code>)</a></p>
 
 **Part: LeopardBox Body**
 
-.. stl:: ../_stl/boxes/nature/LeopardBox_body.stl?v=a110674e
+.. stl:: ../_stl/boxes/nature/LeopardBox_body.stl?v=13e82890
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/LeopardBox_body.stl?v=a110674e" download="LeopardBox_body.stl">⬇ Download LeopardBox Body STL (<code>LeopardBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/LeopardBox_body.stl?v=13e82890" download="LeopardBox_body.stl">⬇ Download LeopardBox Body STL (<code>LeopardBox_body.stl</code>)</a></p>
 
 **Part: LeopardBox Lid**
 
@@ -402,30 +402,30 @@ ResourceBox_Grass
 
 **Assembled Box (ResourceBox_Grass — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=b5b70adf,../_stl/boxes/nature/ResourceBox_Grass_lid.stl?v=71b14e0e
+.. stl:: ../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=3d0e9765,../_stl/boxes/nature/ResourceBox_Grass_lid.stl?v=8cf585fe
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=b5b70adf" data-stl-combine="../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=b5b70adf,../_stl/boxes/nature/ResourceBox_Grass_lid.stl?v=71b14e0e" download="ResourceBox_Grass_assembled.stl">⬇ Download Assembled ResourceBox_Grass STL (<code>ResourceBox_Grass_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=3d0e9765" data-stl-combine="../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=3d0e9765,../_stl/boxes/nature/ResourceBox_Grass_lid.stl?v=8cf585fe" download="ResourceBox_Grass_assembled.stl">⬇ Download Assembled ResourceBox_Grass STL (<code>ResourceBox_Grass_assembled.stl</code>)</a></p>
 
 **Part: ResourceBox_Grass Body**
 
-.. stl:: ../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=b5b70adf
+.. stl:: ../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=3d0e9765
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=b5b70adf" download="ResourceBox_Grass_body.stl">⬇ Download ResourceBox_Grass Body STL (<code>ResourceBox_Grass_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/ResourceBox_Grass_body.stl?v=3d0e9765" download="ResourceBox_Grass_body.stl">⬇ Download ResourceBox_Grass Body STL (<code>ResourceBox_Grass_body.stl</code>)</a></p>
 
 **Part: ResourceBox_Grass Lid**
 
-.. stl:: ../_stl/boxes/nature/ResourceBox_Grass_lid.stl?v=71b14e0e
+.. stl:: ../_stl/boxes/nature/ResourceBox_Grass_lid.stl?v=8cf585fe
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/ResourceBox_Grass_lid.stl?v=71b14e0e" download="ResourceBox_Grass_lid.stl">⬇ Download ResourceBox_Grass Lid STL (<code>ResourceBox_Grass_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/ResourceBox_Grass_lid.stl?v=8cf585fe" download="ResourceBox_Grass_lid.stl">⬇ Download ResourceBox_Grass Lid STL (<code>ResourceBox_Grass_lid.stl</code>)</a></p>
 
 .. _box-nature-resourcebox_meat:
 
@@ -440,30 +440,30 @@ ResourceBox_Meat
 
 **Assembled Box (ResourceBox_Meat — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=0cfffc13,../_stl/boxes/nature/ResourceBox_Meat_lid.stl?v=96c7bfca
+.. stl:: ../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=14c92c46,../_stl/boxes/nature/ResourceBox_Meat_lid.stl?v=f6d1b266
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=0cfffc13" data-stl-combine="../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=0cfffc13,../_stl/boxes/nature/ResourceBox_Meat_lid.stl?v=96c7bfca" download="ResourceBox_Meat_assembled.stl">⬇ Download Assembled ResourceBox_Meat STL (<code>ResourceBox_Meat_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=14c92c46" data-stl-combine="../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=14c92c46,../_stl/boxes/nature/ResourceBox_Meat_lid.stl?v=f6d1b266" download="ResourceBox_Meat_assembled.stl">⬇ Download Assembled ResourceBox_Meat STL (<code>ResourceBox_Meat_assembled.stl</code>)</a></p>
 
 **Part: ResourceBox_Meat Body**
 
-.. stl:: ../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=0cfffc13
+.. stl:: ../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=14c92c46
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=0cfffc13" download="ResourceBox_Meat_body.stl">⬇ Download ResourceBox_Meat Body STL (<code>ResourceBox_Meat_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/ResourceBox_Meat_body.stl?v=14c92c46" download="ResourceBox_Meat_body.stl">⬇ Download ResourceBox_Meat Body STL (<code>ResourceBox_Meat_body.stl</code>)</a></p>
 
 **Part: ResourceBox_Meat Lid**
 
-.. stl:: ../_stl/boxes/nature/ResourceBox_Meat_lid.stl?v=96c7bfca
+.. stl:: ../_stl/boxes/nature/ResourceBox_Meat_lid.stl?v=f6d1b266
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/ResourceBox_Meat_lid.stl?v=96c7bfca" download="ResourceBox_Meat_lid.stl">⬇ Download ResourceBox_Meat Lid STL (<code>ResourceBox_Meat_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/ResourceBox_Meat_lid.stl?v=f6d1b266" download="ResourceBox_Meat_lid.stl">⬇ Download ResourceBox_Meat Lid STL (<code>ResourceBox_Meat_lid.stl</code>)</a></p>
 
 .. _box-nature-resourcebox_population:
 
@@ -478,30 +478,30 @@ ResourceBox_Population
 
 **Assembled Box (ResourceBox_Population — Body + Lid)**
 
-.. stl:: ../_stl/boxes/nature/ResourceBox_Population_body.stl?v=48c162b7,../_stl/boxes/nature/ResourceBox_Population_lid.stl?v=209d4d44
+.. stl:: ../_stl/boxes/nature/ResourceBox_Population_body.stl?v=b410c398,../_stl/boxes/nature/ResourceBox_Population_lid.stl?v=13a9d7ab
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/ResourceBox_Population_body.stl?v=48c162b7" data-stl-combine="../_stl/boxes/nature/ResourceBox_Population_body.stl?v=48c162b7,../_stl/boxes/nature/ResourceBox_Population_lid.stl?v=209d4d44" download="ResourceBox_Population_assembled.stl">⬇ Download Assembled ResourceBox_Population STL (<code>ResourceBox_Population_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/ResourceBox_Population_body.stl?v=b410c398" data-stl-combine="../_stl/boxes/nature/ResourceBox_Population_body.stl?v=b410c398,../_stl/boxes/nature/ResourceBox_Population_lid.stl?v=13a9d7ab" download="ResourceBox_Population_assembled.stl">⬇ Download Assembled ResourceBox_Population STL (<code>ResourceBox_Population_assembled.stl</code>)</a></p>
 
 **Part: ResourceBox_Population Body**
 
-.. stl:: ../_stl/boxes/nature/ResourceBox_Population_body.stl?v=48c162b7
+.. stl:: ../_stl/boxes/nature/ResourceBox_Population_body.stl?v=b410c398
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/ResourceBox_Population_body.stl?v=48c162b7" download="ResourceBox_Population_body.stl">⬇ Download ResourceBox_Population Body STL (<code>ResourceBox_Population_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/ResourceBox_Population_body.stl?v=b410c398" download="ResourceBox_Population_body.stl">⬇ Download ResourceBox_Population Body STL (<code>ResourceBox_Population_body.stl</code>)</a></p>
 
 **Part: ResourceBox_Population Lid**
 
-.. stl:: ../_stl/boxes/nature/ResourceBox_Population_lid.stl?v=209d4d44
+.. stl:: ../_stl/boxes/nature/ResourceBox_Population_lid.stl?v=13a9d7ab
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/nature/ResourceBox_Population_lid.stl?v=209d4d44" download="ResourceBox_Population_lid.stl">⬇ Download ResourceBox_Population Lid STL (<code>ResourceBox_Population_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/nature/ResourceBox_Population_lid.stl?v=13a9d7ab" download="ResourceBox_Population_lid.stl">⬇ Download ResourceBox_Population Lid STL (<code>ResourceBox_Population_lid.stl</code>)</a></p>
 
 Spacer Trays
 ------------
