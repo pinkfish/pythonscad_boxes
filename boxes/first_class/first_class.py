@@ -171,6 +171,7 @@ def _lid(
     shape: LabelShape = LabelShape.DOUBLE_FRAME,
     logo: str | None = None,
     logo_size_mm: float = 15.0,
+    logo_position: str = "left",
 ) -> LidBuilder:
     return LidBuilder(
         text=text,
@@ -183,7 +184,7 @@ def _lid(
         frame_color=Color(frame_color),
         logo=logo,
         logo_color=Color(text_color) if logo else None,
-        logo_position="left",
+        logo_position=logo_position,
         label_logo_size_mm=logo_size_mm if logo else None,
     )
 
@@ -398,7 +399,8 @@ project.box(
         text_color="black",
         shape=LabelShape.ORNATE_FRAME,
         logo=str(ASSETS / "train_token.svg"),
-        logo_size_mm=15.0,
+        logo_size_mm=16.0,
+        logo_position="top",
     ),
 ).compartment(
     "Tiles",
