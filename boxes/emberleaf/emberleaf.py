@@ -509,11 +509,12 @@ common_inner_length = COMMON_BOX_LENGTH - wall_thickness * 2.0  # 182.0mm
 
 
 def _common_box_elements() -> tuple[CompartmentElement, ...]:
-    """Build 5 common hex tile stacks + trophy marker circular well + trophy tile stack with finger scoops."""
+    """Build 5 common hex tile stacks + trophy marker circular well + trophy tile stack with wide finger wells."""
     elems: list[CompartmentElement] = []
-    hex_y_span = hex_size / math.cos(math.radians(30.0))  # 44.456mm
+    # emberleaf.scad defines hex_size = 38.5mm as point-to-point (circumdiameter),
+    # so flat-to-flat width is 38.5 * cos(30°) = 33.342mm.
+    common_hex_flat = hex_size * math.cos(math.radians(30.0))  # 33.342mm
     hex_depth = cardboard_token_thickness * 10.0 - 0.5  # 19.5mm
-    bite_d = 20.0
     for i in range(2):
         cx = 21.0 + 42.0 * i
         for j in range(3):
@@ -523,25 +524,27 @@ def _common_box_elements() -> tuple[CompartmentElement, ...]:
             elems.append(
                 CompartmentElement(
                     shape=ElementShape.HEXAGON,
-                    size=(hex_size, hex_size),
+                    size=(common_hex_flat, common_hex_flat),
                     rotation=30.0,
-                    offset=(cx - hex_size / 2.0, cy - hex_y_span / 2.0),
+                    offset=(cx - common_hex_flat / 2.0, cy - hex_size / 2.0),
                     depth=hex_depth,
                     pull_out=False,
                     label=f"CommonHex_{i}_{j}",
                 )
             )
-            bite_y = max(bite_d / 2.0, min(common_inner_length - bite_d / 2.0, cy - hex_y_span / 2.0))
-            elems.append(
-                CompartmentElement(
-                    shape=ElementShape.CIRCLE,
-                    size=(bite_d, bite_d),
-                    offset=(cx - bite_d / 2.0, bite_y - bite_d / 2.0),
-                    depth=hex_depth,
-                    pull_out=False,
-                    label=f"CommonHexBite_{i}_{j}",
-                )
+    # Three wide shared central finger wells opening into the diagonal edges of all 5 hex stacks
+    # (~20-30mm unobstructed opening so fingers easily reach the bottom of every 19.5mm-deep stack).
+    for pit_idx, (pit_y, pit_d) in enumerate(((13.0, 26.0), (53.5, 34.0), (102.0, 34.0)), start=1):
+        elems.append(
+            CompartmentElement(
+                shape=ElementShape.CIRCLE,
+                size=(pit_d, pit_d),
+                offset=(common_inner_width / 2.0 - pit_d / 2.0, pit_y - pit_d / 2.0),
+                depth=hex_depth,
+                pull_out=False,
+                label=f"CommonHexFingerWell_{pit_idx}",
             )
+        )
     # Trophy wooden marker circular well + left/right scoops
     tm_cx = common_inner_width * 0.75
     tm_cy = common_inner_length - wood_token_diameter / 2.0 - 7.0 - hex_size
@@ -560,8 +563,8 @@ def _common_box_elements() -> tuple[CompartmentElement, ...]:
         elems.append(
             CompartmentElement(
                 shape=ElementShape.CIRCLE,
-                size=(18.0, 18.0),
-                offset=(tm_cx + bdx - 9.0, tm_cy - 9.0),
+                size=(20.0, 20.0),
+                offset=(tm_cx + bdx - 10.0, tm_cy - 10.0),
                 depth=tm_depth,
                 pull_out=False,
                 label=f"TrophyMarkerBite_{s_idx + 1}",
