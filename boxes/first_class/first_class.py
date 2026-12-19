@@ -289,7 +289,7 @@ for color_name, pos in player_positions:
     )
 
 project.box(
-    BoxType.SLIDING,
+    BoxType.FILAMENT_HINGE,
     "MoneyBox",
     size=(player_box_width, player_box_length, player_box_height),
     position=(player_box_width, 0.0, player_box_height),
@@ -303,7 +303,7 @@ project.box(
 ).compartment("Coins", holds_pieces=True, rounded_corners=5.0, component="Coins", count=48)
 
 project.box(
-    BoxType.SLIDING,
+    BoxType.FILAMENT_HINGE,
     "EvidenceBox",
     size=(player_box_width, player_box_length, player_box_height),
     position=(player_box_width, 0.0, player_box_height * 2.0),
