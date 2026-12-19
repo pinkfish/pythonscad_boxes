@@ -10,6 +10,7 @@ from boxes.first_class.first_class import (
     project,
     usable_height,
 )
+from pyboxbuilder import BoxType
 
 
 class TestFirstClass(unittest.TestCase):
@@ -47,6 +48,12 @@ class TestFirstClass(unittest.TestCase):
             "LocomotiveTileBox",
         }
         self.assertEqual(labels, expected)
+
+    def test_money_and_evidence_boxes_use_filament_hinge(self) -> None:
+        """Verify MoneyBox and EvidenceBox are filament-hinge boxes."""
+        by_label = {b.label: b for b in project._boxes}
+        self.assertEqual(by_label["MoneyBox"].box_type, BoxType.FILAMENT_HINGE)
+        self.assertEqual(by_label["EvidenceBox"].box_type, BoxType.FILAMENT_HINGE)
 
     def test_automatic_spacers_generated(self) -> None:
         """Verify automatic spacers are generated from leftover volume."""

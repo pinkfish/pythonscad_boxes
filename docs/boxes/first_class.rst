@@ -9,26 +9,26 @@ First Class: All Aboard the Orient Express organizer.
 - **BoardGameGeek**: `https://boardgamegeek.com/boardgame/206941/first-class-all-aboard-orient-express <https://boardgamegeek.com/boardgame/206941/first-class-all-aboard-orient-express>`_
 - **Game Box Dimensions**: ``217 × 307 × 70 mm`` (usable height ``64.5 mm`` with ``5.5 mm`` board storage)
 - **Boxes**: 21 sub-box(es), 2 spacer tray(s)
-- **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.NO_LID <box-type-no-lid>`
+- **Box Types Used**: :ref:`BoxType.SLIDING <box-type-sliding>`, :ref:`BoxType.FILAMENT_HINGE <box-type-filament-hinge>`, :ref:`BoxType.NO_LID <box-type-no-lid>`
 
 Full Box Packing
 ----------------
 
 Interactive 3-D view of all boxes, lids, and spacers packed inside the game box:
 
-.. stl:: ../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=f2e4df14,../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=76446099,../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=678ef855,../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=9d50b414,../_stl/boxes/first_class/PlayerBox_red_body.stl?v=a055344f,../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=b51b6d20,../_stl/boxes/first_class/PlayerBox_green_body.stl?v=2351a24b,../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=da599783,../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb,../_stl/boxes/first_class/MoneyBox_lid.stl?v=c99c9ea9,../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb,../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=b708c0b2,../_stl/boxes/first_class/CardBox_ModuleA_lid.stl?v=5c202066,../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=608aaa2f,../_stl/boxes/first_class/CardBox_ModuleB_lid.stl?v=b518a65a,../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=35d78c2d,../_stl/boxes/first_class/CardBox_ModuleC_lid.stl?v=2726b0f8,../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=134a933c,../_stl/boxes/first_class/CardBox_ModuleD_lid.stl?v=d2d9c12e,../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=d504db69,../_stl/boxes/first_class/CardBox_ModuleE_lid.stl?v=03ff1777,../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=eafe6e54,../_stl/boxes/first_class/CardBox_BaseCards_1_lid.stl?v=0eb33fe5,../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=36dfff62,../_stl/boxes/first_class/CardBox_BaseCards_2_lid.stl?v=538f074f,../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=e1243bba,../_stl/boxes/first_class/CardBox_EvidenceAndMail_lid.stl?v=e55ae6ca,../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=d47d086e,../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=f3cb19b1,../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=f5c9f340,../_stl/boxes/first_class/CardBox_Railroad01_lid.stl?v=b66898af,../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=68c187f6,../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=d0fff43c,../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=dc8eece3,../_stl/boxes/first_class/CardBox_Whodunit_lid.stl?v=44e37fbe,../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=be17799f,../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=52e4fb30,../_stl/boxes/first_class/StartTileCardBox_body.stl?v=dfbe57d3,../_stl/boxes/first_class/StartTileCardBox_lid.stl?v=9e1b8dd7,../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c,../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=ceffe37f,../_stl/boxes/first_class/spacer_1.stl?v=2829c31f,../_stl/boxes/first_class/spacer_2.stl?v=512b6489
+.. stl:: ../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=f2e4df14,../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=76446099,../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=678ef855,../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=9d50b414,../_stl/boxes/first_class/PlayerBox_red_body.stl?v=a055344f,../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=b51b6d20,../_stl/boxes/first_class/PlayerBox_green_body.stl?v=2351a24b,../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=da599783,../_stl/boxes/first_class/MoneyBox_body.stl?v=f8726dce,../_stl/boxes/first_class/MoneyBox_lid.stl?v=4e0e3f4d,../_stl/boxes/first_class/EvidenceBox_body.stl?v=f0ed4893,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=7be3f03c,../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=b708c0b2,../_stl/boxes/first_class/CardBox_ModuleA_lid.stl?v=5c202066,../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=608aaa2f,../_stl/boxes/first_class/CardBox_ModuleB_lid.stl?v=b518a65a,../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=35d78c2d,../_stl/boxes/first_class/CardBox_ModuleC_lid.stl?v=2726b0f8,../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=134a933c,../_stl/boxes/first_class/CardBox_ModuleD_lid.stl?v=d2d9c12e,../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=d504db69,../_stl/boxes/first_class/CardBox_ModuleE_lid.stl?v=03ff1777,../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=eafe6e54,../_stl/boxes/first_class/CardBox_BaseCards_1_lid.stl?v=0eb33fe5,../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=36dfff62,../_stl/boxes/first_class/CardBox_BaseCards_2_lid.stl?v=538f074f,../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=e1243bba,../_stl/boxes/first_class/CardBox_EvidenceAndMail_lid.stl?v=e55ae6ca,../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=d47d086e,../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=f3cb19b1,../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=f5c9f340,../_stl/boxes/first_class/CardBox_Railroad01_lid.stl?v=b66898af,../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=68c187f6,../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=d0fff43c,../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=dc8eece3,../_stl/boxes/first_class/CardBox_Whodunit_lid.stl?v=44e37fbe,../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=be17799f,../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=52e4fb30,../_stl/boxes/first_class/StartTileCardBox_body.stl?v=dfbe57d3,../_stl/boxes/first_class/StartTileCardBox_lid.stl?v=9e1b8dd7,../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c,../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=ceffe37f,../_stl/boxes/first_class/spacer_1.stl?v=2829c31f,../_stl/boxes/first_class/spacer_2.stl?v=512b6489
    :height: 440px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=f2e4df14" data-stl-combine="../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=f2e4df14,../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=76446099,../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=678ef855,../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=9d50b414,../_stl/boxes/first_class/PlayerBox_red_body.stl?v=a055344f,../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=b51b6d20,../_stl/boxes/first_class/PlayerBox_green_body.stl?v=2351a24b,../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=da599783,../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb,../_stl/boxes/first_class/MoneyBox_lid.stl?v=c99c9ea9,../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb,../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=b708c0b2,../_stl/boxes/first_class/CardBox_ModuleA_lid.stl?v=5c202066,../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=608aaa2f,../_stl/boxes/first_class/CardBox_ModuleB_lid.stl?v=b518a65a,../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=35d78c2d,../_stl/boxes/first_class/CardBox_ModuleC_lid.stl?v=2726b0f8,../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=134a933c,../_stl/boxes/first_class/CardBox_ModuleD_lid.stl?v=d2d9c12e,../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=d504db69,../_stl/boxes/first_class/CardBox_ModuleE_lid.stl?v=03ff1777,../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=eafe6e54,../_stl/boxes/first_class/CardBox_BaseCards_1_lid.stl?v=0eb33fe5,../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=36dfff62,../_stl/boxes/first_class/CardBox_BaseCards_2_lid.stl?v=538f074f,../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=e1243bba,../_stl/boxes/first_class/CardBox_EvidenceAndMail_lid.stl?v=e55ae6ca,../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=d47d086e,../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=f3cb19b1,../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=f5c9f340,../_stl/boxes/first_class/CardBox_Railroad01_lid.stl?v=b66898af,../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=68c187f6,../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=d0fff43c,../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=dc8eece3,../_stl/boxes/first_class/CardBox_Whodunit_lid.stl?v=44e37fbe,../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=be17799f,../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=52e4fb30,../_stl/boxes/first_class/StartTileCardBox_body.stl?v=dfbe57d3,../_stl/boxes/first_class/StartTileCardBox_lid.stl?v=9e1b8dd7,../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c,../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=ceffe37f,../_stl/boxes/first_class/spacer_1.stl?v=2829c31f,../_stl/boxes/first_class/spacer_2.stl?v=512b6489" download="FirstClass_full_packing.stl">⬇ Download Full Box Packing STL (<code>FirstClass_full_packing.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=f2e4df14" data-stl-combine="../_stl/boxes/first_class/PlayerBox_yellow_body.stl?v=f2e4df14,../_stl/boxes/first_class/PlayerBox_yellow_lid.stl?v=76446099,../_stl/boxes/first_class/PlayerBox_blue_body.stl?v=678ef855,../_stl/boxes/first_class/PlayerBox_blue_lid.stl?v=9d50b414,../_stl/boxes/first_class/PlayerBox_red_body.stl?v=a055344f,../_stl/boxes/first_class/PlayerBox_red_lid.stl?v=b51b6d20,../_stl/boxes/first_class/PlayerBox_green_body.stl?v=2351a24b,../_stl/boxes/first_class/PlayerBox_green_lid.stl?v=da599783,../_stl/boxes/first_class/MoneyBox_body.stl?v=f8726dce,../_stl/boxes/first_class/MoneyBox_lid.stl?v=4e0e3f4d,../_stl/boxes/first_class/EvidenceBox_body.stl?v=f0ed4893,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=7be3f03c,../_stl/boxes/first_class/CardBox_ModuleA_body.stl?v=b708c0b2,../_stl/boxes/first_class/CardBox_ModuleA_lid.stl?v=5c202066,../_stl/boxes/first_class/CardBox_ModuleB_body.stl?v=608aaa2f,../_stl/boxes/first_class/CardBox_ModuleB_lid.stl?v=b518a65a,../_stl/boxes/first_class/CardBox_ModuleC_body.stl?v=35d78c2d,../_stl/boxes/first_class/CardBox_ModuleC_lid.stl?v=2726b0f8,../_stl/boxes/first_class/CardBox_ModuleD_body.stl?v=134a933c,../_stl/boxes/first_class/CardBox_ModuleD_lid.stl?v=d2d9c12e,../_stl/boxes/first_class/CardBox_ModuleE_body.stl?v=d504db69,../_stl/boxes/first_class/CardBox_ModuleE_lid.stl?v=03ff1777,../_stl/boxes/first_class/CardBox_BaseCards_1_body.stl?v=eafe6e54,../_stl/boxes/first_class/CardBox_BaseCards_1_lid.stl?v=0eb33fe5,../_stl/boxes/first_class/CardBox_BaseCards_2_body.stl?v=36dfff62,../_stl/boxes/first_class/CardBox_BaseCards_2_lid.stl?v=538f074f,../_stl/boxes/first_class/CardBox_EvidenceAndMail_body.stl?v=e1243bba,../_stl/boxes/first_class/CardBox_EvidenceAndMail_lid.stl?v=e55ae6ca,../_stl/boxes/first_class/CardBox_Railroad712_body.stl?v=d47d086e,../_stl/boxes/first_class/CardBox_Railroad712_lid.stl?v=f3cb19b1,../_stl/boxes/first_class/CardBox_Railroad01_body.stl?v=f5c9f340,../_stl/boxes/first_class/CardBox_Railroad01_lid.stl?v=b66898af,../_stl/boxes/first_class/CardBox_Railroad24_body.stl?v=68c187f6,../_stl/boxes/first_class/CardBox_Railroad24_lid.stl?v=d0fff43c,../_stl/boxes/first_class/CardBox_Whodunit_body.stl?v=dc8eece3,../_stl/boxes/first_class/CardBox_Whodunit_lid.stl?v=44e37fbe,../_stl/boxes/first_class/CardBox_GameEnd_body.stl?v=be17799f,../_stl/boxes/first_class/CardBox_GameEnd_lid.stl?v=52e4fb30,../_stl/boxes/first_class/StartTileCardBox_body.stl?v=dfbe57d3,../_stl/boxes/first_class/StartTileCardBox_lid.stl?v=9e1b8dd7,../_stl/boxes/first_class/LocomotiveTileBox_body.stl?v=0e42335c,../_stl/boxes/first_class/LocomotiveTileBox_lid.stl?v=ceffe37f,../_stl/boxes/first_class/spacer_1.stl?v=2829c31f,../_stl/boxes/first_class/spacer_2.stl?v=512b6489" download="FirstClass_full_packing.stl">⬇ Download Full Box Packing STL (<code>FirstClass_full_packing.stl</code>)</a></p>
 
 .. raw:: html
 
-   <p><a href="../_pdf/boxes/first_class/FirstClass_packing_guide.pdf?v=6c1ac32d" download="FirstClass_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>FirstClass_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/first_class/FirstClass_packing_guide.pdf?v=6c1ac32d" target="_blank" rel="noopener">📄 Open in new tab</a></p>
+   <p><a href="../_pdf/boxes/first_class/FirstClass_packing_guide.pdf?v=eae04184" download="FirstClass_packing_guide.pdf">⬇ Download Packing Guide PDF (<code>FirstClass_packing_guide.pdf</code>)</a> &nbsp;|&nbsp; <a href="../_pdf/boxes/first_class/FirstClass_packing_guide.pdf?v=eae04184" target="_blank" rel="noopener">📄 Open in new tab</a></p>
    <details style="margin-bottom:1.2em">
      <summary style="cursor:pointer;font-weight:600">Preview Packing Guide PDF</summary>
-     <iframe src="../_pdf/boxes/first_class/FirstClass_packing_guide.pdf?v=6c1ac32d" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
+     <iframe src="../_pdf/boxes/first_class/FirstClass_packing_guide.pdf?v=eae04184" width="100%" height="580px" style="border:1px solid #ccc;border-radius:4px;margin-top:0.5em"></iframe>
    </details>
 
 Parts Overview
@@ -68,12 +68,12 @@ Parts Overview
      - ``(108.5, 0, 0)``
      - 1x Locomotives, 3x Conductors, 6x Scoring Cubes
    * - :ref:`MoneyBox <box-first_class-moneybox>`
-     - :ref:`BoxType.SLIDING <box-type-sliding>`
+     - :ref:`BoxType.FILAMENT_HINGE <box-type-filament-hinge>`
      - ``108.5 × 53 × 21.5 mm``
      - ``(108.5, 0, 21.5)``
      - 48x Coins
    * - :ref:`EvidenceBox <box-first_class-evidencebox>`
-     - :ref:`BoxType.SLIDING <box-type-sliding>`
+     - :ref:`BoxType.FILAMENT_HINGE <box-type-filament-hinge>`
      - ``108.5 × 53 × 21.5 mm``
      - ``(108.5, 0, 43)``
      - 26x Evidence Tokens
@@ -401,7 +401,7 @@ PlayerBox_green
 MoneyBox
 ^^^^^^^^
 
-- **Box Type**: :ref:`BoxType.SLIDING <box-type-sliding>`
+- **Box Type**: :ref:`BoxType.FILAMENT_HINGE <box-type-filament-hinge>`
 - **Outer Dimensions**: ``108.5 × 53 × 21.5 mm``
 - **Packed Position**: ``(108.5, 0, 21.5)``
 - **Pieces / Contents**: 48x Coins
@@ -409,37 +409,37 @@ MoneyBox
 
 **Assembled Box (MoneyBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb,../_stl/boxes/first_class/MoneyBox_lid.stl?v=c99c9ea9
+.. stl:: ../_stl/boxes/first_class/MoneyBox_body.stl?v=f8726dce,../_stl/boxes/first_class/MoneyBox_lid.stl?v=4e0e3f4d
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb" data-stl-combine="../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb,../_stl/boxes/first_class/MoneyBox_lid.stl?v=c99c9ea9" download="MoneyBox_assembled.stl">⬇ Download Assembled MoneyBox STL (<code>MoneyBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/MoneyBox_body.stl?v=f8726dce" data-stl-combine="../_stl/boxes/first_class/MoneyBox_body.stl?v=f8726dce,../_stl/boxes/first_class/MoneyBox_lid.stl?v=4e0e3f4d" download="MoneyBox_assembled.stl">⬇ Download Assembled MoneyBox STL (<code>MoneyBox_assembled.stl</code>)</a></p>
 
 **Part: MoneyBox Body**
 
-.. stl:: ../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb
+.. stl:: ../_stl/boxes/first_class/MoneyBox_body.stl?v=f8726dce
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/MoneyBox_body.stl?v=65a74fbb" download="MoneyBox_body.stl">⬇ Download MoneyBox Body STL (<code>MoneyBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/MoneyBox_body.stl?v=f8726dce" download="MoneyBox_body.stl">⬇ Download MoneyBox Body STL (<code>MoneyBox_body.stl</code>)</a></p>
 
 **Part: MoneyBox Lid**
 
-.. stl:: ../_stl/boxes/first_class/MoneyBox_lid.stl?v=c99c9ea9
+.. stl:: ../_stl/boxes/first_class/MoneyBox_lid.stl?v=4e0e3f4d
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/MoneyBox_lid.stl?v=c99c9ea9" download="MoneyBox_lid.stl">⬇ Download MoneyBox Lid STL (<code>MoneyBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/MoneyBox_lid.stl?v=4e0e3f4d" download="MoneyBox_lid.stl">⬇ Download MoneyBox Lid STL (<code>MoneyBox_lid.stl</code>)</a></p>
 
 .. _box-first_class-evidencebox:
 
 EvidenceBox
 ^^^^^^^^^^^
 
-- **Box Type**: :ref:`BoxType.SLIDING <box-type-sliding>`
+- **Box Type**: :ref:`BoxType.FILAMENT_HINGE <box-type-filament-hinge>`
 - **Outer Dimensions**: ``108.5 × 53 × 21.5 mm``
 - **Packed Position**: ``(108.5, 0, 43)``
 - **Pieces / Contents**: 26x Evidence Tokens
@@ -447,30 +447,30 @@ EvidenceBox
 
 **Assembled Box (EvidenceBox — Body + Lid)**
 
-.. stl:: ../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb
+.. stl:: ../_stl/boxes/first_class/EvidenceBox_body.stl?v=f0ed4893,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=7be3f03c
    :height: 320px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37" data-stl-combine="../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb" download="EvidenceBox_assembled.stl">⬇ Download Assembled EvidenceBox STL (<code>EvidenceBox_assembled.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/EvidenceBox_body.stl?v=f0ed4893" data-stl-combine="../_stl/boxes/first_class/EvidenceBox_body.stl?v=f0ed4893,../_stl/boxes/first_class/EvidenceBox_lid.stl?v=7be3f03c" download="EvidenceBox_assembled.stl">⬇ Download Assembled EvidenceBox STL (<code>EvidenceBox_assembled.stl</code>)</a></p>
 
 **Part: EvidenceBox Body**
 
-.. stl:: ../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37
+.. stl:: ../_stl/boxes/first_class/EvidenceBox_body.stl?v=f0ed4893
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/EvidenceBox_body.stl?v=fa204c37" download="EvidenceBox_body.stl">⬇ Download EvidenceBox Body STL (<code>EvidenceBox_body.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/EvidenceBox_body.stl?v=f0ed4893" download="EvidenceBox_body.stl">⬇ Download EvidenceBox Body STL (<code>EvidenceBox_body.stl</code>)</a></p>
 
 **Part: EvidenceBox Lid**
 
-.. stl:: ../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb
+.. stl:: ../_stl/boxes/first_class/EvidenceBox_lid.stl?v=7be3f03c
    :height: 280px
 
 .. raw:: html
 
-   <p><a href="../_stl/boxes/first_class/EvidenceBox_lid.stl?v=458334fb" download="EvidenceBox_lid.stl">⬇ Download EvidenceBox Lid STL (<code>EvidenceBox_lid.stl</code>)</a></p>
+   <p><a href="../_stl/boxes/first_class/EvidenceBox_lid.stl?v=7be3f03c" download="EvidenceBox_lid.stl">⬇ Download EvidenceBox Lid STL (<code>EvidenceBox_lid.stl</code>)</a></p>
 
 .. _box-first_class-cardbox_modulea:
 
